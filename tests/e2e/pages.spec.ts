@@ -60,6 +60,29 @@ test.describe('topic page', () => {
     await expect(closed).toHaveCount(total);
   });
 
+  test('text does not spill over what follows while a section is opening', async ({ page, context }) => {
+    await page.goto(at('/iron'));
+    const devtools = await context.newCDPSession(page);
+    await devtools.send('Animation.enable');
+    await devtools.send('Animation.setPlaybackRate', { playbackRate: 0.02 });
+    const spills = await page.evaluate(async () => {
+      const [opening, next] = document.querySelectorAll('main details');
+      opening!.setAttribute('open', '');
+      for (let frame = 0; frame < 5; frame++) await new Promise(requestAnimationFrame);
+      next!.scrollIntoView({ block: 'center', behavior: 'instant' });
+      const { left, top, width } = next!.getBoundingClientRect();
+      const found = new Set<string>();
+      for (let x = left + 4; x < left + width; x += 12) {
+        for (let y = top + 14; y < top + 200; y += 6) {
+          const hit = document.elementFromPoint(x, y);
+          if (hit && opening!.contains(hit)) found.add(hit.tagName);
+        }
+      }
+      return [...found];
+    });
+    expect(spills).toEqual([]);
+  });
+
   test('every citation shows its check result in words', async ({ page }) => {
     await page.goto(at('/arguments/plant-iron-absorption'));
     const argument = content.arguments['plant-iron-absorption']!;

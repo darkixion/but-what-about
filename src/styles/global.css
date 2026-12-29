@@ -100,7 +100,9 @@
 
   details::details-content {
     block-size: 0;
+    /* Clipped throughout, or the text covers the next card while it opens. The margin leaves room for focus outlines. */
     overflow: clip;
+    overflow-clip-margin: 8px;
     transition:
       block-size 180ms ease-out,
       content-visibility 180ms allow-discrete;
@@ -108,7 +110,6 @@
 
   details[open]::details-content {
     block-size: auto;
-    overflow: visible;
   }
 }
 

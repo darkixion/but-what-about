@@ -3,8 +3,11 @@ import { expect, test, type Page } from '@playwright/test';
 import { at, pageTypes } from './site.ts';
 
 const openAll = (page: Page) =>
-  page.evaluate(() => {
+  page.evaluate(async () => {
     for (const details of document.querySelectorAll('details')) details.open = true;
+    // Check the page as it settles, not halfway through opening.
+    await new Promise(requestAnimationFrame);
+    await Promise.allSettled(document.getAnimations().map(({ finished }) => finished));
   });
 
 for (const colorScheme of ['light', 'dark'] as const) {
@@ -97,8 +100,13 @@ test.describe('with reduced motion', () => {
   test('nothing animates', async ({ page }) => {
     for (const path of pageTypes) {
       await page.goto(at(path));
-      await openAll(page);
-      expect(await page.evaluate(() => document.getAnimations().length), path).toBe(0);
+      // Count straight after opening, because openAll waits for animations to end.
+      const running = await page.evaluate(async () => {
+        for (const details of document.querySelectorAll('details')) details.open = true;
+        await new Promise(requestAnimationFrame);
+        return document.getAnimations().length;
+      });
+      expect(running, path).toBe(0);
     }
   });
 });
