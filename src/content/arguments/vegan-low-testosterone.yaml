@@ -1,0 +1,40 @@
+claim: Vegan men have low testosterone
+aka:
+  - veganism lowers testosterone
+  - vegan men are weak
+  - low T
+  - masculinity
+  - meat is manly
+  - hormones
+aspects:
+  - sport
+shortAnswer: They don't. In a UK study of nearly 700 men, vegans had slightly higher total
+  testosterone than meat eaters, and the amount free for the body to use was the same.
+truePart:
+  kind: evidence
+  text: Vegan men had 9% less of another hormone, IGF-1, which is involved in growth. Losing a lot of
+    weight or eating too little can also lower testosterone, on any diet.
+  citations:
+    - source: allen-2000
+      for: IGF-1 was 9% lower in vegan men.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      note: The point about weight and eating too little is general advice, not from this study.
+      checkedOn: 2026-12-29
+rebuttals:
+  - headline: Hormones were measured, and they were normal
+    body: Researchers compared 233 vegan men with 226 meat eaters and 237 vegetarians. The vegans had
+      more testosterone in total. They also had more of the protein that holds on to it, so free
+      testosterone came out the same in all three groups.
+    kind: evidence
+    videos:
+      - id: 5_UdM0RedwI
+        start: 314
+    citations:
+      - source: allen-2000
+        for: Vegan men had higher total testosterone and no difference in free testosterone.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        checkedOn: 2026-12-29

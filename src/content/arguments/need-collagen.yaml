@@ -1,0 +1,55 @@
+claim: You need animal collagen for your skin and joints
+aka:
+  - collagen supplements
+  - collagen powder
+  - bone broth
+  - vegans age faster
+  - vegan skin
+  - wrinkles
+  - vegan collagen
+aspects:
+  - collagen
+  - sport
+shortAnswer: Your body makes its own collagen from the protein you eat. When researchers looked only
+  at trials that weren't funded by drug companies, collagen supplements did nothing for skin.
+truePart:
+  kind: evidence
+  text: Many trials do report better skin. A review of 26 of them found that collagen improved
+    moisture and elasticity. Plants contain no collagen, and the body makes less of it with age,
+    whatever you eat.
+  citations:
+    - source: pu-2023
+      for: Collagen improved skin hydration and elasticity across 26 trials.
+      citedBy: video
+      result: confirmed
+      read: abstract
+      note: The reviewers found several biases in the trials.
+      checkedOn: 2026-12-29
+rebuttals:
+  - headline: The benefit vanished without industry money
+    body: A 2025 analysis of 23 trials split them by who paid. Trials funded by drug companies found
+      that collagen worked. Trials without that funding found no effect on moisture, elasticity or
+      wrinkles. The best-run trials found no effect either.
+    kind: evidence
+    videos:
+      - id: UvcMHbl10sw
+        start: 307
+      - id: UvcMHbl10sw
+        start: 339
+    citations:
+      - source: myung-2025
+        for: Trials without pharmaceutical funding, and high-quality trials, showed no effect of collagen on
+          skin ageing.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        checkedOn: 2026-12-29
+  - headline: Collagen you eat is digested like other protein
+    body: Your gut breaks collagen down into amino acids and small fragments. The body then uses amino
+      acids from any protein, along with vitamin C, to build what it needs. Eating enough protein,
+      plenty of fruit and vegetables, not smoking and using sunscreen all make sense for skin.
+    kind: reasoning
+    videos:
+      - id: UvcMHbl10sw
+        start: 214
+    citations: []

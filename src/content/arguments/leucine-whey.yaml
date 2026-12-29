@@ -1,0 +1,74 @@
+claim: You need whey, because plant protein is low in leucine
+aka:
+  - leucine threshold
+  - BCAA
+  - whey is better than soy
+  - pea protein vs whey
+  - types of protein
+  - protein powder
+  - best protein for muscle
+  - casein
+aspects:
+  - protein
+  - sport
+shortAnswer: Most plant proteins do contain less leucine. But across nine studies of weight
+  training, soya protein built as much strength and lean mass as animal protein. How much protein
+  you eat matters more than which kind.
+truePart:
+  kind: evidence
+  text: Leucine helps to trigger muscle building, and most plant proteins have less of it. In the
+    hours after a single serving, whey does more for muscle building than soya. A larger serving or
+    a mix of plant proteins helps to make up for that.
+  citations:
+    - source: van-vliet-2015
+      for: Most plant proteins are lower in leucine, and larger amounts or blends are possible ways to
+        make up for it.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      checkedOn: 2026-12-29
+    - source: messina-2018
+      for: Whey stimulates muscle building more than soya does after a serving.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      checkedOn: 2026-12-29
+rebuttals:
+  - headline: Over weeks of training, the gains were the same
+    body: An analysis of nine studies with 266 people compared soya with whey, beef, milk or dairy
+      protein during weight training. Gains in strength and lean mass did not differ. The
+      short-lived advantage of whey after a serving did not turn into extra muscle.
+    kind: evidence
+    videos:
+      - id: fPENyz3ltqQ
+        start: 0
+      - id: fPENyz3ltqQ
+        start: 31
+    citations:
+      - source: messina-2018
+        for: Strength and lean mass gains did not differ between soya and animal protein.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        checkedOn: 2026-12-29
+      - source: zare-2023
+        for: Some trials in active people found identical gains in lean mass with soya and whey.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        checkedOn: 2026-12-29
+  - headline: Whole vegan diets build muscle at the same rate
+    body: Young adults ate either a vegan or a mixed diet while lifting weights. The rate at which they
+      built new muscle protein did not differ. It also made no difference whether they spread their
+      protein evenly over the day.
+    kind: evidence
+    videos:
+      - id: uRGxyuTtzBY
+        start: 366
+    citations:
+      - source: askow-2025
+        for: Muscle protein building did not differ between vegan and omnivorous diets.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        checkedOn: 2026-12-29

@@ -1,0 +1,85 @@
+claim: Vegan athletes are held back by low creatine
+aka:
+  - creatine
+  - creatine monohydrate
+  - creatine only in meat
+  - creatine supplement vegan
+  - muscle creatine
+  - beta-alanine
+  - supplements for athletes
+aspects:
+  - sport
+  - creatine
+shortAnswer: This gap is real and easy to close. Creatine powder isn't made from animals, and
+  athletes who eat meat take it too. In a trial of active vegans, four weeks of it improved jumping
+  power and added muscle.
+truePart:
+  kind: evidence
+  text: Women who gave up meat had less creatine in their muscles after three months. Creatine helps
+    with short, hard efforts, so vegans who lift or sprint may gain from a supplement. For everyday
+    health, the body makes its own.
+  citations:
+    - source: blancquaert-2018
+      for: Muscle creatine fell after three months on a vegetarian diet.
+      citedBy: video
+      result: confirmed
+      read: abstract
+      checkedOn: 2026-12-29
+rebuttals:
+  - headline: A supplement works in vegans
+    body: In a trial of 20 active vegans, half took creatine for four weeks and half took a placebo. The
+      creatine group gained 0.3 kg of muscle, lost body fat and jumped higher. Sprint and strength
+      tests did not change in that time.
+    kind: evidence
+    videos:
+      - id: nIgUkxgEPlc
+        start: 156
+      - id: nIgUkxgEPlc
+        start: 219
+    citations:
+      - source: lopez-moreno-2026b
+        for: Creatine increased muscle mass and jumping performance in vegans, with no change in sprint or
+          strength tests.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        note: Ten people in each group.
+        checkedOn: 2026-12-29
+  - headline: Meat eaters gain from it as well
+    body: Two large reviews, with more than 1,000 people in each, found that creatine improves upper and
+      lower body strength in efforts of under three minutes. That was true whatever people's
+      characteristics or training. If meat supplied all the creatine an athlete could use, a
+      supplement wouldn't help meat eaters.
+    kind: evidence
+    videos:
+      - id: Nk8qbNqgLFg
+        start: 61
+    citations:
+      - source: lanhers-2017
+        for: Creatine improved upper body strength across 53 studies.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        checkedOn: 2026-12-29
+      - source: lanhers-2015
+        for: Creatine improved lower body strength across 60 studies.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        checkedOn: 2026-12-29
+  - headline: It has a good safety record
+    body: The International Society of Sports Nutrition says that creatine is safe and well tolerated in
+      healthy people, at doses far above the usual 3 to 5 g a day and for up to five years. If you
+      have kidney disease, ask a doctor first.
+    kind: evidence
+    videos:
+      - id: ee-lML3g7o8
+        start: 154
+    citations:
+      - source: kreider-2017
+        for: Up to 30 g a day for five years was safe and well tolerated in healthy people.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        note: Some of the authors have had funding from or worked with companies that sell creatine.
+        checkedOn: 2026-12-29

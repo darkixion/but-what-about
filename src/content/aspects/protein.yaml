@@ -11,3 +11,9 @@ aka:
   - whey
   - beans
 summary: Whether plants supply enough protein, and whether it is good enough to build muscle.
+first:
+  - not-enough-protein
+  - plant-protein-not-absorbed
+  - plant-protein-incomplete
+  - leucine-whey
+  - plants-no-muscle

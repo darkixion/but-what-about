@@ -37,6 +37,16 @@ test.describe('search', () => {
   });
 });
 
+test('the home page opens with the case for vegan health, and steps aside for results', async ({ page }) => {
+  await page.goto(at('/'));
+  const intro = page.getByText('A well-planned vegan diet is healthy for adults.');
+  await expect(intro).toBeVisible();
+  await expect(page.getByRole('link', { name: 'See the evidence' })).toHaveAttribute('href', at('/arguments/vegan-diet-unhealthy'));
+  await page.getByLabel(search).fill('protein');
+  await expect(page.getByText(content.arguments['not-enough-protein']!.shortAnswer)).toBeVisible();
+  await expect(intro).toBeHidden();
+});
+
 test.describe('topic page', () => {
   test('shows each argument with its answer and true part while closed', async ({ page }) => {
     await page.goto(at('/iron'));
@@ -133,6 +143,7 @@ test('the method page is open about its limits', async ({ page }) => {
   await expect(main).toContainText('Claude');
   await expect(main).toContainText('mostly from abstracts');
   await expect(main).toContainText('mainly from vegan creators');
+  await expect(main).toContainText('This site makes the case for veganism');
   await expect(main).toContainText('not medical advice');
 });
 

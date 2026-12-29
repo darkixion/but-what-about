@@ -1,0 +1,45 @@
+claim: Some people's genes mean they can't be vegan
+aka:
+  - my body needs meat
+  - blood type
+  - genetics
+  - not everyone can be vegan
+  - MTHFR
+  - FADS
+  - it didn't work for my body
+aspects:
+  - overall-health
+shortAnswer: Genes do change how well people use some nutrients from plants. No gene is known that
+  makes a vegan diet impossible. The nutrients affected, such as vitamin A and omega-3, can be
+  topped up without animals.
+truePart:
+  kind: evidence
+  text: The differences are real. Some women with common gene variants turned far less beta-carotene
+    into vitamin A. Allergies and bowel conditions can also make a vegan diet much harder, and
+    people who have them should get help from a dietitian.
+  citations:
+    - source: leung-2009
+      for: Women with common variants converted much less beta-carotene to vitamin A.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      checkedOn: 2026-12-29
+rebuttals:
+  - headline: The gaps can be filled
+    body: People who convert little beta-carotene can eat more of it or take vegan vitamin A. People who
+      make little DHA from flaxseed can take algae oil, which raised omega-3 levels in every trial
+      in a 2022 review. Genes change how much attention a nutrient needs. They don't create a need
+      for meat.
+    kind: evidence
+    videos:
+      - id: 7OLgqP18bYA
+        start: 92
+      - id: 7OLgqP18bYA
+        start: 304
+    citations:
+      - source: lane-2022
+        for: Algae oil raised omega-3 levels in all the trials.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        checkedOn: 2026-12-29

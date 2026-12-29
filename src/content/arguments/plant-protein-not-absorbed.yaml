@@ -1,0 +1,96 @@
+claim: Plant protein isn't absorbed as well
+aka:
+  - protein digestibility
+  - bioavailability
+  - you only absorb half of plant protein
+  - DIAAS
+  - PDCAAS
+  - protein quality score
+  - plant protein doesn't count
+aspects:
+  - protein
+  - sport
+shortAnswer: The gap is only a few percent. Measured directly in people, 89 to 92% of the protein in
+  soya, pea and wheat is absorbed, against 91% for eggs, 90 to 94% for meat and 95% for milk.
+truePart:
+  kind: evidence
+  text: There is a small gap, and whole meals can differ by more than single proteins. In older
+    adults, a vegan meal raised essential amino acids in the blood by less than half as much as a
+    beef meal with the same amount of protein.
+  citations:
+    - source: mariotti-2019
+      for: Digestibility differs by only a few percent between plant and animal protein, and milk protein
+        is slightly higher.
+      citedBy: video
+      result: confirmed
+      read: full-text
+      checkedOn: 2026-12-29
+    - source: pinckaers-2024
+      for: Essential amino acids in the blood rose by 38 units after the vegan meal and 87 after the beef
+        meal.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      note: Sixteen people aged 65 to 85, measured for six hours after one meal.
+      checkedOn: 2026-12-29
+rebuttals:
+  - headline: Measured in people, the numbers are close
+    body: The most precise method tracks how much protein is left by the end of the small intestine. For
+      soya, pea, wheat and lupin it gives 89 to 92%. Eggs score 91% and meat 90 to 94%. Those plant
+      figures came mostly from raw flour, which is harder to digest than cooked food.
+    kind: evidence
+    videos:
+      - id: f-nbOlUliFI
+        start: 60
+    citations:
+      - source: mariotti-2019
+        for: Plant proteins scored 89 to 92%, eggs 91%, meat 90 to 94% and milk 95%.
+        citedBy: video
+        result: confirmed
+        read: full-text
+        checkedOn: 2026-12-29
+  - headline: The low scores came from animals
+    body: Many protein scores were worked out by feeding rats or pigs, often with raw or dry foods.
+      Reviewers say that the older figures from rats and from less precise methods made the gap look
+      bigger than it is.
+    kind: evidence
+    videos:
+      - id: cWdWC0RdFmg
+        start: 338
+      - id: uRGxyuTtzBY
+        start: 458
+    citations:
+      - source: mariotti-2019
+        for: Differences are only a few percent, contrary to older findings in rats or with less precise
+          methods.
+        citedBy: added
+        result: confirmed
+        read: full-text
+        checkedOn: 2026-12-29
+  - headline: Mixed meals did as well as beef
+    body: Researchers gave 17 middle-aged women meals with the same amount of protein from beef, from
+      beans with wheat bread, or from a single plant food. Over 24 hours, muscle building did not
+      differ between them. The study was partly paid for by the US beef industry.
+    kind: evidence
+    videos:
+      - id: YBlr3QHlgXQ
+        start: 90
+      - id: YBlr3QHlgXQ
+        start: 243
+    citations:
+      - source: arentson-lantz-2024
+        for: Meals with complete, complementary or incomplete proteins led to similar muscle building over
+          24 hours.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        note: The number of women and the funding are taken from the video.
+        checkedOn: 2026-12-29
+  - headline: A slightly bigger portion covers it
+    body: If you eat 80 g of protein a day and absorb 5% less of it, the difference is 4 g. That is
+      about three tablespoons of cooked lentils.
+    kind: reasoning
+    videos:
+      - id: f-nbOlUliFI
+        start: 92
+    citations: []

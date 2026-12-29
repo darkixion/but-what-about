@@ -91,9 +91,14 @@ export function checkContent(content: Content, options: { allowUnused?: boolean 
   const problems: Problem[] = [];
   const allArguments = Object.values(content.arguments);
 
-  for (const [id, { name, summary }] of Object.entries(content.aspects)) {
+  for (const [id, { name, summary, first = [] }] of Object.entries(content.aspects)) {
     const file = `aspects/${id}.yaml`;
     for (const message of styleProblems(`${name}\n${summary}`)) problems.push({ file, message });
+    for (const lead of first) {
+      if (!Object.hasOwn(content.arguments, lead) || !content.arguments[lead]!.aspects.includes(id)) {
+        problems.push({ file, message: `puts "${lead}" first, but it is not one of its arguments` });
+      }
+    }
     if (reservedAddresses.has(id)) {
       problems.push({ file, message: 'uses an address the site needs for another page' });
     }

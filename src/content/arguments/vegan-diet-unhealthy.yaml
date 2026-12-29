@@ -1,0 +1,96 @@
+claim: A vegan diet isn't healthy in the long run
+aka:
+  - veganism is unhealthy
+  - vegans are malnourished
+  - vegan diet deficiencies
+  - not sustainable
+  - humans can't thrive on plants
+  - nobody stays healthy as a vegan
+aspects:
+  - overall-health
+shortAnswer: The largest body of dietitians in the US says that a well-planned vegan diet can give
+  adults all the nutrition they need and has long-term benefits. In studies, vegetarian and vegan
+  diets go with less heart disease, diabetes and cancer.
+truePart:
+  kind: evidence
+  text: It takes some planning. Every vegan needs B12, and iodine, calcium, vitamin D, iron and zinc
+    need attention. A vegan diet of chips and sweets won't protect anyone. One large UK study also
+    found that vegetarians and similar meat eaters lived equally long.
+  citations:
+    - source: wang-2023
+      for: Unhealthy plant-based diets went with more disease, and healthy ones with less.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      checkedOn: 2026-12-29
+    - source: appleby-2016
+      for: Death rates were similar in UK vegetarians and comparable meat eaters.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      checkedOn: 2026-12-29
+rebuttals:
+  - headline: Dietitians say it can be done well
+    body: The Academy of Nutrition and Dietetics reviewed the evidence in 2025. It says that
+      well-planned vegetarian and vegan diets can be nutritionally adequate for adults, and can
+      improve several health outcomes linked with heart disease and diabetes. This paper doesn't
+      cover pregnancy, breastfeeding or children, which have their own cards here.
+    kind: evidence
+    videos:
+      - id: XOI6FbEE5Jc
+        start: 0
+      - id: XOI6FbEE5Jc
+        start: 30
+    citations:
+      - source: raj-2025
+        for: Well-planned vegan diets can be nutritionally adequate for adults and offer long-term health
+          benefits.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        note: The video cites an older version of this position, which also covered pregnancy and children.
+        checkedOn: 2026-12-29
+  - headline: Twins who went vegan got healthier
+    body: Stanford researchers put one of each pair of 22 identical twins on a healthy vegan diet, and
+      the other on a healthy diet with meat. After eight weeks, the vegan twins had lower LDL
+      cholesterol, lower fasting insulin and had lost more weight.
+    kind: evidence
+    videos:
+      - id: j1UZ_w5t20U
+        start: 0
+      - id: j1UZ_w5t20U
+        start: 62
+    citations:
+      - source: landry-2023
+        for: The vegan twins had larger drops in LDL cholesterol, fasting insulin and weight after eight
+          weeks.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        note: The study lasted eight weeks. One author has had funding from Beyond Meat for other work.
+        checkedOn: 2026-12-29
+  - headline: Long-term studies point the same way
+    body: Among 88,400 Seventh-day Adventists, vegetarians were 11% less likely to die at around age 65
+      than people who ate meat, and vegans also had a lower risk. By 85 the overall difference had
+      gone, and vegetarians were slightly more likely to die of a stroke or dementia. A separate
+      review found 25% less coronary heart disease in vegetarians.
+    kind: evidence
+    videos:
+      - id: FCmwzZVMSL4
+        start: 32
+      - id: FCmwzZVMSL4
+        start: 122
+    citations:
+      - source: abris-2024
+        for: Vegetarians had an 11% lower risk of death estimated at age 65, little difference at 85, and
+          more deaths from stroke and dementia at 85.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        checkedOn: 2026-12-29
+      - source: dinu-2017
+        for: Vegetarians had a 25% lower risk of ischaemic heart disease.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        checkedOn: 2026-12-29

@@ -1,0 +1,64 @@
+claim: Vegans can't perform at a high level in sport
+aka:
+  - vegan athletes
+  - are vegans weaker
+  - endurance
+  - VO2 max
+  - stamina
+  - Game Changers
+  - no elite vegan athletes
+  - vegan strength
+aspects:
+  - sport
+shortAnswer: Trials say they can. A review of controlled trials found that plant-based diets
+  modestly improved endurance and made no difference to strength or power.
+truePart:
+  kind: evidence
+  text: There are only ten trials in that review, most of them small and short, and some tested
+    vegetarian diets and not vegan ones. Hard training also burns a lot of energy, and filling plant
+    foods can make it harder to eat enough.
+  citations:
+    - source: damasceno-2024
+      for: The review pooled four studies of endurance and six of strength or power.
+      citedBy: video
+      result: confirmed
+      read: abstract
+      note: The point about eating enough is our reasoning.
+      checkedOn: 2026-12-29
+rebuttals:
+  - headline: Endurance was a little better
+    body: Across the trials, plant-based diets had a moderate benefit for aerobic performance and no
+      effect on strength or power. The authors conclude that these diets don't hold back physically
+      active people.
+    kind: evidence
+    videos:
+      - id: MNjL7c-86fo
+        start: 0
+      - id: MNjL7c-86fo
+        start: 31
+    citations:
+      - source: damasceno-2024
+        for: Plant-based diets had a moderate positive effect on aerobic performance and no effect on
+          strength or power.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        checkedOn: 2026-12-29
+  - headline: Fit vegan women matched meat eaters for strength
+    body: One study compared active young vegan women with similar women who ate meat. Strength, lean
+      mass and body fat were alike. The vegans had a higher estimated VO2 max and lasted longer in a
+      cycling test, at 12.2 minutes against 8.8.
+    kind: evidence
+    videos:
+      - id: 7w-VmBQ-Mt4
+        start: 92
+      - id: 7w-VmBQ-Mt4
+        start: 123
+    citations:
+      - source: boutros-2020
+        for: Strength was similar, and vegans had a higher VO2 max and longer time to exhaustion.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        note: The women already ate this way, so other differences between them may explain part of it.
+        checkedOn: 2026-12-29

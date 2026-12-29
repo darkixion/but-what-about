@@ -1,0 +1,37 @@
+claim: Vegans recover more slowly from training
+aka:
+  - muscle soreness
+  - DOMS
+  - recovery
+  - sore after gym
+  - vegan recovery
+  - inflammation
+aspects:
+  - sport
+shortAnswer: The one study that tested soreness directly found the opposite, if anything. Two days
+  after a hard workout, vegan women had less tenderness in some muscles than women who ate meat.
+truePart:
+  kind: reasoning
+  text: There is very little research on this. Recovery depends on getting enough energy, protein and
+    sleep, and vegans who undereat will recover badly, like anyone else.
+  citations: []
+rebuttals:
+  - headline: Less soreness two days later
+    body: Women who didn't usually train, some vegan and some not, did a tough session of leg and arm
+      exercises. Two days later, both groups felt about as well as each other. Three of the muscles
+      tested were less tender in the vegans, and their right-hand grip was stronger.
+    kind: evidence
+    videos:
+      - id: qz2bY-5cfvs
+        start: 93
+      - id: qz2bY-5cfvs
+        start: 245
+    citations:
+      - source: njeim-2024
+        for: Vegans had less tenderness in three muscles and stronger right-hand grip 48 hours after
+          exercise.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        note: A small study of untrained women who already followed these diets.
+        checkedOn: 2026-12-29

@@ -1,0 +1,88 @@
+claim: Older people need meat to keep their muscle
+aka:
+  - sarcopenia
+  - muscle loss with age
+  - frailty
+  - elderly vegans
+  - over 65
+  - dairy for older people
+  - ageing
+aspects:
+  - protein
+shortAnswer: They need enough protein, and plants can supply it. When trials matched the amount,
+  older people built muscle about as well on a vegan diet. The risk is eating less protein after
+  switching, so plan for it and stay active.
+truePart:
+  kind: evidence
+  text: Switching without a plan can cost muscle. In a 12-week trial, people over 65 chose their own
+    vegan diet, ate about 20 to 28 g less protein a day and lost over a kilogram of lean mass.
+    Weight training roughly halved the loss.
+  citations:
+    - source: domic-2026
+      for: A self-chosen vegan diet cut protein intake and reduced lean mass by 1.15 kg, against 0.62 kg
+        with weight training.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      checkedOn: 2026-12-29
+    - source: nunes-2026
+      for: Muscle building was higher at 1.2 g than at 0.8 g of protein per kilogram, and higher when
+        dairy replaced some plant protein.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      checkedOn: 2026-12-29
+rebuttals:
+  - headline: With the same protein, muscle building was similar
+    body: In one trial, active older adults ate a varied vegan diet and then a mixed one with the same
+      protein. Daily muscle building did not differ, and LDL cholesterol was lower on the vegan
+      diet. A second trial, which gave everyone the recommended minimum of protein, found no
+      difference either.
+    kind: evidence
+    videos:
+      - id: uRGxyuTtzBY
+        start: 428
+    citations:
+      - source: domic-2025
+        for: Daily muscle building did not differ between matched vegan and omnivorous diets in active older
+          adults.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        checkedOn: 2026-12-29
+      - source: wall-2026
+        for: Muscle building rates did not differ between vegan and omnivorous diets that met the
+          recommended protein intake.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        checkedOn: 2026-12-29
+  - headline: Women who ate more plant protein became frail less often
+    body: Researchers followed older women in the Nurses' Health Study. Those who ate the most plant
+      protein were 14% less likely to become frail than those who ate the least. Eating more animal
+      protein showed no such benefit. This was a long-term study, so it shows a link and not a
+      cause.
+    kind: evidence
+    videos:
+      - id: s3o0WtISuxQ
+        start: 183
+    citations:
+      - source: struijk-2022
+        for: The highest plant protein intake went with a 14% lower risk of frailty, and animal protein did
+          not lower the risk.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        checkedOn: 2026-12-29
+  - headline: What to do about it
+    body: Aim for at least 1.2 g of protein per kilogram a day, which is about 84 g for someone who
+      weighs 70 kg. Have a good source at every meal, such as tofu, beans, lentils, soya milk or a
+      protein powder. Do some strength exercise twice a week. If you have kidney disease, ask a
+      doctor first.
+    kind: reasoning
+    videos:
+      - id: ANjca3Rifwk
+        start: 92
+      - id: 6Cg3geOLC8s
+        start: 60
+    citations: []

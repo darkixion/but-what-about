@@ -5,7 +5,11 @@ const sameInBritish = /^(?:maize|(?:over|under|full|mid)-?sized?|sized?|sizes|si
 const overused =
   /\b(?:crucial(?:ly)?|robust(?:ly)?|delves?|leverag(?:e|es|ed|ing)|seamless(?:ly)?|testament|tapestry|landscape|moreover|furthermore|pivotal|nuanced?|underscores?|holistic|myriad|plethora)\b/gi;
 
-export function styleProblems(text: string): string[] {
+/** Official names keep their own spelling. */
+const names = /World Health Organization/g;
+
+export function styleProblems(written: string): string[] {
+  const text = written.replace(names, '');
   const problems = text.includes('\u2014') ? ['has an em dash'] : [];
   for (const [word] of text.matchAll(usSpellings)) {
     if (!sameInBritish.test(word)) problems.push(`US spelling: ${word}`);

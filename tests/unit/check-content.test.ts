@@ -68,6 +68,11 @@ describe('links between files', () => {
   test('unknown aspect', () => {
     expect(problemsAfter((c) => argument(c).aspects.push('zinc'))).toEqual(inArgument('unknown aspect "zinc"'));
   });
+  test('a leading argument that is not filed under the topic', () => {
+    expect(problemsAfter((c) => (c.aspects['iron']!.first = ['plant-iron', 'missing']))).toEqual([
+      { file: 'aspects/iron.yaml', message: 'puts "missing" first, but it is not one of its arguments' },
+    ]);
+  });
   test('unknown source in a rebuttal', () => {
     expect(problemsAfter((c) => rebuttal(c).citations.push(citation({ source: 'nobody-1999' })))).toEqual(
       inArgument('unknown source "nobody-1999"'),

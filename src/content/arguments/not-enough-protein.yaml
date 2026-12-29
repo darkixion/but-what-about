@@ -1,0 +1,63 @@
+claim: Vegans don't get enough protein
+aka:
+  - where do you get your protein
+  - protein deficiency
+  - protein deficient
+  - how much protein
+  - grams of protein
+  - protein intake
+  - RDA
+aspects:
+  - protein
+  - sport
+shortAnswer: A review found no evidence of protein deficiency among vegetarians in Western
+  countries, and vegans get about 13% of their energy from protein. Eat enough food, with beans,
+  tofu or lentils every day, and most people get plenty.
+truePart:
+  kind: evidence
+  text: Vegans do eat less protein, about 13% of their energy against 17.5% for meat eaters. Someone
+    who eats very little, or hardly any beans, soya or nuts, could fall short. The official minimum
+    may also be too low for vegans.
+  citations:
+    - source: mariotti-2019
+      for: Protein makes up about 13% of energy for vegans and 17.5% for meat eaters, and very low energy
+        intake can lead to a shortfall.
+      citedBy: video
+      result: confirmed
+      read: full-text
+      checkedOn: 2026-12-29
+    - source: bartholomae-2023
+      for: 0.8 g per kilogram a day was not enough to keep vegan men in balance.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      note: The study lasted five days and measured nitrogen, not muscle.
+      checkedOn: 2026-12-29
+rebuttals:
+  - headline: Reviewers looked for deficiency and didn't find it
+    body: A 2019 review of vegetarian and vegan diets found no evidence of protein deficiency in
+      vegetarian populations in Western countries. It also found no sign of harm from the modestly
+      lower intake in adults. On 2,000 calories a day, 13% of energy is 65 g of protein. The US
+      minimum is 46 g for women and 56 g for men.
+    kind: evidence
+    videos:
+      - id: f-nbOlUliFI
+        start: 0
+      - id: uRGxyuTtzBY
+        start: 155
+    citations:
+      - source: mariotti-2019
+        for: There is no evidence of protein deficiency in vegetarian populations in Western countries.
+        citedBy: video
+        result: confirmed
+        read: full-text
+        checkedOn: 2026-12-29
+  - headline: Aim higher if you train or are over 65
+    body: Someone who weighs 70 kg and lifts weights does well on about 1.6 g per kilogram, or 112 g a
+      day. That could be a tofu scramble, a lentil curry, a bean chilli, soya milk and a scoop of
+      pea or soya protein. It takes some planning, for vegans and meat eaters alike.
+    kind: reasoning
+    videos:
+      - id: 6Cg3geOLC8s
+        start: 60
+    citations: []

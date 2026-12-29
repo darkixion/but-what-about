@@ -1,0 +1,15 @@
+name: Red meat
+group: health
+aka:
+  - beef
+  - steak
+  - lamb
+  - pork
+  - processed meat
+  - bacon
+  - carnivore
+  - unprocessed red meat
+  - sausages
+summary: Whether red meat is harmless, or even good for you.
+first:
+  - red-meat-harmless

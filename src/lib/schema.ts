@@ -15,6 +15,8 @@ export const aspectSchema = z.strictObject({
   /** Other words people search for. */
   aka: z.array(text),
   summary: text,
+  /** Arguments to show at the top of the page, in this order. */
+  first: z.array(text).optional(),
 });
 
 /** The check result belongs here, not on the source: one study can support one claim and not another. */

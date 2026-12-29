@@ -1,0 +1,55 @@
+claim: Fish don't feel pain
+aka:
+  - pescatarian
+  - fish are not sentient
+  - fishing is fine
+  - fish have no feelings
+  - goldfish memory
+  - it's only fish
+aspects:
+  - fish
+shortAnswer: The evidence says that they do. Fish have pain nerves like ours, they behave
+  differently when they are hurt, and painkillers bring that behaviour back to normal.
+truePart:
+  kind: evidence
+  text: We can't ask a fish how it feels, and scientists have argued about this for years. The case is
+    weaker for animals such as mussels, which have very simple nervous systems.
+  citations:
+    - source: sneddon-2015
+      for: Debate continues about pain in animals other than mammals, and pain in invertebrates is more
+        controversial.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      note: The abstract does not mention mussels.
+      checkedOn: 2026-12-29
+rebuttals:
+  - headline: Fish pass the tests we use for other animals
+    body: A review of ten years of research found that bony fish have pain receptors similar to those of
+      mammals. Their brains become more active when something painful happens. They act as if they
+      are hurt, and painkillers reduce that.
+    kind: evidence
+    videos:
+      - id: y8Nj1-YZDlc
+        start: 30
+      - id: y8Nj1-YZDlc
+        start: 60
+    citations:
+      - source: sneddon-2015
+        for: Bony fish have pain receptors like those of mammals, and painkillers reduce their responses to
+          pain.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        checkedOn: 2026-12-29
+  - headline: The numbers are enormous
+    body: Far more fish are killed for food than all land animals put together. Many suffocate or are
+      crushed on the way up. If there is even a fair chance that they suffer, that is a good reason
+      to leave them alone.
+    kind: reasoning
+    videos:
+      - id: y8Nj1-YZDlc
+        start: 0
+      - id: y8Nj1-YZDlc
+        start: 184
+    citations: []

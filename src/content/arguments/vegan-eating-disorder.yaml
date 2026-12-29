@@ -1,0 +1,60 @@
+claim: Veganism is just an eating disorder
+aka:
+  - orthorexia
+  - restrictive diet
+  - vegans have an unhealthy relationship with food
+  - anorexia
+  - too restrictive
+aspects:
+  - mental-health
+shortAnswer: Research doesn't support that. A 2026 review of 24 studies, with more than 25,000
+  people, found no difference in eating disorder symptoms between people on vegetarian or vegan
+  diets and people who ate meat.
+truePart:
+  kind: evidence
+  text: Vegetarians and vegans do score higher for orthorexia, a fixation on eating healthily. Some
+    people also use a restricted diet to hide an eating disorder. If food causes you a lot of worry,
+    talk to a doctor.
+  citations:
+    - source: diaz-goni-2026b
+      for: People on vegetarian and vegan diets were about twice as likely to report orthorexia symptoms.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      note: The authors rate the quality of the studies as low. The point about hiding a disorder is our
+        reasoning.
+      checkedOn: 2026-12-29
+rebuttals:
+  - headline: Vegans scored slightly better in one study
+    body: Researchers compared 358 vegans with 220 people who ate meat. The vegans scored lower on a
+      standard test for eating disorders. The difference was small, and the authors titled the paper
+      "Dispelling common myths".
+    kind: evidence
+    videos:
+      - id: Ee0DhaTW2W0
+        start: 91
+      - id: Ee0DhaTW2W0
+        start: 122
+    citations:
+      - source: heiss-2017
+        for: Vegans scored significantly lower than omnivores on a measure of eating disorder symptoms.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        note: Effect sizes were generally small.
+        checkedOn: 2026-12-29
+      - source: diaz-goni-2026
+        for: Eating disorder symptoms did not differ between vegetarian or vegan and omnivorous diets.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        checkedOn: 2026-12-29
+  - headline: Leaving something out for a reason isn't a disorder
+    body: Many people avoid certain foods because of their religion, an allergy or their values. An
+      eating disorder is an illness marked by distress and loss of control around food. Choosing not
+      to eat animals isn't that.
+    kind: reasoning
+    videos:
+      - id: Ee0DhaTW2W0
+        start: 60
+    citations: []

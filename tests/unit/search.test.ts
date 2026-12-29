@@ -91,7 +91,10 @@ test.each([
   ['plant iron', ['Iron']],
   ['lions eat meat', ['Nature and evolution']],
   ['vegan kids', ['Children and pregnancy']],
-  ['meat', ['Meat alternatives']],
+  ['meat', ['Red meat', 'Meat alternatives']],
+  ['creatine', ['Creatine, carnosine and taurine']],
+  ['protein', ['Protein']],
+  ['athletes', ['Sport and fitness']],
 ])('on the full catalogue, "%s" suggests only topics that fit', async (query, expected) => {
   const { content } = await loadContent(join(import.meta.dirname, '../../src/content'));
   const topics = createSearch(buildDocs(content))(query).filter(({ kind }) => kind === 'aspect');

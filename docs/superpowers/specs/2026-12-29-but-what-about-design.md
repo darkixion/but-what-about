@@ -9,7 +9,7 @@ Items marked **(asked for)** came from the project owner. Items marked **(my cal
 
 A website that catalogues arguments against veganism, the rebuttals to them, and the sources behind those rebuttals.
 
-It is a reference that anyone can browse (asked for, changed after approval). People do use it in debates, so answers must be quick to find, but the site should not present itself as a tool for winning arguments.
+The site exists to show that a vegan diet is healthy, by answering the arguments used against it (asked for after launch). It is a reference that anyone can browse (asked for, changed after approval). People do use it in debates, so answers must be quick to find, but the site should not present itself as a tool for winning arguments.
 
 Two things follow from that:
 

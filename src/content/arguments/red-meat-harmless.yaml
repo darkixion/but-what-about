@@ -1,0 +1,68 @@
+claim: Unprocessed red meat is good for you
+aka:
+  - red meat is healthy
+  - red meat isn't bad for you
+  - steak is a superfood
+  - grass-fed beef is healthy
+  - only processed meat is bad
+  - carnivore diet
+  - nutrient dense
+aspects:
+  - red-meat
+  - cholesterol
+shortAnswer: Large studies link it with more heart disease and type 2 diabetes. Across 4.4 million
+  people, each 100 g a day of unprocessed red meat went with an 11% higher risk of heart and
+  circulatory disease.
+truePart:
+  kind: evidence
+  text: Red meat is rich in protein, iron, zinc and B12. The extra risk is modest, and it comes from
+    studies that show links and not causes. One 2022 review rated the evidence as weak.
+  citations:
+    - source: lescinsky-2022
+      for: The evidence linking unprocessed red meat with disease was rated weak, though risk was lowest
+        at zero intake.
+      citedBy: video
+      result: confirmed
+      read: abstract
+      checkedOn: 2026-12-29
+rebuttals:
+  - headline: More red meat goes with more disease
+    body: A review of 43 studies found that unprocessed red meat went with more heart and circulatory
+      disease, and processed meat with more still. Another study combined data on nearly two million
+      adults in 20 countries. Each 100 g a day of unprocessed red meat went with 10% more type 2
+      diabetes.
+    kind: evidence
+    videos:
+      - id: dtpimmLiwro
+        start: 60
+      - id: l7brZrkXT5g
+        start: 30
+    citations:
+      - source: shi-2023
+        for: Each 100 g a day of unprocessed red meat went with 11% more cardiovascular disease, and each 50
+          g of processed meat with 26% more.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        checkedOn: 2026-12-29
+      - source: li-2024
+        for: Each 100 g a day of unprocessed red meat went with 10% more type 2 diabetes.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        checkedOn: 2026-12-29
+  - headline: The World Health Organization calls it a probable cause of cancer
+    body: Its cancer agency puts processed meat in the group known to cause cancer, and red meat in the
+      group that probably does. The categories describe how strong the evidence is, not how big the
+      risk is. For red meat, the agency says the evidence is limited.
+    kind: evidence
+    videos:
+      - id: dtpimmLiwro
+        start: 30
+    citations:
+      - source: who-red-meat
+        for: Red meat is classified as probably carcinogenic to humans, based on limited evidence.
+        citedBy: added
+        result: confirmed
+        read: page
+        checkedOn: 2026-12-29

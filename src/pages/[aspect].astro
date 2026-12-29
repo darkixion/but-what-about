@@ -3,6 +3,7 @@ import { getCollection, type CollectionEntry } from 'astro:content';
 import ArgumentCard from '../components/ArgumentCard.astro';
 import Base from '../layouts/Base.astro';
 import { inSentence } from '../lib/links.ts';
+import { inOrder } from '../lib/order.ts';
 
 export async function getStaticPaths() {
   const claims = await getCollection('arguments');
@@ -19,10 +20,7 @@ interface Props {
 
 const { aspect, claims } = Astro.props;
 const { name, summary } = aspect.data;
-// An argument filed under this topic first belongs here more than one that only touches on it.
-const ordered = claims.toSorted(
-  (a, b) => a.data.aspects.indexOf(aspect.id) - b.data.aspects.indexOf(aspect.id),
-);
+const ordered = inOrder({ id: aspect.id, first: aspect.data.first }, claims);
 ---
 
 <Base title={`But what about ${inSentence(name)}?`} description={summary}>

@@ -10,6 +10,7 @@ test.each([
   ['Fibre and haemoglobin rose, and the size of the prize grew.', []],
   ['Iron matters \u2014 a lot.', ['has an em dash']],
   ['Maize was oversized', []],
+  ['The World Health Organization is an organization', ['US spelling: organization']],
   ['High in fiber', ['US spelling: fiber']],
   ['Oestrogen, phytoestrogens and anaemia', []],
   ['Estrogen and anemia', ['US spelling: Estrogen', 'US spelling: anemia']],

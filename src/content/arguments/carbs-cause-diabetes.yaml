@@ -1,0 +1,57 @@
+claim: Vegan diets are too high in carbs and cause diabetes
+aka:
+  - carbs are bad
+  - blood sugar spikes
+  - vegan insulin resistance
+  - keto is better
+  - fruit sugar
+  - starch
+  - grains cause diabetes
+aspects:
+  - diabetes-and-carbs
+shortAnswer: Vegans get type 2 diabetes less often. In a study of Seventh-day Adventists, vegans
+  were about 60% less likely to develop it than people who ate meat, even after allowing for body
+  weight.
+truePart:
+  kind: evidence
+  text: The kind of carbohydrate matters. Diets full of white bread, sugary drinks and sweets go with
+    more type 2 diabetes, even when they are plant-based. People who already have diabetes should
+    talk to their doctor before changing what they eat.
+  citations:
+    - source: wang-2023
+      for: Unhealthy plant-based diets went with a higher risk of disease, including type 2 diabetes.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      checkedOn: 2026-12-29
+rebuttals:
+  - headline: Vegans developed it least
+    body: Over two years, 0.54% of the vegans developed diabetes, against 2.12% of the people who ate
+      meat. Part of that gap was down to weight, exercise and other habits. After allowing for
+      those, vegans still had about 60% lower odds.
+    kind: evidence
+    videos:
+      - id: tKGK2saMd7s
+        start: 91
+    citations:
+      - source: tonstad-2013
+        for: Vegans had 62% lower odds of developing diabetes after adjustment.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        checkedOn: 2026-12-29
+  - headline: A trial found lower insulin on a vegan diet
+    body: In the Stanford twin trial, fasting insulin fell more in the twins who ate a healthy vegan
+      diet for eight weeks. Lower fasting insulin usually means the body is handling sugar better.
+    kind: evidence
+    videos:
+      - id: j1UZ_w5t20U
+        start: 62
+    citations:
+      - source: landry-2023
+        for: Fasting insulin fell more on the vegan diet.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        note: The study lasted eight weeks.
+        checkedOn: 2026-12-29

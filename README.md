@@ -1,6 +1,8 @@
 # But What About
 
-Common arguments against veganism, each with a short answer, the part that is true, the rebuttals and the studies behind them.
+A well-planned vegan diet is healthy. This site takes the common arguments against veganism one at a time, each with a short answer, the part that is true, the rebuttals and the studies behind them.
+
+Live at https://darkixion.github.io/but-what-about/
 
 The site is static. Every argument is a file in this repo, search runs in the browser, and the whole site is saved on a visitor's device after the first visit, so it works offline.
 
@@ -58,6 +60,7 @@ Entries live in `src/content/`, one file each. The file name is the address: `ar
 - Take names, numbers and titles from the study, never from captions. Automatic captions get them wrong.
 - If a point doesn't hold up, leave it out and add it to `docs/left-out.md`.
 - British spelling, no em dashes. The content check catches common slips.
+- A topic can name the arguments to show at the top of its page with `first`.
 - Search treats US and British spellings as the same word (`src/lib/spelling.ts`), so `aka` needs only one of them.
 
 ## Publishing on GitHub Pages
