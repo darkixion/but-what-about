@@ -1,0 +1,61 @@
+claim: Beans are full of toxic lectins
+aka:
+  - lectins
+  - Plant Paradox
+  - Dr Gundry
+  - kidney beans poisonous
+  - plants are trying to kill you
+  - leaky gut
+aspects:
+  - lectins-and-phytates
+sayThis: Raw kidney beans are, and nobody eats those. Boiling soaked beans for 15 minutes takes the
+  lectins down to undetectable levels, and people who eat more beans tend to live slightly longer.
+truePart:
+  kind: evidence
+  text: Undercooked kidney beans can make you ill. Gentle heat is not enough. At 65°C the lectins were
+    still there after 12 hours, so boil dried beans before they go in a slow cooker.
+  citations:
+    - source: thompson-1983
+      for: Twelve hours at 65°C did not significantly reduce lectin activity.
+      citedBy: video
+      result: confirmed
+      read: abstract
+      checkedOn: 2026-12-29
+rebuttals:
+  - headline: Boiling destroys them
+    body: Heating soaked red kidney beans at 100°C for 15 minutes brought their lectins below the level
+      that could be detected. Tinned beans have already been cooked.
+    kind: evidence
+    videos:
+      - id: VHS1QKEjo0Y
+        start: 0
+      - id: 7HbsyF-xBkc
+        start: 308
+    citations:
+      - source: thompson-1983
+        for: Fifteen minutes at 100°C reduced lectin activity in soaked beans to below detectable levels.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        checkedOn: 2026-12-29
+  - headline: People who eat more beans do well
+    body: Across 32 long-term studies with more than a million people, those who ate the most beans and
+      pulses were 6% less likely to die during the study. Another review linked them with 10% less
+      coronary heart disease. The effects are modest, but nothing suggests poison.
+    kind: evidence
+    videos:
+      - id: VHS1QKEjo0Y
+        start: 31
+    citations:
+      - source: zargarzadeh-2023
+        for: Higher legume intake went with a 6% lower risk of death from any cause.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        checkedOn: 2026-12-29
+      - source: mendes-2023
+        for: Higher legume intake went with a 10% lower risk of coronary heart disease.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        checkedOn: 2026-12-29

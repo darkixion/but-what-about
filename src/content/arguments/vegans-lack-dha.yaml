@@ -1,0 +1,64 @@
+claim: You can't get proper omega-3 without eating fish
+aka:
+  - DHA
+  - EPA
+  - fish oil
+  - vegans brain shrinkage
+  - ALA conversion
+  - omega 3 deficiency
+  - brain fog
+aspects:
+  - omega-3
+sayThis: Fish get their omega-3 from algae, and you can too. In a two-week trial, algae oil capsules
+  raised DHA as much as cooked salmon did.
+truePart:
+  kind: evidence
+  text: Flaxseed and walnuts are not a full swap for fish. In trials, high doses of flaxseed oil did
+    not raise the omega-3 index, a blood marker of EPA and DHA. Algae oil did.
+  citations:
+    - source: lane-2022
+      for: Flaxseed oil did not raise the omega-3 index, and algae oil raised it in every study.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      checkedOn: 2026-12-29
+rebuttals:
+  - headline: Algae oil matches salmon
+    body: Thirty-two adults got 600 mg of DHA a day from algae oil capsules or from cooked salmon. After
+      two weeks, DHA in their blood had risen by about 80% in both groups.
+    kind: evidence
+    videos:
+      - id: awB_4v2iRJU
+        start: 217
+    citations:
+      - source: arterburn-2008
+        for: Algae oil capsules and cooked salmon were equivalent sources of DHA.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        checkedOn: 2026-12-29
+  - headline: The brain claims are not settled
+    body: One trial of fish oil in healthy older adults found better thinking and signs of benefit in
+      brain scans. A larger trial of DHA in people with Alzheimer's disease found no benefit at all.
+      Taking algae oil is a sensible precaution, not a proven treatment.
+    kind: evidence
+    videos:
+      - id: awB_4v2iRJU
+        start: 341
+      - id: awB_4v2iRJU
+        start: 371
+    citations:
+      - source: witte-2014
+        for: Fish oil improved executive function and brain structure in healthy older adults.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        note: 65 people over 26 weeks.
+        checkedOn: 2026-12-29
+      - source: quinn-2010
+        for: DHA did not slow decline or brain shrinkage in people with Alzheimer's disease.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        note: 402 people entered the trial.
+        checkedOn: 2026-12-29

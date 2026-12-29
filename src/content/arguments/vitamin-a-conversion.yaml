@@ -1,0 +1,41 @@
+claim: Your body can't turn carrots into vitamin A
+aka:
+  - retinol
+  - beta-carotene conversion
+  - BCMO1 gene
+  - vegans go blind
+  - sweet potato
+aspects:
+  - vitamin-a
+sayThis: It can, just less efficiently than it uses the vitamin A in liver. It takes about 12 parts
+  beta-carotene to make one part vitamin A, and US guidance already allows for that.
+truePart:
+  kind: evidence
+  text: Some people convert less than others because of their genes. Conversion varies widely in up to
+    45% of healthy people, and women with certain common gene variants converted noticeably less.
+  citations:
+    - source: leung-2009
+      for: Common gene variants reduce the conversion of beta-carotene to vitamin A.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      checkedOn: 2026-12-29
+rebuttals:
+  - headline: Official guidance already allows for it
+    body: A review puts the ratio for a mixed diet between 9 and 16 parts beta-carotene to one part
+      vitamin A. The figure used in US guidance, 12 to 1, sits inside that range. Beta-carotene
+      dissolved in oil converts better, so cook orange and green vegetables with a little fat.
+    kind: evidence
+    videos:
+      - id: xhEstYpyhvc
+        start: 742
+      - id: Ud2UfUHZm4w
+        start: 159
+    citations:
+      - source: van-loo-bouwman-2014
+        for: A ratio of 9:1 to 16:1 is realistic for a Western mixed diet, which includes the US figure of
+          12:1.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        checkedOn: 2026-12-29

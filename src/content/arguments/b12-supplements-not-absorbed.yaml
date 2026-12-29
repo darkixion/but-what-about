@@ -1,0 +1,55 @@
+claim: You can't absorb B12 from supplements
+aka:
+  - synthetic B12
+  - cyanocobalamin doesn't work
+  - meat B12 is better absorbed
+  - B12 tablets are useless
+aspects:
+  - vitamin-b12
+sayThis: Trials say otherwise. Toddlers given cereal fortified with B12 ended up with higher levels
+  than toddlers given meat, and tablets can treat a deficiency about as well as injections.
+truePart:
+  kind: evidence
+  text: The studies comparing tablets with injections are small, and reviewers rate the evidence as
+    low quality. People with a diagnosed deficiency should be treated by a doctor.
+  citations:
+    - source: wang-2018
+      for: The evidence comparing tablets with injections was rated low quality.
+      citedBy: video
+      result: confirmed
+      read: abstract
+      checkedOn: 2026-12-29
+rebuttals:
+  - headline: Fortified cereal beat meat
+    body: A trial in poor rural areas of China gave young children pork, fortified cereal or ordinary
+      cereal each day. At 18 months, B12 was highest in the fortified cereal group, then the meat
+      group, then the ordinary cereal group.
+    kind: evidence
+    videos:
+      - id: C6kvSnWIcE8
+        start: 0
+      - id: C6kvSnWIcE8
+        start: 31
+    citations:
+      - source: sheng-2019
+        for: B12 was highest with fortified cereal (509.5 pg/mL), then meat (338.0), then ordinary cereal
+          (241.0).
+        citedBy: video
+        result: confirmed
+        read: abstract
+        checkedOn: 2026-12-29
+  - headline: Tablets work about as well as injections
+    body: A Cochrane review of three trials found that high-dose tablets and injections had similar
+      effects on B12 levels in people who were deficient. Tablets were cheaper.
+    kind: evidence
+    videos:
+      - id: C6kvSnWIcE8
+        start: 62
+    citations:
+      - source: wang-2018
+        for: Oral and injected B12 had similar effects on blood levels.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        note: Three small trials, 153 people.
+        checkedOn: 2026-12-29

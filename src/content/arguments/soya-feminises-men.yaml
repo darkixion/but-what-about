@@ -1,0 +1,54 @@
+claim: Soya feminises men
+aka:
+  - soy boy
+  - man boobs
+  - soy lowers testosterone
+  - phytoestrogens
+  - soy estrogen
+  - gynecomastia
+aspects:
+  - soya
+sayThis: That has been tested. An analysis of 41 studies found that soya had no effect on men's
+  testosterone or oestrogen, whatever the dose.
+truePart:
+  kind: evidence
+  text: There is one well-known case. A 60-year-old man who drank about three litres of soya milk a
+    day developed breast tissue, and his hormone levels slowly returned to normal after he stopped.
+  citations:
+    - source: martinez-2008
+      for: A man drinking three quarts of soya milk a day developed gynaecomastia, which improved when he
+        stopped.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      note: The doctors called it a very unusual case.
+      checkedOn: 2026-12-29
+rebuttals:
+  - headline: Forty-one studies found no hormone changes
+    body: Researchers combined 41 clinical studies of men eating soya foods, soya protein or
+      isoflavones. Testosterone and oestrogen did not change, and neither the dose nor the length of
+      the study made a difference.
+    kind: evidence
+    videos:
+      - id: 5_UdM0RedwI
+        start: 124
+      - id: 06jdS159v6Y
+        start: 0
+    citations:
+      - source: reed-2021
+        for: Neither soya protein nor isoflavones affected testosterone or oestrogen in men.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        checkedOn: 2026-12-29
+  - headline: Plant oestrogens are not human oestrogen
+    body: The name causes the confusion. Phytoestrogens have a similar shape to oestrogen, but they act
+      far more weakly and can even block it. If you worry about hormones in food, cow's milk
+      contains real mammal hormones.
+    kind: reasoning
+    videos:
+      - id: 5_UdM0RedwI
+        start: 32
+      - id: eEovaSz1pjs
+        start: 640
+    citations: []

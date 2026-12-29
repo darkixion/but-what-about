@@ -1,0 +1,80 @@
+claim: If veganism were healthy, you wouldn't need a B12 supplement
+aka:
+  - B12 proves veganism is unnatural
+  - natural B12
+  - vegans need supplements
+  - B12 only comes from animals
+aspects:
+  - vitamin-b12
+sayThis: Vegans do need B12 from a supplement or fortified food. But bacteria make it, not animals,
+  and farmers give sheep and cattle supplements for it too. A tablet skips the middle step.
+truePart:
+  kind: evidence
+  text: Vegans need a reliable source. A review of 18 studies found that vegetarians of every age can
+    run low on B12, and that vegans do so more often.
+  citations:
+    - source: pawlak-2013
+      for: Low B12 was found across all ages of vegetarian, with higher rates in vegans.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      checkedOn: 2026-12-29
+rebuttals:
+  - headline: Supplements do the job
+    body: A German study of 36 vegans and 36 meat eaters found similar B12 levels in both groups, even
+      though the vegans ate very little B12 in their food. The authors put that down to supplements.
+    kind: evidence
+    videos:
+      - id: 5Q8PtgBa9k8
+        start: 213
+      - id: t3j80WpjM0M
+        start: 0
+    citations:
+      - source: weikert-2020
+        for: B12 status was similarly good in vegans and non-vegans, probably because of supplements.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        checkedOn: 2026-12-29
+  - headline: Farm animals are given supplements too
+    body: Sheep and cattle make B12 in their gut, but only if they get enough cobalt. Where they are
+      short of it, farmers give them cobalt in tablets, drenches or slow-release boluses. So the B12
+      in meat can start with a supplement as well.
+    kind: evidence
+    videos:
+      - id: UUyiiNwDNLU
+        start: 94
+    citations:
+      - source: sruc-trace-elements
+        for: Farmers in Scotland are advised on giving sheep cobalt supplements.
+        citedBy: added
+        result: partly
+        read: page
+        note: This covers sheep in Scotland. It does not show how common supplements are across all farm
+          animals.
+        checkedOn: 2026-12-29
+  - headline: Meat eaters run low as well
+    body: In the UK and US, about 6% of people over 60 are deficient in B12 and closer to 20% are
+      borderline. The main reason in later life is that the body absorbs less B12 from food.
+    kind: evidence
+    videos:
+      - id: UUyiiNwDNLU
+        start: 155
+      - id: t3j80WpjM0M
+        start: 61
+    citations:
+      - source: allen-2009
+        for: About 6% of people aged 60 and over are deficient, and closer to 20% are borderline.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        checkedOn: 2026-12-29
+  - headline: Natural does not mean better
+    body: Anthrax is natural and antibiotics are not. We judge most things by what they do, not by where
+      they come from. The useful question is whether a source of B12 works and what harm it causes,
+      and a tablet does well on both.
+    kind: reasoning
+    videos:
+      - id: UUyiiNwDNLU
+        start: 185
+    citations: []

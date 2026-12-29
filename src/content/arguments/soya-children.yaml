@@ -1,0 +1,46 @@
+claim: Soya is bad for children
+aka:
+  - soy formula
+  - soy puberty
+  - soya milk for toddlers
+  - soy thyroid
+aspects:
+  - soya
+sayThis: Babies raised on soya formula get far more soya for their size than any other child. A
+  review of eight studies found no difference in when they started puberty.
+truePart:
+  kind: evidence
+  text: The certainty is low, because few good studies exist. Soya also raised one thyroid marker very
+    slightly in trials, and nobody knows whether that matters. Children with a soya allergy
+    obviously need something else.
+  citations:
+    - source: oliveira-2021
+      for: The certainty of the evidence on puberty was rated low.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      checkedOn: 2026-12-29
+    - source: otun-2019
+      for: Soya raised TSH very modestly and did not change thyroid hormones.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      checkedOn: 2026-12-29
+rebuttals:
+  - headline: Soya formula did not change puberty
+    body: A review compared 598 children raised on soya with 2,957 who were not. It found no significant
+      difference in early puberty or in the age when periods started.
+    kind: evidence
+    videos:
+      - id: XllwdVLaqQc
+        start: 30
+      - id: XllwdVLaqQc
+        start: 61
+    citations:
+      - source: oliveira-2021
+        for: No significant difference in early puberty or age at first period.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        note: The certainty of the evidence was rated low.
+        checkedOn: 2026-12-29

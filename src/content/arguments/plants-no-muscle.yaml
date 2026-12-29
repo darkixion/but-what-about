@@ -1,0 +1,75 @@
+claim: You can't build muscle on plants
+aka:
+  - vegans are weak
+  - animal protein is superior
+  - leucine
+  - whey is better
+  - vegan gains
+  - strength
+aspects:
+  - protein
+sayThis: Trials have tested that. When vegans and meat eaters lifted weights and both ate plenty of
+  protein, about 1.6 g per kilogram a day, they gained similar muscle and strength.
+truePart:
+  kind: evidence
+  text: A 2024 analysis of trials found that plant protein supplements helped athletic ability
+    slightly less than other proteins did. The gap was small, and it matters most to people who eat
+    little protein or compete.
+  citations:
+    - source: zhao-2024
+      for: Plant protein was slightly less effective than other proteins for athletic ability.
+      citedBy: video
+      result: confirmed
+      read: abstract
+      note: The final sentence of our summary is our reading, not a finding of the study.
+      checkedOn: 2026-12-29
+rebuttals:
+  - headline: Vegans gained as much in a 12-week trial
+    body: Young men who had never trained, half of them vegan, lifted weights while eating about 1.6 g
+      of protein per kilogram a day. Leg muscle and strength improved in both groups, with no
+      significant difference between them.
+    kind: evidence
+    videos:
+      - id: E8Hg1OvkZoc
+        start: 92
+      - id: XPUih2tZVxY
+        start: 0
+    citations:
+      - source: hevia-larrain-2021
+        for: Muscle and strength gains did not differ between vegans and meat eaters on matched protein.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        note: The vegans also took soya protein and the meat eaters took whey.
+        checkedOn: 2026-12-29
+  - headline: A second trial found the same
+    body: Researchers put young adults on high-protein vegan or mixed diets and trained them for ten
+      weeks. Muscle grew by a similar amount in both groups, and so did strength.
+    kind: evidence
+    videos:
+      - id: XPUih2tZVxY
+        start: 30
+    citations:
+      - source: monteyne-2023
+        for: Vegan and mixed high-protein diets supported similar muscle growth and strength.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        note: The vegan diet leaned on mycoprotein, the fungus protein used in Quorn.
+        checkedOn: 2026-12-29
+  - headline: Past a certain amount, extra protein adds nothing
+    body: An analysis of 49 studies found that protein beyond about 1.6 g per kilogram a day gave no
+      further muscle gains. If you are training seriously, reaching that amount matters more than
+      where it comes from.
+    kind: evidence
+    videos:
+      - id: E8Hg1OvkZoc
+        start: 92
+    citations:
+      - source: morton-2018
+        for: Total intakes above about 1.62 g per kilogram a day gave no further gains.
+        citedBy: added
+        result: partly
+        read: abstract
+        note: The study supports the 1.6 g ceiling. It did not compare plant and animal protein.
+        checkedOn: 2026-12-29

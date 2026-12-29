@@ -1,6 +1,6 @@
 /** House style: British spelling, no em dashes, plain words. */
 const usSpellings =
-  /\b(?:\w*(?:color|flavor|favor|labor|behavior|neighbor|tumor|fiber|caliber)(?:s|ed|ing|ite|ites|al|ful)?|centers?|liters?|\w*(?:anemi[ac]|hemoglobin|estrogen|estrogens|leukemia|pediatric|celiac|diarrhea|edema)|aging|catalogs?|defense|gray|skeptic(?:s|al|ism)?|\w+yz(?:e|es|ed|ing)|\w{2,}(?:ize|izes|ized|izing|ization))\b/gi;
+  /\b(?:\w*(?:color|flavor|favor|labor|behavior|neighbor|tumor|fiber|caliber)(?:s|ed|ing|ite|ites|al|ful)?|centers?|liters?|\w*(?:anemi[ac]|hemoglobin|leukemia|pediatric|celiac|diarrhea|edema)|estrogens?|aging|catalogs?|defense|gray|skeptic(?:s|al|ism)?|\w+yz(?:e|es|ed|ing)|\w{2,}(?:ize|izes|ized|izing|ization))\b/gi;
 const sameInBritish = /^(?:sized?|sizes|sizing|prizes?|prized|seized?|seizes|capsized?|downsized?|resized?|citizens?)$/i;
 const overused =
   /\b(?:crucial(?:ly)?|robust(?:ly)?|delves?|leverag(?:e|es|ed|ing)|seamless(?:ly)?|testament|tapestry|landscape|moreover|furthermore|pivotal|nuanced?|underscores?|holistic|myriad|plethora)\b/gi;

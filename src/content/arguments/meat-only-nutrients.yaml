@@ -1,0 +1,57 @@
+claim: Vegans miss out on creatine, carnosine and taurine
+aka:
+  - creatine
+  - carnosine
+  - carnitine
+  - taurine
+  - nutrients only in meat
+  - 13 nutrients
+aspects:
+  - creatine
+sayThis: Your body makes all three. Vegetarians do store less creatine in their muscles, and a cheap
+  vegan supplement often raises it above the level of meat eaters.
+truePart:
+  kind: evidence
+  text: Creatine really does fall. Women who switched to a vegetarian diet had less creatine in their
+    blood and muscles after three months.
+  citations:
+    - source: blancquaert-2018
+      for: Creatine in blood and muscle fell after three months on a vegetarian diet.
+      citedBy: video
+      result: confirmed
+      read: abstract
+      checkedOn: 2026-12-29
+rebuttals:
+  - headline: Supplements more than close the creatine gap
+    body: A review found that creatine supplements raised muscle creatine in vegetarians, often to
+      higher levels than in meat eaters. Strength and lean mass improved too. Many athletes who eat
+      meat take it as well.
+    kind: evidence
+    videos:
+      - id: xhEstYpyhvc
+        start: 403
+      - id: ee-lML3g7o8
+        start: 827
+    citations:
+      - source: kaviani-2020
+        for: Creatine supplements raised muscle creatine in vegetarians, often above the level in omnivores.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        note: The reviewers rated the studies as having a moderate to high risk of bias.
+        checkedOn: 2026-12-29
+  - headline: Carnosine held steady without meat
+    body: In the same trial of women who gave up meat for six months, carnosine and carnitine did not
+      change. The body kept making what it needed.
+    kind: evidence
+    videos:
+      - id: xhEstYpyhvc
+        start: 464
+    citations:
+      - source: blancquaert-2018
+        for: A vegetarian diet did not appear to affect carnosine or carnitine.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        note: This tested a vegetarian diet, not a vegan one.
+        checkedOn: 2026-12-29

@@ -1,0 +1,86 @@
+claim: Vegans break more bones
+aka:
+  - bone density
+  - 43% more fractures
+  - hip fractures
+  - osteoporosis
+  - you need milk for calcium
+  - weak bones
+aspects:
+  - calcium-and-bones
+sayThis: One large UK study did find more fractures in vegans. An earlier look at the same group
+  found no extra risk in vegans who got at least 525 mg of calcium a day, so get enough calcium.
+truePart:
+  kind: evidence
+  text: Vegans in the EPIC-Oxford study had 43% more fractures and about twice as many hip fractures
+    as meat eaters. Allowing for body weight, calcium and protein shrank the gap but did not close
+    it.
+  citations:
+    - source: tong-2020
+      for: Vegans had higher risks of all fractures (1.43) and hip fractures (2.31), which stayed
+        significant after further adjustment.
+      citedBy: video
+      result: confirmed
+      read: abstract
+      checkedOn: 2026-12-29
+    - source: iguacel-2019
+      for: Vegetarians and vegans had lower bone density, and vegans had more fractures.
+      citedBy: video
+      result: confirmed
+      read: abstract
+      checkedOn: 2026-12-29
+rebuttals:
+  - headline: Enough calcium closed the gap
+    body: An earlier analysis of the same UK group looked only at people getting at least 525 mg of
+      calcium a day. Vegans in that group broke bones at the same rate as meat eaters. The authors
+      put the difference down to the vegans' much lower calcium intake.
+    kind: evidence
+    videos:
+      - id: B3qxQFFLFt8
+        start: 241
+    citations:
+      - source: appleby-2007
+        for: Among people getting at least 525 mg of calcium a day, the fracture rate ratio for vegans was
+          1.00.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        note: Follow-up averaged 5.2 years. The later study ran for longer and still found a difference
+          after adjusting for calcium.
+        checkedOn: 2026-12-29
+  - headline: Body weight explains part of it
+    body: In the same study, the extra risk was clear in vegans with a BMI below 22.5. Above that, it
+      was small and could have been chance. Heavier people tend to have denser bones and more
+      padding.
+    kind: evidence
+    videos:
+      - id: B3qxQFFLFt8
+        start: 272
+      - id: B3qxQFFLFt8
+        start: 333
+    citations:
+      - source: tong-2020
+        for: Above a BMI of 22.5 the total fracture risk for vegans was 1.10 and not statistically
+          significant.
+        citedBy: video
+        result: confirmed
+        read: full-text
+        note: Only 43 vegans in that group had a fracture, so this is a rough estimate.
+        checkedOn: 2026-12-29
+  - headline: A newer study found similar bone density
+    body: An Australian study published in 2024 compared vegans, vegetarians, fish eaters and meat
+      eaters. Whole-body bone density did not differ between plant-based and regular meat diets
+      after adjustment, as long as calcium and protein were adequate.
+    kind: evidence
+    videos:
+      - id: rBJN1ccRu14
+        start: 123
+    citations:
+      - source: austin-2024
+        for: Bone density did not differ meaningfully between plant-based and meat diets.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        note: Lacto-ovo vegetarians had a lower score on one measure. The study was a snapshot, not a
+          follow-up.
+        checkedOn: 2026-12-29

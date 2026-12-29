@@ -1,0 +1,69 @@
+claim: A vegan diet starves your brain of choline
+aka:
+  - choline crisis
+  - eggs for brain
+  - vegan diets make you dumb
+  - brain development
+aspects:
+  - choline
+sayThis: That headline came from an opinion piece. Only about one in nine Americans meets the
+  choline target, and most of them eat eggs and meat, so it isn't a vegan problem.
+truePart:
+  kind: evidence
+  text: Choline is a real need, especially in pregnancy, and eggs and meat are among the richest
+    sources. Vegans should eat foods such as soya, beans, quinoa and peanuts, or choose a
+    multivitamin that includes it.
+  citations:
+    - source: derbyshire-2019
+      for: Animal foods contain more choline by weight than plant foods.
+      citedBy: video
+      result: confirmed
+      read: full-text
+      checkedOn: 2026-12-29
+    - source: efsa-panel-on-dietetic-products-2016
+      for: The European target is 400 mg a day for adults and 480 mg in pregnancy.
+      citedBy: video
+      result: confirmed
+      read: page
+      checkedOn: 2026-12-29
+rebuttals:
+  - headline: Hardly anyone reaches the target
+    body: In a US survey, 10.8% of people reached the recommended choline intake. Among adults it was
+      6.6%. If that meant a brain health crisis, it would be a crisis for meat eaters.
+    kind: evidence
+    videos:
+      - id: OzI53UdcBdk
+        start: 152
+    citations:
+      - source: wallace-2016
+        for: Only 10.8% of people in the US survey reached the adequate intake.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        checkedOn: 2026-12-29
+  - headline: The target is not a proven minimum
+    body: European experts based their figure on what healthy people in the EU already eat. Eating less
+      than an average is not the same as being deficient.
+    kind: evidence
+    videos:
+      - id: OzI53UdcBdk
+        start: 554
+    citations:
+      - source: efsa-panel-on-dietetic-products-2016
+        for: The adequate intakes are based on what healthy people in the EU already eat.
+        citedBy: video
+        result: confirmed
+        read: page
+        note: Read from EFSA's own summary of the report.
+        checkedOn: 2026-12-29
+  - headline: The story was an opinion, not a study
+    body: The 2019 headlines came from one nutritionist's article in a journal. It was not a trial, and
+      it did not follow any vegans to see how their brains fared. That does not make it wrong, but
+      it is weak evidence for a strong claim.
+    kind: reasoning
+    videos:
+      - id: OzI53UdcBdk
+        start: 214
+      - id: OzI53UdcBdk
+        start: 246
+    citations: []

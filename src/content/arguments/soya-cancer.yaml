@@ -1,0 +1,40 @@
+claim: Soya causes cancer
+aka:
+  - soy cancer
+  - soy breast cancer
+  - tofu cancer
+  - isoflavones cancer
+aspects:
+  - soya
+sayThis: The evidence points the other way. Across 52 studies, people who ate the most soya had
+  about 31% less cancer than people who ate the least.
+truePart:
+  kind: evidence
+  text: This evidence shows a link, not a cause. Most of the studies compared people who already had
+    cancer with people who did not, which is a weaker design, and the authors ask for better ones.
+  citations:
+    - source: wang-2024
+      for: 35 of the 52 studies were case-control studies, and more cohort studies are needed.
+      citedBy: video
+      result: confirmed
+      read: abstract
+      checkedOn: 2026-12-29
+rebuttals:
+  - headline: More soya went with less cancer
+    body: A 2024 analysis combined 52 studies. The highest soya intakes went with a 31% lower risk of
+      cancer. For tofu the figure was 22%, and for soya milk 25%. Miso, natto and soya paste showed
+      no link in either direction.
+    kind: evidence
+    videos:
+      - id: w8PJDIG-Mqs
+        start: 0
+      - id: w8PJDIG-Mqs
+        start: 30
+    citations:
+      - source: wang-2024
+        for: High soya intake was associated with lower cancer risk (0.69), as were tofu (0.78) and soya
+          milk (0.75).
+        citedBy: video
+        result: confirmed
+        read: abstract
+        checkedOn: 2026-12-29

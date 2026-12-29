@@ -1,0 +1,60 @@
+claim: You can't get enough zinc without meat
+aka:
+  - zinc deficiency
+  - phytates block zinc
+  - red meat zinc
+  - immune system
+aspects:
+  - zinc
+  - lectins-and-phytates
+sayThis: Zinc is lower in many vegetarian diets, so plan for it with beans, nuts, seeds and
+  wholegrains. A review found no proven harm from the lower absorption in varied vegetarian diets.
+truePart:
+  kind: evidence
+  text: Vegetarians take in less zinc and have lower blood levels on average. In a Swiss study, 47% of
+    the vegans were short of it.
+  citations:
+    - source: foster-2013
+      for: Zinc intake and blood zinc were lower in people on vegetarian diets, across 26 studies.
+      citedBy: video
+      result: confirmed
+      read: abstract
+      checkedOn: 2026-12-29
+    - source: schupbach-2017
+      for: Zinc deficiency was found in 47% of the vegans.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      checkedOn: 2026-12-29
+rebuttals:
+  - headline: Lower absorption has not been shown to cause harm
+    body: A review of vegetarian diets agreed that zinc absorption is lower, but found no proven ill
+      effects in people with varied diets in developed countries. It also said that better tests for
+      zinc deficiency are needed.
+    kind: evidence
+    videos:
+      - id: xhEstYpyhvc
+        start: 1082
+    citations:
+      - source: hunt-2003
+        for: No adverse effects from lower zinc absorption have been shown with varied vegetarian diets in
+          developed countries.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        checkedOn: 2026-12-29
+  - headline: There are easy ways to get more
+    body: Researchers who found lower zinc in vegetarians suggest foods fortified with zinc, low-dose
+      supplements, and eating habits that make zinc easier to absorb.
+    kind: evidence
+    videos:
+      - id: 7HbsyF-xBkc
+        start: 153
+    citations:
+      - source: foster-2013
+        for: Fortified foods, low-dose supplements and habits that help absorption should be considered for
+          vegetarians low in zinc.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        checkedOn: 2026-12-29

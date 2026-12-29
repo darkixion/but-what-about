@@ -1,0 +1,69 @@
+claim: Plant protein is incomplete
+aka:
+  - incomplete protein
+  - missing amino acids
+  - protein combining
+  - poor quality protein
+  - DIAAS score
+  - where do you get your protein
+aspects:
+  - protein
+sayThis: All plant foods contain all the essential amino acids. Some are low in one, so eat a mix
+  over the day. Reviews find that people who eat enough food get enough protein this way.
+truePart:
+  kind: evidence
+  text: The balance of amino acids is less ideal in single plant foods. The official minimum may also
+    be too low for vegans. Eighteen vegan men lost more protein than they took in on 0.8 g per
+    kilogram a day.
+  citations:
+    - source: mariotti-2019
+      for: The spread of amino acids is less optimal in plant foods than in animal foods.
+      citedBy: added
+      result: confirmed
+      read: full-text
+      checkedOn: 2026-12-29
+    - source: bartholomae-2023
+      for: 0.8 g per kilogram a day was not enough to keep vegan men in balance.
+      citedBy: video
+      result: confirmed
+      read: abstract
+      note: The study lasted five days and measured nitrogen, not muscle.
+      checkedOn: 2026-12-29
+rebuttals:
+  - headline: No amino acid is missing
+    body: A 2019 review calls the idea that plants are missing amino acids demonstrably false. All plant
+      foods contain all 20, including the nine we have to get from food. Vegetarians and vegans who
+      eat a reasonable variety, and enough of it, cover what they need.
+    kind: evidence
+    videos:
+      - id: cWdWC0RdFmg
+        start: 460
+      - id: cWdWC0RdFmg
+        start: 490
+    citations:
+      - source: mariotti-2019
+        for: All plant foods contain all 20 amino acids, and varied diets with enough energy meet protein
+          needs.
+        citedBy: added
+        result: confirmed
+        read: full-text
+        checkedOn: 2026-12-29
+  - headline: Scores for single foods miss the point
+    body: Protein scores rate one food at a time, as if you lived on lentils alone. Real meals mix
+      foods, and the gaps in one are filled by another. Beans with rice, or bread with peanut
+      butter, score far better together than apart.
+    kind: reasoning
+    videos:
+      - id: cWdWC0RdFmg
+        start: 247
+      - id: cWdWC0RdFmg
+        start: 676
+    citations: []
+  - headline: Aim a little higher than the minimum
+    body: Dr. Nagra suggests that around 1.2 g per kilogram a day is a better target than the official
+      0.8 g, for meat eaters as well as vegans. For someone who weighs 70 kg, that is 84 g.
+    kind: reasoning
+    videos:
+      - id: 6Cg3geOLC8s
+        start: 60
+    citations: []
