@@ -84,6 +84,6 @@ export function createSearch(docs: SearchDoc[]): (query: string) => SearchDoc[] 
     const results = index.search(query);
     const best = results[0]?.score ?? 0;
     // Any one shared word counts as a match, so drop the ones that barely fit.
-    return results.filter(({ score }) => score >= best * 0.15).flatMap(({ id }) => byId.get(String(id)) ?? []);
+    return results.filter(({ score }) => score >= best * 0.35).flatMap(({ id }) => byId.get(String(id)) ?? []);
   };
 }

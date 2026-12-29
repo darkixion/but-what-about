@@ -86,3 +86,9 @@ test('300 entries are searched well within 50 ms', () => {
   });
   expect(Math.max(...times)).toBeLessThan(50);
 });
+
+test('on the full catalogue, sharing one common word is not enough to suggest a topic', async () => {
+  const { content } = await loadContent(join(import.meta.dirname, '../../src/content'));
+  const topics = createSearch(buildDocs(content))('plant iron').filter(({ kind }) => kind === 'aspect');
+  expect(topics.map(({ title }) => title)).toEqual(['Iron']);
+});
