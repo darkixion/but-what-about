@@ -1,0 +1,39 @@
+claim: Morality is subjective
+aka:
+  - right and wrong are opinions
+  - your morals aren't mine
+  - who are you to judge
+  - there are no objective morals
+aspects:
+  - choice-and-morality
+shortAnswer: Perhaps, but then nothing is wrong, including cruelty to dogs. Few people live as if
+  that were true. Most already agree that causing needless suffering is wrong, and the argument
+  starts from there.
+truePart:
+  kind: reasoning
+  text: Philosophers have never settled whether moral facts exist, and moral views do differ between
+    people, places and times.
+  citations: []
+rebuttals:
+  - headline: It proves too much
+    body: If "it's subjective" excuses eating animals, it excuses anything else a person decides to do.
+      We would have no reason to object to theft or assault. People who use this argument rarely
+      accept that.
+    kind: reasoning
+    videos:
+      - id: xG4CHQdrSpc
+        start: 0
+      - id: xG4CHQdrSpc
+        start: 122
+    citations: []
+  - headline: You can start from your own values
+    body: You don't have to prove that morality is objective. Ask whether you think it's wrong to hurt
+      an animal for no good reason. If you do, the question is whether taste or habit is a good
+      enough reason.
+    kind: reasoning
+    videos:
+      - id: xG4CHQdrSpc
+        start: 30
+      - id: xG4CHQdrSpc
+        start: 91
+    citations: []

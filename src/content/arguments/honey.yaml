@@ -1,0 +1,46 @@
+claim: Eating honey helps to save the bees
+aka:
+  - vegans can eat honey
+  - bees make extra honey
+  - beekeepers save bees
+  - save the bees
+aspects:
+  - eggs-and-honey
+shortAnswer: Honeybees are farmed animals, and they aren't the bees in trouble. Cambridge
+  researchers say that managed honeybees can add to the decline of wild pollinators.
+truePart:
+  kind: reasoning
+  text: Honeybees do pollinate many crops, and a careful small beekeeper may cause little harm. Honey
+    is one of the hardest cases, and some people who are otherwise vegan eat it.
+  citations: []
+rebuttals:
+  - headline: Honeybees can crowd out wild bees
+    body: Two Cambridge zoologists argue that honeybees should be thought of as livestock, not wildlife.
+      Keeping them in large numbers can spread disease and use up the food that wild bees need, so
+      more hives can make things worse.
+    kind: evidence
+    videos:
+      - id: clMNw_VO1xo
+        start: 213
+      - id: clMNw_VO1xo
+        start: 243
+      - id: clMNw_VO1xo
+        start: 274
+    citations:
+      - source: geldmann-2018
+        for: Keeping honeybees does not help wildlife and can harm wild pollinators.
+        citedBy: video
+        result: confirmed
+        read: page
+        note: Read from the University of Cambridge's own summary of the article.
+        checkedOn: 2026-12-29
+  - headline: The bees made it for themselves
+    body: Honey is what a colony lives on through the winter. Beekeepers often take it and give the bees
+      sugar instead. Some clip the queen's wings to stop the colony leaving.
+    kind: reasoning
+    videos:
+      - id: clMNw_VO1xo
+        start: 30
+      - id: clMNw_VO1xo
+        start: 122
+    citations: []

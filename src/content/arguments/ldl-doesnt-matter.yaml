@@ -1,0 +1,73 @@
+claim: Cholesterol doesn't cause heart disease
+aka:
+  - LDL is harmless
+  - cholesterol myth
+  - saturated fat is fine
+  - the body needs cholesterol
+  - meat and butter are healthy
+aspects:
+  - cholesterol
+shortAnswer: Genetic studies, drug trials and long-term research all point the same way. The more
+  LDL cholesterol in the blood, and the longer it stays high, the greater the risk of heart disease.
+  Plant-based diets lower it.
+truePart:
+  kind: evidence
+  text: LDL is not the only cause. In a study of healthy middle-aged people, blood sugar was linked
+    with clogged arteries as well. Smoking and high blood pressure also matter.
+  citations:
+    - source: fernandez-friera-2017
+      for: Blood sugar was also associated with plaque in people with no major risk factors.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      checkedOn: 2026-12-29
+rebuttals:
+  - headline: Different kinds of evidence agree
+    body: A European expert panel looked at more than 200 long-term studies, genetic studies and trials,
+      covering over two million people. They found the same pattern each time and concluded that LDL
+      causes the disease that leads to most heart attacks.
+    kind: evidence
+    videos:
+      - id: nRCvB04E7uI
+        start: 308
+    citations:
+      - source: ference-2017
+        for: Evidence from genetic, long-term and trial studies establishes that LDL causes atherosclerotic
+          heart disease.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        checkedOn: 2026-12-29
+  - headline: It matters in healthy people too
+    body: Researchers scanned people who did not smoke and had normal blood pressure, blood sugar and
+      cholesterol. Half of them already had some plaque in their arteries, and the higher their LDL,
+      the more likely they were to have it.
+    kind: evidence
+    videos:
+      - id: oIW7vLfM-WM
+        start: 31
+      - id: oIW7vLfM-WM
+        start: 61
+    citations:
+      - source: fernandez-friera-2017
+        for: Plaque was present in 49.7% of people free of risk factors, and LDL was independently linked
+          with it.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        checkedOn: 2026-12-29
+  - headline: Plant-based diets bring LDL down
+    body: An analysis of 30 trials found that vegetarian and vegan diets lowered LDL cholesterol by
+      about 0.3 mmol/L compared with diets that include meat. That is a modest drop, but it adds up
+      over a lifetime.
+    kind: evidence
+    videos:
+      - id: nRCvB04E7uI
+        start: 957
+    citations:
+      - source: koch-2023
+        for: Vegetarian and vegan diets lowered LDL cholesterol by 0.30 mmol/L on average across 30 trials.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        checkedOn: 2026-12-29

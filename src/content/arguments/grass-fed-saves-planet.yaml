@@ -1,0 +1,75 @@
+claim: Grass-fed beef is good for the planet
+aka:
+  - regenerative beef is carbon negative
+  - cows store carbon
+  - Allan Savory TED talk
+  - holistic management
+  - White Oak Pastures
+  - Kiss the Ground
+aspects:
+  - grazing
+  - climate
+shortAnswer: Good grazing can store carbon in the soil. An Oxford-led review found that at best this
+  makes up for 20 to 60% of the emissions from grazing animals, and it stops once the soil is full.
+truePart:
+  kind: evidence
+  text: Grazing can restore worn-out land. A study of one US farm over 20 years found much healthier
+    soil and a carbon footprint 66% lower than conventional farming.
+  citations:
+    - source: rowntree-2020
+      for: Soil improved greatly over 20 years, and the net footprint was 66% lower than conventional
+        production.
+      citedBy: video
+      result: confirmed
+      read: abstract
+      note: The video says the study was funded by a company that buys the farm's beef.
+      checkedOn: 2026-12-29
+rebuttals:
+  - headline: It doesn't cancel out the emissions
+    body: The Food Climate Research Network spent two years reviewing the evidence. It found that better
+      grazing could offset between 20 and 60% of the emissions from grazing animals, which is 4 to
+      11% of emissions from all livestock.
+    kind: evidence
+    videos:
+      - id: OSAz-A7S8ow
+        start: 60
+      - id: OSAz-A7S8ow
+        start: 90
+    citations:
+      - source: fcrn-2017
+        for: Grazing management could offset 20 to 60% of emissions from grazing systems.
+        citedBy: video
+        result: confirmed
+        read: full-text
+        checkedOn: 2026-12-29
+  - headline: The soil fills up
+    body: Soil stores extra carbon only until it reaches a balance. After that, nothing more is stored,
+      but the animals go on producing methane every year.
+    kind: evidence
+    videos:
+      - id: OSAz-A7S8ow
+        start: 121
+    citations:
+      - source: fcrn-2017
+        for: Soils store carbon until they reach equilibrium, after which no more is stored.
+        citedBy: video
+        result: confirmed
+        read: full-text
+        checkedOn: 2026-12-29
+  - headline: It needs a lot more land
+    body: The farm praised for its low footprint needed 2.5 times as much land as conventional farming
+      to produce the same amount of food. Raising all of today's meat that way would mean turning
+      wild land into pasture, or eating much less meat.
+    kind: evidence
+    videos:
+      - id: rKjQfn-HR6g
+        start: 122
+      - id: rKjQfn-HR6g
+        start: 216
+    citations:
+      - source: rowntree-2020
+        for: The pasture system needed 2.5 times more land than conventional production.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        checkedOn: 2026-12-29

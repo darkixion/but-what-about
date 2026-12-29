@@ -1,0 +1,43 @@
+claim: We're at the top of the food chain
+aka:
+  - circle of life
+  - apex predator
+  - natural order
+  - survival of the fittest
+  - might makes right
+aspects:
+  - nature-and-evolution
+shortAnswer: Food chains describe who eats whom in the wild. Farms aren't part of one. Being
+  powerful enough to do something has never been a good reason to do it.
+truePart:
+  kind: reasoning
+  text: Humans can kill and eat almost any other animal. As a description of our power, the claim is
+    true.
+  citations: []
+rebuttals:
+  - headline: Farming isn't a food chain
+    body: Food chains keep wild populations in balance. Breeding billions of animals, housing them in
+      sheds and sending them to a slaughterhouse has nothing to do with that. No other species does
+      it.
+    kind: reasoning
+    videos:
+      - id: -truOzeWBR8
+        start: 0
+      - id: -truOzeWBR8
+        start: 30
+      - id: iL5M6Kc27SU
+        start: 30
+    citations: []
+  - headline: Power isn't permission
+    body: The same logic would let the strong do as they like to the weak. If a shark kills a person,
+      nobody shrugs and calls it the circle of life. We only use the idea when we are the ones who
+      gain from it.
+    kind: reasoning
+    videos:
+      - id: -truOzeWBR8
+        start: 61
+      - id: iL5M6Kc27SU
+        start: 91
+      - id: iL5M6Kc27SU
+        start: 121
+    citations: []

@@ -1,0 +1,60 @@
+claim: Plants feel pain too
+aka:
+  - plants are alive
+  - plants scream when cut
+  - vegans murder plants
+  - plant consciousness
+  - carrots have feelings
+aspects:
+  - plant-pain
+shortAnswer: Plants react to damage, but they have no brain or nerves to feel it with. If plants did
+  suffer, eating them directly would still harm fewer, because farm animals eat plants too.
+truePart:
+  kind: reasoning
+  text: Plants are alive, and they respond to touch, light and damage in complex ways. A few
+    scientists do argue that this counts as a kind of awareness.
+  citations: []
+rebuttals:
+  - headline: They lack what pain needs
+    body: A group of plant and brain scientists compared plants with animals that show signs of
+      consciousness, including fish, insects and octopuses. Plants have no neurons and no brain. The
+      authors put the chance that plants are conscious at effectively nil.
+    kind: evidence
+    videos:
+      - id: EqUFqaeZA2g
+        start: 0
+      - id: bRfX4X0V54A
+        start: 60
+    citations:
+      - source: taiz-2019
+        for: The likelihood that plants are conscious is effectively nil.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        checkedOn: 2026-12-29
+  - headline: Reacting isn't the same as feeling
+    body: A doorbell rings when you press it, but it doesn't feel the press. A Venus flytrap will close
+      around a pebble as readily as a fly. Pain helps animals that can run away, and a plant can't.
+    kind: reasoning
+    videos:
+      - id: EqUFqaeZA2g
+        start: 61
+      - id: EqUFqaeZA2g
+        start: 91
+      - id: bRfX4X0V54A
+        start: 91
+    citations: []
+  - headline: It would be a reason to eat plants directly
+    body: Animals have to eat plants to grow. If everyone ate a vegan diet, the world would need less
+      cropland as well as less pasture, so fewer plants would be grown and harvested for us.
+    kind: evidence
+    videos:
+      - id: EqUFqaeZA2g
+        start: 121
+    citations:
+      - source: owid-land-use
+        for: A vegan diet worldwide would need less land for crops as well as for grazing.
+        citedBy: added
+        result: confirmed
+        read: page
+        checkedOn: 2026-12-29

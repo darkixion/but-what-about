@@ -1,0 +1,47 @@
+claim: Plants are full of toxins that harm you
+aka:
+  - natural pesticides
+  - plants are trying to kill you
+  - plant defence chemicals
+  - carnivore diet
+  - vegetables are bad for you
+aspects:
+  - lectins-and-phytates
+shortAnswer: Plants do make defence chemicals. Yet across dozens of long-term studies, people who
+  eat more fruit and vegetables have less heart disease, fewer strokes and lower death rates.
+truePart:
+  kind: reasoning
+  text: Plants make chemicals to put off insects, and some are poisonous. That is why nobody eats raw
+    kidney beans or rhubarb leaves. The dose and the preparation decide whether a food is harmful.
+  citations: []
+rebuttals:
+  - headline: People who eat more plants do better
+    body: An analysis of long-term studies found that every extra 200 g of fruit and vegetables a day
+      went with a 10% lower risk of death from any cause, and a lower risk of heart disease and
+      stroke. The benefit continued up to 800 g a day.
+    kind: evidence
+    videos:
+      - id: ytHiXCRvUco
+        start: 341
+    citations:
+      - source: aune-2017
+        for: Each 200 g a day of fruit and vegetables went with a 10% lower risk of death from any cause.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        checkedOn: 2026-12-29
+  - headline: Leafy greens do well too
+    body: Greens such as spinach and kale are often singled out. A review of 24 earlier analyses found
+      that 100 g a day went with about a 25% lower risk of death, heart disease and stroke.
+    kind: evidence
+    videos:
+      - id: ytHiXCRvUco
+        start: 403
+    citations:
+      - source: li-2021
+        for: Each 100 g a day of leafy greens went with about a 25% lower risk of death, heart disease and
+          stroke.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        checkedOn: 2026-12-29

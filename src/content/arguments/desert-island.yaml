@@ -1,0 +1,29 @@
+claim: Would you eat meat on a desert island?
+aka:
+  - survival situation
+  - stranded
+  - plane crash
+  - would you starve
+aspects:
+  - other-causes
+shortAnswer: Quite possibly. People do things to stay alive that they would never do at home. It
+  tells you about desert islands, not about what to buy in a shop full of other food.
+truePart:
+  kind: reasoning
+  text: Most vegans would probably eat an animal if they were starving. It's fair to say that the rule
+    isn't absolute.
+  citations: []
+rebuttals:
+  - headline: Survival is a different case
+    body: People stranded without food have even eaten each other. We understand why, and we don't
+      conclude that it would be fine on an ordinary Tuesday. The question only works because it
+      takes away the choice that most of us have.
+    kind: reasoning
+    videos:
+      - id: eqAiCOzHAPY
+        start: 0
+      - id: eqAiCOzHAPY
+        start: 31
+      - id: eqAiCOzHAPY
+        start: 61
+    citations: []

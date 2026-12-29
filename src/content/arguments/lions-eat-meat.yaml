@@ -1,0 +1,45 @@
+claim: Lions eat meat, so why shouldn't I?
+aka:
+  - animals eat other animals
+  - lions tho
+  - it's natural to eat meat
+  - predators
+aspects:
+  - nature-and-evolution
+shortAnswer: Lions have no choice, and they can't weigh up right and wrong. Most of us can do both.
+  We don't copy lions in anything else, such as killing rivals' cubs.
+truePart:
+  kind: reasoning
+  text: Eating animals is natural in the sense that many species do it. Lions and other true
+    carnivores can't live without meat, and nobody blames them for it.
+  citations: []
+rebuttals:
+  - headline: They have to and we don't
+    body: A lion that stops hunting will starve. The largest body of dietitians in the US says that
+      well-planned vegan diets can give adults the nutrition they need. If you can eat well without
+      harming animals, a lion's needs don't excuse it.
+    kind: evidence
+    videos:
+      - id: lyQyI280YEo
+        start: 62
+      - id: lyQyI280YEo
+        start: 123
+    citations:
+      - source: raj-2025
+        for: Well-planned vegan diets can be nutritionally adequate for adults.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        note: The paper covers adults who are not pregnant or breastfeeding.
+        checkedOn: 2026-12-29
+  - headline: We don't take moral lessons from wild animals
+    body: Wild animals also kill their young, steal and fight to the death. Nobody uses that to defend a
+      person who does the same. We expect more of people because people can think about what they
+      do.
+    kind: reasoning
+    videos:
+      - id: lyQyI280YEo
+        start: 0
+      - id: lyQyI280YEo
+        start: 31
+    citations: []

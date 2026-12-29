@@ -1,0 +1,29 @@
+claim: Veganism ignores indigenous people
+aka:
+  - Inuit
+  - food deserts
+  - tribes need to hunt
+  - not everyone can be vegan
+  - veganism is privileged
+aspects:
+  - culture-and-religion
+shortAnswer: Someone who has to hunt to live is in a different position from someone standing in a
+  supermarket. The case for veganism is aimed at people who have a real choice.
+truePart:
+  kind: reasoning
+  text: Some communities, such as those in the Arctic, can't grow enough plants and depend on animals.
+    Outsiders have often harmed indigenous people by telling them how to live. A vegan diet isn't
+    practical for everyone.
+  citations: []
+rebuttals:
+  - headline: Need changes the question
+    body: Killing an animal because you would otherwise go hungry isn't the same as doing it for the
+      taste. Most people who raise this point don't live that way themselves, so it doesn't answer
+      the question of what they should eat.
+    kind: reasoning
+    videos:
+      - id: UWp9qBTz1a8
+        start: 31
+      - id: UWp9qBTz1a8
+        start: 61
+    citations: []

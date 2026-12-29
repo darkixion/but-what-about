@@ -1,0 +1,33 @@
+claim: We're more intelligent than animals
+aka:
+  - humans are superior
+  - animals are dumb
+  - animals don't know they're going to die
+  - they're just animals
+aspects:
+  - animal-minds
+shortAnswer: We are, but we don't treat people worse for being less clever. What matters is whether
+  a being can suffer. If intelligence decided it, we wouldn't eat pigs and keep dogs as pets.
+truePart:
+  kind: reasoning
+  text: Humans can reason, plan and talk in ways that no other animal can. There are good reasons to
+    save a person before a pig if you can only save one.
+  citations: []
+rebuttals:
+  - headline: We don't apply the rule to people
+    body: A baby can't reason as well as an adult pig can. Nobody thinks that makes the baby fair game.
+      We protect people because they can be hurt, not because of how well they would do in a test.
+    kind: reasoning
+    videos:
+      - id: -6qhtS5moFM
+        start: 60
+    citations: []
+  - headline: We don't apply it to animals either
+    body: Many people would be upset to see a dog eaten but will eat pork. If intelligence were the real
+      reason, we would treat clever animals better than less clever ones. We don't, so the real
+      reason must be something else, such as habit.
+    kind: reasoning
+    videos:
+      - id: -6qhtS5moFM
+        start: 30
+    citations: []

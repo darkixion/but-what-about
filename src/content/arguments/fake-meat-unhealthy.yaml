@@ -1,0 +1,60 @@
+claim: Fake meat is ultra-processed junk
+aka:
+  - plant-based burgers are unhealthy
+  - UPF vegan
+  - vegan food is processed
+  - Beyond Meat ingredients
+  - chemicals in vegan meat
+aspects:
+  - meat-alternatives
+shortAnswer: Compare it with what it replaces. In two trials, people who swapped meat for
+  plant-based or fungus-based versions ended up with lower cholesterol. Beans and wholegrains are
+  better still.
+truePart:
+  kind: evidence
+  text: Processing does matter. In a large UK study, ultra-processed foods from plants went with a 5%
+    higher risk of heart disease for each extra tenth of the diet. Less processed plant foods went
+    with a lower risk.
+  citations:
+    - source: rauber-2024
+      for: Each 10-point rise in plant-sourced ultra-processed food went with a 5% higher cardiovascular
+        risk.
+      citedBy: video
+      result: confirmed
+      read: abstract
+      note: This category covers all plant-based ultra-processed food, not only meat alternatives.
+      checkedOn: 2026-12-29
+rebuttals:
+  - headline: Swapping meat for plant versions improved heart risk factors
+    body: In a Stanford trial, 36 people ate about two and a half servings a day of plant-based meat,
+      then the same amount of animal meat, or the other way round. Several risk factors for heart
+      disease were better in the plant phase, and none was worse.
+    kind: evidence
+    videos:
+      - id: HJdqAL6JjDw
+        start: 61
+    citations:
+      - source: crimarco-2020
+        for: Plant-based meat improved several cardiovascular risk factors, with no adverse effects.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        note: Beyond Meat helped to fund the trial.
+        checkedOn: 2026-12-29
+  - headline: Quorn lowered cholesterol in a second trial
+    body: Seventy-two overweight adults with high cholesterol were sent either meat and fish or Quorn
+      products for four weeks. LDL cholesterol fell by 10% in the Quorn group and did not change in
+      the other.
+    kind: evidence
+    videos:
+      - id: HJdqAL6JjDw
+        start: 0
+      - id: HJdqAL6JjDw
+        start: 30
+    citations:
+      - source: pavis-2024
+        for: LDL cholesterol fell by 10% with mycoprotein foods and did not change in the control group.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        checkedOn: 2026-12-29

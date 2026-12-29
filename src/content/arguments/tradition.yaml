@@ -1,0 +1,39 @@
+claim: Eating meat is part of our culture
+aka:
+  - tradition
+  - we've always eaten meat
+  - Christmas turkey
+  - Sunday roast
+  - heritage
+  - veganism is colonial
+aspects:
+  - culture-and-religion
+shortAnswer: Traditions matter to people, but age doesn't make a custom right. Every culture has
+  dropped some of its old ones. You can keep the meal and the company and change what's on the
+  plate.
+truePart:
+  kind: reasoning
+  text: Food ties families and communities together, and giving up a dish can feel like losing part of
+    that. It's a real cost, and mocking it doesn't help anyone.
+  citations: []
+rebuttals:
+  - headline: We judge other traditions
+    body: Many people in Britain object to dog meat festivals and bullfights, which are traditions too.
+      If culture isn't a good enough reason there, it isn't a good enough reason here.
+    kind: reasoning
+    videos:
+      - id: 0tItNLwMT_g
+        start: 30
+      - id: 0tItNLwMT_g
+        start: 61
+      - id: 0tItNLwMT_g
+        start: 92
+    citations: []
+  - headline: Avoiding meat is an old tradition as well
+    body: People in Hindu, Jain and Buddhist communities have avoided harming animals for food for many
+      centuries. The idea didn't begin with modern vegans in the West.
+    kind: reasoning
+    videos:
+      - id: UWp9qBTz1a8
+        start: 122
+    citations: []

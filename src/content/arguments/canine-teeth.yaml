@@ -1,0 +1,40 @@
+claim: We have canine teeth, so we're meant to eat meat
+aka:
+  - humans are omnivores
+  - meant to eat meat
+  - our teeth
+  - forward-facing eyes
+  - stomach acid
+  - our ancestors ate meat
+aspects:
+  - nature-and-evolution
+shortAnswer: Humans can eat meat, and our ancestors did. That shows we're able to, not that we have
+  to or that we should. Hippos have huge canine teeth, and they mostly eat grass.
+truePart:
+  kind: reasoning
+  text: Humans are omnivores. We can digest meat, and people have eaten it for a very long time.
+    Claims that we are really herbivores don't hold up.
+  citations: []
+rebuttals:
+  - headline: Being able to isn't a reason to
+    body: You can make a fist, but that doesn't make it right to hit someone. An omnivore is an animal
+      that can live on plants or meat. That gives us a choice, and a choice needs a better reason
+      than teeth.
+    kind: reasoning
+    videos:
+      - id: Hq23d8aI5LE
+        start: 91
+      - id: Hq23d8aI5LE
+        start: 121
+    citations: []
+  - headline: Our ancestors aren't a guide to right and wrong
+    body: People in the past also kept slaves and killed their rivals. They ate what they could find in
+      order to survive. Most of us now live near a supermarket, so their reasons no longer apply to
+      us.
+    kind: reasoning
+    videos:
+      - id: YJtSoZPgaz0
+        start: 0
+      - id: YJtSoZPgaz0
+        start: 124
+    citations: []

@@ -1,0 +1,40 @@
+claim: Almond milk is worse for the environment than dairy
+aka:
+  - almonds use too much water
+  - almond milk drought
+  - plant milk is destroying the environment
+  - dairy uses less water
+aspects:
+  - water
+shortAnswer: Almond milk needs more water than soya milk, but dairy needs more still. Dairy milk
+  also causes about three times the emissions and takes about ten times the land of plant milks.
+truePart:
+  kind: evidence
+  text: Almonds are thirsty. Almond milk needs more water than soya milk. If water worries you, choose
+    soya.
+  citations:
+    - source: owid-milks
+      for: Almond milk requires more water than soya milk.
+      citedBy: video
+      result: confirmed
+      read: page
+      checkedOn: 2026-12-29
+rebuttals:
+  - headline: Dairy is higher on every measure
+    body: Our World in Data compared milks by the litre. Cow's milk caused about three times as many
+      emissions as plant milks, used about ten times as much land and took between two and twenty
+      times as much fresh water.
+    kind: evidence
+    videos:
+      - id: GfiZ026XkZk
+        start: 153
+      - id: GfiZ026XkZk
+        start: 185
+    citations:
+      - source: owid-milks
+        for: Dairy has higher impacts than plant milks on land, emissions, water and pollution.
+        citedBy: video
+        result: confirmed
+        read: page
+        note: These are world averages. Rainfall makes a big difference locally.
+        checkedOn: 2026-12-29

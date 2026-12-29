@@ -1,0 +1,44 @@
+claim: Raising a child vegan is dangerous
+aka:
+  - vegan kids stunted
+  - child abuse
+  - vegan baby died
+  - children need meat
+  - children need milk
+aspects:
+  - children-and-pregnancy
+shortAnswer: It needs care, as any child's diet does. A review of 30 studies found gaps in every
+  group, including children who eat meat. Vegan children need a reliable source of B12 and attention
+  to calcium, iron and vitamin D.
+truePart:
+  kind: evidence
+  text: In a Polish study, vegan children aged 5 to 10 were shorter and had lower bone mineral content
+    than children who ate meat. They also had healthier cholesterol levels. Parents should get
+    advice from a dietitian.
+  citations:
+    - source: desmond-2021
+      for: Vegan children were shorter and had lower bone mineral content, and had lower LDL cholesterol.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      checkedOn: 2026-12-29
+rebuttals:
+  - headline: Every diet had gaps
+    body: A review of 30 studies found that children on all diets risked too little vitamin D and
+      calcium. Children who ate meat were also at risk of too little folate and vitamin E, and their
+      fibre and saturated fat were off target. Plant-based diets carried their own risks.
+    kind: evidence
+    videos:
+      - id: ky0Tr2MeBtw
+        start: 0
+      - id: ky0Tr2MeBtw
+        start: 30
+      - id: ky0Tr2MeBtw
+        start: 60
+    citations:
+      - source: neufingerl-2023
+        for: There were risks of inadequate nutrition in all diet groups, including children eating meat.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        checkedOn: 2026-12-29

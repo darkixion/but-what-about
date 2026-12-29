@@ -1,0 +1,56 @@
+claim: Most farmland can only be used for grazing
+aka:
+  - marginal land
+  - cows turn grass into food
+  - vegan diet worse land use
+  - livestock use land we can't farm
+  - omnivore diet feeds more people
+aspects:
+  - land-use
+shortAnswer: Some land really is only good for grazing. But we wouldn't need it. Without livestock,
+  the world could be fed on about a quarter of today's farmland, and the rest could go back to
+  nature.
+truePart:
+  kind: evidence
+  text: A US study found that some diets with a little meat could feed more people than a vegan diet,
+    because they use grazing land that can't grow crops. The diet that could feed the most people
+    had dairy but no meat.
+  citations:
+    - source: peters-2016
+      for: The vegan diet could feed fewer people than two healthy omnivore diets, and the
+        lacto-vegetarian diet fed the most.
+      citedBy: video
+      result: confirmed
+      read: abstract
+      note: The result depended heavily on how much land the authors assumed could be ploughed.
+      checkedOn: 2026-12-29
+rebuttals:
+  - headline: We'd need far less land overall
+    body: Research summarised by Our World in Data found that farmland would shrink by 75% if everyone
+      ate a vegan diet. That is an area as big as North America and Brazil put together. Most of the
+      saving comes from grazing land, and less cropland would be needed too.
+    kind: evidence
+    videos:
+      - id: TcTVklSZHA4
+        start: 93
+    citations:
+      - source: owid-land-use
+        for: A vegan diet worldwide would cut farmland by 75%, with less land for grazing and for crops.
+        citedBy: added
+        result: confirmed
+        read: page
+        checkedOn: 2026-12-29
+  - headline: Real diets show the same gap
+    body: A study of 55,504 people in the UK found that vegan diets used about a quarter of the land
+      needed for the diets of people who ate at least 100 g of meat a day.
+    kind: evidence
+    videos:
+      - id: TcTVklSZHA4
+        start: 93
+    citations:
+      - source: scarborough-2023
+        for: Vegans' diets used 25.1% of the land needed by high meat eaters' diets.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        checkedOn: 2026-12-29

@@ -1,0 +1,46 @@
+claim: There's nothing wrong with eggs from backyard hens
+aka:
+  - pet chickens
+  - rescue hens eggs
+  - my chickens are happy
+  - the eggs would go to waste
+aspects:
+  - eggs-and-honey
+shortAnswer: It's a much smaller harm than factory farming. The problem is that hens have been bred
+  to lay far more eggs than their bodies can cope with, and the male chicks are usually killed
+  because they can't lay.
+truePart:
+  kind: reasoning
+  text: Rescued hens in a garden can have a very good life, and an egg that is never going to hatch
+    isn't an animal. Of all the ways to eat animal products, this is one of the least harmful.
+  citations: []
+rebuttals:
+  - headline: Laying takes a toll
+    body: Hens use calcium from their own bodies to make shells. When researchers examined 500 hens from
+      free-range and barn flocks at the end of their laying lives, between half and three quarters
+      of each flock had old breaks in the breastbone or wishbone.
+    kind: evidence
+    videos:
+      - id: 7YFz99OT18k
+        start: 60
+      - id: 7YFz99OT18k
+        start: 90
+    citations:
+      - source: wilkins-2004
+        for: Between 50 and 78% of hens in each flock had old breaks.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        note: These were commercial flocks. Backyard hens may do better.
+        checkedOn: 2026-12-29
+  - headline: It treats the hen as a supplier
+    body: If you keep hens for their eggs, what happens when they stop laying or need an expensive vet?
+      People who rescue a dog don't expect it to pay its way. Some rescuers feed the eggs back to
+      the hens to replace what they lose.
+    kind: reasoning
+    videos:
+      - id: 7YFz99OT18k
+        start: 212
+      - id: 7YFz99OT18k
+        start: 272
+    citations: []

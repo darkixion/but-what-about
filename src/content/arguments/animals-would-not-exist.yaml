@@ -1,0 +1,37 @@
+claim: Farm animals wouldn't exist if we didn't eat them
+aka:
+  - they should be grateful
+  - bred for food
+  - cows would go extinct
+  - that's what they're for
+aspects:
+  - farm-animal-lives
+shortAnswer: That's true, but an animal that is never born misses nothing. Giving someone life
+  doesn't give you the right to end it, as any parent would agree.
+truePart:
+  kind: reasoning
+  text: Most farm animals are alive only because people breed them. If demand fell, there would be far
+    fewer of them, and some breeds might disappear.
+  citations: []
+rebuttals:
+  - headline: Creating a life isn't a licence to take it
+    body: Nobody would accept this from a person who bred cats in small cages and then killed them. The
+      cats would owe their lives to that person too. What matters is how a living animal is treated
+      once it exists.
+    kind: reasoning
+    videos:
+      - id: pueLyA1lIcA
+        start: 0
+      - id: pueLyA1lIcA
+        start: 61
+    citations: []
+  - headline: No one is harmed by not being born
+    body: There is no queue of unborn cows waiting for a turn. Breeding fewer of them doesn't hurt any
+      animal. Breeding them into a short life in a crowded shed does.
+    kind: reasoning
+    videos:
+      - id: pueLyA1lIcA
+        start: 152
+      - id: 1M1fKxjlLV4
+        start: 61
+    citations: []

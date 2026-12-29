@@ -1,0 +1,28 @@
+claim: One person makes no difference
+aka:
+  - corporations are the problem
+  - individual action is pointless
+  - the meat is already dead
+  - supply and demand
+  - governments should act
+aspects:
+  - making-a-difference
+shortAnswer: Companies sell what people buy. No single shopper decides that, but shoppers together
+  do. It's also hard to ask companies to change while paying them not to.
+truePart:
+  kind: reasoning
+  text: Companies and governments have far more power than any one shopper, and changes in law or
+    subsidy could do more than one person ever will. Both kinds of change are worth working for.
+  citations: []
+rebuttals:
+  - headline: The two go together
+    body: Supermarkets stock vegan food because enough people buy it. Politicians act when voters show
+      that they care. Each person who changes makes it easier for the next one, and for companies
+      and governments to follow.
+    kind: reasoning
+    videos:
+      - id: NN-nDYeafIU
+        start: 91
+      - id: NN-nDYeafIU
+        start: 122
+    citations: []

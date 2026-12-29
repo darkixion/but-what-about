@@ -1,0 +1,43 @@
+claim: A vegan pregnancy harms the baby
+aka:
+  - pregnant vegans
+  - vegan diet pregnancy risk
+  - birth defects
+  - low birthweight
+aspects:
+  - children-and-pregnancy
+shortAnswer: A review of the research found that vegan and vegetarian diets may be considered safe
+  in pregnancy, as long as you get enough vitamins and minerals. B12 and iron need the most
+  attention.
+truePart:
+  kind: evidence
+  text: The evidence is thin and mixed. Five studies found lower birthweights in vegetarian mothers
+    and two found higher ones. Women on these diets may run low on B12 and iron, so tell your
+    midwife or doctor.
+  citations:
+    - source: piccoli-2015
+      for: Evidence is scant, birthweight results conflict, and B12 and iron deficiency are possible
+        risks.
+      citedBy: video
+      result: confirmed
+      read: abstract
+      checkedOn: 2026-12-29
+rebuttals:
+  - headline: No rise in serious harm was found
+    body: The reviewers found 22 suitable studies. None reported more severe problems for mother or
+      baby. One reported more cases of a birth defect called hypospadias. Pregnancies lasted about
+      as long as those of women who ate meat.
+    kind: evidence
+    videos:
+      - id: 1il0E6h3giA
+        start: 90
+      - id: 1il0E6h3giA
+        start: 120
+    citations:
+      - source: piccoli-2015
+        for: No study reported an increase in severe outcomes or major malformations, except one report of
+          hypospadias.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        checkedOn: 2026-12-29

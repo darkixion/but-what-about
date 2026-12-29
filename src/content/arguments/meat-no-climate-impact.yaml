@@ -1,0 +1,56 @@
+claim: Eating less meat won't help the climate
+aka:
+  - Elon Musk steak
+  - cows don't affect the climate
+  - only 2.6% of emissions
+  - going vegan makes no difference
+  - methane cycle
+aspects:
+  - climate
+shortAnswer: What people eat makes a measurable difference. A study of 55,504 people in the UK found
+  that vegan diets caused about a quarter of the emissions of diets high in meat.
+truePart:
+  kind: evidence
+  text: Diet isn't the whole answer. One US model found that removing all farm animals would cut
+    farming emissions by 28%, not by the full 49% that animals cause, because plants would have to
+    replace them.
+  citations:
+    - source: white-2017
+      for: Removing animals cut modelled US farming emissions by 28%, against an animal share of 49%.
+      citedBy: video
+      result: confirmed
+      read: abstract
+      checkedOn: 2026-12-29
+rebuttals:
+  - headline: Animal foods cause most food emissions
+    body: A worldwide study found that animal foods, including the crops grown to feed animals, cause
+      57% of emissions from food production. Plant foods for people cause 29%. Beef alone accounts
+      for a quarter.
+    kind: evidence
+    videos:
+      - id: 3ySBNDB4WlU
+        start: 186
+      - id: 3ySBNDB4WlU
+        start: 217
+    citations:
+      - source: xu-2021
+        for: Animal foods cause 57% of food production emissions, plant foods 29%, and beef 25%.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        checkedOn: 2026-12-29
+  - headline: Real vegan diets have a much smaller footprint
+    body: Researchers matched what 55,504 people in the UK ate with data from 38,000 farms. Vegan diets
+      caused 25% of the emissions of diets with 100 g or more of meat a day. People who ate a little
+      meat also did much better than people who ate a lot.
+    kind: evidence
+    videos:
+      - id: G44CDBdC8CA
+        start: 91
+    citations:
+      - source: scarborough-2023
+        for: Vegans' emissions were 25.1% of those of high meat eaters.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        checkedOn: 2026-12-29

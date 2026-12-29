@@ -1,0 +1,45 @@
+claim: Human problems should come first
+aka:
+  - care about people instead
+  - homelessness
+  - war
+  - starving children
+  - why care about animals
+aspects:
+  - other-causes
+shortAnswer: You can do both. Choosing a different meal takes no time away from helping people, and
+  growing food for people needs less land than raising animals.
+truePart:
+  kind: reasoning
+  text: Human suffering is urgent, and time and money for campaigning are limited. It's reasonable for
+    someone to give most of their effort to helping people.
+  citations: []
+rebuttals:
+  - headline: It doesn't take anything away
+    body: Everyone has to eat something. Eating plants doesn't stop you giving to a food bank or
+      marching for human rights. If we had to solve problems in order of importance, nobody could
+      work on anything except the worst one.
+    kind: reasoning
+    videos:
+      - id: G66fBppXw4I
+        start: 0
+      - id: G66fBppXw4I
+        start: 31
+    citations: []
+  - headline: Helping animals can help people too
+    body: The world could be fed on about a quarter of today's farmland if everyone ate plants. That
+      would ease the pressure on forests and on the people who live in them.
+    kind: evidence
+    videos:
+      - id: G66fBppXw4I
+        start: 62
+      - id: G66fBppXw4I
+        start: 125
+    citations:
+      - source: owid-land-use
+        for: A vegan diet worldwide would cut farmland from 4.1 to 1 billion hectares.
+        citedBy: added
+        result: partly
+        read: page
+        note: This supports the land figure. The effect on people living in forests is our reasoning.
+        checkedOn: 2026-12-29

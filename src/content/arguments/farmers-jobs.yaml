@@ -1,0 +1,37 @@
+claim: Farmers would lose their jobs
+aka:
+  - livelihoods
+  - rural economy
+  - what about the farmers
+  - farming families
+aspects:
+  - farmers
+shortAnswer: Some would have to change, and they should get help to do it. It would happen over
+  decades, and people would still need farmers to grow their food.
+truePart:
+  kind: reasoning
+  text: This would be hard on many farming families, and some land can't easily switch to crops. A
+    fair plan would need public money and time.
+  citations: []
+rebuttals:
+  - headline: Farming could change with support
+    body: Governments already pay farmers large subsidies. That money could help them move to growing
+      crops, restoring land or other work. Many farms already grow plants as well as raising
+      animals.
+    kind: reasoning
+    videos:
+      - id: l3-OxcOlMJ0
+        start: 30
+      - id: l3-OxcOlMJ0
+        start: 60
+      - id: l3-OxcOlMJ0
+        start: 90
+    citations: []
+  - headline: Jobs don't justify every industry
+    body: We don't tell people to smoke so that tobacco workers keep their jobs. When an industry does
+      harm, the answer is to help its workers move on.
+    kind: reasoning
+    videos:
+      - id: l3-OxcOlMJ0
+        start: 150
+    citations: []

@@ -1,0 +1,30 @@
+claim: Eating meat is my personal choice
+aka:
+  - live and let live
+  - don't push your beliefs on me
+  - you eat what you want
+  - respect my choice
+  - I like the taste
+aspects:
+  - choice-and-morality
+shortAnswer: It is a choice, but it isn't only personal. Another animal pays for it. We usually stop
+  calling something a personal choice when it has a victim.
+truePart:
+  kind: reasoning
+  text: The law lets you eat what you like, and nobody changes their mind by being shouted at. People
+    also differ in health, money and where they live, which affects what they can choose.
+  citations: []
+rebuttals:
+  - headline: The animal didn't get a choice
+    body: If someone chose to hurt a dog, we wouldn't defend it as their personal choice. A choice stays
+      personal while it affects only the person who makes it. Eating meat affects the animal, and
+      through the climate it affects other people.
+    kind: reasoning
+    videos:
+      - id: LseSfTA1BMw
+        start: 0
+      - id: LseSfTA1BMw
+        start: 31
+      - id: LseSfTA1BMw
+        start: 62
+    citations: []

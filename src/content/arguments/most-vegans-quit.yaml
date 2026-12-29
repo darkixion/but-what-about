@@ -1,0 +1,58 @@
+claim: Most vegans quit, so the diet doesn't work
+aka:
+  - 84% of vegans quit
+  - ex-vegans
+  - long-term vegans
+  - vegans always go back to meat
+aspects:
+  - ex-vegans
+shortAnswer: Most people give up most diets. In the survey behind that figure, the commonest reason
+  for stopping was being unsatisfied with the food. About a quarter mentioned health.
+truePart:
+  kind: evidence
+  text: Many people do stop. In a US survey, 84% of people who had gone vegetarian or vegan had gone
+    back, and 26% of those who gave a reason mentioned their health.
+  citations:
+    - source: faunalytics-2014
+      for: 84% of vegetarians and vegans had abandoned the diet, and health was mentioned by 26%.
+      citedBy: video
+      result: confirmed
+      read: page
+      checkedOn: 2026-12-29
+rebuttals:
+  - headline: The figure mixes vegetarians and vegans
+    body: The 84% covers everyone who had ever tried a vegetarian or vegan diet. Just over half of those
+      who stopped had lasted less than a year, and a third had lasted three months or less. That
+      says more about changing habits than about long-term health.
+    kind: evidence
+    videos:
+      - id: BKu9-xvsIAE
+        start: 0
+      - id: nl89ShdLVPQ
+        start: 62
+      - id: nl89ShdLVPQ
+        start: 124
+    citations:
+      - source: faunalytics-2014
+        for: 53% of those who stopped had kept to the diet for less than a year, and 34% for three months or
+          less.
+        citedBy: video
+        result: confirmed
+        read: page
+        checkedOn: 2026-12-29
+  - headline: Food came first, not illness
+    body: Asked why they stopped, 32% said they were unsatisfied with the food, 26% mentioned health,
+      13% said social reasons and 13% said it was inconvenient. People who quit were also mostly not
+      part of any vegan or vegetarian group.
+    kind: evidence
+    videos:
+      - id: BKu9-xvsIAE
+        start: 31
+    citations:
+      - source: faunalytics-2014
+        for: Reasons included food (32%), health (26%), social issues (13%) and inconvenience (13%).
+        citedBy: video
+        result: confirmed
+        read: page
+        note: The video gives a much lower figure for health. This one is from the survey's own summary.
+        checkedOn: 2026-12-29

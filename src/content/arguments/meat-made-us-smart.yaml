@@ -1,0 +1,56 @@
+claim: Eating meat gave us big brains
+aka:
+  - meat made us human
+  - brain size evolution
+  - Homo erectus
+  - expensive tissue
+  - cooking meat
+aspects:
+  - nature-and-evolution
+shortAnswer: Scientists still argue about that. A 2022 study found no lasting rise in meat eating
+  when bigger-brained humans appeared, and other researchers point to cooked starchy plants.
+truePart:
+  kind: reasoning
+  text: Meat probably did help. It is rich in energy and nutrients, and early humans ate it for
+    millions of years. Many researchers still think it played a part in the growth of the brain.
+  citations: []
+rebuttals:
+  - headline: The bones don't show a clear rise in meat eating
+    body: Researchers looked at animal remains from sites across eastern Africa between 2.6 and 1.2
+      million years ago. After allowing for how much each period had been studied, they found no
+      lasting increase in signs of meat eating. They suggest that something else explains our human
+      traits.
+    kind: evidence
+    videos:
+      - id: YJtSoZPgaz0
+        start: 32
+    citations:
+      - source: barr-2022
+        for: There was no sustained increase in evidence for meat eating between 2.6 and 1.2 million years
+          ago.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        checkedOn: 2026-12-29
+  - headline: Cooked starch may have mattered as much
+    body: The brain runs on glucose. A 2015 review argues that starchy plants, and cooking them, were
+      needed to feed a growing brain alongside meat.
+    kind: evidence
+    videos:
+      - id: YJtSoZPgaz0
+        start: 32
+    citations:
+      - source: hardy-2015
+        for: Cooked starch greatly increased the energy available to the brain, alongside meat.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        checkedOn: 2026-12-29
+  - headline: It wouldn't settle what to eat now
+    body: Even if meat did help our ancestors' brains to grow, those brains won't shrink if we stop
+      eating it. How we got here doesn't tell us what we should do next.
+    kind: reasoning
+    videos:
+      - id: YJtSoZPgaz0
+        start: 63
+    citations: []

@@ -1,0 +1,56 @@
+claim: Vegans have more strokes
+aka:
+  - vegetarians 20% higher stroke risk
+  - EPIC-Oxford stroke
+  - low cholesterol causes stroke
+aspects:
+  - stroke
+shortAnswer: One UK study found more strokes in vegetarians, along with less heart disease. Two
+  groups studied in Taiwan showed the opposite for strokes, so the question is still open.
+truePart:
+  kind: evidence
+  text: The UK study was large and careful. Over 18 years, vegetarians and vegans had a 20% higher
+    rate of stroke than meat eaters, mostly from bleeds in the brain.
+  citations:
+    - source: tong-2019
+      for: Vegetarians had 20% higher rates of total stroke, mostly due to haemorrhagic stroke.
+      citedBy: video
+      result: confirmed
+      read: abstract
+      note: The vegetarian group included vegans.
+      checkedOn: 2026-12-29
+rebuttals:
+  - headline: The same study found less heart disease
+    body: Vegetarians had a 22% lower rate of ischaemic heart disease. Out of 1,000 people over ten
+      years, that worked out at 10 fewer cases. Heart disease was also far more common than stroke
+      in the study, with 2,820 cases against 1,072.
+    kind: evidence
+    videos:
+      - id: LFAOdAmGoho
+        start: 30
+      - id: LFAOdAmGoho
+        start: 90
+    citations:
+      - source: tong-2019
+        for: Vegetarians had 22% lower rates of ischaemic heart disease, equal to 10 fewer cases per 1,000
+          people over ten years.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        checkedOn: 2026-12-29
+  - headline: Other research found fewer strokes
+    body: In two groups of people in Taiwan, vegetarians had fewer strokes than non-vegetarians. In the
+      larger group the overall rate was about half. Many were Buddhists who neither smoked nor
+      drank, so diet may not be the whole reason.
+    kind: evidence
+    videos:
+      - id: LFAOdAmGoho
+        start: 244
+    citations:
+      - source: chiu-2020
+        for: Vegetarians in Taiwan had a lower risk of stroke (0.52 in the larger group).
+        citedBy: added
+        result: partly
+        read: abstract
+        note: The abstract supports the stroke figures. It does not describe smoking or drinking habits.
+        checkedOn: 2026-12-29

@@ -1,0 +1,52 @@
+claim: Being vegan is too expensive
+aka:
+  - vegan food costs more
+  - veganism is for the middle class
+  - privilege
+  - vegan cheese price
+  - can't afford it
+aspects:
+  - cost
+shortAnswer: Meat substitutes and vegan cheese can cost more. Beans, lentils, rice, oats and
+  vegetables don't. In a Spanish trial, a vegan version of the Mediterranean diet cost 16% less than
+  the usual one.
+truePart:
+  kind: evidence
+  text: It depends on where you live and what you buy. In richer countries, healthy and sustainable
+    diets were up to 22 to 34% cheaper than what people eat now. In poorer countries they were at
+    least 18 to 29% dearer.
+  citations:
+    - source: springmann-2021
+      for: Healthy, sustainable diets cost less in richer countries and more in poorer ones.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      note: These included several healthy patterns, not only vegan diets.
+      checkedOn: 2026-12-29
+rebuttals:
+  - headline: A vegan menu cost less in a trial
+    body: Researchers in Spain priced the meals of 14 men who ate a traditional Mediterranean diet and
+      then a vegan version of it. At shop prices, the vegan food cost 16.3% less.
+    kind: evidence
+    videos:
+      - id: 0AflQr7vj3o
+        start: 369
+    citations:
+      - source: lopez-moreno-2026
+        for: The vegan Mediterranean diet cost 16.3% less than the traditional one.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        note: Only 14 people, all of them physically active men.
+        checkedOn: 2026-12-29
+  - headline: The basics are the cheapest food in the shop
+    body: Rice, pasta, potatoes, lentils, beans and seasonal vegetables cost less than meat, fish and
+      cheese almost everywhere. Comparing vegan nuggets with ordinary nuggets misses most of what
+      people cook at home.
+    kind: reasoning
+    videos:
+      - id: Vs_nXVmyP1E
+        start: 62
+      - id: Vs_nXVmyP1E
+        start: 92
+    citations: []

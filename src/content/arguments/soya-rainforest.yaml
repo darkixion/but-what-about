@@ -1,0 +1,54 @@
+claim: Soya for vegans is destroying the rainforest
+aka:
+  - tofu destroys the Amazon
+  - soy milk deforestation
+  - vegans cause deforestation
+aspects:
+  - soya-and-deforestation
+  - soya
+shortAnswer: Farm animals eat most of it. About 77% of the world's soya is fed to livestock, and
+  about 7% goes into foods such as tofu and soya milk.
+truePart:
+  kind: evidence
+  text: Soya farming really does drive deforestation. Beef, soya and palm oil together are responsible
+    for about 60% of tropical deforestation.
+  citations:
+    - source: owid-deforestation
+      for: Beef, soya and palm oil account for about 60% of tropical deforestation.
+      citedBy: added
+      result: confirmed
+      read: page
+      checkedOn: 2026-12-29
+rebuttals:
+  - headline: Most soya feeds animals
+    body: More than three quarters of the world's soya is fed to animals for meat and dairy. Most of the
+      rest becomes fuel, industrial products or vegetable oil. About 7% is eaten directly as tofu,
+      soya milk, tempeh and similar foods.
+    kind: evidence
+    videos:
+      - id: SzOeOfNFpts
+        start: 60
+      - id: GfiZ026XkZk
+        start: 61
+    citations:
+      - source: owid-deforestation
+        for: 77% of soya is fed to livestock and 7% is used directly for human food.
+        citedBy: added
+        result: confirmed
+        read: page
+        note: The videos give slightly different figures. These are from Our World in Data.
+        checkedOn: 2026-12-29
+  - headline: Cattle clear far more forest
+    body: Clearing land for beef cattle caused 41% of tropical deforestation, more than any other
+      product. In Brazil the figure was 72%.
+    kind: evidence
+    videos:
+      - id: SzOeOfNFpts
+        start: 90
+    citations:
+      - source: owid-deforestation
+        for: Pasture for beef was responsible for 41% of tropical deforestation, and 72% in Brazil.
+        citedBy: added
+        result: confirmed
+        read: page
+        checkedOn: 2026-12-29

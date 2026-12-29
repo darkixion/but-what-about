@@ -1,0 +1,29 @@
+claim: Nobody can be 100% vegan
+aka:
+  - vegans are hypocrites
+  - your phone isn't vegan
+  - insects die
+  - medicine is tested on animals
+  - all or nothing
+aspects:
+  - making-a-difference
+shortAnswer: That's right, and nobody needs to be. A firefighter who can't save everyone still saves
+  whoever they can. The aim is to avoid harm where it's reasonable to.
+truePart:
+  kind: reasoning
+  text: Some harm is unavoidable. Crops, medicines, phones and roads all cost some animals their
+    lives. Vegans who claim to cause no harm at all are wrong.
+  citations: []
+rebuttals:
+  - headline: Doing some good beats doing none
+    body: We don't say that charity is pointless because poverty still exists. If you can't remove all
+      the harm you cause, that is a reason to remove what you can.
+    kind: reasoning
+    videos:
+      - id: 1nDCx8AdZKI
+        start: 0
+      - id: 1nDCx8AdZKI
+        start: 30
+      - id: 1nDCx8AdZKI
+        start: 122
+    citations: []

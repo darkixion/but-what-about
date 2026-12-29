@@ -1,0 +1,63 @@
+claim: Vegans kill animals too, because of crop deaths
+aka:
+  - crop deaths tho
+  - mice die in harvest
+  - combine harvesters kill animals
+  - more animals die for vegans
+  - one cow feeds you for a year
+aspects:
+  - crop-deaths
+shortAnswer: Growing crops does kill animals. But most farmland is used to raise livestock. If
+  everyone ate plants, farming would need about three quarters less land, so there would be far
+  fewer fields for animals to die in.
+truePart:
+  kind: evidence
+  text: Mice, birds and insects do die when crops are planted, protected and harvested. Nobody has a
+    solid estimate of how many. Researchers who tried to work it out said that the available
+    evidence doesn't allow it.
+  citations:
+    - source: fischer-2018
+      for: Animals are harmed in plant farming, and a plausible estimate of how many is hard to reach.
+      citedBy: added
+      result: confirmed
+      read: full-text
+      checkedOn: 2026-12-29
+rebuttals:
+  - headline: Raising animals takes far more land
+    body: Our World in Data puts farmland at 4.1 billion hectares today. If everyone ate a vegan diet,
+      that would fall to about 1 billion. The estimate counts pasture as well as land used to grow
+      animal feed.
+    kind: evidence
+    videos:
+      - id: 1nDCx8AdZKI
+        start: 92
+    citations:
+      - source: owid-land-use
+        for: Farmland would shrink from 4.1 to 1 billion hectares if everyone ate a vegan diet.
+        citedBy: added
+        result: confirmed
+        read: page
+        note: This is about land. It does not count deaths.
+        checkedOn: 2026-12-29
+  - headline: Farming animals creates deaths that would not happen otherwise
+    body: Animals bred for food exist only to be killed. The animals that die in crop fields were
+      already living wild, where many are eaten or starve. So buying meat certainly adds deaths.
+      Whether buying crops adds deaths overall is much less clear.
+    kind: reasoning
+    videos:
+      - id: m8wnIFDSJgE
+        start: 216
+      - id: m8wnIFDSJgE
+        start: 306
+    citations: []
+  - headline: Accidents and intentions are different
+    body: If a dog runs out in front of your car, you are not to blame in the way you would be if you
+      had aimed for it. Deaths in crop fields are a side effect that farmers can reduce. In meat
+      production, the death is the point.
+    kind: reasoning
+    videos:
+      - id: 1nDCx8AdZKI
+        start: 61
+      - id: m8wnIFDSJgE
+        start: 461
+    citations: []

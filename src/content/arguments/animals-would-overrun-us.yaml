@@ -1,0 +1,27 @@
+claim: If everyone went vegan, animals would overrun us
+aka:
+  - what would happen to all the cows
+  - release them into the wild
+  - slaughter them all
+  - millions of pigs
+aspects:
+  - farm-animal-lives
+shortAnswer: Farmers breed animals to meet demand. The world wouldn't go vegan overnight, so fewer
+  would be bred each year until hardly any were left.
+truePart:
+  kind: reasoning
+  text: If everyone stopped eating animals tomorrow, there would be billions of them and nowhere for
+    them to go. It's a fair question about a sudden change.
+  citations: []
+rebuttals:
+  - headline: The change would be gradual
+    body: As demand falls, farmers breed fewer animals, because raising animals nobody buys loses money.
+      By the time most people had stopped eating meat, the numbers would already be small. The last
+      ones could live in sanctuaries.
+    kind: reasoning
+    videos:
+      - id: 1M1fKxjlLV4
+        start: 0
+      - id: 1M1fKxjlLV4
+        start: 30
+    citations: []

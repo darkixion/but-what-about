@@ -1,0 +1,58 @@
+claim: I only buy high-welfare meat
+aka:
+  - free range is fine
+  - humane slaughter
+  - happy cows
+  - local farmer
+  - RSPCA Assured
+  - they had a good life
+aspects:
+  - humane-farming
+shortAnswer: Better welfare is worth having. But the animal is still killed young when it doesn't
+  need to be, and labels can mislead. In England and Wales, 93% of pigs are stunned with carbon
+  dioxide gas.
+truePart:
+  kind: reasoning
+  text: Welfare standards do make a difference. An animal with space, daylight and good care has a
+    better life than one in a crowded shed. If someone is going to buy meat, this is a better
+    choice.
+  citations: []
+rebuttals:
+  - headline: The end is much the same
+    body: A government survey in 2026 found that 93% of pigs in England and Wales were stunned with high
+      concentrations of carbon dioxide. With a figure that high, most labels can't mean a different
+      kind of death.
+    kind: evidence
+    videos:
+      - id: 02GNr5DnPCk
+        start: 246
+    citations:
+      - source: defra-2026
+        for: 93% of pigs were stunned with high concentration carbon dioxide.
+        citedBy: added
+        result: partly
+        read: full-text
+        note: The survey supports the figure. It does not say which farms the pigs came from.
+        checkedOn: 2026-12-29
+  - headline: Kindness would mean not killing
+    body: Most people wouldn't call it humane to kill a healthy young dog that had been well looked
+      after. If an animal has a good life, ending it early for no real need takes more from it, not
+      less.
+    kind: reasoning
+    videos:
+      - id: 02GNr5DnPCk
+        start: 61
+      - id: 02GNr5DnPCk
+        start: 215
+    citations: []
+  - headline: Labels are there to sell
+    body: A picture of a green field tells you nothing about how an animal lived. Ed Winters points out
+      that some schemes have close ties to the industry they cover. Check what a label requires
+      before you trust it.
+    kind: reasoning
+    videos:
+      - id: VZtqs2hjFs0
+        start: 0
+      - id: VZtqs2hjFs0
+        start: 338
+    citations: []
