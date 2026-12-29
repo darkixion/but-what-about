@@ -14,9 +14,10 @@ const transcripts = join(root, '.transcripts');
 const videos = join(root, 'src/content/videos');
 const exists = (path: string) => access(path).then(() => true, () => false);
 
-async function download(id: string, folder: string): Promise<void> {
+/** Asks for one caption track at a time. YouTube often refuses a second, and that loses the video's details too. */
+async function download(id: string, folder: string, language: 'en-orig' | 'en'): Promise<void> {
   const options = ['--quiet', '--no-warnings', '--skip-download', '--write-subs', '--write-auto-subs'];
-  options.push('--sub-langs', 'en-orig,en', '--sub-format', 'json3', '--write-info-json', '--no-playlist');
+  options.push('--sub-langs', language, '--sub-format', 'json3', '--write-info-json', '--no-playlist');
   const url = `https://www.youtube.com/watch?v=${id}`;
   await run('uvx', ['--quiet', 'yt-dlp@latest', ...options, '-o', join(folder, 'video'), url], { timeout: 90_000 });
 }
@@ -26,20 +27,18 @@ async function fetchVideo(id: string): Promise<string> {
   try {
     for (let attempt = 1; ; attempt++) {
       try {
-        await download(id, folder);
+        await download(id, folder, 'en-orig');
+        if (!(await readdir(folder)).some((name) => name.endsWith('.json3'))) await download(id, folder, 'en');
         break;
       } catch (error) {
-        // yt-dlp fails if the second caption track is refused, even when the first one arrived.
-        if ((await readdir(folder)).some((name) => name.endsWith('.json3'))) break;
         if (attempt > 2 || !/429|too many requests/i.test(String(error))) throw error;
         console.error(`${id}: YouTube asked us to slow down, waiting a minute`);
         await wait(60_000);
       }
     }
     const names = await readdir(folder);
-    const captions = names.find((name) => name.includes('en-orig')) ?? names.find((name) => name.endsWith('.json3'));
+    const captions = names.find((name) => name.endsWith('.json3'));
     if (!captions) throw new Error('has no English captions');
-    if (!names.includes('video.info.json')) throw new Error('came without its details');
     const info = JSON.parse(await readFile(join(folder, 'video.info.json'), 'utf8')) as {
       title: string;
       channel: string;
