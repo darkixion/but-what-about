@@ -22,6 +22,9 @@ const ignored = new Set(
   which who why will with would you your youre`.split(/\s+/),
 );
 
+/** Words found all over the catalogue. They count, but far less than the words around them. */
+const common = new Set(['animal', 'animals', 'diet', 'eat', 'eating', 'food', 'meat', 'milk', 'plant', 'plants']);
+
 function tokenise(text: string): string[] {
   return text
     .normalize('NFD')
@@ -71,6 +74,7 @@ export function createSearch(docs: SearchDoc[]): (query: string) => SearchDoc[] 
     processTerm,
     searchOptions: {
       boost: { title: 3, aka: 2 },
+      boostTerm: (term) => (common.has(term) ? 0.3 : 1),
       // Short words are too easy to confuse with each other to forgive a typo in them.
       fuzzy: (term) => (term.length > 4 ? 0.2 : false),
       prefix: (term) => term.length > 2,
@@ -81,9 +85,14 @@ export function createSearch(docs: SearchDoc[]): (query: string) => SearchDoc[] 
   index.addAll(docs);
 
   return (query) => {
-    const results = index.search(query);
-    const best = results[0]?.score ?? 0;
-    // Any one shared word counts as a match, so drop the ones that barely fit.
-    return results.filter(({ score }) => score >= best * 0.35).flatMap(({ id }) => byId.get(String(id)) ?? []);
+    const results = index.search(query).flatMap(({ id, score }) => {
+      const doc = byId.get(String(id));
+      return doc ? [{ doc, score }] : [];
+    });
+    const best = (kind: SearchDoc['kind']) => results.find(({ doc }) => doc.kind === kind)?.score ?? 0;
+    // Any one shared word counts as a match, so drop what barely fits. Topics are held to a higher bar,
+    // because an unrelated one looks like a mistake.
+    const lowest = { aspect: best('aspect') * 0.7, argument: best('argument') * 0.15 };
+    return results.filter(({ doc, score }) => score >= lowest[doc.kind]).map(({ doc }) => doc);
   };
 }

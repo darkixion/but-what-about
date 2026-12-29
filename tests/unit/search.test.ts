@@ -87,8 +87,13 @@ test('300 entries are searched well within 50 ms', () => {
   expect(Math.max(...times)).toBeLessThan(50);
 });
 
-test('on the full catalogue, sharing one common word is not enough to suggest a topic', async () => {
+test.each([
+  ['plant iron', ['Iron']],
+  ['lions eat meat', ['Nature and evolution']],
+  ['vegan kids', ['Children and pregnancy']],
+  ['meat', ['Meat alternatives']],
+])('on the full catalogue, "%s" suggests only topics that fit', async (query, expected) => {
   const { content } = await loadContent(join(import.meta.dirname, '../../src/content'));
-  const topics = createSearch(buildDocs(content))('plant iron').filter(({ kind }) => kind === 'aspect');
-  expect(topics.map(({ title }) => title)).toEqual(['Iron']);
+  const topics = createSearch(buildDocs(content))(query).filter(({ kind }) => kind === 'aspect');
+  expect(topics.map(({ title }) => title)).toEqual(expected);
 });
