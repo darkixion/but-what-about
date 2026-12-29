@@ -12,13 +12,13 @@ aspects:
   - protein
   - sport
 shortAnswer: Most plant proteins do contain less leucine. But across nine studies of weight
-  training, soya protein built as much strength and lean mass as animal protein. How much protein
-  you eat matters more than which kind.
+  training, soya protein built as much strength and lean mass as animal protein. There is less
+  evidence for other plant proteins.
 truePart:
   kind: evidence
-  text: Leucine helps to trigger muscle building, and most plant proteins have less of it. In the
-    hours after a single serving, whey does more for muscle building than soya. A larger serving or
-    a mix of plant proteins helps to make up for that.
+  text: Whey does more for muscle building than soya in the hours after a serving. A 2021 review of
+    trials found that adults under 50 gained about 0.4 kg more lean mass with animal protein, though
+    strength did not differ. Larger servings or blends of plant protein may help.
   citations:
     - source: van-vliet-2015
       for: Most plant proteins are lower in leucine, and larger amounts or blends are possible ways to
@@ -32,6 +32,14 @@ truePart:
       citedBy: added
       result: confirmed
       read: abstract
+      checkedOn: 2026-12-29
+    - source: lim-2021
+      for: Adults under 50 gained 0.41 kg more lean mass with animal protein, with no difference in
+        strength.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      note: Across all ages, the review found no difference in absolute lean mass.
       checkedOn: 2026-12-29
 rebuttals:
   - headline: Over weeks of training, the gains were the same
@@ -57,10 +65,10 @@ rebuttals:
         result: confirmed
         read: abstract
         checkedOn: 2026-12-29
-  - headline: Whole vegan diets build muscle at the same rate
-    body: Young adults ate either a vegan or a mixed diet while lifting weights. The rate at which they
-      built new muscle protein did not differ. It also made no difference whether they spread their
-      protein evenly over the day.
+  - headline: Muscle protein was built at the same rate over nine days
+    body: Young adults ate either a vegan or a mixed diet with matched protein while lifting weights.
+      The rate at which they built new muscle protein did not differ. It also made no difference
+      whether they spread their protein evenly over the day.
     kind: evidence
     videos:
       - id: uRGxyuTtzBY
@@ -72,3 +80,4 @@ rebuttals:
         result: confirmed
         read: abstract
         checkedOn: 2026-12-29
+        note: A short trial, so it did not measure muscle growth.

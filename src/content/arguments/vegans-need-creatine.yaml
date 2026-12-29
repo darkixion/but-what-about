@@ -11,8 +11,8 @@ aspects:
   - sport
   - creatine
 shortAnswer: This gap is real and easy to close. Creatine powder isn't made from animals, and
-  athletes who eat meat take it too. In a trial of active vegans, four weeks of it improved jumping
-  power and added muscle.
+  athletes who eat meat take it too. In a small trial of active vegans, four weeks of it improved
+  jumping but not sprinting or strength.
 truePart:
   kind: evidence
   text: Women who gave up meat had less creatine in their muscles after three months. Creatine helps
@@ -26,10 +26,11 @@ truePart:
       read: abstract
       checkedOn: 2026-12-29
 rebuttals:
-  - headline: A supplement works in vegans
+  - headline: A supplement helped vegans in a small trial
     body: In a trial of 20 active vegans, half took creatine for four weeks and half took a placebo. The
-      creatine group gained 0.3 kg of muscle, lost body fat and jumped higher. Sprint and strength
-      tests did not change in that time.
+      creatine group jumped higher and lost body fat. They gained 0.3 kg of measured muscle, but
+      also 1.4 kg of water, which creatine draws into muscle. Sprint and strength tests did not
+      change in that time.
     kind: evidence
     videos:
       - id: nIgUkxgEPlc
@@ -38,18 +39,18 @@ rebuttals:
         start: 219
     citations:
       - source: lopez-moreno-2026b
-        for: Creatine increased muscle mass and jumping performance in vegans, with no change in sprint or
-          strength tests.
+        for: Creatine improved jumping and added 0.3 kg of muscle and 1.4 kg of body water, with no change
+          in sprint or strength tests.
         citedBy: video
         result: confirmed
         read: abstract
         note: Ten people in each group.
         checkedOn: 2026-12-29
-  - headline: Meat eaters gain from it as well
+  - headline: It helps people in general, not just vegans
     body: Two large reviews, with more than 1,000 people in each, found that creatine improves upper and
       lower body strength in efforts of under three minutes. That was true whatever people's
-      characteristics or training. If meat supplied all the creatine an athlete could use, a
-      supplement wouldn't help meat eaters.
+      characteristics or training. Eating meat doesn't supply as much as athletes take in
+      supplements.
     kind: evidence
     videos:
       - id: Nk8qbNqgLFg
@@ -74,12 +75,13 @@ rebuttals:
     kind: evidence
     videos:
       - id: ee-lML3g7o8
-        start: 154
+        start: 247
     citations:
       - source: kreider-2017
         for: Up to 30 g a day for five years was safe and well tolerated in healthy people.
         citedBy: video
         result: confirmed
         read: abstract
-        note: Some of the authors have had funding from or worked with companies that sell creatine.
+        note: The lead author has had industry grants for creatine research, and others have worked with
+          companies that sell it.
         checkedOn: 2026-12-29

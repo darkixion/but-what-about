@@ -12,17 +12,24 @@ shortAnswer: Research doesn't support that. A 2026 review of 24 studies, with mo
   diets and people who ate meat.
 truePart:
   kind: evidence
-  text: Vegetarians and vegans do score higher for orthorexia, a fixation on eating healthily. Some
-    people also use a restricted diet to hide an eating disorder. If food causes you a lot of worry,
-    talk to a doctor.
+  text: Vegetarians and vegans do score higher for orthorexia, a fixation on eating healthily. In one
+    US study, 35% of women in treatment for an eating disorder had been vegetarian at some point,
+    against 7% of women without one. If food causes you a lot of worry, talk to a doctor.
   citations:
     - source: diaz-goni-2026b
       for: People on vegetarian and vegan diets were about twice as likely to report orthorexia symptoms.
       citedBy: added
       result: confirmed
       read: abstract
-      note: The authors rate the quality of the studies as low. The point about hiding a disorder is our
-        reasoning.
+      note: The authors rate the quality of the studies as low.
+      checkedOn: 2026-12-29
+    - source: zuromski-2015
+      for: 34.8% of women with a diagnosed eating disorder had ever been vegetarian, against 6.8% of women
+        without one.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      note: This does not show which came first.
       checkedOn: 2026-12-29
 rebuttals:
   - headline: Vegans scored slightly better in one study

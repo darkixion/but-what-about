@@ -9,16 +9,16 @@ aka:
 aspects:
   - overall-health
 shortAnswer: The largest body of dietitians in the US says that a well-planned vegan diet can give
-  adults all the nutrition they need and has long-term benefits. In studies, vegetarian and vegan
+  adults the nutrition they need and bring long-term benefits. In studies, vegetarian and vegan
   diets go with less heart disease, diabetes and cancer.
 truePart:
   kind: evidence
-  text: It takes some planning. Every vegan needs B12, and iodine, calcium, vitamin D, iron and zinc
-    need attention. A vegan diet of chips and sweets won't protect anyone. One large UK study also
-    found that vegetarians and similar meat eaters lived equally long.
+  text: It takes planning. Every vegan needs a B12 source, and iodine, calcium, vitamin D, iron and
+    zinc need attention. In a large UK study, vegans had 43% more fractures than meat eaters.
+    Another UK study found that vegetarians and similar meat eaters had similar death rates.
   citations:
-    - source: wang-2023
-      for: Unhealthy plant-based diets went with more disease, and healthy ones with less.
+    - source: tong-2020
+      for: Vegans had a 43% higher risk of fractures than meat eaters.
       citedBy: added
       result: confirmed
       read: abstract
@@ -50,7 +50,7 @@ rebuttals:
         read: abstract
         note: The video cites an older version of this position, which also covered pregnancy and children.
         checkedOn: 2026-12-29
-  - headline: Twins who went vegan got healthier
+  - headline: Twins who went vegan improved their cholesterol and insulin
     body: Stanford researchers put one of each pair of 22 identical twins on a healthy vegan diet, and
       the other on a healthy diet with meat. After eight weeks, the vegan twins had lower LDL
       cholesterol, lower fasting insulin and had lost more weight.
@@ -67,7 +67,8 @@ rebuttals:
         citedBy: video
         result: confirmed
         read: abstract
-        note: The study lasted eight weeks. One author has had funding from Beyond Meat for other work.
+        note: The study lasted eight weeks, and the vegan twins also ate fewer calories. One author has had
+          funding from Beyond Meat for other work.
         checkedOn: 2026-12-29
   - headline: Long-term studies point the same way
     body: Among 88,400 Seventh-day Adventists, vegetarians were 11% less likely to die at around age 65

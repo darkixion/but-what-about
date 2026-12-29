@@ -26,6 +26,9 @@ const ignored = new Set(
 /** Words found all over the catalogue. They count, but far less than the words around them. */
 const common = new Set(['animal', 'animals', 'diet', 'eat', 'eating', 'food', 'meat', 'milk', 'plant', 'plants']);
 
+/** Everyday words that are one letter away from "heme". */
+const notTypos = new Set(['hemp', 'home', 'theme']);
+
 function tokenise(text: string): string[] {
   return text
     .normalize('NFD')
@@ -78,7 +81,7 @@ export function createSearch(docs: SearchDoc[]): (query: string) => SearchDoc[] 
       boost: { title: 3, aka: 2 },
       boostTerm: (term) => (common.has(term) ? 0.3 : 1),
       // Two edits covers swapped letters, as in "protien". Short words are too easy to confuse with each other.
-      fuzzy: (term) => (term.length > 5 ? 2 : term.length > 3 ? 1 : false),
+      fuzzy: (term) => (notTypos.has(term) ? false : term.length > 5 ? 2 : term.length > 3 ? 1 : false),
       prefix: (term) => term.length > 2,
       // Someone who types one word usually wants the whole topic.
       boostDocument: (id) => (byId.get(String(id))?.kind === 'aspect' ? 2.5 : 1),

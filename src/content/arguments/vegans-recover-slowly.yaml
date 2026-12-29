@@ -8,13 +8,30 @@ aka:
   - inflammation
 aspects:
   - sport
-shortAnswer: The one study that tested soreness directly found the opposite, if anything. Two days
-  after a hard workout, vegan women had less tenderness in some muscles than women who ate meat.
+shortAnswer: The evidence is thin and mixed. One study found less muscle tenderness in vegan women
+  two days after a workout. A smaller one found more soreness in vegans, who ate less than half as
+  much protein as the meat eaters.
 truePart:
-  kind: reasoning
-  text: There is very little research on this. Recovery depends on getting enough energy, protein and
-    sleep, and vegans who undereat will recover badly, like anyone else.
-  citations: []
+  kind: evidence
+  text: In a 2026 study, seven active vegans were sorer than seven meat eaters one and three days
+    after leg training, though their muscles recovered equally well. In a study of 32 people,
+    vegetarians took longer than meat eaters to regain strength and lose their soreness.
+  citations:
+    - source: mendes-netto-2026
+      for: Vegans had more soreness at 24 and 72 hours, with similar functional recovery.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      note: Fourteen people. The vegans ate 0.98 g of protein per kilogram a day and the meat eaters 2.14
+        g.
+      checkedOn: 2026-12-29
+    - source: presti-2024
+      for: Vegetarians took longer to regain strength and for soreness to clear.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      note: Vegetarians, not vegans. They also ate less of most essential amino acids.
+      checkedOn: 2026-12-29
 rebuttals:
   - headline: Less soreness two days later
     body: Women who didn't usually train, some vegan and some not, did a tough session of leg and arm
@@ -35,3 +52,12 @@ rebuttals:
         read: abstract
         note: A small study of untrained women who already followed these diets.
         checkedOn: 2026-12-29
+  - headline: Protein is the likeliest fix
+    kind: reasoning
+    body: In the study where vegans were sorer, they ate about half as much protein as the meat eaters.
+      If you train hard, aim for about 1.6 g per kilogram a day, eat enough overall and sleep well.
+      If you have kidney disease, ask a doctor first.
+    videos:
+      - id: 6Cg3geOLC8s
+        start: 60
+    citations: []

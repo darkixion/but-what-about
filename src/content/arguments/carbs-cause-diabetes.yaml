@@ -9,14 +9,14 @@ aka:
   - grains cause diabetes
 aspects:
   - diabetes-and-carbs
-shortAnswer: Vegans get type 2 diabetes less often. In a study of Seventh-day Adventists, vegans
-  were about 60% less likely to develop it than people who ate meat, even after allowing for body
-  weight.
+shortAnswer: Studies link vegan diets with less type 2 diabetes, not more. In a study of Seventh-day
+  Adventists, vegans had about 60% lower odds of it. In a UK study, much of the advantage came from
+  lower body weight.
 truePart:
   kind: evidence
-  text: The kind of carbohydrate matters. Diets full of white bread, sugary drinks and sweets go with
-    more type 2 diabetes, even when they are plant-based. People who already have diabetes should
-    talk to their doctor before changing what they eat.
+  text: The kind of carbohydrate matters. Plant-based diets full of white bread, sugary drinks and
+    sweets go with more type 2 diabetes. If you have diabetes, talk to your doctor before changing
+    what you eat, because your medicine may need to change too.
   citations:
     - source: wang-2023
       for: Unhealthy plant-based diets went with a higher risk of disease, including type 2 diabetes.
@@ -28,7 +28,8 @@ rebuttals:
   - headline: Vegans developed it least
     body: Over two years, 0.54% of the vegans developed diabetes, against 2.12% of the people who ate
       meat. Part of that gap was down to weight, exercise and other habits. After allowing for
-      those, vegans still had about 60% lower odds.
+      those, vegans still had about 60% lower odds. A longer UK study found 37% less diabetes in
+      vegetarians and vegans, but most of that disappeared once body weight was taken into account.
     kind: evidence
     videos:
       - id: tKGK2saMd7s
@@ -40,9 +41,18 @@ rebuttals:
         result: confirmed
         read: abstract
         checkedOn: 2026-12-29
+        note: People reported their own diabetes, over two years.
+      - source: papier-2019
+        for: Vegetarians, including vegans, had 37% less diabetes, falling to 11% and no longer significant
+          after allowing for BMI.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        checkedOn: 2026-12-29
   - headline: A trial found lower insulin on a vegan diet
     body: In the Stanford twin trial, fasting insulin fell more in the twins who ate a healthy vegan
-      diet for eight weeks. Lower fasting insulin usually means the body is handling sugar better.
+      diet for eight weeks. Lower fasting insulin often means that the body is handling sugar
+      better. They also lost more weight, which may explain it.
     kind: evidence
     videos:
       - id: j1UZ_w5t20U

@@ -10,13 +10,14 @@ aka:
 aspects:
   - red-meat
   - cholesterol
-shortAnswer: Large studies link it with more heart disease and type 2 diabetes. Across 4.4 million
-  people, each 100 g a day of unprocessed red meat went with an 11% higher risk of heart and
+shortAnswer: Large studies link it with more heart disease and type 2 diabetes. Across nearly 4.5
+  million people, each 100 g a day of unprocessed red meat went with an 11% higher risk of heart and
   circulatory disease.
 truePart:
   kind: evidence
   text: Red meat is rich in protein, iron, zinc and B12. The extra risk is modest, and it comes from
-    studies that show links and not causes. One 2022 review rated the evidence as weak.
+    studies that show links and not causes. A 2022 review rated the evidence as weak, and a 2019
+    panel suggested that adults carry on eating it as they do now.
   citations:
     - source: lescinsky-2022
       for: The evidence linking unprocessed red meat with disease was rated weak, though risk was lowest
@@ -24,6 +25,13 @@ truePart:
       citedBy: video
       result: confirmed
       read: abstract
+      checkedOn: 2026-12-29
+    - source: johnston-2019
+      for: The panel suggested that adults continue their current intake of red meat.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      note: The panel called this a weak recommendation based on low-certainty evidence.
       checkedOn: 2026-12-29
 rebuttals:
   - headline: More red meat goes with more disease
@@ -36,7 +44,7 @@ rebuttals:
       - id: dtpimmLiwro
         start: 60
       - id: l7brZrkXT5g
-        start: 30
+        start: 279
     citations:
       - source: shi-2023
         for: Each 100 g a day of unprocessed red meat went with 11% more cardiovascular disease, and each 50
@@ -57,8 +65,8 @@ rebuttals:
       risk is. For red meat, the agency says the evidence is limited.
     kind: evidence
     videos:
-      - id: dtpimmLiwro
-        start: 30
+      - id: cGn-kVSdToU
+        start: 213
     citations:
       - source: who-red-meat
         for: Red meat is classified as probably carcinogenic to humans, based on limited evidence.

@@ -10,49 +10,62 @@ aka:
 aspects:
   - protein
   - sport
-shortAnswer: The gap is only a few percent. Measured directly in people, 89 to 92% of the protein in
-  soya, pea and wheat is absorbed, against 91% for eggs, 90 to 94% for meat and 95% for milk.
+shortAnswer: There is a gap, and its size depends on the food. Soya, pea and wheat protein is
+  absorbed about as well as egg or meat. Whole beans and chickpeas score lower, so eat a bit more of
+  them.
 truePart:
   kind: evidence
-  text: There is a small gap, and whole meals can differ by more than single proteins. In older
-    adults, a vegan meal raised essential amino acids in the blood by less than half as much as a
-    beef meal with the same amount of protein.
+  text: In tests on people, 63 to 75% of the amino acids in mung beans, yellow peas and chickpeas were
+    absorbed, against 89% for egg and 92% for meat. In older adults, a beef meal
+    built muscle about 47% faster over six hours than a vegan meal with equal protein.
   citations:
-    - source: mariotti-2019
-      for: Digestibility differs by only a few percent between plant and animal protein, and milk protein
-        is slightly higher.
-      citedBy: video
-      result: confirmed
-      read: full-text
-      checkedOn: 2026-12-29
-    - source: pinckaers-2024
-      for: Essential amino acids in the blood rose by 38 units after the vegan meal and 87 after the beef
-        meal.
+    - source: kashyap-2019
+      for: Digestibility was 74.6% for chickpeas, 71.6% for yellow peas and 63.2% for mung beans.
       citedBy: added
       result: confirmed
       read: abstract
-      note: Sixteen people aged 65 to 85, measured for six hours after one meal.
+      note: Removing the skins raised the mung bean figure to 70.9%. These are small studies from one
+        research group.
+      checkedOn: 2026-12-29
+    - source: kashyap-2018
+      for: Digestibility was 89.4% for boiled egg and 92.0% for cooked meat.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      checkedOn: 2026-12-29
+    - source: pinckaers-2024
+      for: Muscle protein was built about 47% faster in the six hours after a beef meal than after a vegan
+        meal with the same protein.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      note: Sixteen people aged 65 to 85, one meal of each kind.
       checkedOn: 2026-12-29
 rebuttals:
-  - headline: Measured in people, the numbers are close
-    body: The most precise method tracks how much protein is left by the end of the small intestine. For
-      soya, pea, wheat and lupin it gives 89 to 92%. Eggs score 91% and meat 90 to 94%. Those plant
-      figures came mostly from raw flour, which is harder to digest than cooked food.
+  - headline: For soya, pea and wheat protein, the numbers are close
+    body: The most precise method tracks how much protein is left at the end of the small intestine. In
+      people, it gives 89 to 92% for soya and pea protein, wheat flour and lupin flour. Eggs score
+      91%, meat 90 to 94% and milk 95%. Those plant figures are for flours and purified proteins,
+      not for whole beans.
     kind: evidence
     videos:
       - id: f-nbOlUliFI
         start: 60
     citations:
       - source: mariotti-2019
-        for: Plant proteins scored 89 to 92%, eggs 91%, meat 90 to 94% and milk 95%.
+        for: Soya protein, pea protein, wheat flour and lupin flour scored 89 to 92%, eggs 91%, meat 90 to
+          94% and milk 95%.
         citedBy: video
-        result: confirmed
+        result: partly
         read: full-text
+        note: These figures cover flours and purified proteins. They do not cover whole pulses, which score
+          lower.
         checkedOn: 2026-12-29
-  - headline: The low scores came from animals
-    body: Many protein scores were worked out by feeding rats or pigs, often with raw or dry foods.
-      Reviewers say that the older figures from rats and from less precise methods made the gap look
-      bigger than it is.
+  - headline: Some low scores came from animals
+    body: Older scores for plant protein often came from rats or pigs fed raw or dry foods, and
+      reviewers say that made the gap look bigger. Tests on people have since put soya, pea and
+      wheat protein close to egg and meat. Whole pulses still score lower in people, with red kidney
+      beans at about 79%.
     kind: evidence
     videos:
       - id: cWdWC0RdFmg
@@ -61,16 +74,23 @@ rebuttals:
         start: 458
     citations:
       - source: mariotti-2019
-        for: Differences are only a few percent, contrary to older findings in rats or with less precise
-          methods.
+        for: Older findings in rats and less precise methods made the gap look bigger.
+        citedBy: added
+        result: partly
+        read: full-text
+        note: The review covers flours and purified proteins, not whole pulses.
+        checkedOn: 2026-12-29
+      - source: thomas-2023
+        for: Red kidney bean protein was 79.4% digestible in people.
         citedBy: added
         result: confirmed
-        read: full-text
+        read: abstract
         checkedOn: 2026-12-29
-  - headline: Mixed meals did as well as beef
-    body: Researchers gave 17 middle-aged women meals with the same amount of protein from beef, from
+  - headline: In a small study, mixed plant meals did as well as beef
+    body: Researchers gave nine middle-aged women meals with the same amount of protein from beef, from
       beans with wheat bread, or from a single plant food. Over 24 hours, muscle building did not
-      differ between them. The study was partly paid for by the US beef industry.
+      differ between them. With so few people, a modest difference could have been missed. The study
+      was paid for by the US beef industry.
     kind: evidence
     videos:
       - id: YBlr3QHlgXQ
@@ -84,13 +104,14 @@ rebuttals:
         citedBy: video
         result: confirmed
         read: abstract
-        note: The number of women and the funding are taken from the video.
+        note: The funding is taken from the video.
         checkedOn: 2026-12-29
-  - headline: A slightly bigger portion covers it
-    body: If you eat 80 g of protein a day and absorb 5% less of it, the difference is 4 g. That is
-      about three tablespoons of cooked lentils.
+  - headline: A bigger portion makes up the difference
+    body: If a quarter of the protein in beans goes unabsorbed, against about a tenth for egg or meat,
+      eating around a fifth more makes up for it. For 20 g of protein from beans, that is about 4 g
+      extra, or three tablespoons of cooked lentils.
     kind: reasoning
     videos:
       - id: f-nbOlUliFI
-        start: 92
+        start: 84
     citations: []

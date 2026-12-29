@@ -10,20 +10,22 @@ aka:
   - vegan strength
 aspects:
   - sport
-shortAnswer: Trials say they can. A review of controlled trials found that plant-based diets
-  modestly improved endurance and made no difference to strength or power.
+shortAnswer: The evidence so far says that a vegan diet doesn't hold active people back. A review of
+  small trials found that plant-based diets modestly improved endurance, with no clear difference in
+  strength or power. Elite athletes are a separate question.
 truePart:
   kind: evidence
-  text: There are only ten trials in that review, most of them small and short, and some tested
-    vegetarian diets and not vegan ones. Hard training also burns a lot of energy, and filling plant
-    foods can make it harder to eat enough.
+  text: The review had only ten trials, most of them small and short, and six tested vegetarian diets,
+    not vegan ones. Hard training also burns a lot of energy, and filling plant foods can make it
+    harder to eat enough.
   citations:
     - source: damasceno-2024
       for: The review pooled four studies of endurance and six of strength or power.
       citedBy: video
       result: confirmed
       read: abstract
-      note: The point about eating enough is our reasoning.
+      note: The number of vegetarian trials is from the video. The point about eating enough is our
+        reasoning.
       checkedOn: 2026-12-29
 rebuttals:
   - headline: Endurance was a little better

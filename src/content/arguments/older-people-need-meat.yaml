@@ -9,14 +9,14 @@ aka:
   - ageing
 aspects:
   - protein
-shortAnswer: They need enough protein, and plants can supply it. When trials matched the amount,
-  older people built muscle about as well on a vegan diet. The risk is eating less protein after
-  switching, so plan for it and stay active.
+shortAnswer: "They need enough protein, and plants can supply it. Trials that matched the amount are
+  split: two found vegan and mixed diets built muscle equally, one found more with some dairy.
+  Eating less protein after switching is the main risk."
 truePart:
   kind: evidence
-  text: Switching without a plan can cost muscle. In a 12-week trial, people over 65 chose their own
-    vegan diet, ate about 20 to 28 g less protein a day and lost over a kilogram of lean mass.
-    Weight training roughly halved the loss.
+  text: In a 12-week trial, over-65s who chose their own vegan diet ate less protein and lost over a
+    kilogram of lean mass. Weight training roughly halved the loss. In another trial, a beef meal
+    built muscle about 47% faster over six hours than a vegan meal with equal protein.
   citations:
     - source: domic-2026
       for: A self-chosen vegan diet cut protein intake and reduced lean mass by 1.15 kg, against 0.62 kg
@@ -32,12 +32,20 @@ truePart:
       result: confirmed
       read: abstract
       checkedOn: 2026-12-29
+    - source: pinckaers-2024
+      for: Muscle protein was built about 47% faster in the six hours after a beef meal than after a vegan
+        meal with the same protein.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      note: Sixteen people aged 65 to 85, one meal of each kind.
+      checkedOn: 2026-12-29
 rebuttals:
-  - headline: With the same protein, muscle building was similar
+  - headline: With the same protein, two trials found no difference
     body: In one trial, active older adults ate a varied vegan diet and then a mixed one with the same
       protein. Daily muscle building did not differ, and LDL cholesterol was lower on the vegan
-      diet. A second trial, which gave everyone the recommended minimum of protein, found no
-      difference either.
+      diet. A second trial, at the recommended minimum of protein, agreed. A third found slightly
+      more muscle building when dairy replaced about a third of the plant protein.
     kind: evidence
     videos:
       - id: uRGxyuTtzBY
@@ -53,6 +61,12 @@ rebuttals:
       - source: wall-2026
         for: Muscle building rates did not differ between vegan and omnivorous diets that met the
           recommended protein intake.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        checkedOn: 2026-12-29
+      - source: nunes-2026
+        for: Muscle building was higher when dairy replaced about 30% of the plant protein.
         citedBy: added
         result: confirmed
         read: abstract

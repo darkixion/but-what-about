@@ -95,6 +95,7 @@ test.each([
   ['creatine', ['Creatine, carnosine and taurine']],
   ['protein', ['Protein']],
   ['athletes', ['Sport and fitness']],
+  ['eating disorder', ['Mental health']],
 ])('on the full catalogue, "%s" suggests only topics that fit', async (query, expected) => {
   const { content } = await loadContent(join(import.meta.dirname, '../../src/content'));
   const topics = createSearch(buildDocs(content))(query).filter(({ kind }) => kind === 'aspect');
@@ -157,6 +158,10 @@ describe('US and British spelling', () => {
     ['yogurt', 'yoghurt'],
     ['corn', 'maize'],
     ['mom', 'mum'],
+    ['fulfill', 'fulfil'],
+    ['grams', 'grammes'],
+    ['defenses', 'defences'],
+    ['meager', 'meagre'],
   ])('%s and %s are the same word', (us, british) => {
     const entry = (id: string, word: string): SearchDoc => ({
       id,
@@ -186,5 +191,27 @@ describe('US and British spelling', () => {
     expect(found).not.toEqual([]);
     expect(find(british).map(({ title }) => title)).toEqual(found);
     if (first) expect(find(us).find(({ kind }) => kind === 'argument')?.title).toBe(first);
+  });
+});
+
+describe('spelling rules leave ordinary words alone', () => {
+  test.each([
+    ['killed', 'Vegans kill animals too, because of crop deaths'],
+    ['killer', 'Vegans kill animals too, because of crop deaths'],
+    ['potatoes', "Your body can't turn carrots into vitamin A"],
+    ['algal', "You can't get proper omega-3 without eating fish"],
+    ['algae', "You can't get proper omega-3 without eating fish"],
+    ['eating disorder', 'Veganism is just an eating disorder'],
+  ])('"%s" finds the right argument', async (query, expected) => {
+    const { content } = await loadContent(join(import.meta.dirname, '../../src/content'));
+    const found = createSearch(buildDocs(content))(query).filter(({ kind }) => kind === 'argument');
+    expect(found.map(({ title }) => title)).toContain(expected);
+  });
+  test.each(['home', 'theme', 'hemp'])('"%s" is not mistaken for heme', async (query) => {
+    const { content } = await loadContent(join(import.meta.dirname, '../../src/content'));
+    expect(createSearch(buildDocs(content))(query).map(({ title }) => title)).not.toContain('Iron');
+  });
+  test.each(['constructor', 'toString', '__proto__'])('"%s" does not break the search', (query) => {
+    expect(() => search(query)).not.toThrow();
   });
 });

@@ -39,7 +39,7 @@ test.describe('search', () => {
 
 test('the home page opens with the case for vegan health, and steps aside for results', async ({ page }) => {
   await page.goto(at('/'));
-  const intro = page.getByText('A well-planned vegan diet is healthy for adults.');
+  const intro = page.getByText('A well-planned vegan diet is a healthy choice for adults.');
   await expect(intro).toBeVisible();
   await expect(page.getByRole('link', { name: 'See the evidence' })).toHaveAttribute('href', at('/arguments/vegan-diet-unhealthy'));
   await page.getByLabel(search).fill('protein');

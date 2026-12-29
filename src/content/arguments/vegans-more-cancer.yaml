@@ -12,8 +12,8 @@ shortAnswer: Overall, they seem to get less. A 2026 review found 23% less cancer
 truePart:
   kind: evidence
   text: The headline came from a serious study of 1.8 million people, which found 40% more bowel
-    cancer in vegans than in meat eaters. The authors suggest that low calcium may be why. Vegans
-    averaged about 590 mg a day, below the UK target of 700 mg.
+    cancer in vegans. Only 8,849 of them were vegan. The authors suggest that low calcium may be
+    why. Vegans averaged about 590 mg a day, below the UK target of 700 mg.
   citations:
     - source: dunneram-2026
       for: Vegans had a 40% higher risk of colorectal cancer than meat eaters.
@@ -46,18 +46,17 @@ rebuttals:
         citedBy: video
         result: confirmed
         read: abstract
-        note: The figures come from three studies. The authors call the evidence on vegan diets limited.
+        note: The figures come from three studies. The range for bowel cancer, 0.71 to 1.48, is wide enough
+          to include the 40% increase.
         checkedOn: 2026-12-29
-  - headline: Vegetarians had less of several cancers in the same study
+  - headline: Vegetarians had less of several cancers, and more of one
     body: The study behind the headline also found that vegetarians had less cancer of the pancreas,
-      breast, prostate and kidney, and less multiple myeloma. They had more of one rare type of
-      throat cancer. The picture is mixed, not alarming.
+      breast, prostate and kidney, and less multiple myeloma. They had nearly twice the risk of one
+      uncommon type of cancer of the food pipe.
     kind: evidence
     videos:
       - id: kNVUwiwahZQ
         start: 31
-      - id: kNVUwiwahZQ
-        start: 155
     citations:
       - source: dunneram-2026
         for: Vegetarians had lower risks of five cancers and a higher risk of one type of oesophageal

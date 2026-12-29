@@ -6,13 +6,14 @@ aka:
   - vegan D3
 aspects:
   - vitamin-d
-shortAnswer: Their levels are lower on average, but few vegans were severely short in a large UK
-  study. Most vitamin D comes from sunlight. In winter, a supplement covers it, and vegan versions
-  are easy to find.
+shortAnswer: Their levels are lower on average, and the gap widens in winter. Most vitamin D comes
+  from sunlight. UK advisers recommend 10 micrograms a day for everyone aged four and over, and
+  vegan supplements are easy to find.
 truePart:
   kind: evidence
   text: In the EPIC-Oxford study, vegans had the lowest vitamin D levels, about 20% below meat eaters
-    in summer and 38% in winter. Few vegan foods contain it unless it has been added.
+    in summer and 38% in winter. In winter and spring, up to 8% of people in some diet groups were
+    severely short. Few vegan foods contain it unless it has been added.
   citations:
     - source: crowe-2011
       for: Vegans had the lowest vitamin D levels, 20% lower than meat eaters in summer and 38% lower in
@@ -22,13 +23,14 @@ truePart:
       read: abstract
       checkedOn: 2026-12-29
 rebuttals:
-  - headline: A supplement solves it
-    body: A German study found similar vitamin D levels in vegans and people on a mixed diet. Nearly all
-      the vegans took supplements. Vitamin D2 is vegan, and so is D3 made from lichen.
+  - headline: A supplement can close the gap
+    body: A German study found similar vitamin D levels in 36 vegans and 36 people on a mixed diet.
+      Nearly all the vegans took supplements of some kind. Vitamin D2 is vegan, and so is D3 made
+      from lichen. UK government advisers recommend 10 micrograms a day.
     kind: evidence
     videos:
       - id: xhEstYpyhvc
-        start: 928
+        start: 943
     citations:
       - source: weikert-2020
         for: Vitamin D status did not differ between vegans and non-vegans.
@@ -36,4 +38,10 @@ rebuttals:
         result: confirmed
         read: abstract
         note: The same study found that a third of the vegans were very low in iodine.
+        checkedOn: 2026-12-29
+      - source: sacn-2016
+        for: The recommended intake is 10 micrograms a day for everyone aged four and over.
+        citedBy: added
+        result: confirmed
+        read: page
         checkedOn: 2026-12-29

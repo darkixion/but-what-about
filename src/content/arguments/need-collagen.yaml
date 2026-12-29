@@ -10,13 +10,14 @@ aka:
 aspects:
   - collagen
   - sport
-shortAnswer: Your body makes its own collagen from the protein you eat. When researchers looked only
-  at trials that weren't funded by drug companies, collagen supplements did nothing for skin.
+shortAnswer: Your body makes its own collagen from the protein you eat. Skin trials without drug
+  company funding found no benefit from supplements. For arthritic joints, trials do report some
+  pain relief, but that doesn't make collagen something you need.
 truePart:
   kind: evidence
-  text: Many trials do report better skin. A review of 26 of them found that collagen improved
-    moisture and elasticity. Plants contain no collagen, and the body makes less of it with age,
-    whatever you eat.
+  text: Many trials report better skin, and a review of 26 found improved moisture and elasticity. For
+    osteoarthritis, a review of 35 trials found small to moderate relief of pain. Plants contain no
+    collagen, and the body makes less of it with age, whatever you eat.
   citations:
     - source: pu-2023
       for: Collagen improved skin hydration and elasticity across 26 trials.
@@ -24,6 +25,14 @@ truePart:
       result: confirmed
       read: abstract
       note: The reviewers found several biases in the trials.
+      checkedOn: 2026-12-29
+    - source: liang-2024
+      for: Collagen gave small to moderate pain relief in osteoarthritis across 35 trials.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      note: The control was usually a placebo, so this does not show that people without arthritis need
+        collagen.
       checkedOn: 2026-12-29
 rebuttals:
   - headline: The benefit vanished without industry money

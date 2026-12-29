@@ -11,10 +11,18 @@ shortAnswer: A cow makes milk only after having a calf, so she is made pregnant 
   Calves are usually taken away soon after birth, and dairy cows are slaughtered long before they
   would die naturally.
 truePart:
-  kind: reasoning
-  text: A modern dairy cow with a full udder does need milking, and leaving her unmilked would be
-    cruel. Some farms keep calves with their mothers for longer and treat their animals well.
-  citations: []
+  kind: evidence
+  text: A modern dairy cow with a full udder does need milking. Taking a calf away within a day causes
+    both of them less distress at the time than a later separation does. Some farms keep calves with
+    their mothers for longer and treat their animals well.
+  citations:
+    - source: meagher-2019
+      for: Separating cows and calves within 24 hours reduced their distress at the time.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      note: The same review found that longer contact usually had good long-term effects on calves.
+      checkedOn: 2026-12-29
 rebuttals:
   - headline: Dairy cows live a fraction of their natural lives
     body: A review of dairy farming found that cows are milked for about three to four years on average,
@@ -37,11 +45,12 @@ rebuttals:
   - headline: Mothers and calves are separated early
     body: If the calf drank the milk, there would be less to sell. Farmers often say that taking calves
       away early keeps them healthy. A review of 70 studies found no consistent evidence for that.
-      Ed Winters has filmed mothers calling for their calves on a UK farm.
+      Hidden-camera footage shared by Ed Winters shows a newborn calf calling out to their mother on
+      a UK farm.
     kind: evidence
     videos:
       - id: x9sSDTbJ8WI
-        start: 91
+        start: 61
       - id: x9sSDTbJ8WI
         start: 158
     citations:

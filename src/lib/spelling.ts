@@ -27,15 +27,20 @@ const pairs: Record<string, string> = {
   offence: 'offense',
   licence: 'license',
   judgement: 'judgment',
+  defences: 'defenses',
+  fulfil: 'fulfill',
+  gramme: 'gram',
+  grammes: 'grams',
+  meagre: 'meager',
 };
 
 /** British pattern to US pattern. Each keeps enough of the word that ordinary words rarely collide. */
 const patterns: [RegExp, string][] = [
-  [/ae|oe/g, 'e'], // anaemia, oestrogen
+  [/(?:ae|oe)(?!s?$)/g, 'e'], // anaemia, oestrogen, but not algae or potatoes
   [/(?<=\w{2})our(?=(?:s|ed|ing|al|ful|less|ites?|able|ers?|ism|ists?|y)?$)/, 'or'], // colour, behaviour
   [/(?<=\w[iy])s(?=(?:e|es|ed|ers?|ing|able|ations?)$)/, 'z'], // iodised, analyse
   [/(?<=\w[bt])re(?=s?$)/, 'er'], // fibre, litres
-  [/(?<=\w[aeiou])ll(?=(?:ed|ing|ers?)$)/, 'l'], // labelling
+  [/(?<=[aeiou]\w*[aeiou])ll(?=(?:ed|ing|ers?)$)/, 'l'], // labelling, but not killing
   [/(?<=\wog)ue(?=s?$)/, ''], // catalogue
   [/sulph/, 'sulf'],
 ];
@@ -45,5 +50,5 @@ const patterns: [RegExp, string][] = [
  * The result is only for matching. It is never shown, and it need not be a real word.
  */
 export function sameSpelling(word: string): string {
-  return pairs[word] ?? patterns.reduce((form, [british, us]) => form.replace(british, us), word);
+  return (Object.hasOwn(pairs, word) ? pairs[word] : undefined) ?? patterns.reduce((form, [british, us]) => form.replace(british, us), word);
 }

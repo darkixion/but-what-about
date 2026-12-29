@@ -15,9 +15,9 @@ shortAnswer: The body needs iron, but not haem (heme) iron in particular. It can
   their stores and eased tiredness.
 truePart:
   kind: evidence
-  text: Haem iron is easier to absorb. In a study of 19 pregnant women, slightly more of it reached
-    the baby than iron from a supplement. Many women find it hard to get enough iron from vegetarian
-    food alone before the menopause.
+  text: Haem iron is easier to absorb. In a study of 19 pregnant women, a larger share of it reached
+    the baby than of iron from a supplement. Many women find it hard to get enough iron from
+    vegetarian food alone before the menopause.
   citations:
     - source: young-2012
       for: Of the iron the mothers absorbed, 5.4% of the haem iron and 4.0% of the supplement iron was
@@ -43,8 +43,6 @@ rebuttals:
     kind: evidence
     videos:
       - id: cGn-kVSdToU
-        start: 122
-      - id: cGn-kVSdToU
         start: 153
     citations:
       - source: vaucher-2012
@@ -59,7 +57,8 @@ rebuttals:
   - headline: Vegans eat almost none and can have similar levels
     body: A vegan diet contains almost no haem iron. Yet in a Swiss study, iron deficiency was about as
       common in vegans, vegetarians and people who ate meat. A German study of 72 people also found
-      no difference in iron status. Many of the vegans took supplements.
+      no difference in iron status. Many of the vegans took supplements. Across 24 studies, though,
+      vegetarians had lower iron stores than meat eaters.
     kind: evidence
     videos:
       - id: cGn-kVSdToU
@@ -80,10 +79,17 @@ rebuttals:
         read: abstract
         note: Nearly all the vegans took some kind of supplement. A third of them were very low in iodine.
         checkedOn: 2026-12-29
+      - source: haider-2018
+        for: Vegetarians had lower iron stores than non-vegetarians across 24 studies.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        checkedOn: 2026-12-29
   - headline: More haem iron goes with more disease
     body: Across long-term studies, people who ate the most haem iron had 57% more coronary heart
-      disease and 33% more type 2 diabetes than people who ate the least. Non-haem iron, the kind in plants, showed no such link with diabetes. This may be down to other things in meat, so it doesn't prove that
-      haem iron is the cause.
+      disease and 33% more type 2 diabetes than people who ate the least. Non-haem iron, the kind in
+      plants, showed no such link with diabetes. This may be down to other things in meat, so it
+      doesn't prove that haem iron is the cause.
     kind: evidence
     videos:
       - id: cGn-kVSdToU

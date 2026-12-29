@@ -9,9 +9,9 @@ aka:
   - it didn't work for my body
 aspects:
   - overall-health
-shortAnswer: Genes do change how well people use some nutrients from plants. No gene is known that
-  makes a vegan diet impossible. The nutrients affected, such as vitamin A and omega-3, can be
-  topped up without animals.
+shortAnswer: Genes do change how well people use some nutrients from plants. We found no evidence of
+  a gene that makes a vegan diet impossible. The nutrients affected, such as vitamin A and omega-3,
+  can be topped up without animals.
 truePart:
   kind: evidence
   text: The differences are real. Some women with common gene variants turned far less beta-carotene
@@ -26,10 +26,11 @@ truePart:
       checkedOn: 2026-12-29
 rebuttals:
   - headline: The gaps can be filled
-    body: People who convert little beta-carotene can eat more of it or take vegan vitamin A. People who
-      make little DHA from flaxseed can take algae oil, which raised omega-3 levels in every trial
-      in a 2022 review. Genes change how much attention a nutrient needs. They don't create a need
-      for meat.
+    body: People who convert little beta-carotene can eat more of it. Vegan vitamin A supplements exist
+      too, but too much can harm an unborn baby, so avoid them if you are pregnant or might become
+      pregnant unless a doctor advises it. People who make little DHA from flaxseed can take algae
+      oil, which raised omega-3 levels in every trial in a 2022 review. Genes change how much
+      attention a nutrient needs. They don't create a need for meat.
     kind: evidence
     videos:
       - id: 7OLgqP18bYA

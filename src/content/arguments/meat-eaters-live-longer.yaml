@@ -8,18 +8,24 @@ aspects:
   - overall-health
   - red-meat
 shortAnswer: That comes from comparing whole countries. Richer countries eat more meat, and they
-  also have better health care. Studies that follow individual people find that those who eat more
-  plants tend to live longer.
+  also have better health care. Studies that follow individual people mostly find that those who eat
+  more plants live as long or longer.
 truePart:
   kind: evidence
-  text: Across 175 countries and regions, places that eat more meat do have longer life expectancy.
-    The link was still there after the researchers allowed for wealth-related factors such as
-    education and city living.
+  text: Across 175 countries and regions, places that eat more meat do have longer life expectancy,
+    even after allowing for education and city living. Not every study of individuals favours plants
+    either. In the UK, vegetarians and similar meat eaters had similar death rates.
   citations:
     - source: you-2022
       for: Meat intake was linked with life expectancy across 175 populations, after allowing for several
         other factors.
       citedBy: video
+      result: confirmed
+      read: abstract
+      checkedOn: 2026-12-29
+    - source: appleby-2016
+      for: Death rates were similar in UK vegetarians and comparable meat eaters.
+      citedBy: added
       result: confirmed
       read: abstract
       checkedOn: 2026-12-29
@@ -33,9 +39,9 @@ rebuttals:
       - id: VzzxymXYjEY
         start: 62
       - id: DgwshhRsJPE
-        start: 274
+        start: 152
     citations: []
-  - headline: Studies of people show the opposite
+  - headline: Studies of individual people point the other way
     body: A review of studies that followed more than two million people found that those who ate the
       most plant-based diets were 16% less likely to die during the study. For healthy plant-based
       diets the figure was 14%.
