@@ -1,0 +1,9 @@
+{
+  "name": "template-check",
+  "private": true,
+  "description": "Checks .astro files. Kept apart because @astrojs/check does not accept TypeScript 7 yet. When it does, move it to the main package.json and delete this folder.",
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "typescript": "^6.0.3"
+  }
+}
