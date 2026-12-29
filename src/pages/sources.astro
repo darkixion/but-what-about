@@ -1,0 +1,45 @@
+---
+import { getCollection } from 'astro:content';
+import CheckLabel from '../components/CheckLabel.astro';
+import SourceDetails from '../components/SourceDetails.astro';
+import Base from '../layouts/Base.astro';
+import { href } from '../lib/links.ts';
+
+const sources = (await getCollection('sources')).sort((a, b) => a.data.title.localeCompare(b.data.title, 'en-GB'));
+const claims = await getCollection('arguments');
+const uses = (source: string) =>
+  claims.flatMap(({ id, data }) =>
+    [data.truePart, ...data.rebuttals]
+      .flatMap(({ citations }) => citations)
+      .filter((citation) => citation.source === source)
+      .map((citation) => ({ id, claim: data.claim, ...citation })),
+  );
+---
+
+<Base title="Sources: But What About" description="Every study and report cited on the site, and what the check found.">
+  <Fragment slot="band">
+    <h1 class="sentence">Sources</h1>
+    <p class="mt-2 max-w-[60ch] text-white/85">
+      All {sources.length} studies and reports cited on this site, where each one is used, and what the check found.
+    </p>
+  </Fragment>
+  <ul class="max-w-[72ch] divide-y divide-line">
+    {
+      sources.map(({ id, data }) => (
+        <li data-source={id} class="space-y-2 py-5 first:pt-0">
+          <SourceDetails source={data} />
+          <ul class="space-y-2">
+            {uses(id).map((use) => (
+              <li class="border-l-2 border-line pl-3 text-[0.9375rem]">
+                <CheckLabel result={use.result} />
+                <span>
+                  for “<a href={href(`/arguments/${use.id}`)}>{use.claim}</a>”
+                </span>
+              </li>
+            ))}
+          </ul>
+        </li>
+      ))
+    }
+  </ul>
+</Base>

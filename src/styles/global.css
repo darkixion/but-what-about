@@ -1,0 +1,190 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/archivo/wdth.css';
+
+/* Aubergine carries the site. Turmeric has one job: it marks words you can say aloud. */
+:root {
+  color-scheme: light dark;
+  --page: light-dark(#f6f3fa, #190c21);
+  --band: light-dark(#3a174d, #2b1338);
+  --ink: light-dark(#2a1238, #f3ecf8);
+  --quiet: light-dark(#5c4869, #c3b2cf);
+  --line: light-dark(#d3c6de, #4b3459);
+  --soft: light-dark(#e7def0, #311b3f);
+  --link: light-dark(#67228f, #dcb0ff);
+  --turmeric: #ffc93c;
+  --on-turmeric: #2a1238;
+  --confirmed: light-dark(#07543f, #74dfc0);
+  --partly: light-dark(#743c00, #ffc78a);
+  --unconfirmed: light-dark(#5c4869, #c3b2cf);
+}
+
+@theme inline {
+  --font-sans: 'Archivo Variable', system-ui, sans-serif;
+  --color-page: var(--page);
+  --color-band: var(--band);
+  --color-ink: var(--ink);
+  --color-quiet: var(--quiet);
+  --color-line: var(--line);
+  --color-soft: var(--soft);
+  --color-link: var(--link);
+  --color-turmeric: var(--turmeric);
+  --color-on-turmeric: var(--on-turmeric);
+  --color-confirmed: var(--confirmed);
+  --color-partly: var(--partly);
+  --color-unconfirmed: var(--unconfirmed);
+}
+
+@view-transition {
+  navigation: auto;
+}
+
+@layer base {
+  html {
+    scroll-padding-top: 1rem;
+    interpolate-size: allow-keywords;
+  }
+
+  body {
+    background: var(--page);
+    color: var(--ink);
+    font-family: var(--font-sans);
+    line-height: 1.5;
+    overflow-wrap: break-word;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    text-wrap: balance;
+  }
+
+  p,
+  li {
+    text-wrap: pretty;
+  }
+
+  a {
+    color: var(--link);
+    text-decoration-line: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.2em;
+  }
+
+  a:hover {
+    text-decoration-thickness: 2px;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--link);
+    outline-offset: 3px;
+  }
+
+  .band :focus-visible {
+    outline-color: #fff;
+    outline-offset: 4px;
+  }
+
+  button {
+    cursor: pointer;
+  }
+
+  summary {
+    cursor: pointer;
+    list-style: none;
+  }
+
+  summary::-webkit-details-marker {
+    display: none;
+  }
+
+  details::details-content {
+    block-size: 0;
+    overflow: clip;
+    transition:
+      block-size 180ms ease-out,
+      content-visibility 180ms allow-discrete;
+  }
+
+  details[open]::details-content {
+    block-size: auto;
+    overflow: visible;
+  }
+}
+
+@layer components {
+  /* The big sentence: "But what about iron?" It narrows so that it stays large on a phone. */
+  .sentence {
+    font-size: clamp(2.25rem, 1.6rem + 3.4vw, 4rem);
+    font-stretch: 78%;
+    font-weight: 780;
+    letter-spacing: -0.015em;
+    line-height: 1.02;
+  }
+
+  .claim {
+    font-size: clamp(1.375rem, 1.2rem + 0.8vw, 1.75rem);
+    font-stretch: 84%;
+    font-weight: 740;
+    line-height: 1.15;
+  }
+
+  /* A speech bubble, because these are the words to say. */
+  .say {
+    position: relative;
+    background: var(--turmeric);
+    border-radius: 0.875rem 0.875rem 0.875rem 0;
+    color: var(--on-turmeric);
+    margin-block-end: 1.125rem;
+    padding: 0.875rem 1.125rem 1rem;
+  }
+
+  .say::after {
+    content: '';
+    position: absolute;
+    inset-block-start: calc(100% - 1px);
+    inset-inline-start: 0;
+    block-size: 0.875rem;
+    inline-size: 1.25rem;
+    background: var(--turmeric);
+    clip-path: polygon(0 0, 100% 0, 0 100%);
+  }
+
+  .prose {
+    max-inline-size: 65ch;
+  }
+
+  .prose > * + * {
+    margin-block-start: 1rem;
+  }
+
+  .prose > h2 {
+    margin-block-start: 2.5rem;
+  }
+}
+
+@media (scripting: none) {
+  .needs-js {
+    display: none !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  @view-transition {
+    navigation: none;
+  }
+
+  *,
+  ::before,
+  ::after,
+  ::details-content {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+@media (forced-colors: active) {
+  .say {
+    border: 2px solid;
+  }
+}

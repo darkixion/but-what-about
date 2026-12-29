@@ -12,8 +12,8 @@ sayThis: Vegetarians get fewer kidney stones than people who eat a lot of meat. 
 truePart:
   kind: evidence
   text: Most stones are calcium oxalate. In large studies, men and older women who ate the most
-    oxalate had about 20% more stones. Extreme juice cleanses have caused kidney failure in
-    vulnerable people. If you have had stones, follow your doctor's advice.
+    oxalate had about 20% more stones. One extreme juice cleanse led to kidney failure in a
+    vulnerable woman. If you have had stones, follow your doctor's advice.
   citations:
     - source: taylor-2007
       for: Stone risk was 22% higher in men and 21% higher in older women with the highest oxalate intake.

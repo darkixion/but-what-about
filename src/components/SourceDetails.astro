@@ -1,0 +1,23 @@
+---
+import type { Source } from '../lib/schema.ts';
+
+interface Props {
+  source: Source;
+}
+
+const { source } = Astro.props;
+const types: Record<Source['type'], string> = {
+  trial: 'Trial',
+  cohort: 'Long-term study of a group',
+  review: 'Review of other studies',
+  'other-study': 'Study',
+  report: 'Report',
+  dataset: 'Dataset',
+  book: 'Book',
+};
+---
+
+<a href={source.url} class="font-semibold"><cite class="not-italic">{source.title}</cite></a>
+<p class="text-sm text-quiet">
+  <cite class="not-italic">{source.authors}</cite>. {source.year}. <cite>{source.publisher}</cite>. {types[source.type]}.
+</p>

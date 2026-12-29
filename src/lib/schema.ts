@@ -1,7 +1,11 @@
 import { z } from 'astro/zod';
 
 const text = z.string().trim().min(1);
-const isoDate = z.iso.date();
+/** Astro's YAML reader turns an unquoted date into a Date. Keep it as text either way. */
+const isoDate = z.preprocess(
+  (value) => (value instanceof Date ? value.toISOString().slice(0, 10) : value),
+  z.iso.date(),
+);
 
 export const groups = ['nutrition', 'health', 'environment', 'ethics', 'practical'] as const;
 

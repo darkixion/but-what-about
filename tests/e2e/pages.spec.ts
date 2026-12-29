@@ -1,0 +1,152 @@
+import { expect, test } from '@playwright/test';
+import { styleProblems } from '../../src/lib/house-style.ts';
+import { allPages, aspectPages, at, content, pageTypes } from './site.ts';
+
+const search = 'But what about';
+
+test.describe('search', () => {
+  test.beforeEach(({ page }) => page.goto(at('/')));
+
+  test('shows an answer while typing, without a tap, and announces the count', async ({ page }) => {
+    await page.getByLabel(search).fill('plant iron');
+    await expect(page.getByText(content.arguments['plant-iron-absorption']!.sayThis)).toBeInViewport();
+    await expect(page.getByRole('status')).toHaveText(/\d+ answers?/);
+    await expect(page.getByRole('heading', { name: 'Nutrition' })).toBeHidden();
+  });
+
+  test('clearing it brings the topics back', async ({ page }) => {
+    await page.getByLabel(search).fill('iron');
+    await page.getByLabel(search).fill('');
+    await expect(page.getByRole('heading', { name: 'Nutrition' })).toBeVisible();
+    await expect(page.getByRole('status')).toHaveText('');
+  });
+
+  test('finding nothing says so and offers the topics', async ({ page }) => {
+    await page.getByLabel(search).fill('zzzz');
+    await expect(page.getByRole('status')).toHaveText('Nothing found for “zzzz”. Try another word, or pick a topic.');
+    await expect(page.getByRole('heading', { name: 'Nutrition' })).toBeVisible();
+  });
+
+  test('going back from an answer keeps the results', async ({ page }) => {
+    await page.getByLabel(search).fill('plant iron');
+    await page.getByRole('link', { name: 'Plant iron is barely absorbed' }).click();
+    await expect(page).toHaveURL(at('/arguments/plant-iron-absorption'));
+    await page.goBack();
+    await expect(page.getByLabel(search)).toHaveValue('plant iron');
+    await expect(page.getByRole('link', { name: 'Plant iron is barely absorbed' })).toBeVisible();
+  });
+});
+
+test.describe('topic page', () => {
+  test('shows each argument with its answer and true part while closed', async ({ page }) => {
+    await page.goto(at('/iron'));
+    const { claim, sayThis, truePart, rebuttals } = content.arguments['plant-iron-absorption']!;
+    const card = page.getByRole('article').filter({ hasText: claim });
+    await expect(card.getByText(sayThis)).toBeVisible();
+    await expect(card.getByText(truePart.text)).toBeVisible();
+    await expect(card.getByText(rebuttals[0]!.body)).toBeHidden();
+    await card.getByText(`${rebuttals.length} rebuttals`).click();
+    await expect(card.getByText(rebuttals[0]!.body)).toBeVisible();
+  });
+
+  test('Open all opens everything and Close all closes it', async ({ page }) => {
+    await page.goto(at('/iron'));
+    const closed = page.locator('main details:not([open])');
+    const total = await closed.count();
+    expect(total).toBeGreaterThan(0);
+    await page.getByRole('button', { name: 'Open all' }).click();
+    await expect(closed).toHaveCount(0);
+    await page.getByRole('button', { name: 'Close all' }).click();
+    await expect(closed).toHaveCount(total);
+  });
+
+  test('every citation shows its check result in words', async ({ page }) => {
+    await page.goto(at('/arguments/plant-iron-absorption'));
+    const argument = content.arguments['plant-iron-absorption']!;
+    const cited = argument.rebuttals.flatMap(({ citations }) => citations);
+    const rebuttals = page.getByRole('group').filter({ hasText: /^\d+ rebuttals/ });
+    await expect(rebuttals.getByText('Confirmed', { exact: true })).toHaveCount(
+      cited.filter(({ result }) => result === 'confirmed').length,
+    );
+    await expect(rebuttals.getByText('Added by us, not cited in the video')).toHaveCount(
+      cited.filter(({ citedBy }) => citedBy === 'added').length,
+    );
+  });
+
+  test('video links go to the right moment, with the ID intact', async ({ page }) => {
+    await page.goto(at('/arguments/plant-iron-absorption'));
+    await expect(page.locator('a[href="https://www.youtube.com/watch?v=5Q8PtgBa9k8&t=91s"]')).toBeVisible();
+  });
+});
+
+test('on a phone, the first answer of every topic is on the first screen', async ({ page, isMobile }) => {
+  test.skip(!isMobile, 'phone only');
+  for (const path of aspectPages) {
+    await page.goto(at(path));
+    const box = await page.locator('.say').first().boundingBox();
+    expect(box && box.y + box.height, path).toBeLessThanOrEqual(812);
+  }
+});
+
+test('the sources page lists every source with each use', async ({ page }) => {
+  await page.goto(at('/sources'));
+  const main = page.getByRole('main');
+  await expect(main.locator('[data-source]')).toHaveCount(Object.keys(content.sources).length);
+  const entry = main.locator('[data-source="hurrell-2010"]');
+  await expect(entry.getByText('Confirmed', { exact: true }).first()).toBeVisible();
+  await expect(entry.getByRole('link', { name: 'Plant iron is barely absorbed' })).toHaveAttribute(
+    'href',
+    at('/arguments/plant-iron-absorption'),
+  );
+});
+
+test('the method page is open about its limits', async ({ page }) => {
+  await page.goto(at('/how-this-works'));
+  const main = page.getByRole('main');
+  await expect(main).toContainText('Claude');
+  await expect(main).toContainText('mostly from abstracts');
+  await expect(main).toContainText('mainly from vegan creators');
+  await expect(main).toContainText('not medical advice');
+});
+
+test('every internal link works, and every page has one h1 and its own title', async ({ page, request, isMobile }) => {
+  test.skip(isMobile, 'the same pages on both');
+  const links = new Set<string>();
+  const titles = new Map<string, string>();
+  for (const path of allPages) {
+    await page.goto(at(path));
+    await expect(page.locator('h1'), path).toHaveCount(1);
+    const title = await page.title();
+    expect(titles.get(title), `${path} shares its title`).toBeUndefined();
+    titles.set(title, path);
+    const found = await page.locator('a[href]').evaluateAll((all) => all.map((link) => (link as HTMLAnchorElement).href));
+    for (const link of found) if (new URL(link).origin === new URL(page.url()).origin) links.add(link.split('#')[0]!);
+  }
+  await Promise.all([...links].map(async (link) => expect((await request.get(link)).status(), link).toBe(200)));
+});
+
+test('the wording follows the house style', async ({ page, isMobile }) => {
+  test.skip(isMobile, 'the same words on both');
+  for (const path of pageTypes) {
+    await page.goto(at(path));
+    // Study titles are quoted as published, and search words include US spellings.
+    const text = await page.evaluate(() => {
+      for (const skipped of document.querySelectorAll('cite, script')) skipped.remove();
+      return `${document.title}\n${document.body.textContent}`;
+    });
+    expect(styleProblems(text), path).toEqual([]);
+  }
+});
+
+test.describe('without JavaScript', () => {
+  test.use({ javaScriptEnabled: false });
+  test('topics can still be browsed and opened', async ({ page }) => {
+    await page.goto(at('/'));
+    await expect(page.getByLabel(search)).toBeHidden();
+    await page.getByRole('main').getByRole('link', { name: 'Iron', exact: true }).click();
+    const card = page.getByRole('article').first();
+    await card.locator('summary').first().click();
+    await expect(card.locator('details[open]')).toHaveCount(1);
+    await expect(page.getByRole('button', { name: 'Open all' })).toBeHidden();
+  });
+});

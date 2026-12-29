@@ -1,0 +1,76 @@
+---
+import '../styles/global.css';
+import { href } from '../lib/links.ts';
+
+interface Props {
+  title: string;
+  description: string;
+}
+
+const { title, description } = Astro.props;
+const address = new URL(Astro.url.pathname, Astro.site);
+const pages = [
+  { path: '/', name: 'Search' },
+  { path: '/sources', name: 'Sources' },
+  { path: '/how-this-works', name: 'How this works' },
+];
+const here = Astro.url.pathname.replace(/(\.html|\/)$/, '') || '/';
+const isHere = (path: string) => here === (href(path).replace(/\/$/, '') || '/');
+---
+
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={address} />
+    <link rel="icon" href={href('/favicon.svg')} type="image/svg+xml" />
+    <meta name="theme-color" content="#3a174d" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={address} />
+    <meta property="og:site_name" content="But What About" />
+    <slot name="head" />
+  </head>
+  <body class="flex min-h-dvh flex-col">
+    <a
+      href="#content"
+      class="absolute left-4 top-2 z-10 -translate-y-24 rounded-md bg-page px-4 py-3 font-semibold focus:translate-y-0"
+    >
+      Skip to the content
+    </a>
+    <header class="band bg-band text-white">
+      <nav
+        aria-label="Main"
+        class="mx-auto flex max-w-5xl flex-wrap items-center gap-x-1 px-2 pt-1 sm:px-5"
+      >
+        {
+          pages.map(({ path, name }) => (
+            <a
+              href={href(path)}
+              aria-current={isHere(path) ? 'page' : undefined}
+              class="inline-flex min-h-11 min-w-11 items-center px-3 text-[0.9375rem] text-white no-underline hover:underline aria-[current=page]:font-bold"
+            >
+              {name}
+            </a>
+          ))
+        }
+      </nav>
+      <div class="mx-auto max-w-5xl px-5 pb-6 pt-2 sm:px-8 sm:pb-9 sm:pt-5">
+        <slot name="band" />
+      </div>
+    </header>
+    <main id="content" tabindex="-1" class="mx-auto w-full max-w-5xl grow px-5 py-7 outline-none sm:px-8 sm:py-10">
+      <slot />
+    </main>
+    <footer class="border-t border-line">
+      <p class="mx-auto max-w-5xl px-5 py-6 text-sm text-quiet sm:px-8">
+        But What About gathers rebuttals from YouTube videos and checks the studies behind them. It is not medical
+        advice.
+      </p>
+    </footer>
+  </body>
+</html>

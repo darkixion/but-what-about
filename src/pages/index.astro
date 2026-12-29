@@ -1,0 +1,115 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import { href } from '../lib/links.ts';
+import { groups } from '../lib/schema.ts';
+import { buildDocs } from '../lib/search.ts';
+
+const aspects = (await getCollection('aspects')).sort((a, b) => a.data.name.localeCompare(b.data.name, 'en-GB'));
+const claims = await getCollection('arguments');
+const byId = <T,>(entries: { id: string; data: T }[]) => Object.fromEntries(entries.map(({ id, data }) => [id, data]));
+const docs = buildDocs({ aspects: byId(aspects), arguments: byId(claims) }).map((doc) => ({
+  ...doc,
+  path: href(doc.path),
+}));
+const groupNames = {
+  nutrition: 'Nutrition',
+  health: 'Health',
+  environment: 'Environment',
+  ethics: 'Ethics',
+  practical: 'Practical',
+};
+const size = (id: string) => claims.filter(({ data }) => data.aspects.includes(id)).length;
+---
+
+<Base
+  title="But What About: answers to arguments against veganism"
+  description="Type what they said and get a short answer, the part that is true, the rebuttals and the checked studies behind them."
+>
+  <Fragment slot="band">
+    <h1 class="sr-only">But What About: answers to arguments against veganism</h1>
+    <form role="search" class="needs-js sentence">
+      <label for="search">But what about</label>
+      <span class="mt-2.5 flex items-end gap-3">
+        <input
+          id="search"
+          type="search"
+          name="q"
+          autocomplete="off"
+          autocapitalize="none"
+          enterkeyhint="search"
+          aria-describedby="search-hint"
+          class="h-13 w-full min-w-0 sm:h-18 appearance-none rounded-none border-b-4 border-white/60 bg-transparent font-[inherit] text-white caret-white focus:border-white [&::-webkit-search-cancel-button]:hidden"
+        />
+        <span aria-hidden="true">?</span>
+      </span>
+    </form>
+    <p id="search-hint" class="needs-js mt-3 text-base text-white/85">
+      Type a topic, or what they just said. For example: oxalates, crop deaths, lions eat meat.
+    </p>
+    <noscript>
+      <p class="sentence">But what about…</p>
+      <p class="mt-3">Search needs JavaScript. You can still open every topic below.</p>
+    </noscript>
+  </Fragment>
+
+  <p id="search-status" role="status" class="min-h-6 text-quiet"></p>
+
+  <section id="results" aria-label="Search results" hidden>
+    <ul data-topics class="mb-6 mt-3 flex flex-wrap gap-2"></ul>
+    <ul data-answers class="max-w-[46rem] space-y-8"></ul>
+  </section>
+
+  <section id="topics" aria-label="Topics">
+    <div class="columns-1 gap-10 sm:columns-2 lg:columns-3">
+      {
+        groups
+          .map((group) => ({ group, inGroup: aspects.filter(({ data }) => data.group === group) }))
+          .filter(({ inGroup }) => inGroup.length > 0)
+          .map(({ group, inGroup }) => (
+            <div class="mb-8 break-inside-avoid">
+              <h2 class="mb-1 text-lg font-bold">{groupNames[group]}</h2>
+              <ul>
+                {inGroup.map(({ id, data }) => (
+                  <li class="flex items-baseline justify-between border-t border-line">
+                    <a
+                      data-tap
+                      href={href(`/${id}`)}
+                      class="flex min-h-11 grow items-center py-1 text-lg text-ink no-underline hover:underline"
+                    >
+                      {data.name}
+                    </a>
+                    <span class="text-sm text-quiet">
+                      {size(id)}
+                      <span class="sr-only">{size(id) === 1 ? 'argument' : 'arguments'}</span>
+                    </span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))
+      }
+    </div>
+  </section>
+
+  <template id="topic-result">
+    <li>
+      <a
+        data-tap
+        href="#topics"
+        class="inline-flex min-h-11 min-w-11 items-center rounded-full border-2 border-link px-4 font-semibold no-underline hover:underline"
+        >Topic</a
+      >
+    </li>
+  </template>
+  <template id="answer-result">
+    <li>
+      <h2 class="claim mb-3"><a href="#results" class="text-ink no-underline hover:underline">Claim</a></h2>
+      <p class="say text-lg font-medium leading-snug sm:text-xl" data-say></p>
+    </li>
+  </template>
+  <script id="search-data" type="application/json" set:html={JSON.stringify(docs).replaceAll('<', '\\u003c')} />
+  <script>
+    import '../scripts/search.ts';
+  </script>
+</Base>

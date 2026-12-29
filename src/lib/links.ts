@@ -1,0 +1,23 @@
+import type { Source } from './schema.ts';
+
+/** Every internal link goes through here, so the site works at a domain root or under a path. */
+export function href(path: string, base: string = import.meta.env.BASE_URL): string {
+  return `${base.replace(/\/$/, '')}${path}`;
+}
+
+export const videoMoment = (id: string, start: number) => `https://www.youtube.com/watch?v=${id}&t=${start}s`;
+
+/** "Vitamin B12" becomes "vitamin B12" mid-sentence. Abbreviations such as "DHA" stay as they are. */
+export function inSentence(name: string): string {
+  return /^\p{Lu}\p{Ll}/u.test(name) ? name.charAt(0).toLowerCase() + name.slice(1) : name;
+}
+
+/** "Hurrell and Egli, 2010" for people, or the organisation's name. */
+export function shortName({ authors, year }: Pick<Source, 'authors' | 'year'>): string {
+  const names = authors.split(', ');
+  const people = names.map((name) => /^(.+?) \p{Lu}{1,4}(?: and \d+ others)?$/u.exec(name)?.[1]);
+  const [first, second] = people;
+  if (!first) return `${names[0]}, ${year}`;
+  if (people.length === 1) return `${first}, ${year}`;
+  return people.length === 2 && second ? `${first} and ${second}, ${year}` : `${first} and others, ${year}`;
+}

@@ -1,0 +1,9 @@
+---
+import Base from '../layouts/Base.astro';
+import { href } from '../lib/links.ts';
+---
+
+<Base title="Page not found: But What About" description="That page does not exist.">
+  <h1 slot="band" class="sentence">That page isn't here</h1>
+  <p>The address may be wrong, or the page may have moved. <a href={href('/')}>Search for what they said</a> instead.</p>
+</Base>

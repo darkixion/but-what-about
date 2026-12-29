@@ -1,0 +1,34 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import { shortName } from '../lib/links.ts';
+import type { Citation } from '../lib/schema.ts';
+import CheckLabel from './CheckLabel.astro';
+
+interface Props {
+  citations: Citation[];
+  sources: Map<string, CollectionEntry<'sources'>['data']>;
+}
+
+const { citations, sources } = Astro.props;
+---
+
+<ul class="space-y-3">
+  {
+    citations.map(({ source: id, for: point, result, note, citedBy }) => {
+      const source = sources.get(id)!;
+      return (
+        <li class="border-l-2 border-line pl-3">
+          <p>
+            {point}{' '}
+            <a href={source.url}>{shortName(source)}</a>
+          </p>
+          <p class="mt-1 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-quiet">
+            <CheckLabel result={result} />
+            {citedBy === 'added' && <span>Added by us, not cited in the video</span>}
+          </p>
+          {note && <p class="mt-1 text-sm text-quiet">{note}</p>}
+        </li>
+      );
+    })
+  }
+</ul>

@@ -19,6 +19,7 @@
     "check": "npm run check:content && npm run check:types && npm test && npm run test:e2e"
   },
   "dependencies": {
+    "@fontsource-variable/archivo": "^6.0.1",
     "astro": "^7.5.4",
     "minisearch": "^7.3.0",
     "yaml": "^2.9.1"

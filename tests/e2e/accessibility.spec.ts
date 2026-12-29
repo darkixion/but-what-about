@@ -1,0 +1,104 @@
+import AxeBuilder from '@axe-core/playwright';
+import { expect, test, type Page } from '@playwright/test';
+import { at, pageTypes } from './site.ts';
+
+const openAll = (page: Page) =>
+  page.evaluate(() => {
+    for (const details of document.querySelectorAll('details')) details.open = true;
+  });
+
+for (const colorScheme of ['light', 'dark'] as const) {
+  test.describe(colorScheme, () => {
+    test.use({ colorScheme });
+    for (const path of pageTypes) {
+      test(`${path} has no accessibility violations`, async ({ page }) => {
+        await page.goto(at(path));
+        const check = () => new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa', 'best-practice']).analyze();
+        expect((await check()).violations).toEqual([]);
+        await openAll(page);
+        expect((await check()).violations).toEqual([]);
+      });
+    }
+    test('search results have no accessibility violations', async ({ page }) => {
+      await page.goto(at('/'));
+      await page.getByLabel('But what about').fill('iron');
+      await expect(page.getByRole('status')).not.toBeEmpty();
+      expect((await new AxeBuilder({ page }).analyze()).violations).toEqual([]);
+    });
+  });
+}
+
+const sidewaysScroll = (page: Page) =>
+  page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
+
+test('nothing scrolls sideways at 320 pixels, or with text at 200%', async ({ page }) => {
+  for (const path of pageTypes) {
+    await page.setViewportSize({ width: 320, height: 640 });
+    await page.goto(at(path));
+    await openAll(page);
+    expect(await sidewaysScroll(page), `${path} at 320 pixels`).toBeLessThanOrEqual(0);
+    await page.setViewportSize({ width: 640, height: 800 });
+    await page.evaluate(() => (document.documentElement.style.fontSize = '200%'));
+    expect(await sidewaysScroll(page), `${path} at 200% text`).toBeLessThanOrEqual(0);
+  }
+});
+
+test('buttons, summaries and stand-alone links are at least 44 pixels tall', async ({ page }) => {
+  for (const path of pageTypes) {
+    await page.goto(at(path));
+    await openAll(page);
+    const small = await page.locator('button, summary, input, nav a, [data-tap]').evaluateAll((all) =>
+      all
+        .filter((element) => element.checkVisibility())
+        .map((element) => ({ text: element.textContent?.trim().slice(0, 40), ...element.getBoundingClientRect().toJSON() }))
+        .filter(({ width, height }) => height < 44 || width < 44)
+        .map(({ text, width, height }) => `${text}: ${Math.round(width)} by ${Math.round(height)}`),
+    );
+    expect(small, path).toEqual([]);
+  }
+});
+
+test('the main journey works by keyboard alone, with visible focus', async ({ page, isMobile }) => {
+  test.skip(isMobile, 'keyboard');
+  await page.goto(at('/'));
+  const focused = page.locator(':focus');
+  const expectVisibleFocus = async () => {
+    const outline = await focused.evaluate((element) => {
+      const { outlineStyle, outlineWidth } = getComputedStyle(element);
+      return outlineStyle === 'none' ? 0 : Number.parseFloat(outlineWidth);
+    });
+    expect(outline).toBeGreaterThanOrEqual(2);
+  };
+  const tabTo = async (matches: () => Promise<boolean>) => {
+    for (let presses = 0; presses < 40; presses++) {
+      await page.keyboard.press('Tab');
+      if (await matches()) return expectVisibleFocus();
+    }
+    throw new Error('never reached it with the Tab key');
+  };
+  const focusedText = async () => (await focused.textContent())?.trim() ?? '';
+
+  await page.keyboard.press('Tab');
+  await expect(focused).toHaveText('Skip to the content');
+  await expectVisibleFocus();
+  await tabTo(async () => (await focused.getAttribute('type')) === 'search');
+  await page.keyboard.type('plant iron');
+  await expect(page.getByRole('status')).not.toBeEmpty();
+  await tabTo(async () => (await focusedText()).includes('Plant iron is barely absorbed'));
+  await page.keyboard.press('Enter');
+  await expect(page).toHaveURL(at('/arguments/plant-iron-absorption'));
+  await tabTo(async () => /^\d+ sources/.test(await focusedText()));
+  await page.keyboard.press('Enter');
+  await tabTo(async () => (await focused.getAttribute('href'))?.startsWith('http') ?? false);
+});
+
+test.describe('with reduced motion', () => {
+  test.use({ contextOptions: { reducedMotion: 'reduce' } });
+  test('nothing animates', async ({ page }) => {
+    for (const path of pageTypes) {
+      await page.goto(at(path));
+      await openAll(page);
+      expect(await page.evaluate(() => document.getAnimations().length), path).toBe(0);
+    }
+  });
+});

@@ -1,0 +1,24 @@
+---
+interface Props {
+  label: string;
+  open?: boolean;
+}
+
+const { label, open = false } = Astro.props;
+---
+
+<details open={open} class="group border-t border-line">
+  <summary class="flex min-h-12 items-center gap-2.5 py-2 font-semibold hover:underline">
+    <svg
+      aria-hidden="true"
+      viewBox="0 0 12 12"
+      class="size-3 shrink-0 transition-transform duration-150 group-open:rotate-90"
+    >
+      <path d="M3 0.500 10 6 3 11.500Z" fill="currentColor"></path>
+    </svg>
+    {label}
+  </summary>
+  <div class="pb-6 pl-5.5 pt-1">
+    <slot />
+  </div>
+</details>

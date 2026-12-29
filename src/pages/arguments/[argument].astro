@@ -1,0 +1,37 @@
+---
+import { getCollection, type CollectionEntry } from 'astro:content';
+import ArgumentCard from '../../components/ArgumentCard.astro';
+import Base from '../../layouts/Base.astro';
+import { href } from '../../lib/links.ts';
+
+export async function getStaticPaths() {
+  return (await getCollection('arguments')).map((entry) => ({ params: { argument: entry.id }, props: { entry } }));
+}
+
+interface Props {
+  entry: CollectionEntry<'arguments'>;
+}
+
+const { id, data } = Astro.props.entry;
+const aspects = (await getCollection('aspects')).filter((aspect) => data.aspects.includes(aspect.id));
+---
+
+<Base title={`“${data.claim}”: what to say`} description={data.sayThis}>
+  <Fragment slot="band">
+    <h1 class="sentence">“{data.claim}”</h1>
+    <p class="mt-2 text-white/85">
+      More on{' '}
+      {
+        aspects.map((aspect, index) => (
+          <>
+            {index > 0 && ' and '}
+            <a href={href(`/${aspect.id}`)} class="text-white">
+              {aspect.data.name}
+            </a>
+          </>
+        ))
+      }
+    </p>
+  </Fragment>
+  <ArgumentCard id={id} argument={data} alone />
+</Base>

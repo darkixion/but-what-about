@@ -1,0 +1,54 @@
+---
+import { getCollection, type CollectionEntry } from 'astro:content';
+import ArgumentCard from '../components/ArgumentCard.astro';
+import Base from '../layouts/Base.astro';
+import { inSentence } from '../lib/links.ts';
+
+export async function getStaticPaths() {
+  const claims = await getCollection('arguments');
+  return (await getCollection('aspects')).map((aspect) => ({
+    params: { aspect: aspect.id },
+    props: { aspect, claims: claims.filter(({ data }) => data.aspects.includes(aspect.id)) },
+  }));
+}
+
+interface Props {
+  aspect: CollectionEntry<'aspects'>;
+  claims: CollectionEntry<'arguments'>[];
+}
+
+const { aspect, claims } = Astro.props;
+const { name, summary } = aspect.data;
+// An argument filed under this topic first belongs here more than one that only touches on it.
+const ordered = claims.toSorted(
+  (a, b) => a.data.aspects.indexOf(aspect.id) - b.data.aspects.indexOf(aspect.id),
+);
+---
+
+<Base title={`But what about ${inSentence(name)}?`} description={summary}>
+  <Fragment slot="band">
+    <h1 class="sentence">But what about {inSentence(name)}?</h1>
+    <p class="mt-2 max-w-[60ch] text-white/85">{summary}</p>
+  </Fragment>
+  <div class="space-y-14">
+    {ordered.map(({ id, data }) => <ArgumentCard id={id} argument={data} />)}
+  </div>
+  <button
+    id="open-all"
+    type="button"
+    class="needs-js mt-10 min-h-11 rounded-full border-2 border-link px-5 font-semibold text-link hover:underline"
+    >Open all</button
+  >
+  <script>
+    const button = document.querySelector<HTMLButtonElement>('#open-all')!;
+    const folds = [...document.querySelectorAll<HTMLDetailsElement>('main details')];
+    const allOpen = () => folds.every(({ open }) => open);
+    const label = () => (button.textContent = allOpen() ? 'Close all' : 'Open all');
+    button.addEventListener('click', () => {
+      const open = !allOpen();
+      for (const fold of folds) fold.open = open;
+      label();
+    });
+    for (const fold of folds) fold.addEventListener('toggle', label);
+  </script>
+</Base>

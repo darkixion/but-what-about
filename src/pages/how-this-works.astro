@@ -1,0 +1,52 @@
+---
+import CheckLabel from '../components/CheckLabel.astro';
+import Base from '../layouts/Base.astro';
+---
+
+<Base
+  title="How this works: But What About"
+  description="Where the rebuttals come from, how the studies were checked, and what this site cannot tell you."
+>
+  <h1 slot="band" class="sentence">How this works</h1>
+  <div class="prose">
+    <p>
+      This site is for the middle of an argument. Someone says “but what about iron?”, and you need an answer that is
+      quick to find and holds up when they push back.
+    </p>
+
+    <h2 class="claim">What is on each card</h2>
+    <p>
+      <strong>Say this</strong> is one or two sentences you can say aloud. <strong>The true part</strong> is what the
+      other person has right. Admit it before they point it out. If we found nothing true in a claim, the card says so.
+    </p>
+    <p>
+      Below those are the rebuttals, with links to the moment each point is made in a video, and the studies behind
+      them.
+    </p>
+
+    <h2 class="claim">Where the rebuttals come from</h2>
+    <p>
+      They come mainly from vegan creators on YouTube, who have a side in this debate. That is why each study is
+      checked, and why each card says what the other side has right. If a video named no study, we looked for one and
+      marked it “Added by us, not cited in the video”. Points that did not hold up were left out.
+    </p>
+
+    <h2 class="claim">How the studies were checked</h2>
+    <p>
+      Claude, an AI model, found each study, read it, and compared it with the exact claim on this site. It worked
+      mostly from abstracts, which are the summaries at the top of a study, and read the full text only where the claim
+      needed it. No scientist has reviewed the results. If a point matters to you, open the study.
+    </p>
+    <ul class="space-y-2">
+      <li><CheckLabel result="confirmed" /> What was read supports the claim as it is worded here.</li>
+      <li><CheckLabel result="partly" /> It supports something narrower. A note says what.</li>
+      <li><CheckLabel result="not-confirmed" /> The study could not be found or read.</li>
+    </ul>
+
+    <h2 class="claim">What this site is not</h2>
+    <p>
+      It is not medical advice. If you are pregnant, feeding a child, managing a condition or changing your diet a lot,
+      talk to a doctor or a registered dietitian. Every vegan needs a reliable source of vitamin B12.
+    </p>
+  </div>
+</Base>
