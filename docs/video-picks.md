@@ -64,7 +64,7 @@ Every rebuttal on the site comes from one of these videos.
 | [Student confronts vegan about indigenous culture / HEATED DEBATE](https://www.youtube.com/watch?v=UWp9qBTz1a8) | 2022-02-03 | culture-and-religion |
 | [“Corporations should change, not consumers!” - are vegans missing the point?](https://www.youtube.com/watch?v=NN-nDYeafIU) | 2024-06-11 | making-a-difference |
 
-## Mic the Vegan (22)
+## Mic the Vegan (23)
 
 | Video | Date | Topics |
 |---|---|---|
@@ -77,6 +77,7 @@ Every rebuttal on the site comes from one of these videos.
 | [Healthline: "Detrimental" Vitamin A Deficiency for Vegans](https://www.youtube.com/watch?v=Ud2UfUHZm4w) | 2017-08-09 | vitamin-a |
 | [Vegan Diet Risks Brain Health? Choline Paper Debunked](https://www.youtube.com/watch?v=OzI53UdcBdk) | 2019-09-05 | choline |
 | [Higher Stroke Risk of Vegans and Vegetarians Debunked](https://www.youtube.com/watch?v=LFAOdAmGoho) | 2019-09-06 | stroke |
+| [Meat: Grows the Brain or Rusts the Body? What I've Learned Response](https://www.youtube.com/watch?v=cGn-kVSdToU) | 2020-02-27 | iron |
 | [Is Vegan Bone Fracture Risk Really 43% Higher?](https://www.youtube.com/watch?v=B3qxQFFLFt8) | 2020-11-27 | calcium-and-bones |
 | [Regenerative Grazing Debunked](https://www.youtube.com/watch?v=rKjQfn-HR6g) | 2021-02-07 | grazing |
 | [Protein is Not Protein? What I've Learned Debunked](https://www.youtube.com/watch?v=cWdWC0RdFmg) | 2022-01-22 | protein |

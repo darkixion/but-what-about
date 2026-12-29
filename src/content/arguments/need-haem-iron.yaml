@@ -1,0 +1,107 @@
+claim: You need haem (heme) iron from meat
+aka:
+  - people need heme iron
+  - heme iron is essential
+  - only meat has heme iron
+  - heme vs non-heme iron
+  - red meat iron
+  - plants only have non-heme iron
+  - women need red meat
+  - steak
+aspects:
+  - iron
+shortAnswer: The body needs iron, but not haem (heme) iron in particular. It can also use the iron
+  in plants and in ordinary tablets. In a trial of women with low iron, haem-free tablets raised
+  their stores and eased tiredness.
+truePart:
+  kind: evidence
+  text: Haem iron is easier to absorb. In a study of 19 pregnant women, slightly more of it reached
+    the baby than iron from a supplement. Many women find it hard to get enough iron from vegetarian
+    food alone before the menopause.
+  citations:
+    - source: young-2012
+      for: Of the iron the mothers absorbed, 5.4% of the haem iron and 4.0% of the supplement iron was
+        found in the baby.
+      citedBy: video
+      result: confirmed
+      read: abstract
+      note: Only 19 women. The comparison was with an iron supplement, not with food.
+      checkedOn: 2026-12-29
+    - source: hunt-2003
+      for: Women before the menopause cannot easily reach the recommended iron intake from vegetarian food
+        alone.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      checkedOn: 2026-12-29
+rebuttals:
+  - headline: Iron without haem raises low levels
+    body: In a French trial, 198 women with low iron stores and unexplained tiredness took ferrous
+      sulfate, an iron tablet with no haem in it, or a placebo. After 12 weeks, the iron group had
+      higher iron stores and more haemoglobin, and their tiredness had eased more. Quality of life
+      scores did not differ.
+    kind: evidence
+    videos:
+      - id: cGn-kVSdToU
+        start: 122
+      - id: cGn-kVSdToU
+        start: 153
+    citations:
+      - source: vaucher-2012
+        for: Iron tablets without haem raised ferritin and haemoglobin and reduced fatigue more than a
+          placebo.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        note: None of the women was anaemic. If you think you are low in iron, get a blood test before
+          taking tablets.
+        checkedOn: 2026-12-29
+  - headline: Vegans eat almost none and can have similar levels
+    body: A vegan diet contains almost no haem iron. Yet in a Swiss study, iron deficiency was about as
+      common in vegans, vegetarians and people who ate meat. A German study of 72 people also found
+      no difference in iron status. Many of the vegans took supplements.
+    kind: evidence
+    videos:
+      - id: cGn-kVSdToU
+        start: 183
+      - id: 5Q8PtgBa9k8
+        start: 153
+    citations:
+      - source: schupbach-2017
+        for: Iron deficiency was about as common in all the diet groups.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        checkedOn: 2026-12-29
+      - source: weikert-2020
+        for: Iron status did not differ between vegans and people on a mixed diet.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        note: Nearly all the vegans took some kind of supplement. A third of them were very low in iodine.
+        checkedOn: 2026-12-29
+  - headline: More haem iron goes with more disease
+    body: Across long-term studies, people who ate the most haem iron had 57% more coronary heart
+      disease and 33% more type 2 diabetes than people who ate the least. Non-haem iron, the kind in plants, showed no such link with diabetes. This may be down to other things in meat, so it doesn't prove that
+      haem iron is the cause.
+    kind: evidence
+    videos:
+      - id: cGn-kVSdToU
+        start: 396
+      - id: cGn-kVSdToU
+        start: 426
+    citations:
+      - source: hunnicutt-2014
+        for: Haem iron intake went with 57% more coronary heart disease.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        note: The study found no significant link with deaths from heart disease.
+        checkedOn: 2026-12-29
+      - source: bao-2012
+        for: The highest haem iron intake went with a 33% higher risk of type 2 diabetes, and non-haem iron
+          showed no link.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        checkedOn: 2026-12-29

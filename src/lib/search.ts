@@ -1,5 +1,6 @@
 import MiniSearch from 'minisearch';
 import type { Content } from './check-content.ts';
+import { sameSpelling } from './spelling.ts';
 
 export interface SearchDoc {
   id: string;
@@ -35,7 +36,8 @@ function tokenise(text: string): string[] {
     .filter(Boolean);
 }
 
-const processTerm = (term: string) => (ignored.has(term) ? null : term);
+/** Runs on the catalogue and on what people type, so both end up in the same form. */
+const processTerm = (term: string) => (ignored.has(term) ? null : sameSpelling(term));
 
 export function buildDocs(content: Pick<Content, 'aspects' | 'arguments'>): SearchDoc[] {
   const aspects = Object.entries(content.aspects).map(

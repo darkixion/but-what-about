@@ -112,3 +112,76 @@ test.each([
   const { content } = await loadContent(join(import.meta.dirname, '../../src/content'));
   expect(createSearch(buildDocs(content))(query).find(({ kind }) => kind === 'aspect')?.title).toBe(expected);
 });
+
+describe('US and British spelling', () => {
+  // Each pair must find the other, whichever one the catalogue happens to use.
+  test.each([
+    ['heme', 'haem'],
+    ['non-heme', 'non-haem'],
+    ['nonheme', 'nonhaem'],
+    ['anemia', 'anaemia'],
+    ['anemic', 'anaemic'],
+    ['hemoglobin', 'haemoglobin'],
+    ['hemorrhagic', 'haemorrhagic'],
+    ['estrogen', 'oestrogen'],
+    ['diarrhea', 'diarrhoea'],
+    ['fetus', 'foetus'],
+    ['pediatric', 'paediatric'],
+    ['gynecomastia', 'gynaecomastia'],
+    ['celiac', 'coeliac'],
+    ['soy', 'soya'],
+    ['fiber', 'fibre'],
+    ['goiter', 'goitre'],
+    ['liters', 'litres'],
+    ['color', 'colour'],
+    ['flavored', 'flavoured'],
+    ['behavior', 'behaviour'],
+    ['tumors', 'tumours'],
+    ['iodized', 'iodised'],
+    ['pasteurized', 'pasteurised'],
+    ['fertilizer', 'fertiliser'],
+    ['analyze', 'analyse'],
+    ['organization', 'organisation'],
+    ['labeling', 'labelling'],
+    ['modeled', 'modelled'],
+    ['catalog', 'catalogue'],
+    ['sulfur', 'sulphur'],
+    ['aging', 'ageing'],
+    ['skeptic', 'sceptic'],
+    ['defense', 'defence'],
+    ['gray', 'grey'],
+    ['plowing', 'ploughing'],
+    ['yogurt', 'yoghurt'],
+    ['corn', 'maize'],
+    ['mom', 'mum'],
+  ])('%s and %s are the same word', (us, british) => {
+    const entry = (id: string, word: string): SearchDoc => ({
+      id,
+      kind: 'argument',
+      title: `Something about ${word}`,
+      aka: [],
+      aspectNames: [],
+      path: `/${id}`,
+    });
+    const find = createSearch([entry('us', us), entry('british', british), entry('neither', 'spinach')]);
+    expect(find(us).map(({ id }) => id).sort()).toEqual(['british', 'us']);
+    // The same order too. Typo tolerance alone would rank the spelling that was typed first.
+    expect(find(british)).toEqual(find(us));
+  });
+
+  test.each([
+    ['heme iron', 'haem iron', 'You need haem (heme) iron from meat'],
+    ['non-heme iron', 'non-haem iron', undefined],
+    ['anemia', 'anaemia', 'Vegans end up anaemic'],
+    ['soy estrogen', 'soya oestrogen', 'Soya feminises men'],
+    ['iodized salt', 'iodised salt', undefined],
+    ['hemorrhagic stroke', 'haemorrhagic stroke', undefined],
+  ])('on the full catalogue, "%s" and "%s" give the same results', async (us, british, first) => {
+    const { content } = await loadContent(join(import.meta.dirname, '../../src/content'));
+    const find = createSearch(buildDocs(content));
+    const found = find(us).map(({ title }) => title);
+    expect(found).not.toEqual([]);
+    expect(find(british).map(({ title }) => title)).toEqual(found);
+    if (first) expect(find(us).find(({ kind }) => kind === 'argument')?.title).toBe(first);
+  });
+});

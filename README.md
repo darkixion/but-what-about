@@ -58,6 +58,7 @@ Entries live in `src/content/`, one file each. The file name is the address: `ar
 - Take names, numbers and titles from the study, never from captions. Automatic captions get them wrong.
 - If a point doesn't hold up, leave it out and add it to `docs/left-out.md`.
 - British spelling, no em dashes. The content check catches common slips.
+- Search treats US and British spellings as the same word (`src/lib/spelling.ts`), so `aka` needs only one of them.
 
 ## Publishing on GitHub Pages
 
