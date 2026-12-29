@@ -7,18 +7,24 @@ aka:
 aspects:
   - children-and-pregnancy
 shortAnswer: A review of the research found that vegan and vegetarian diets may be considered safe
-  in pregnancy, as long as you get enough vitamins and minerals. B12 and iron need the most
+  in pregnancy, as long as you get enough vitamins and minerals. B12, iron and iodine need the most
   attention.
 truePart:
   kind: evidence
-  text: The evidence is thin and mixed. Five studies found lower birthweights in vegetarian mothers
-    and two found higher ones. Women on these diets may run low on B12 and iron, so tell your
-    midwife or doctor.
+  text: The evidence is thin. Five studies found lower birthweights in vegetarian mothers and two
+    found higher ones. Women on these diets may run low on B12 and iron, and vegans need an iodine
+    supplement. Tell your midwife or doctor what you eat.
   citations:
     - source: piccoli-2015
       for: Evidence is scant, birthweight results conflict, and B12 and iron deficiency are possible
         risks.
       citedBy: video
+      result: confirmed
+      read: abstract
+      checkedOn: 2026-12-29
+    - source: nicol-2024
+      for: Vegans rely on iodine supplements, and iodine matters most before and during pregnancy.
+      citedBy: added
       result: confirmed
       read: abstract
       checkedOn: 2026-12-29

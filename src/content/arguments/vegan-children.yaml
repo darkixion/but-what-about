@@ -7,26 +7,28 @@ aka:
   - children need milk
 aspects:
   - children-and-pregnancy
-shortAnswer: It needs care, as any child's diet does. A review of 30 studies found gaps in every
-  group, including children who eat meat. Vegan children need a reliable source of B12 and attention
-  to calcium, iron and vitamin D.
+shortAnswer: It needs care, as any child's diet does. A review found gaps in every group, including
+  children who eat meat. Vegan children need a reliable source of B12, and attention to iron, zinc,
+  iodine, calcium and vitamin D.
 truePart:
   kind: evidence
   text: In a Polish study, vegan children aged 5 to 10 were shorter and had lower bone mineral content
-    than children who ate meat. They also had healthier cholesterol levels. Parents should get
-    advice from a dietitian.
+    than children who ate meat. B12 deficiency and iron-deficiency anaemia were more common. Their
+    cholesterol was healthier. Parents should get advice from a dietitian.
   citations:
     - source: desmond-2021
-      for: Vegan children were shorter and had lower bone mineral content, and had lower LDL cholesterol.
+      for: Vegan children were shorter, had lower bone mineral content, and had more B12 deficiency and
+        iron-deficiency anaemia.
       citedBy: added
       result: confirmed
       read: abstract
+      note: Supplements corrected low B12 and vitamin D.
       checkedOn: 2026-12-29
 rebuttals:
   - headline: Every diet had gaps
     body: A review of 30 studies found that children on all diets risked too little vitamin D and
-      calcium. Children who ate meat were also at risk of too little folate and vitamin E, and their
-      fibre and saturated fat were off target. Plant-based diets carried their own risks.
+      calcium. Children who ate meat also risked too little folate and vitamin E. Children on
+      plant-based diets risked too little B12, iron and zinc.
     kind: evidence
     videos:
       - id: ky0Tr2MeBtw

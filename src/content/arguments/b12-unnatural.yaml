@@ -7,7 +7,7 @@ aka:
 aspects:
   - vitamin-b12
 shortAnswer: Vegans do need B12 from a supplement or fortified food. But bacteria make it, not
-  animals, and farmers give sheep and cattle supplements for it too. A tablet skips the middle step.
+  animals, and farmers give sheep supplements to help them make it. A tablet skips the middle step.
 truePart:
   kind: evidence
   text: Vegans need a reliable source. A review of 18 studies found that vegetarians of every age can
@@ -36,6 +36,7 @@ rebuttals:
         result: confirmed
         read: abstract
         checkedOn: 2026-12-29
+        note: The same study found that a third of the vegans were very low in iodine.
   - headline: Farm animals are given supplements too
     body: Sheep and cattle make B12 in their gut, but only if they get enough cobalt. Where they are
       short of it, farmers give them cobalt in tablets, drenches or slow-release boluses. So the B12

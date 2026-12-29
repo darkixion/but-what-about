@@ -7,7 +7,7 @@ aka:
 aspects:
   - choline
 shortAnswer: That headline came from an opinion piece. Only about one in nine Americans meets the
-  choline target, and most of them eat eggs and meat, so it isn't a vegan problem.
+  choline target, and most of them eat eggs and meat, so it isn't only a vegan problem.
 truePart:
   kind: evidence
   text: Choline is a real need, especially in pregnancy, and eggs and meat are among the richest
@@ -42,8 +42,10 @@ rebuttals:
         read: abstract
         checkedOn: 2026-12-29
   - headline: The target is not a proven minimum
-    body: European experts based their figure on what healthy people in the EU already eat. Eating less
-      than an average is not the same as being deficient.
+    body: European experts based their figure on what healthy people in the EU already eat, and on how
+      much it takes to correct a deficiency. Eating less than that is not the same as being
+      deficient. A true deficiency can cause harm, so it still makes sense to eat foods that contain
+      choline.
     kind: evidence
     videos:
       - id: OzI53UdcBdk

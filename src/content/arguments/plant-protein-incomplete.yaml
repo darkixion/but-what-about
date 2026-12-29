@@ -9,7 +9,8 @@ aka:
 aspects:
   - protein
 shortAnswer: All plant foods contain all the essential amino acids. Some are low in one, so eat a
-  mix over the day. Reviews find that people who eat enough food get enough protein this way.
+  mix over the day. A review found that people who eat enough, with some variety, get the protein
+  they need.
 truePart:
   kind: evidence
   text: The balance of amino acids is less ideal in single plant foods. The official minimum may also
@@ -50,8 +51,8 @@ rebuttals:
         checkedOn: 2026-12-29
   - headline: Scores for single foods miss the point
     body: Protein scores rate one food at a time, as if you lived on lentils alone. Real meals mix
-      foods, and the gaps in one are filled by another. Beans with rice, or bread with peanut
-      butter, score far better together than apart.
+      foods, and the gaps in one are filled by another. Beans with rice score better together than
+      apart.
     kind: reasoning
     videos:
       - id: cWdWC0RdFmg
@@ -61,7 +62,8 @@ rebuttals:
     citations: []
   - headline: Aim a little higher than the minimum
     body: Dr. Nagra suggests that around 1.2 g per kilogram a day is a better target than the official
-      0.8 g, for meat eaters as well as vegans. For someone who weighs 70 kg, that is 84 g.
+      0.8 g, for meat eaters as well as vegans. For someone who weighs 70 kg, that is 84 g. Ask a
+      doctor first if you have kidney disease.
     kind: reasoning
     videos:
       - id: 6Cg3geOLC8s

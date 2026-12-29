@@ -7,13 +7,14 @@ aka:
 aspects:
   - soya
   - children-and-pregnancy
-shortAnswer: Babies raised on soya formula get far more soya for their size than any other child. A
-  review of eight studies found no difference in when they started puberty.
+shortAnswer: Small studies found no difference in puberty between children raised on soya formula
+  and other children. But soya formula is only suitable for a few babies, so ask a GP or health
+  visitor before using it.
 truePart:
   kind: evidence
-  text: The certainty is low, because few good studies exist. Soya also raised one thyroid marker very
-    slightly in trials, and nobody knows whether that matters. Children with a soya allergy
-    obviously need something else.
+  text: The certainty is low, because few good studies exist. US paediatricians say there are few
+    reasons to use soya formula. Soya also raised one thyroid marker very slightly in trials, and
+    nobody knows whether that matters.
   citations:
     - source: oliveira-2021
       for: The certainty of the evidence on puberty was rated low.
@@ -27,10 +28,17 @@ truePart:
       result: confirmed
       read: abstract
       checkedOn: 2026-12-29
+    - source: bhatia-2008
+      for: The American Academy of Pediatrics says there are very limited reasons to use soya formula.
+      citedBy: video
+      result: confirmed
+      read: abstract
+      checkedOn: 2026-12-29
 rebuttals:
   - headline: Soya formula did not change puberty
-    body: A review compared 598 children raised on soya with 2,957 who were not. It found no significant
-      difference in early puberty or in the age when periods started.
+    body: A review looked for effects on puberty. Three studies of 206 children found no significant
+      difference in early puberty. Three studies of 605 children found no significant difference in
+      the age when periods started.
     kind: evidence
     videos:
       - id: XllwdVLaqQc
@@ -43,5 +51,6 @@ rebuttals:
         citedBy: video
         result: confirmed
         read: abstract
-        note: The certainty of the evidence was rated low.
+        note: The certainty was rated low, and the result for early puberty could hide a real difference in
+          either direction.
         checkedOn: 2026-12-29

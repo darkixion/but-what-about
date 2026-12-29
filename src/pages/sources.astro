@@ -31,7 +31,10 @@ const uses = (source: string) =>
           <ul class="space-y-2">
             {uses(id).map((use) => (
               <li class="border-l-2 border-line pl-3 text-[0.9375rem]">
-                <CheckLabel result={use.result} /> for “<a href={href(`/arguments/${use.id}`)}>{use.claim}</a>”
+                <p>{use.for}</p>
+                <p class="text-sm text-quiet">
+                  <CheckLabel result={use.result} /> <span class="ml-2">Used in “<a href={href(`/arguments/${use.id}`)}>{use.claim}</a>”</span>
+                </p>
               </li>
             ))}
           </ul>

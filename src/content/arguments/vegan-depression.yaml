@@ -6,26 +6,28 @@ aka:
   - mood
 aspects:
   - mental-health
-shortAnswer: Some studies do find more depression in people who avoid meat. When a British study
-  followed people for 16 years, vegetarians got no worse than anyone else, and the distress often
-  came first.
+shortAnswer: Some studies, including some of the better ones, do find more depression in people who
+  avoid meat. When a British study followed people for 16 years, vegetarians' mental health changed
+  no differently from anyone else's.
 truePart:
   kind: evidence
-  text: A review of 18 studies found that 11 linked avoiding meat with poorer mental health. Three
-    found the opposite, and four were unclear.
+  text: A review of 18 studies found that 11 linked avoiding meat with poorer mental health. The
+    higher quality studies were more likely to find a link. Evidence on which came first was mixed.
   citations:
     - source: dobersek-2021
-      for: Eleven of 18 studies linked avoiding meat with poorer psychological health.
+      for: Most studies, and especially the higher quality ones, linked avoiding meat with more depression
+        or anxiety.
       citedBy: video
       result: confirmed
       read: abstract
       note: The reviewers rated confidence in the results as low.
       checkedOn: 2026-12-29
 rebuttals:
-  - headline: The distress often came before the diet
-    body: A British study has followed people born in 1970. Those who were more distressed in early
-      adulthood were more likely to be vegetarian at 30. From then until their late forties,
-      vegetarians' mental health changed no differently from anyone else's.
+  - headline: Distress may lead to the diet
+    body: A British study has followed people born in 1970. Those who were more distressed at 26 were
+      more likely to be vegetarian at 30. From then until their late forties, vegetarians' mental
+      health changed no differently from anyone else's. The study did not record when people gave up
+      meat, so the question is still open.
     kind: evidence
     videos:
       - id: _WGIO0Qzdmk
@@ -34,9 +36,10 @@ rebuttals:
         start: 62
     citations:
       - source: gagne-2024
-        for: Vegetarianism at 30 was not linked with later changes in distress, and earlier distress
-          predicted vegetarianism.
+        for: Distress in early adulthood predicted vegetarianism at 30, which was not linked with later
+          changes in distress.
         citedBy: video
         result: confirmed
         read: abstract
+        note: The authors say more research is needed to untangle which comes first.
         checkedOn: 2026-12-29

@@ -20,10 +20,11 @@ truePart:
       read: page
       checkedOn: 2026-12-29
 rebuttals:
-  - headline: The figure mixes vegetarians and vegans
-    body: The 84% covers everyone who had ever tried a vegetarian or vegan diet. Just over half of those
-      who stopped had lasted less than a year, and a third had lasted three months or less. That
-      says more about changing habits than about long-term health.
+  - headline: For vegans, the figure is 70%
+    body: The 84% covers vegetarians and vegans together. For vegans alone it was 70%, against 86% for
+      vegetarians. Just over half of everyone who stopped had lasted less than a year, and a third
+      had lasted three months or less. That says more about changing habits than about long-term
+      health.
     kind: evidence
     videos:
       - id: BKu9-xvsIAE
@@ -33,6 +34,13 @@ rebuttals:
       - id: nl89ShdLVPQ
         start: 124
     citations:
+      - source: faunalytics-2014
+        for: 70% of vegans and 86% of vegetarians had stopped.
+        citedBy: video
+        result: confirmed
+        read: full-text
+        note: This figure is in the survey's full report.
+        checkedOn: 2026-12-29
       - source: faunalytics-2014
         for: 53% of those who stopped had kept to the diet for less than a year, and 34% for three months or
           less.

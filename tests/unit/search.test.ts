@@ -97,3 +97,18 @@ test.each([
   const topics = createSearch(buildDocs(content))(query).filter(({ kind }) => kind === 'aspect');
   expect(topics.map(({ title }) => title)).toEqual(expected);
 });
+
+test.each([
+  ['protien', 'Protein'],
+  ['protine', 'Protein'],
+  ['zink', 'Zinc'],
+  ['calcuim', 'Calcium and bones'],
+  ['soybean', 'Soya'],
+  ['colesterol', 'Cholesterol and heart disease'],
+  ['omega 3', 'Omega-3'],
+  ['oxolates', 'Oxalates'],
+  ['iodene', 'Iodine'],
+])('on the full catalogue, "%s" finds %s', async (query, expected) => {
+  const { content } = await loadContent(join(import.meta.dirname, '../../src/content'));
+  expect(createSearch(buildDocs(content))(query).find(({ kind }) => kind === 'aspect')?.title).toBe(expected);
+});

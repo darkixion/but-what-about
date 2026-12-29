@@ -75,8 +75,8 @@ export function createSearch(docs: SearchDoc[]): (query: string) => SearchDoc[] 
     searchOptions: {
       boost: { title: 3, aka: 2 },
       boostTerm: (term) => (common.has(term) ? 0.3 : 1),
-      // Short words are too easy to confuse with each other to forgive a typo in them.
-      fuzzy: (term) => (term.length > 4 ? 0.2 : false),
+      // Two edits covers swapped letters, as in "protien". Short words are too easy to confuse with each other.
+      fuzzy: (term) => (term.length > 5 ? 2 : term.length > 3 ? 1 : false),
       prefix: (term) => term.length > 2,
       // Someone who types one word usually wants the whole topic.
       boostDocument: (id) => (byId.get(String(id))?.kind === 'aspect' ? 2.5 : 1),

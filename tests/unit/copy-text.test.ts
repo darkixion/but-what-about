@@ -55,6 +55,11 @@ test('a source that only partly supports the point carries its note', () => {
   );
 });
 
+test('a note on a confirmed source travels with it', () => {
+  const text = copyText(argument([], [cite('one', { note: 'This study points the other way.' })]), sources, page);
+  expect(text).toContain('First study (2001) https://example.org/1 (This study points the other way.)\n');
+});
+
 test('an unconfirmed source is left out', () => {
   const text = copyText(
     argument([], [cite('one'), cite('two', { result: 'not-confirmed', read: 'none', note: 'Not found.' })]),

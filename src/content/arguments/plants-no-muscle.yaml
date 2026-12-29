@@ -13,15 +13,13 @@ shortAnswer: Trials have tested that. When vegans and meat eaters lifted weights
 truePart:
   kind: evidence
   text: A 2024 analysis of trials found that plant protein supplements helped athletic ability
-    slightly less than other proteins did. The gap was small, and it matters most to people who eat
-    little protein or compete.
+    slightly less than other proteins did.
   citations:
     - source: zhao-2024
       for: Plant protein was slightly less effective than other proteins for athletic ability.
       citedBy: video
       result: confirmed
       read: abstract
-      note: The final sentence of our summary is our reading, not a finding of the study.
       checkedOn: 2026-12-29
 rebuttals:
   - headline: Vegans gained as much in a 12-week trial
@@ -40,7 +38,7 @@ rebuttals:
         citedBy: video
         result: confirmed
         read: abstract
-        note: The vegans also took soya protein and the meat eaters took whey.
+        note: The trial had 38 men. The vegans also took soya protein and the meat eaters took whey.
         checkedOn: 2026-12-29
   - headline: A second trial found the same
     body: Researchers put young adults on high-protein vegan or mixed diets and trained them for ten
@@ -55,7 +53,8 @@ rebuttals:
         citedBy: video
         result: confirmed
         read: abstract
-        note: The vegan diet leaned on mycoprotein, the fungus protein used in Quorn.
+        note: The training part had 22 people. The vegan diet leaned on mycoprotein, the fungus protein used
+          in Quorn.
         checkedOn: 2026-12-29
   - headline: Past a certain amount, extra protein adds nothing
     body: An analysis of 49 studies found that protein beyond about 1.6 g per kilogram a day gave no

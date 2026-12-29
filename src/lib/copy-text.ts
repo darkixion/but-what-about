@@ -8,7 +8,7 @@ export function copyText(argument: Argument, sources: Record<string, Source>, pa
       const source = sources[id];
       // Someone may repeat this in public, so an unconfirmed source does not travel with it.
       if (!source || result === 'not-confirmed' || lines.has(id)) continue;
-      const caveat = result === 'partly' ? ` (Partly supports: ${note})` : '';
+      const caveat = result === 'partly' ? ` (Partly supports: ${note})` : note ? ` (${note})` : '';
       lines.set(id, `${source.title} (${source.year}) ${source.url}${caveat}`);
     }
   }

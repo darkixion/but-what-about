@@ -7,9 +7,9 @@ aka:
   - one cow feeds you for a year
 aspects:
   - crop-deaths
-shortAnswer: Growing crops does kill animals. But most farmland is used to raise livestock. If
-  everyone ate plants, farming would need about three quarters less land, so there would be far
-  fewer fields for animals to die in.
+shortAnswer: Growing crops does kill animals, and nobody knows how many. But a lot of crops are
+  grown to feed farm animals, so a vegan world would need less cropland, as well as far less
+  pasture.
 truePart:
   kind: evidence
   text: Mice, birds and insects do die when crops are planted, protected and harvested. Nobody has a
@@ -23,21 +23,22 @@ truePart:
       read: full-text
       checkedOn: 2026-12-29
 rebuttals:
-  - headline: Raising animals takes far more land
-    body: Our World in Data puts farmland at 4.1 billion hectares today. If everyone ate a vegan diet,
-      that would fall to about 1 billion. The estimate counts pasture as well as land used to grow
-      animal feed.
+  - headline: Farm animals eat crops too
+    body: About 41% of the world's cereals are fed to animals, and 48% are eaten by people. If everyone
+      ate a vegan diet, the world would need less cropland, though most of the land saved would be
+      pasture. Fewer crop fields should mean fewer deaths in them, but nobody has counted.
     kind: evidence
     videos:
       - id: 1nDCx8AdZKI
         start: 92
     citations:
       - source: owid-land-use
-        for: Farmland would shrink from 4.1 to 1 billion hectares if everyone ate a vegan diet.
+        for: A vegan diet worldwide would reduce cropland as well as pasture, and 41% of cereals are fed to
+          animals.
         citedBy: added
-        result: confirmed
+        result: partly
         read: page
-        note: This is about land. It does not count deaths.
+        note: This is about land and crops. It does not count deaths.
         checkedOn: 2026-12-29
   - headline: Farming animals creates deaths that would not happen otherwise
     body: Animals bred for food exist only to be killed. The animals that die in crop fields were

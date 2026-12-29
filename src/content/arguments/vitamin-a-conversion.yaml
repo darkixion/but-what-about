@@ -22,9 +22,10 @@ truePart:
       checkedOn: 2026-12-29
 rebuttals:
   - headline: Official guidance already allows for it
-    body: A review puts the ratio for a mixed diet between 9 and 16 parts beta-carotene to one part
-      vitamin A. The figure used in US guidance, 12 to 1, sits inside that range. Beta-carotene
-      dissolved in oil converts better, so cook orange and green vegetables with a little fat.
+    body: A review puts the ratio for a typical Western diet between 9 and 16 parts beta-carotene to one
+      part vitamin A, so the US figure of 12 to 1 is realistic. With a wide range of vegetables it
+      can be as high as 28 to 1. Beta-carotene dissolved in oil converts better, so eat orange and
+      green vegetables with some fat.
     kind: evidence
     videos:
       - id: xhEstYpyhvc
@@ -33,8 +34,8 @@ rebuttals:
         start: 159
     citations:
       - source: van-loo-bouwman-2014
-        for: A ratio of 9:1 to 16:1 is realistic for a Western mixed diet, which includes the US figure of
-          12:1.
+        for: The ratio is 9:1 to 16:1 for a Western mixed diet, and 9:1 to 28:1 for a diet with a variety of
+          common vegetables.
         citedBy: added
         result: confirmed
         read: abstract

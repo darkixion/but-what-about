@@ -5,8 +5,9 @@ aka:
   - low cholesterol causes stroke
 aspects:
   - stroke
-shortAnswer: One UK study found more strokes in vegetarians, along with less heart disease. Two
-  groups studied in Taiwan showed the opposite for strokes, so the question is still open.
+shortAnswer: One UK study found more strokes in vegetarians, along with less heart disease. An
+  analysis of several studies found no clear difference in stroke deaths, and research in Taiwan
+  found fewer strokes. The question is still open.
 truePart:
   kind: evidence
   text: The UK study was large and careful. Over 18 years, vegetarians and vegans had a 20% higher
@@ -38,19 +39,26 @@ rebuttals:
         result: confirmed
         read: abstract
         checkedOn: 2026-12-29
-  - headline: Other research found fewer strokes
-    body: In two groups of people in Taiwan, vegetarians had fewer strokes than non-vegetarians. In the
-      larger group the overall rate was about half. Many were Buddhists who neither smoked nor
-      drank, so diet may not be the whole reason.
+  - headline: Other research doesn't show more strokes
+    body: An analysis of seven long-term studies, with nearly 200,000 people, found no significant
+      difference in stroke deaths. In Taiwan, vegetarians in the larger of two groups had about half
+      as many strokes. In the smaller group, only strokes caused by a blockage were clearly fewer.
     kind: evidence
     videos:
       - id: LFAOdAmGoho
-        start: 244
+        start: 336
+      - id: LFAOdAmGoho
+        start: 366
     citations:
-      - source: chiu-2020
-        for: Vegetarians in Taiwan had a lower risk of stroke (0.52 in the larger group).
-        citedBy: added
-        result: partly
+      - source: glenn-2019
+        for: Vegetarian diets were not associated with stroke deaths (0.92, with a range from 0.77 to 1.10).
+        citedBy: video
+        result: confirmed
         read: abstract
-        note: The abstract supports the stroke figures. It does not describe smoking or drinking habits.
+        checkedOn: 2026-12-29
+      - source: chiu-2020
+        for: Vegetarians in the larger Taiwanese group had a lower risk of stroke (0.52).
+        citedBy: added
+        result: confirmed
+        read: abstract
         checkedOn: 2026-12-29

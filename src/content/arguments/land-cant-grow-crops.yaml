@@ -7,15 +7,21 @@ aka:
   - omnivore diet feeds more people
 aspects:
   - land-use
-shortAnswer: Some land really is only good for grazing. But we wouldn't need it. Without livestock,
-  the world could be fed on about a quarter of today's farmland, and the rest could go back to
-  nature.
+shortAnswer: Much of it is, but we wouldn't need it. Without livestock, the world could be fed on
+  about a quarter of today's farmland, and the rest could go back to nature.
 truePart:
   kind: evidence
-  text: A US study found that some diets with a little meat could feed more people than a vegan diet,
-    because they use grazing land that can't grow crops. The diet that could feed the most people
-    had dairy but no meat.
+  text: Two-thirds of the world's pasture can't grow crops, which is about half of all farmland. A US
+    study also found that some diets with a little meat could feed more people than a vegan diet,
+    because they use land like that.
   citations:
+    - source: owid-land-use
+      for: Two-thirds of pasture is unsuitable for crops, and pasture is almost three-quarters of
+        farmland.
+      citedBy: added
+      result: confirmed
+      read: page
+      checkedOn: 2026-12-29
     - source: peters-2016
       for: The vegan diet could feed fewer people than two healthy omnivore diets, and the
         lacto-vegetarian diet fed the most.

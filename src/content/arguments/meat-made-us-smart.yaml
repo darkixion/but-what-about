@@ -7,34 +7,20 @@ aka:
   - cooking meat
 aspects:
   - nature-and-evolution
-shortAnswer: Scientists still argue about that. A 2022 study found no lasting rise in meat eating
-  when bigger-brained humans appeared, and other researchers point to cooked starchy plants.
+shortAnswer: Scientists still argue about that. A 2022 study found no lasting rise in the evidence
+  for meat eating around the time that bigger-brained humans appeared, and other researchers point
+  to cooked starchy plants.
 truePart:
   kind: reasoning
   text: Meat probably did help. It is rich in energy and nutrients, and early humans ate it for
     millions of years. Many researchers still think it played a part in the growth of the brain.
   citations: []
 rebuttals:
-  - headline: The bones don't show a clear rise in meat eating
-    body: Researchers looked at animal remains from sites across eastern Africa between 2.6 and 1.2
-      million years ago. After allowing for how much each period had been studied, they found no
-      lasting increase in signs of meat eating. They suggest that something else explains our human
-      traits.
-    kind: evidence
-    videos:
-      - id: YJtSoZPgaz0
-        start: 32
-    citations:
-      - source: barr-2022
-        for: There was no sustained increase in evidence for meat eating between 2.6 and 1.2 million years
-          ago.
-        citedBy: added
-        result: confirmed
-        read: abstract
-        checkedOn: 2026-12-29
-  - headline: Cooked starch may have mattered as much
+  - headline: Cooked plants may have mattered as much
     body: The brain runs on glucose. A 2015 review argues that starchy plants, and cooking them, were
-      needed to feed a growing brain alongside meat.
+      needed to feed a growing brain alongside meat. Separately, researchers who looked at animal
+      remains from eastern Africa between 2.6 and 1.2 million years ago found no lasting increase in
+      signs of meat eating.
     kind: evidence
     videos:
       - id: YJtSoZPgaz0
@@ -42,6 +28,13 @@ rebuttals:
     citations:
       - source: hardy-2015
         for: Cooked starch greatly increased the energy available to the brain, alongside meat.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        checkedOn: 2026-12-29
+      - source: barr-2022
+        for: There was no sustained increase in evidence for meat eating between 2.6 and 1.2 million years
+          ago.
         citedBy: added
         result: confirmed
         read: abstract

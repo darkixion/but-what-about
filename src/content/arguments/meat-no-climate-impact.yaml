@@ -12,14 +12,15 @@ shortAnswer: What people eat makes a measurable difference. A study of 55,504 pe
 truePart:
   kind: evidence
   text: Diet isn't the whole answer. One US model found that removing all farm animals would cut
-    farming emissions by 28%, not by the full 49% that animals cause, because plants would have to
-    replace them.
+    farming emissions by 28%, and total US emissions by 2.6 percentage points, because crops would
+    have to replace what animals provide.
   citations:
     - source: white-2017
-      for: Removing animals cut modelled US farming emissions by 28%, against an animal share of 49%.
+      for: Removing farm animals cut modelled US farming emissions by 28% and total US emissions by 2.6
+        percentage points.
       citedBy: video
       result: confirmed
-      read: abstract
+      read: full-text
       checkedOn: 2026-12-29
 rebuttals:
   - headline: Animal foods cause most food emissions
@@ -45,8 +46,8 @@ rebuttals:
       meat also did much better than people who ate a lot.
     kind: evidence
     videos:
-      - id: G44CDBdC8CA
-        start: 91
+      - id: 3ySBNDB4WlU
+        start: 642
     citations:
       - source: scarborough-2023
         for: Vegans' emissions were 25.1% of those of high meat eaters.

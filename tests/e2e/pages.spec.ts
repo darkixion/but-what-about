@@ -94,7 +94,10 @@ test('the sources page lists every source with each use', async ({ page }) => {
   await expect(main.locator('[data-source]')).toHaveCount(Object.keys(content.sources).length);
   const entry = main.locator('[data-source="hurrell-2010"]');
   await expect(entry.getByText('Confirmed', { exact: true }).first()).toBeVisible();
-  await expect(entry).toContainText('Confirmed for “Plant iron is barely absorbed”', { useInnerText: true });
+  // Beside the claim itself, "Confirmed" would read as if the study confirmed the argument.
+  await expect(entry).toContainText(content.arguments['plant-iron-absorption']!.truePart.citations[0]!.for);
+  await expect(entry).toContainText('Used in “Plant iron is barely absorbed”', { useInnerText: true });
+  await expect(main).not.toContainText(/Confirmed\s+for/, { useInnerText: true });
   await expect(entry.getByRole('link', { name: 'Plant iron is barely absorbed' })).toHaveAttribute(
     'href',
     at('/arguments/plant-iron-absorption'),
@@ -124,6 +127,13 @@ test('every internal link works, and every page has one h1 and its own title', a
     for (const link of found) if (new URL(link).origin === new URL(page.url()).origin) links.add(link.split('#')[0]!);
   }
   await Promise.all([...links].map(async (link) => expect((await request.get(link)).status(), link).toBe(200)));
+});
+
+test('a page gives the same address that its links use', async ({ page }) => {
+  await page.goto(at('/iron'));
+  await expect(page.locator('link[rel=canonical]')).toHaveAttribute('href', new URL(at('/iron'), page.url()).href);
+  await page.goto(at('/'));
+  await expect(page.locator('link[rel=canonical]')).toHaveAttribute('href', new URL(at('/'), page.url()).href);
 });
 
 test('the wording follows the house style', async ({ page, isMobile }) => {

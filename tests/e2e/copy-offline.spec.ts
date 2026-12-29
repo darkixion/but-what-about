@@ -47,6 +47,9 @@ test.describe('without a connection', () => {
     await expect(page.locator('.answer')).toBeVisible();
     await page.goto(at('/?q=soya'));
     await expect(page.getByLabel('But what about')).toHaveValue('soya');
+    // Links shared on social media arrive with tracking codes on the end.
+    await page.goto(at('/iron?fbclid=abc&utm_source=x'));
+    await expect(page.getByRole('heading', { level: 1 })).toHaveText('But what about iron?');
     await page.goto(at('/no-such-page'));
     await expect(page.getByRole('heading', { level: 1 })).toHaveText("That page isn't here");
   });

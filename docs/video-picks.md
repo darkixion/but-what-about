@@ -79,11 +79,11 @@ Every rebuttal on the site comes from one of these videos.
 | [Higher Stroke Risk of Vegans and Vegetarians Debunked](https://www.youtube.com/watch?v=LFAOdAmGoho) | 2019-09-06 | stroke |
 | [Is Vegan Bone Fracture Risk Really 43% Higher?](https://www.youtube.com/watch?v=B3qxQFFLFt8) | 2020-11-27 | calcium-and-bones |
 | [Regenerative Grazing Debunked](https://www.youtube.com/watch?v=rKjQfn-HR6g) | 2021-02-07 | grazing |
-| [Eating less Meat won't save the Planet Debunked](https://www.youtube.com/watch?v=G44CDBdC8CA) | 2021-05-02 | climate |
 | [Protein is Not Protein? What I've Learned Debunked](https://www.youtube.com/watch?v=cWdWC0RdFmg) | 2022-01-22 | protein |
 | [Plants are trying to kill you!' Debunked](https://www.youtube.com/watch?v=ytHiXCRvUco) | 2023-04-15 | lectins-and-phytates |
 | [Creatine: Are Vegans Deficient?](https://www.youtube.com/watch?v=ee-lML3g7o8) | 2023-10-20 | creatine |
 | [Oxalobacter: The Oxalate Eating Gut Microbe Connected to Longevity](https://www.youtube.com/watch?v=F6QRqp45szc) | 2024-04-19 | oxalates |
+| [The Great Plant-Based Con Debunked](https://www.youtube.com/watch?v=5QYd7CA9lgM) | 2024-07-07 | iodine |
 | [New Study: Vegan Bone Density is the Same. What's Going On?](https://www.youtube.com/watch?v=rBJN1ccRu14) | 2024-07-17 | calcium-and-bones |
 | [Omega-3 Deficiency in Vegans Causing Mental Decline / Dr. Joel Fuhrman Response](https://www.youtube.com/watch?v=awB_4v2iRJU) | 2024-07-20 | omega-3 |
 | [Elon Musk: Steak has NO IMPACT on Climate / Debunked Hard](https://www.youtube.com/watch?v=3ySBNDB4WlU) | 2024-11-29 | climate |

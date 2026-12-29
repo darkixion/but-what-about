@@ -9,6 +9,7 @@ const root = join(import.meta.dirname, '../..');
 test.each([
   ['Fibre and haemoglobin rose, and the size of the prize grew.', []],
   ['Iron matters \u2014 a lot.', ['has an em dash']],
+  ['Maize was oversized', []],
   ['High in fiber', ['US spelling: fiber']],
   ['Oestrogen, phytoestrogens and anaemia', []],
   ['Estrogen and anemia', ['US spelling: Estrogen', 'US spelling: anemia']],

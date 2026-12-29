@@ -24,7 +24,8 @@ rebuttals:
   - headline: Most soya feeds animals
     body: More than three quarters of the world's soya is fed to animals for meat and dairy. Most of the
       rest becomes fuel, industrial products or vegetable oil. About 7% is eaten directly as tofu,
-      soya milk, tempeh and similar foods.
+      soya milk, tempeh and similar foods. Clearing land for beef cattle does even more damage. It
+      caused 41% of tropical deforestation.
     kind: evidence
     videos:
       - id: SzOeOfNFpts
@@ -40,16 +41,8 @@ rebuttals:
         note: The videos give slightly different figures. Our World in Data now marks this 2021 article as
           outdated.
         checkedOn: 2026-12-29
-  - headline: Cattle clear far more forest
-    body: Clearing land for beef cattle caused 41% of tropical deforestation, more than any other
-      product. In Brazil the figure was 72%.
-    kind: evidence
-    videos:
-      - id: SzOeOfNFpts
-        start: 90
-    citations:
       - source: owid-deforestation
-        for: Pasture for beef was responsible for 41% of tropical deforestation, and 72% in Brazil.
+        for: Pasture for beef was responsible for 41% of tropical deforestation.
         citedBy: added
         result: confirmed
         read: page

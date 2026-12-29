@@ -1,0 +1,55 @@
+claim: Vegans don't get enough iodine
+aka:
+  - iodine deficiency
+  - thyroid problems
+  - iodine from milk
+  - seaweed iodine
+  - iodine in pregnancy
+aspects:
+  - iodine
+  - children-and-pregnancy
+shortAnswer: Many do not. In countries such as the UK, most iodine comes from animal foods, so
+  vegans usually need a supplement that contains it. Seaweed is a poor substitute, because it can
+  supply far too much.
+truePart:
+  kind: evidence
+  text: This is a real gap. In a review of 15 studies, vegans had the lowest iodine levels. In a
+    German study, a third of vegans were below the threshold for severe deficiency. It matters most
+    before and during pregnancy.
+  citations:
+    - source: eveleigh-2020
+      for: Vegans had the lowest iodine levels and did not reach the best range.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      checkedOn: 2026-12-29
+    - source: weikert-2020
+      for: One third of the vegans were below the WHO threshold for severe iodine deficiency.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      checkedOn: 2026-12-29
+    - source: nicol-2024
+      for: Enough iodine is especially important before and during pregnancy.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      checkedOn: 2026-12-29
+rebuttals:
+  - headline: A supplement closes the gap
+    kind: evidence
+    body: Reviewers say that vegans cannot reach the recommended amount from food alone and depend on
+      supplements. Adults need about 150 micrograms a day, and more in pregnancy. Choose a
+      multivitamin that lists iodine, and check whether your plant milk is fortified with it. If you
+      have a thyroid condition, ask a doctor first.
+    videos:
+      - id: 5QYd7CA9lgM
+        start: 398
+    citations:
+      - source: nicol-2024
+        for: Vegans cannot reach the recommended intake from food alone and rely on supplements. The adult
+          recommendation is 150 micrograms a day.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        checkedOn: 2026-12-29

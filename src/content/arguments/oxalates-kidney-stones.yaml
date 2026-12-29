@@ -7,8 +7,9 @@ aka:
   - oxalate dumping
 aspects:
   - oxalates
-shortAnswer: Vegetarians get fewer kidney stones than people who eat a lot of meat. Eating a great
-  deal of spinach raises the risk a bit, and boiling it removes much of the oxalate.
+shortAnswer: Vegetarians get fewer kidney stones than people who eat a lot of meat. Eating spinach
+  twice a week or more went with about 30% more stones in men and older women. Boiling it removes
+  much of the oxalate.
 truePart:
   kind: evidence
   text: Most stones are calcium oxalate. In large studies, men and older women who ate the most
@@ -16,7 +17,8 @@ truePart:
     vulnerable woman. If you have had stones, follow your doctor's advice.
   citations:
     - source: taylor-2007
-      for: Stone risk was 22% higher in men and 21% higher in older women with the highest oxalate intake.
+      for: Stones were 22% more common in men and 21% more common in older women with the highest oxalate
+        intake, and 30 to 34% more common with eight or more servings of spinach a month.
       citedBy: added
       result: confirmed
       read: abstract

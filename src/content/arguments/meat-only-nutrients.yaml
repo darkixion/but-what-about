@@ -8,16 +8,29 @@ aka:
   - 13 nutrients
 aspects:
   - creatine
-shortAnswer: Your body makes all three. Vegetarians do store less creatine in their muscles, and a
-  cheap vegan supplement often raises it above the level of meat eaters.
+shortAnswer: The body makes all three, though levels tend to be lower without meat. A cheap vegan
+  creatine supplement raises muscle creatine, often above the level of meat eaters.
 truePart:
   kind: evidence
-  text: Creatine really does fall. Women who switched to a vegetarian diet had less creatine in their
-    blood and muscles after three months.
+  text: Levels do tend to be lower. Creatine fell in women after three months without meat. Long-term
+    vegans had less taurine in their blood, and vegetarians had 26% less carnosine in a calf muscle.
   citations:
     - source: blancquaert-2018
       for: Creatine in blood and muscle fell after three months on a vegetarian diet.
       citedBy: video
+      result: confirmed
+      read: abstract
+      checkedOn: 2026-12-29
+    - source: laidlaw-1988
+      for: Vegan men had lower taurine in their blood than men who ate meat.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      note: Only 12 vegans and 14 others.
+      checkedOn: 2026-12-29
+    - source: everaert-2011
+      for: Vegetarians had 26% less carnosine in one calf muscle.
+      citedBy: added
       result: confirmed
       read: abstract
       checkedOn: 2026-12-29
@@ -40,9 +53,10 @@ rebuttals:
         read: abstract
         note: The reviewers rated the studies as having a moderate to high risk of bias.
         checkedOn: 2026-12-29
-  - headline: Carnosine held steady without meat
+  - headline: Carnosine held steady for six months
     body: In the same trial of women who gave up meat for six months, carnosine and carnitine did not
-      change. The body kept making what it needed.
+      change. People who have been vegetarian for longer may have less, so this does not settle the
+      question.
     kind: evidence
     videos:
       - id: xhEstYpyhvc

@@ -38,7 +38,7 @@ export default defineConfig({
         globIgnores: ['**/archivo-vietnamese-*'],
         // Save the real files. The plugin's own address rewriting breaks the home page under a sub-path.
         manifestTransforms: [],
-        ignoreURLParametersMatching: [/^q$/],
+        ignoreURLParametersMatching: [/^q$/, /^utm_/, /^fbclid$/, /^gclid$/],
         skipWaiting: true,
         clientsClaim: true,
         cleanupOutdatedCaches: true,

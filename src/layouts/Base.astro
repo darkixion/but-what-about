@@ -8,7 +8,8 @@ interface Props {
 }
 
 const { title, description } = Astro.props;
-const address = new URL(Astro.url.pathname, Astro.site);
+// The build writes /iron.html, but every link and every host uses /iron.
+const address = new URL(Astro.url.pathname.replace(/(index)?\.html$/, ''), Astro.site);
 const pages = [
   { path: '/', name: 'Search' },
   { path: '/sources', name: 'Sources' },
