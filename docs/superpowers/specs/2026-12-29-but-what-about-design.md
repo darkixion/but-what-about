@@ -29,7 +29,7 @@ Two things follow from that:
 - Accounts, comments, or submitting arguments through the site.
 - AI-generated answers on the site.
 - Languages other than English.
-- Putting the site online. The build produces a folder any static host can serve. Choosing a host and buying a domain are the owner's decisions.
+- Putting the site online. The build produces a folder any static host can serve. Choosing a host and buying a domain are the owner's decisions. The build must also work on GitHub Pages, including under a path such as `/vegfacts/` (the owner asked about this after approving the design).
 
 ## What would make it a failure
 
