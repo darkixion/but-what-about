@@ -18,6 +18,7 @@ truePart:
       citedBy: added
       result: confirmed
       read: page
+      note: Our World in Data now marks this 2021 article as outdated.
       checkedOn: 2026-12-29
 rebuttals:
   - headline: Most soya feeds animals
@@ -36,7 +37,8 @@ rebuttals:
         citedBy: added
         result: confirmed
         read: page
-        note: The videos give slightly different figures. These are from Our World in Data.
+        note: The videos give slightly different figures. Our World in Data now marks this 2021 article as
+          outdated.
         checkedOn: 2026-12-29
   - headline: Cattle clear far more forest
     body: Clearing land for beef cattle caused 41% of tropical deforestation, more than any other
@@ -51,4 +53,5 @@ rebuttals:
         citedBy: added
         result: confirmed
         read: page
+        note: Our World in Data now marks this 2021 article as outdated.
         checkedOn: 2026-12-29
