@@ -1,4 +1,5 @@
-import type { Argument, Aspect, Source, Video } from './schema.ts';
+import { styleProblems } from './house-style.ts';
+import type { Argument, Aspect, Citation, Source, Video } from './schema.ts';
 
 export interface Content {
   aspects: Record<string, Aspect>;
@@ -73,13 +74,26 @@ function checkArgument(argument: Argument, content: Content): string[] {
   return messages;
 }
 
+/** Everything a visitor reads in an argument. Search words are left out, since people search in US spelling too. */
+function textOf({ claim, sayThis, truePart, rebuttals }: Argument): string {
+  const citations = (part: { citations: Citation[] }) => part.citations.flatMap((item) => [item.for, item.note ?? '']);
+  return [
+    claim,
+    sayThis,
+    truePart.text,
+    ...citations(truePart),
+    ...rebuttals.flatMap((rebuttal) => [rebuttal.headline, rebuttal.body, ...citations(rebuttal)]),
+  ].join('\n');
+}
+
 /** Checks everything a single file cannot show on its own. Returns an empty list when all is well. */
 export function checkContent(content: Content, options: { allowUnused?: boolean } = {}): Problem[] {
   const problems: Problem[] = [];
   const allArguments = Object.values(content.arguments);
 
-  for (const id of Object.keys(content.aspects)) {
+  for (const [id, { name, summary }] of Object.entries(content.aspects)) {
     const file = `aspects/${id}.yaml`;
+    for (const message of styleProblems(`${name}\n${summary}`)) problems.push({ file, message });
     if (reservedAddresses.has(id)) {
       problems.push({ file, message: 'uses an address the site needs for another page' });
     }
@@ -89,7 +103,7 @@ export function checkContent(content: Content, options: { allowUnused?: boolean 
   }
 
   for (const [id, argument] of Object.entries(content.arguments)) {
-    for (const message of checkArgument(argument, content)) {
+    for (const message of [...checkArgument(argument, content), ...styleProblems(textOf(argument))]) {
       problems.push({ file: `arguments/${id}.yaml`, message });
     }
   }

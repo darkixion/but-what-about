@@ -183,3 +183,18 @@ describe('unused files', () => {
     expect(problemsAfter(addUnused, { allowUnused: true })).toEqual([]);
   });
 });
+
+test('text that breaks the house style is a problem, but search words are not', () => {
+  expect(
+    problemsAfter((c) => {
+      argument(c).aka = ['anemia', 'fiber'];
+      argument(c).sayThis = 'Eat more fiber.';
+      rebuttal(c).citations[0]!.note = 'Hemoglobin rose.';
+      c.aspects['iron']!.summary = 'A crucial mineral.';
+    }),
+  ).toEqual([
+    { file: 'aspects/iron.yaml', message: 'overused word: crucial' },
+    { file: 'arguments/plant-iron.yaml', message: 'US spelling: fiber' },
+    { file: 'arguments/plant-iron.yaml', message: 'US spelling: Hemoglobin' },
+  ]);
+});
