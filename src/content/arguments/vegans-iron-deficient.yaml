@@ -1,0 +1,60 @@
+claim: Vegans end up anaemic
+aka:
+  - vegans are iron deficient
+  - low iron
+  - anemia
+  - anaemia
+  - tired
+  - low ferritin
+  - women need red meat
+aspects:
+  - iron
+sayThis: Low iron is worth checking for, especially for women before the menopause. But a German
+  study that tested vegans and meat eaters found similar iron levels, with four vegans and three
+  meat eaters deficient.
+truePart:
+  kind: evidence
+  text: A 2018 review found that vegetarians have depleted iron stores and iron deficiency anaemia
+    more often than meat eaters, especially women before the menopause. It is a real risk to plan
+    for.
+  citations:
+    - source: pawlak-2018
+      for: Vegetarians had more depleted iron stores and more iron deficiency anaemia, especially
+        premenopausal women.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      checkedOn: 2026-12-29
+rebuttals:
+  - headline: Recent studies of vegans find similar iron levels
+    body: A German study compared 36 vegans with 36 people on a mixed diet. Markers of iron status did
+      not differ, and iron deficiency showed up in four vegans and three meat eaters.
+    kind: evidence
+    videos:
+      - id: 5Q8PtgBa9k8
+        start: 153
+    citations:
+      - source: weikert-2020
+        for: Iron status did not differ between vegans and people on a mixed diet.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        note: The video refers to a German study without naming it. This one fits. Most of the vegans took
+          supplements.
+        checkedOn: 2026-12-29
+  - headline: Lower stores are not the same as harm
+    body: A review of vegetarian diets found lower iron stores but no proven harm from lower absorption,
+      as long as the diet is varied and people live where food is plentiful. It still suggests
+      keeping an eye on haemoglobin in children and women of childbearing age.
+    kind: evidence
+    videos:
+      - id: 5Q8PtgBa9k8
+        start: 459
+    citations:
+      - source: hunt-2003
+        for: No adverse health effects from lower iron absorption have been shown with varied vegetarian
+          diets in developed countries.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        checkedOn: 2026-12-29

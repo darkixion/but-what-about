@@ -51,7 +51,10 @@ async function lookUp(query: string): Promise<SourceRecord[]> {
   }
   const records: SourceRecord[] = [];
   for (const pmid of await searchPubMed(query)) records.push(await fromPubMed(pmid));
-  return records;
+  // An exact title is a match, however many near misses PubMed adds.
+  const wanted = query.replace(/\[ti\]$/, '').toLowerCase();
+  const exact = records.find(({ title }) => title.toLowerCase().includes(wanted));
+  return exact ? [exact] : records;
 }
 
 async function save(record: SourceRecord, type: Source['type']): Promise<string> {
@@ -87,6 +90,11 @@ async function save(record: SourceRecord, type: Source['type']): Promise<string>
   return id;
 }
 
+function findings(abstract: string): string {
+  const results = abstract.search(/^(RESULTS|FINDINGS|MAIN RESULTS)\b/im);
+  return results >= 0 ? abstract.slice(results) : abstract.slice(-1400);
+}
+
 const saving = process.argv.includes('--save');
 for (const argument of process.argv.slice(2).filter((value) => value !== '--save')) {
   const [, query = argument, type] = /^(.*?)(?:=([a-z-]+))?$/.exec(argument) ?? [];
@@ -99,7 +107,8 @@ for (const argument of process.argv.slice(2).filter((value) => value !== '--save
       const { title, authors, year, publisher, pmid, doi, abstract, retracted } = record;
       console.log(`## ${id} [${kind}]${retracted ? ' RETRACTED' : ''} PMID ${pmid ?? '-'} DOI ${doi ?? '-'}`);
       console.log(`${title}. ${authors.split(', ').slice(0, 3).join(', ')} (${year}) ${publisher}`);
-      console.log(`${abstract ?? 'No abstract.'}\n`);
+      // A search lists titles only. One study prints its findings, and --save keeps the whole abstract.
+      if (records.length === 1) console.log(abstract ? findings(abstract) : 'No abstract.');
     }
   } catch (error) {
     console.error(`## ${query}: FAILED, ${error instanceof Error ? error.message : error}\n`);

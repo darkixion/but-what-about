@@ -1,0 +1,44 @@
+claim: You can't get calcium from greens because of the oxalates
+aka:
+  - spinach calcium
+  - kale calcium
+  - oxalates block calcium
+  - calcium absorption
+aspects:
+  - oxalates
+sayThis: That's true of spinach but not of greens in general. Kale is low in oxalate, and in one
+  study women absorbed its calcium better than the calcium in milk.
+truePart:
+  kind: evidence
+  text: Spinach is a poor source of calcium. People absorbed about 5% of the calcium in spinach,
+    against about 28% from milk.
+  citations:
+    - source: heaney-1988
+      for: Calcium absorption averaged 5.1% from spinach and 27.6% from milk.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      checkedOn: 2026-12-29
+rebuttals:
+  - headline: Low-oxalate greens are a good source
+    body: In 11 women, about 41% of the calcium in kale was absorbed, against 32% from milk. Kale
+      contains very little oxalate, so nothing holds the calcium back.
+    kind: evidence
+    videos:
+      - id: XlzMSFoCXIk
+        start: 30
+      - id: XlzMSFoCXIk
+        start: 60
+    citations:
+      - source: heaney-1990
+        for: Calcium absorption averaged 41% from kale and 32% from milk.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        checkedOn: 2026-12-29
+      - source: genannt-bonsmann-2008
+        for: A 150 g portion of kale contained 0.01 g of oxalic acid, against 1.27 g in spinach.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        checkedOn: 2026-12-29

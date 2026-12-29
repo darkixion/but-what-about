@@ -1,0 +1,103 @@
+claim: Oxalates in vegetables give you kidney stones
+aka:
+  - spinach kidney stones
+  - Liam Hemsworth
+  - green smoothies
+  - plants cause kidney stones
+  - oxalate dumping
+aspects:
+  - oxalates
+sayThis: Vegetarians get fewer kidney stones than people who eat a lot of meat. Eating a great deal
+  of spinach raises the risk a bit, and boiling it removes much of the oxalate.
+truePart:
+  kind: evidence
+  text: Most stones are calcium oxalate. In large studies, men and older women who ate the most
+    oxalate had about 20% more stones. Extreme juice cleanses have caused kidney failure in
+    vulnerable people. If you have had stones, follow your doctor's advice.
+  citations:
+    - source: taylor-2007
+      for: Stone risk was 22% higher in men and 21% higher in older women with the highest oxalate intake.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      checkedOn: 2026-12-29
+    - source: makkapati-2018
+      for: A green smoothie cleanse led to kidney failure in a woman with a gastric bypass and recent
+        antibiotics.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      checkedOn: 2026-12-29
+rebuttals:
+  - headline: Vegetarians get fewer stones
+    body: Among 51,336 people in the Oxford arm of the EPIC study, vegetarians had a 31% lower risk of a
+      hospital visit for kidney stones than people who ate more than 100 g of meat a day. People who
+      ate only a little meat did just as well, so the gap is with heavy meat eating.
+    kind: evidence
+    videos:
+      - id: F6QRqp45szc
+        start: 769
+      - id: 7HbsyF-xBkc
+        start: 369
+    citations:
+      - source: turney-2014
+        for: Vegetarians had a lower risk than people eating over 100 g of meat a day (hazard ratio 0.69).
+        citedBy: video
+        result: confirmed
+        read: abstract
+        checkedOn: 2026-12-29
+      - source: robertson-1982
+        for: Stones were 40 to 60% as common in UK vegetarians as predicted for similar people.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        checkedOn: 2026-12-29
+  - headline: Oxalate in food is not a major cause
+    body: Researchers followed about 240,000 people and recorded 4,605 kidney stones. People who formed
+      stones ate about as much oxalate as people who did not. The authors concluded that the data do
+      not point to dietary oxalate as a major risk factor.
+    kind: evidence
+    videos:
+      - id: eEovaSz1pjs
+        start: 427
+      - id: F6QRqp45szc
+        start: 91
+    citations:
+      - source: taylor-2007
+        for: Dietary oxalate was not found to be a major risk factor for kidney stones.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        note: Risk was still somewhat higher at the highest intakes in men and older women.
+        checkedOn: 2026-12-29
+  - headline: Healthy diets with more oxalate had fewer stones
+    body: People whose diets were richest in fruit, vegetables, nuts, beans and whole grains ate more
+      oxalate, yet had 40 to 45% fewer stones than people at the other end of the scale. Those diets
+      also included low-fat dairy, so this supports plant foods and not vegan diets in particular.
+    kind: evidence
+    videos:
+      - id: eEovaSz1pjs
+        start: 457
+    citations:
+      - source: taylor-2009
+        for: The highest DASH diet scores went with more oxalate and a 40 to 45% lower risk of stones.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        checkedOn: 2026-12-29
+  - headline: Boiling removes a lot of it
+    body: Boiling cut the soluble oxalate in vegetables by 30 to 87%. Steaming removed less, and baking
+      potatoes removed none. Discard the cooking water, because that is where the oxalate goes.
+    kind: evidence
+    videos:
+      - id: 7HbsyF-xBkc
+        start: 369
+      - id: eEovaSz1pjs
+        start: 366
+    citations:
+      - source: chai-2005
+        for: Boiling reduced soluble oxalate by 30 to 87% across nine vegetables.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        checkedOn: 2026-12-29

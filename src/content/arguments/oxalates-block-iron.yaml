@@ -1,0 +1,39 @@
+claim: The oxalates in spinach stop you absorbing iron
+aka:
+  - spinach iron is useless
+  - kale oxalates iron
+  - popeye
+aspects:
+  - oxalates
+  - iron
+sayThis: That has been tested. Adding oxalate to a meal of kale made no real difference to how much
+  iron women absorbed.
+truePart:
+  kind: evidence
+  text: Women absorbed 24% less iron from the spinach meal than from the kale meal. The gap could have
+    been chance, and spinach also has more calcium and polyphenols, which can hold iron back.
+  citations:
+    - source: genannt-bonsmann-2008
+      for: Absorption from the spinach meal was 24% lower than from kale, which was not statistically
+        significant.
+      citedBy: video
+      result: confirmed
+      read: abstract
+      checkedOn: 2026-12-29
+rebuttals:
+  - headline: Adding oxalate changed nothing
+    body: Researchers in Zurich gave women bread rolls with kale, then the same meal with as much
+      oxalate added as spinach contains. They absorbed 10.7% of the iron without it and 11.5% with
+      it. The authors concluded that oxalic acid in fruit and vegetables matters little for iron.
+    kind: evidence
+    videos:
+      - id: XlzMSFoCXIk
+        start: 30
+    citations:
+      - source: genannt-bonsmann-2008
+        for: Added oxalate did not change iron absorption from a kale meal.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        note: Thirteen women completed both parts.
+        checkedOn: 2026-12-29

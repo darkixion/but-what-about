@@ -1,0 +1,56 @@
+claim: Oxalates poke holes in your gut and cause inflammation
+aka:
+  - oxalate crystals
+  - almonds are toxic
+  - spinach inflammation
+  - joint pain
+  - leaky gut
+  - plant toxins
+aspects:
+  - oxalates
+sayThis: Ask which trial showed it. When almonds, which are high in oxalate, were tested in trials,
+  cholesterol fell, body weight dropped slightly, and early results for gut bacteria were good.
+truePart:
+  kind: evidence
+  text: Oxalate can form crystals in the kidneys, and very large doses are harmful. There is also
+    little direct research on spinach and gut health, so nobody has tested every version of this
+    claim.
+  citations:
+    - source: makkapati-2018
+      for: Very high intake caused calcium oxalate crystals and kidney injury in one vulnerable patient.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      checkedOn: 2026-12-29
+rebuttals:
+  - headline: Almonds have been tested, and people did well
+    body: A review of 37 trials found small drops in body weight, waist size and fat mass in people
+      eating almonds. Another review of 15 trials found lower LDL cholesterol. A third review
+      reports early signs of more varied gut bacteria. None of their summaries reports harm to the
+      gut.
+    kind: evidence
+    videos:
+      - id: y85YQjopCPE
+        start: 0
+      - id: y85YQjopCPE
+        start: 30
+    citations:
+      - source: chahibakhsh-2024
+        for: Almonds slightly reduced body weight, waist size and fat mass across 37 trials.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        note: The effects were small, about half a kilogram.
+        checkedOn: 2026-12-29
+      - source: lee-bravatti-2019
+        for: Almonds lowered LDL cholesterol and apoB across 15 trials.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        checkedOn: 2026-12-29
+      - source: dreher-2021
+        for: Recent trials suggest almonds may improve the variety of gut bacteria.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        checkedOn: 2026-12-29

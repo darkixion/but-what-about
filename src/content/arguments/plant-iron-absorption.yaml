@@ -1,0 +1,98 @@
+claim: Plant iron is barely absorbed
+aka:
+  - heme iron is better
+  - non-heme iron
+  - phytates block iron
+  - you can't absorb iron from plants
+  - bioavailability
+aspects:
+  - iron
+sayThis: Plant iron is absorbed less well than the iron in meat, but it still counts. The body takes
+  in more when its stores are low, and vitamin C in the same meal helps.
+truePart:
+  kind: evidence
+  text: Absorption is lower. One estimate is 5 to 12% of the iron in vegetarian diets, against 14 to
+    18% in mixed diets. Vegetarians also tend to have lower iron stores.
+  citations:
+    - source: hurrell-2010
+      for: Estimated absorption is 5 to 12% on vegetarian diets and 14 to 18% on mixed diets, in people
+        with no iron stores.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      checkedOn: 2026-12-29
+    - source: haider-2018
+      for: Vegetarians have lower ferritin, the marker of iron stores, across 24 studies.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      checkedOn: 2026-12-29
+rebuttals:
+  - headline: The body adjusts how much it takes in
+    body: In a 12-week trial, people with lower iron stores absorbed more iron, and people given iron
+      supplements went on to absorb less plant iron. In a small 2025 study, blood iron rose more in
+      vegans than in meat eaters after both ate the same portion of pistachios.
+    kind: evidence
+    videos:
+      - id: 5Q8PtgBa9k8
+        start: 91
+      - id: 5Q8PtgBa9k8
+        start: 489
+    citations:
+      - source: roughead-2000
+        for: Absorption was higher in people with lower stores, and plant iron absorption fell after 12
+          weeks of supplements.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        checkedOn: 2026-12-29
+      - source: lopez-moreno-2025
+        for: Blood iron rose more in vegans than in meat eaters after the same meal.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        note: Only 27 people and a single meal. The authors ask for larger studies.
+        checkedOn: 2026-12-29
+  - headline: Vitamin C in the same meal helps
+    body: Phytates in grains and beans cut iron absorption, and vitamin C counteracts them. That was
+      shown with single meals of bread rolls. Over a whole day's food the boost is much smaller, so
+      treat it as a help and not a fix.
+    kind: evidence
+    videos:
+      - id: 7HbsyF-xBkc
+        start: 121
+    citations:
+      - source: hallberg-1989
+        for: Vitamin C significantly counteracted the effect of phytate on iron absorption.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        checkedOn: 2026-12-29
+      - source: cook-2001
+        for: The effect of vitamin C is far less pronounced over a complete diet than in single meals.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        checkedOn: 2026-12-29
+  - headline: Eating phytates regularly may weaken their effect
+    body: Women with low iron stores ate a high-phytate diet for eight weeks. By the end, phytate held
+      back their iron absorption less than it had at the start. An older study of strict vegetarians
+      found no such change, so this is promising and not settled.
+    kind: evidence
+    videos:
+      - id: 7HbsyF-xBkc
+        start: 90
+    citations:
+      - source: armah-2015
+        for: Eight weeks on a high-phytate diet reduced the effect of phytate on iron absorption.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        checkedOn: 2026-12-29
+      - source: brune-1989
+        for: Strict vegetarians used to phytates showed no adaptation.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        note: This study points the other way and is listed for balance.
+        checkedOn: 2026-12-29
