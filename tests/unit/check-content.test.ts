@@ -22,7 +22,7 @@ function valid(): Content {
         claim: 'Plant iron is barely absorbed',
         aka: [],
         aspects: ['iron'],
-        sayThis: 'It is absorbed less well, and the body adapts.',
+        shortAnswer: 'It is absorbed less well, and the body adapts.',
         truePart: { kind: 'evidence', text: 'Heme iron is absorbed better.', citations: [citation()] },
         rebuttals: [
           {
@@ -87,7 +87,7 @@ describe('links between files', () => {
 
 describe('length limits', () => {
   test.each([
-    ['say this', 40, (c: Content, text: string) => (argument(c).sayThis = text)],
+    ['short answer', 40, (c: Content, text: string) => (argument(c).shortAnswer = text)],
     ['true part', 50, (c: Content, text: string) => (argument(c).truePart.text = text)],
     ['rebuttal "The body adapts"', 120, (c: Content, text: string) => (rebuttal(c).body = text)],
   ])('%s allows %i words and no more', (name, limit, set) => {
@@ -188,7 +188,7 @@ test('text that breaks the house style is a problem, but search words are not', 
   expect(
     problemsAfter((c) => {
       argument(c).aka = ['anemia', 'fiber'];
-      argument(c).sayThis = 'Eat more fiber.';
+      argument(c).shortAnswer = 'Eat more fiber.';
       rebuttal(c).citations[0]!.note = 'Hemoglobin rose.';
       c.aspects['iron']!.summary = 'A crucial mineral.';
     }),

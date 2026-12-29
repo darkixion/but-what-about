@@ -6,8 +6,8 @@ aka:
 aspects:
   - oxalates
   - iron
-sayThis: That has been tested. Adding oxalate to a meal of kale made no real difference to how much
-  iron women absorbed.
+shortAnswer: That has been tested. Adding oxalate to a meal of kale made no real difference to how
+  much iron women absorbed.
 truePart:
   kind: evidence
   text: Women absorbed 24% less iron from the spinach meal than from the kale meal. The gap could have

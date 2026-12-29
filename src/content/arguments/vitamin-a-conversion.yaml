@@ -7,8 +7,8 @@ aka:
   - sweet potato
 aspects:
   - vitamin-a
-sayThis: It can, just less efficiently than it uses the vitamin A in liver. It takes about 12 parts
-  beta-carotene to make one part vitamin A, and US guidance already allows for that.
+shortAnswer: It can, just less efficiently than it uses the vitamin A in liver. It takes about 12
+  parts beta-carotene to make one part vitamin A, and US guidance already allows for that.
 truePart:
   kind: evidence
   text: Some people convert less than others because of their genes. Conversion varies widely in up to

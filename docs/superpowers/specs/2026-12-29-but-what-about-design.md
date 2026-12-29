@@ -9,12 +9,12 @@ Items marked **(asked for)** came from the project owner. Items marked **(my cal
 
 A website that catalogues arguments against veganism, the rebuttals to them, and the sources behind those rebuttals.
 
-It is for someone who is **in the middle of a debate** (asked for). They hear "but plant iron is barely absorbed", and need an answer within seconds that still holds up when the other person pushes back.
+It is a reference that anyone can browse (asked for, changed after approval). People do use it in debates, so answers must be quick to find, but the site should not present itself as a tool for winning arguments.
 
 Two things follow from that:
 
-- **Speed.** The answer is on screen before the conversation moves on.
-- **Trust.** A wrong citation is worse than none, because the reader will repeat it out loud to someone looking for a mistake.
+- **Speed.** The short answer comes first on every card.
+- **Trust.** A wrong citation is worse than none, because readers may repeat it.
 
 ## Goals
 
@@ -54,19 +54,19 @@ The owner left the stack open. A was presented as the pick, and they did not obj
 
 ## Pages
 
-**Home.** A search box, "But what about ___", is the first thing on the page. Below it, every aspect grouped as Nutrition, Health, Environment, Ethics and Practical. Typing filters aspects and arguments together, and **each matching argument shows its *say this* line right in the results**, so the answer can appear without a tap. Search knows other wordings: "ferritin" and "anaemia" find Iron. The page never moves focus by itself, because that disorients screen reader users.
+**Home.** A search box, "But what about ___", is the first thing on the page. Below it, every aspect grouped as Nutrition, Health, Environment, Ethics and Practical. Typing filters aspects and arguments together, and **each matching argument shows its *short answer* line right in the results**, so the answer can appear without a tap. Search knows other wordings: "ferritin" and "anaemia" find Iron. The page never moves focus by itself, because that disorients screen reader users.
 
 **Aspect page** (`/iron`). Every argument on the aspect, one card each:
 
 ```
 "Plant iron is barely absorbed"
- SAY THIS   One or two sentences to say aloud.
- TRUE PART  What the other side has right.
+ SHORT ANSWER  The case in a sentence or two.
+ TRUE PART     What the argument gets right.
  ▸ 3 rebuttals   ▸ 4 sources
  [Copy answer + sources]
 ```
 
-Rebuttals and sources open in place. "Open all" expands the page. With everything closed, each card shows only the claim, *say this* and *true part*, so several fit in a short scroll.
+Rebuttals and sources open in place. "Open all" expands the page. With everything closed, each card shows only the claim, *short answer* and *true part*, so several fit in a short scroll.
 
 **Argument page** (`/arguments/plant-iron-absorption`). The same card, opened, at its own address for sharing. An argument that belongs to two aspects has one page and appears under both.
 
@@ -81,7 +81,7 @@ Rebuttals and sources open in place. "Open all" expands the page. With everythin
 One file per aspect, argument, source and video. The build fails if a required field is missing or a link between files is broken.
 
 - **Aspect:** name, group, other wordings, short description.
-- **Argument:** the claim as people say it, other wordings, aspects, *say this* (40 words at most), *true part* (50 words at most), rebuttals. The true part is required, and has its own citation when it states a fact. If no part was found to be true, it says so plainly; a concession is never invented.
+- **Argument:** the claim as people say it, other wordings, aspects, *short answer* (40 words at most), *true part* (50 words at most), rebuttals. The true part is required, and has its own citation when it states a fact. If no part was found to be true, it says so plainly; a concession is never invented.
 - **Rebuttal:** headline, explanation (120 words at most), video moments (video and start time), citations. Each is marked **Evidence** or **Reasoning**. Ethical rebuttals are often reasoning and need no study.
 - **Citation:** which source, what it is cited for, whether the video cited it or it was added later, the check result, what was read (abstract, full text or page), and a note.
 - **Source:** title, authors or organisation, year, publisher or journal, type (trial, cohort, review, official report, dataset, book), and a DOI, PubMed or web link.
@@ -122,7 +122,7 @@ For each citation: find the study in PubMed or Crossref, confirm title, authors 
 
 - If a source contradicts a rebuttal, the rebuttal is corrected or left out. Omissions are listed in `docs/left-out.md` with the reason.
 - A retracted study is never cited as support.
-- *Say this* never rests only on a "Not confirmed" citation.
+- The *short answer* never rests only on a "Not confirmed" citation.
 - Claude does these checks, mostly from abstracts. The "How this works" page says so.
 
 ## Accessibility (asked for)
@@ -148,9 +148,9 @@ The site is saved on the device after the first visit, so it opens without signa
 ## Done means
 
 - At least 25 aspects are live, including iron and oxalates.
-- Every argument has a *say this*, a *true part* and at least one rebuttal. Every citation has a check result.
+- Every argument has a *short answer*, a *true part* and at least one rebuttal. Every citation has a check result.
 - Typing "plant iron" on the home page shows an answer without a tap.
-- On a 375 by 812 pixel phone screen, the first *say this* on every aspect page is visible without scrolling.
+- On a 375 by 812 pixel phone screen, the first *short answer* on every aspect page is visible without scrolling.
 - Search results update within 50 milliseconds of a keystroke.
 - After one visit, the site opens and searches offline.
 - Automated accessibility checks report no violations on every page type in light and dark, and a keyboard-only run through the main journey works.

@@ -16,7 +16,7 @@ const { id, data } = Astro.props.entry;
 const aspects = (await getCollection('aspects')).filter((aspect) => data.aspects.includes(aspect.id));
 ---
 
-<Base title={`“${data.claim}”: what to say`} description={data.sayThis}>
+<Base title={`“${data.claim}”: short answer and sources`} description={data.shortAnswer}>
   <Fragment slot="band">
     <h1 class="sentence">“{data.claim}”</h1>
     <p class="mt-2 text-white/85">

@@ -26,7 +26,7 @@ function checkArgument(argument: Argument, content: Content): string[] {
     const count = wordCount(text);
     if (count > limit) messages.push(`${name} is ${count} words, the limit is ${limit}`);
   };
-  limitWords('say this', argument.sayThis, 40);
+  limitWords('short answer', argument.shortAnswer, 40);
   limitWords('true part', truePart.text, 50);
 
   for (const aspect of argument.aspects) {
@@ -75,11 +75,11 @@ function checkArgument(argument: Argument, content: Content): string[] {
 }
 
 /** Everything a visitor reads in an argument. Search words are left out, since people search in US spelling too. */
-function textOf({ claim, sayThis, truePart, rebuttals }: Argument): string {
+function textOf({ claim, shortAnswer, truePart, rebuttals }: Argument): string {
   const citations = (part: { citations: Citation[] }) => part.citations.flatMap((item) => [item.for, item.note ?? '']);
   return [
     claim,
-    sayThis,
+    shortAnswer,
     truePart.text,
     ...citations(truePart),
     ...rebuttals.flatMap((rebuttal) => [rebuttal.headline, rebuttal.body, ...citations(rebuttal)]),

@@ -10,6 +10,8 @@
 
 **Spec:** `docs/superpowers/specs/2026-12-29-but-what-about-design.md`
 
+> **Changed during the build:** *say this* is now *short answer*, and the site reads as a reference, not as a debating tool. The field `sayThis` is `shortAnswer`, and the class `.say` is `.answer`.
+
 ## Global Constraints
 
 - Install every package with `@latest` and commit `package-lock.json`. The only exception is TypeScript 6 inside `tools/template-check/`.

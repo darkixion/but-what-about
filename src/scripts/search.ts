@@ -18,8 +18,8 @@ function item(template: HTMLTemplateElement, doc: SearchDoc): Node {
   const link = copy.querySelector('a')!;
   link.href = doc.path;
   link.textContent = doc.title;
-  const answer = copy.querySelector('[data-say]');
-  if (answer) answer.textContent = doc.sayThis ?? '';
+  const answer = copy.querySelector('[data-answer]');
+  if (answer) answer.textContent = doc.shortAnswer ?? '';
   return copy;
 }
 

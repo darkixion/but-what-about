@@ -9,7 +9,7 @@ test.describe('search', () => {
 
   test('shows an answer while typing, without a tap, and announces the count', async ({ page }) => {
     await page.getByLabel(search).fill('plant iron');
-    await expect(page.getByText(content.arguments['plant-iron-absorption']!.sayThis)).toBeInViewport();
+    await expect(page.getByText(content.arguments['plant-iron-absorption']!.shortAnswer)).toBeInViewport();
     await expect(page.getByRole('status')).toHaveText(/\d+ answers?/);
     await expect(page.getByRole('heading', { name: 'Nutrition' })).toBeHidden();
   });
@@ -40,9 +40,9 @@ test.describe('search', () => {
 test.describe('topic page', () => {
   test('shows each argument with its answer and true part while closed', async ({ page }) => {
     await page.goto(at('/iron'));
-    const { claim, sayThis, truePart, rebuttals } = content.arguments['plant-iron-absorption']!;
+    const { claim, shortAnswer, truePart, rebuttals } = content.arguments['plant-iron-absorption']!;
     const card = page.getByRole('article').filter({ hasText: claim });
-    await expect(card.getByText(sayThis)).toBeVisible();
+    await expect(card.getByText(shortAnswer)).toBeVisible();
     await expect(card.getByText(truePart.text)).toBeVisible();
     await expect(card.getByText(rebuttals[0]!.body)).toBeHidden();
     await card.getByText(`${rebuttals.length} rebuttals`).click();
@@ -83,7 +83,7 @@ test('on a phone, the first answer of every topic is on the first screen', async
   test.skip(!isMobile, 'phone only');
   for (const path of aspectPages) {
     await page.goto(at(path));
-    const box = await page.locator('.say').first().boundingBox();
+    const box = await page.locator('.answer').first().boundingBox();
     expect(box && box.y + box.height, path).toBeLessThanOrEqual(812);
   }
 });
@@ -94,6 +94,7 @@ test('the sources page lists every source with each use', async ({ page }) => {
   await expect(main.locator('[data-source]')).toHaveCount(Object.keys(content.sources).length);
   const entry = main.locator('[data-source="hurrell-2010"]');
   await expect(entry.getByText('Confirmed', { exact: true }).first()).toBeVisible();
+  await expect(entry).toContainText('Confirmed for “Plant iron is barely absorbed”', { useInnerText: true });
   await expect(entry.getByRole('link', { name: 'Plant iron is barely absorbed' })).toHaveAttribute(
     'href',
     at('/arguments/plant-iron-absorption'),

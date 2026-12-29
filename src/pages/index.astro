@@ -24,7 +24,7 @@ const size = (id: string) => claims.filter(({ data }) => data.aspects.includes(i
 
 <Base
   title="But What About: answers to arguments against veganism"
-  description="Type what they said and get a short answer, the part that is true, the rebuttals and the checked studies behind them."
+  description="Arguments against veganism, each with a short answer, the part that is true, the rebuttals and the checked studies behind them."
 >
   <Fragment slot="band">
     <h1 class="sr-only">But What About: answers to arguments against veganism</h1>
@@ -45,7 +45,7 @@ const size = (id: string) => claims.filter(({ data }) => data.aspects.includes(i
       </span>
     </form>
     <p id="search-hint" class="needs-js mt-3 text-base text-white/85">
-      Type a topic, or what they just said. For example: oxalates, crop deaths, lions eat meat.
+      Search by topic or argument. For example: oxalates, crop deaths, lions eat meat.
     </p>
     <noscript>
       <p class="sentence">But what about…</p>
@@ -105,7 +105,7 @@ const size = (id: string) => claims.filter(({ data }) => data.aspects.includes(i
   <template id="answer-result">
     <li>
       <h2 class="claim mb-3"><a href="#results" class="text-ink no-underline hover:underline">Claim</a></h2>
-      <p class="say text-lg font-medium leading-snug sm:text-xl" data-say></p>
+      <p class="answer text-lg font-medium leading-snug sm:text-xl" data-answer></p>
     </li>
   </template>
   <script id="search-data" type="application/json" set:html={JSON.stringify(docs).replaceAll('<', '\\u003c')} />

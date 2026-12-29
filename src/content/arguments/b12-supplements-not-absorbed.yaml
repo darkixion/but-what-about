@@ -6,8 +6,8 @@ aka:
   - B12 tablets are useless
 aspects:
   - vitamin-b12
-sayThis: Trials say otherwise. Toddlers given cereal fortified with B12 ended up with higher levels
-  than toddlers given meat, and tablets can treat a deficiency about as well as injections.
+shortAnswer: Trials say otherwise. Toddlers given cereal fortified with B12 ended up with higher
+  levels than toddlers given meat, and tablets can treat a deficiency about as well as injections.
 truePart:
   kind: evidence
   text: The studies comparing tablets with injections are small, and reviewers rate the evidence as

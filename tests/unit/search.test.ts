@@ -38,7 +38,7 @@ describe('building the list', () => {
       path: '/arguments/oxalates-block-iron',
       aspectNames: ['Oxalates', 'Iron'],
     });
-    expect(found?.sayThis).toMatch(/^That has been tested/);
+    expect(found?.shortAnswer).toMatch(/^That has been tested/);
   });
   test('an aspect links to its page', () => {
     expect(search('iron').find(({ kind }) => kind === 'aspect')).toMatchObject({ title: 'Iron', path: '/iron' });
@@ -48,7 +48,7 @@ describe('building the list', () => {
 describe('finding things', () => {
   test('a short phrase shows an answer near the top', () => {
     const top = search('plant iron').slice(0, 3);
-    expect(top.some(({ kind, sayThis }) => kind === 'argument' && sayThis)).toBe(true);
+    expect(top.some(({ kind, shortAnswer }) => kind === 'argument' && shortAnswer)).toBe(true);
   });
   test('a full spoken sentence finds the right argument first', () => {
     const [first] = search("you can't absorb iron from plants").filter(({ kind }) => kind === 'argument');

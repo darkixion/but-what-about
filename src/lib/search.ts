@@ -9,7 +9,7 @@ export interface SearchDoc {
   aka: string[];
   /** For an argument, the aspects it appears under. */
   aspectNames: string[];
-  sayThis?: string;
+  shortAnswer?: string;
   /** Address inside the site, before the base path is added. */
   path: string;
 }
@@ -46,13 +46,13 @@ export function buildDocs(content: Pick<Content, 'aspects' | 'arguments'>): Sear
     }),
   );
   const claims = Object.entries(content.arguments).map(
-    ([id, { claim, aka, aspects: ids, sayThis }]): SearchDoc => ({
+    ([id, { claim, aka, aspects: ids, shortAnswer }]): SearchDoc => ({
       id: `arguments/${id}`,
       kind: 'argument',
       title: claim,
       aka,
       aspectNames: ids.map((aspect) => content.aspects[aspect]?.name ?? aspect),
-      sayThis,
+      shortAnswer,
       path: `/arguments/${id}`,
     }),
   );

@@ -51,8 +51,8 @@ export const argumentSchema = z.strictObject({
   claim: text,
   aka: z.array(text),
   aspects: z.array(text).min(1),
-  /** The answer to say aloud. */
-  sayThis: text,
+  /** The case in a sentence or two. */
+  shortAnswer: text,
   truePart: truePartSchema,
   rebuttals: z.array(rebuttalSchema),
 });

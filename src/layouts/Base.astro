@@ -33,9 +33,10 @@ const isHere = (path: string) => here === (href(path).replace(/\/$/, '') || '/')
     <meta property="og:type" content="website" />
     <meta property="og:url" content={address} />
     <meta property="og:site_name" content="But What About" />
-    <slot name="head" />
+    <link rel="manifest" href={href('/manifest.webmanifest')} />
+    <link rel="apple-touch-icon" href={href('/icon-192.png')} />
   </head>
-  <body class="flex min-h-dvh flex-col">
+  <body data-root={href('/')} class="flex min-h-dvh flex-col">
     <a
       href="#content"
       class="absolute left-4 top-2 z-10 -translate-y-24 rounded-md bg-page px-4 py-3 font-semibold focus:translate-y-0"
@@ -72,5 +73,12 @@ const isHere = (path: string) => here === (href(path).replace(/\/$/, '') || '/')
         advice.
       </p>
     </footer>
+    <script>
+      // Saves the whole site on the first visit, so it opens and searches without a signal.
+      if (import.meta.env.PROD && 'serviceWorker' in navigator) {
+        const scope = document.body.dataset['root']!;
+        void navigator.serviceWorker.register(`${scope}sw.js`, { scope });
+      }
+    </script>
   </body>
 </html>

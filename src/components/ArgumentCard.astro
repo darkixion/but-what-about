@@ -4,6 +4,7 @@ import { formatTime } from '../../scripts/lib/captions.ts';
 import { href, videoMoment } from '../lib/links.ts';
 import type { Argument } from '../lib/schema.ts';
 import Citations from './Citations.astro';
+import CopyButton from './CopyButton.astro';
 import Fold from './Fold.astro';
 import SourceDetails from './SourceDetails.astro';
 
@@ -15,7 +16,7 @@ interface Props {
 }
 
 const { id, argument, alone = false } = Astro.props;
-const { claim, sayThis, truePart, rebuttals } = argument;
+const { claim, shortAnswer, truePart, rebuttals } = argument;
 const sources = new Map((await getCollection('sources')).map((entry) => [entry.id, entry.data]));
 const videos = new Map((await getCollection('videos')).map((entry) => [entry.id, entry.data]));
 const used = [...new Set([truePart, ...rebuttals].flatMap(({ citations }) => citations.map(({ source }) => source)))];
@@ -35,9 +36,9 @@ const SubHeading = alone ? 'h3' : 'h4';
         </h2>
       )
     }
-    <div class="say">
-      <Heading class="mb-0.5 text-sm font-bold">Say this</Heading>
-      <p class="text-lg font-medium leading-snug sm:text-xl">{sayThis}</p>
+    <div class="answer">
+      <Heading class="mb-0.5 text-sm font-bold">Short answer</Heading>
+      <p class="text-lg font-medium leading-snug sm:text-xl">{shortAnswer}</p>
     </div>
   </div>
   <div class="mb-4 rounded-lg bg-soft px-4.5 py-3.5 lg:mt-1 lg:self-start">
@@ -94,6 +95,6 @@ const SubHeading = alone ? 'h3' : 'h4';
         </Fold>
       )
     }
-    <slot />
+    <CopyButton id={id} argument={argument} sources={Object.fromEntries(sources)} />
   </div>
 </article>
