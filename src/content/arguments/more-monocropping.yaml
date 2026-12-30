@@ -1,0 +1,73 @@
+claim: A vegan world would mean more monocropping
+aka:
+  - monoculture
+  - monocrops
+  - soil degradation
+  - topsoil
+  - fields of soya
+  - vegan crops destroy the soil
+  - crop rotation
+aspects:
+  - soil
+  - land-use
+shortAnswer: It would mean less cropland, not more. Farm animals eat a large share of the crops
+  grown in those huge fields, including about three quarters of the world's soya. A vegan world
+  would need about a fifth less.
+truePart:
+  kind: reasoning
+  text: Growing one crop over a huge area, year after year, can wear out the soil and leave little
+    room for wildlife. Vegans eat plenty of food grown that way. Going vegan doesn't fix how crops
+    are farmed, only how many are needed.
+  citations: []
+rebuttals:
+  - headline: Less cropland would be needed
+    body: A study that combined data from 38,700 farms estimated that if nobody ate animal products, the
+      world would need 76% less farmland. Most of that is pasture, but it includes 19% less land for
+      growing crops.
+    kind: evidence
+    videos:
+      - id: svbLdgReUbs
+        start: 273
+      - id: svbLdgReUbs
+        start: 487
+    citations:
+      - source: poore-2018
+        for: A diet without animal products would cut farmland by 76%, including 19% less land for crops.
+        citedBy: video
+        result: confirmed
+        read: full-text
+        checkedOn: 2026-12-30
+  - headline: Farm animals eat most of the soya
+    body: Endless fields of soya are the usual example of monocropping. About 77% of the world's soya is
+      fed to farm animals, and about 7% goes into foods such as tofu and soya milk.
+    kind: evidence
+    videos:
+      - id: 5QYd7CA9lgM
+        start: 948
+      - id: 0AflQr7vj3o
+        start: 430
+    citations:
+      - source: owid-deforestation
+        for: 77% of soya is fed to livestock and 7% is used directly for human food.
+        citedBy: added
+        result: confirmed
+        read: page
+        note: Our World in Data now marks this 2021 article as outdated.
+        checkedOn: 2026-12-30
+  - headline: A vegan diet did about half the damage to nature
+    body: In a small trial in Spain, active men ate a Mediterranean diet with some animal foods for
+      three weeks and then switched to a vegan version. The vegan version did 51% less damage to
+      ecosystems. That includes the effects of the land and fertiliser used for its crops.
+    kind: evidence
+    videos:
+      - id: 0AflQr7vj3o
+        start: 430
+    citations:
+      - source: lopez-moreno-2026
+        for: The vegan Mediterranean diet had a 50.9% lower impact on ecosystems.
+        citedBy: video
+        result: confirmed
+        read: full-text
+        note: The figure was 37% with a second method of measuring it. One author has had funding from
+          Danone and a plant-based meat company for other work.
+        checkedOn: 2026-12-30

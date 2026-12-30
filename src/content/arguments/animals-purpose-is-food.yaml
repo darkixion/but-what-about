@@ -1,0 +1,43 @@
+claim: Animals are here for us to use
+aka:
+  - that's what cows are for
+  - bred for food
+  - a cow's purpose
+  - animals exist to feed us
+  - animals serve humans
+  - Aristotle
+  - what else would cows do
+aspects:
+  - animal-rights
+  - farm-animal-lives
+shortAnswer: That purpose is one we gave them. A pig has its own interests, such as staying alive
+  and out of pain, whatever we had in mind when we bred it.
+truePart:
+  kind: reasoning
+  text: People have bred cows, pigs and chickens for food for thousands of years, and it has changed
+    their bodies. Without us, most of them wouldn't exist. Many people also believe that God gave us
+    animals to use, which has its own card here.
+  citations: []
+rebuttals:
+  - headline: Being useful isn't the same as being for something
+    body: Someone very strong might be most useful to society doing heavy work, but that doesn't make it
+      right to force them. We judge people by more than the use we could get out of them. The
+      question is why animals should be any different.
+    kind: reasoning
+    videos:
+      - id: qNcfX0fF0Co
+        start: 338
+      - id: qNcfX0fF0Co
+        start: 368
+    citations: []
+  - headline: The purpose changes with who you ask
+    body: Dogs are pets in one place and are bred for meat in another. If you found out tomorrow that
+      your dog came from a line bred for food, you wouldn't hand it over. What it was bred for
+      wouldn't change what it feels or what it's owed.
+    kind: reasoning
+    videos:
+      - id: zvjttwKLzP4
+        start: 30
+      - id: zvjttwKLzP4
+        start: 60
+    citations: []

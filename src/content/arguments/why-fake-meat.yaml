@@ -1,0 +1,37 @@
+claim: If vegans don't want meat, why do they eat fake meat?
+aka:
+  - vegan burgers
+  - vegan sausages
+  - vegans secretly want meat
+  - why make plants look like meat
+  - imitation meat
+  - vegan bacon
+  - vegans miss meat
+aspects:
+  - meat-alternatives
+shortAnswer: Most vegans never objected to the taste. They object to how meat is made. A vegan
+  burger offers the taste they grew up with, and nobody has to be killed for it.
+truePart:
+  kind: evidence
+  text: Nobody needs it, and some vegans can't stand anything that looks like meat. It also isn't made
+    only for vegans. In a US study, 86% of the households that bought plant-based meat bought minced
+    meat as well.
+  citations:
+    - source: neuhofer-2022
+      for: About 86% of households that bought plant-based meat also bought ground meat.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      checkedOn: 2026-12-30
+rebuttals:
+  - headline: The problem is the killing, not the flavour
+    body: Someone can like the smell of leather and still not want an animal killed for a jacket.
+      Enjoying a taste isn't wrong. What vegans want to avoid is the way meat is usually produced,
+      so food that gives them the taste without that solves the problem.
+    kind: reasoning
+    videos:
+      - id: mAY__PdYn4Y
+        start: 150
+      - id: zvjttwKLzP4
+        start: 0
+    citations: []

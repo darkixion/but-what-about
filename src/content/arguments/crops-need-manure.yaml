@@ -1,0 +1,83 @@
+claim: You can't grow crops without animal manure
+aka:
+  - manure
+  - crops need fertiliser
+  - circular farming
+  - farm animals feed the soil
+  - organic farming needs animals
+  - blood and bone meal
+  - regenerative farming
+aspects:
+  - soil
+shortAnswer: Most crops already get their nitrogen from somewhere else. Manure has supplied about a
+  fifth of the nitrogen going into the world's cropland. Beans, peas and clover can add nitrogen to
+  the soil without any animals.
+truePart:
+  kind: evidence
+  text: Manure is useful, and factory-made fertiliser pollutes. If all farming went organic, with no
+    factory-made nitrogen, the world would grow about 36% less food, because there wouldn't be
+    enough nitrogen. Doing without that and without manure would be harder still.
+  citations:
+    - source: barbieri-2021
+      for: A fully organic world would produce 36% less food for people, because of a shortage of
+        nitrogen.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      note: This study kept livestock in the system, but changed how many there were and what they ate.
+      checkedOn: 2026-12-30
+rebuttals:
+  - headline: Most nitrogen doesn't come from manure
+    body: The UN's food agency tracks what goes into cropland. From 1961 to 2021, manure made up an
+      average of 21% of the nitrogen. Mineral fertiliser now supplies 56%. Much of the rest comes
+      from the air, some of it through crops such as beans and clover.
+    kind: evidence
+    videos:
+      - id: G44CDBdC8CA
+        start: 1069
+    citations:
+      - source: fao-cropland-nutrients-2023
+        for: Manure averaged 21% of nitrogen inputs from 1961 to 2021. Mineral fertiliser made up 56% in the
+          latest decade.
+        citedBy: added
+        result: confirmed
+        read: full-text
+        note: The video says manure is half of all fertiliser. We found no support for that figure.
+        checkedOn: 2026-12-30
+  - headline: Plants can feed the soil
+    body: A US trial compared three farming systems over 22 years. One used mineral fertiliser, one used
+      manure, and one had no manure and relied on plants such as vetch to add nitrogen. Maize and
+      soya yields came out the same in all three, although the organic maize yields were about a
+      third lower for the first four years.
+    kind: evidence
+    videos:
+      - id: G44CDBdC8CA
+        start: 1007
+      - id: G44CDBdC8CA
+        start: 1100
+    citations:
+      - source: pimentel-2005
+        for: Maize and soya yields were the same with mineral fertiliser, with manure and with legumes
+          alone, after a slow start for organic maize.
+        citedBy: added
+        result: confirmed
+        read: page
+        note: Read in Cornell University's summary. The trial was run by the Rodale Institute, which
+          promotes organic farming.
+        checkedOn: 2026-12-30
+  - headline: The nutrients came from plants in the first place
+    body: Animals don't make nitrogen or phosphorus. Everything in manure comes from what the animals
+      ate, and some is lost on the way back to the field. Manure moves nutrients from one place to
+      another. It doesn't create them.
+    kind: evidence
+    videos:
+      - id: G44CDBdC8CA
+        start: 1100
+    citations:
+      - source: wsu-manure-2017
+        for: Everything in manure comes from the feed, and nutrients are lost between field, animal and
+          field.
+        citedBy: added
+        result: confirmed
+        read: page
+        checkedOn: 2026-12-30

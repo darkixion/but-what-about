@@ -1,0 +1,61 @@
+claim: Veganism is for white people
+aka:
+  - white veganism
+  - white vegans
+  - veganism is racist
+  - colonialism
+  - veganism is privileged
+  - vegans of colour
+  - elitist
+aspects:
+  - vegan-stereotypes
+shortAnswer: Living without meat has deep roots in many cultures. In India, 39% of adults call
+  themselves vegetarian. In the United States, people who aren't white are at least as likely to be
+  vegetarian as people who are.
+truePart:
+  kind: reasoning
+  text: Vegan campaigns have often put white faces first, and some vegans have been racist. Both are
+    fair criticisms. It's also harder to find and afford fresh food in some areas than in others.
+  citations: []
+rebuttals:
+  - headline: The surveys don't show it
+    body: In a 2018 US survey, 9% of people who weren't white said they were vegetarian, compared with
+      3% of white people. A 2023 survey found no clear difference between groups. In India, 39% of
+      adults say they're vegetarian, and 81% limit meat in some way.
+    kind: evidence
+    videos:
+      - id: ML7gsRhjdPQ
+        start: 181
+      - id: p94sNhD0_MU
+        start: 243
+    citations:
+      - source: gallup-2018
+        for: In 2018, 9% of non-white Americans and 3% of white Americans said they were vegetarian.
+        citedBy: added
+        result: confirmed
+        read: page
+        checkedOn: 2026-12-30
+      - source: gallup-2023
+        for: The 2023 survey found no significant differences by race.
+        citedBy: added
+        result: confirmed
+        read: page
+        checkedOn: 2026-12-30
+      - source: pew-india-2021
+        for: 39% of Indian adults call themselves vegetarian, and 81% limit meat in some way.
+        citedBy: added
+        result: confirmed
+        read: page
+        note: These surveys count vegetarians. Vegans are too few to compare.
+        checkedOn: 2026-12-30
+  - headline: A person's prejudice belongs to that person
+    body: A vegan who is racist should be called racist. It doesn't follow that not eating animals is
+      racist, or that it belongs to one group. Vegans who aren't white shouldn't have to answer for
+      vegans who are.
+    kind: reasoning
+    videos:
+      - id: p94sNhD0_MU
+        start: 212
+      - id: p94sNhD0_MU
+        start: 243
+    citations: []

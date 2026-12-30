@@ -101,6 +101,11 @@ test.each([
   ['ibs', ['Gut health']],
   ['carnivore diet', ['The carnivore diet']],
   ['cyanide', ['Vitamin B12']],
+  ['hunter', ['Hunting']],
+  ['manure', ['Soil and fertiliser']],
+  ['speciesism', ['Animal rights']],
+  ['preachy', ['Vegan stereotypes']],
+  ['lab-grown meat', ['Meat alternatives']],
 ])('on the full catalogue, "%s" suggests only topics that fit', async (query, expected) => {
   const { content } = await loadContent(join(import.meta.dirname, '../../src/content'));
   const topics = createSearch(buildDocs(content))(query).filter(({ kind }) => kind === 'aspect');

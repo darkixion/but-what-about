@@ -1,0 +1,64 @@
+claim: Vegans ignore exploited farm workers
+aka:
+  - migrant workers
+  - fruit pickers
+  - avocados
+  - quinoa farmers
+  - vegan food is not cruelty-free
+  - no ethical consumption
+  - human exploitation
+aspects:
+  - other-causes
+  - farmers
+shortAnswer: The way many fruit and vegetable pickers are treated is a real problem, but everyone
+  who eats fruit and vegetables shares it. Meat depends on badly treated workers too, in
+  slaughterhouses as well as fields.
+truePart:
+  kind: evidence
+  text: Many crops are picked by migrants on low pay. A UK government review said that seasonal farm
+    workers are particularly at risk of exploitation. "Cruelty-free" on a label usually refers to
+    animals, not people. Vegans should care about both.
+  citations:
+    - source: seasonal-worker-review
+      for: Seasonal workers coming to the UK are particularly susceptible to exploitation.
+      citedBy: added
+      result: confirmed
+      read: page
+      checkedOn: 2026-12-30
+rebuttals:
+  - headline: Nearly everyone who buys these crops isn't vegan
+    body: Only about 1% of people in the United States say they're vegan. The other 99% also buy fruit,
+      vegetables, coffee and chocolate. Better pay and conditions for farm workers are worth
+      fighting for, whatever you eat.
+    kind: evidence
+    videos:
+      - id: p94sNhD0_MU
+        start: 334
+      - id: p94sNhD0_MU
+        start: 365
+    citations:
+      - source: gallup-2023
+        for: 1% of Americans said they were vegan in 2023.
+        citedBy: added
+        result: confirmed
+        read: page
+        checkedOn: 2026-12-30
+  - headline: Slaughterhouse work harms people as well
+    body: A review of 14 studies found that slaughterhouse workers have more mental health problems than
+      other people, especially depression and anxiety. Farm animals also eat crops, and somebody has
+      to harvest those too.
+    kind: evidence
+    videos:
+      - id: ML7gsRhjdPQ
+        start: 211
+      - id: G66fBppXw4I
+        start: 93
+    citations:
+      - source: slade-2023
+        for: Slaughterhouse workers had higher rates of mental health problems, in particular depression and
+          anxiety.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        note: The authors call for more rigorous research.
+        checkedOn: 2026-12-30

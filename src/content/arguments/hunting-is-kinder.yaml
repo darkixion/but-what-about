@@ -1,0 +1,69 @@
+claim: Hunting is kinder than farming
+aka:
+  - hunting is ethical
+  - wild meat
+  - venison
+  - deer need culling
+  - one moose feeds you for a year
+  - a quick death
+  - hunters are conservationists
+  - better than dying in the wild
+aspects:
+  - hunting
+shortAnswer: Kinder than a factory farm, probably. But most of us don't need to kill a wild animal
+  or a farmed one, and there are far too few wild animals to feed everyone.
+truePart:
+  kind: evidence
+  text: Wild animals live free until they're shot. In a UK study, 93% of the deer that stalkers hit
+    died outright. Deer in England also have few natural predators to keep their numbers down, and
+    they're damaging a third of the woodlands.
+  citations:
+    - source: aebischer-2014
+      for: Of deer that were hit, 93% were killed outright, so about 7 in 100 were wounded first.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      note: The figures were reported by the stalkers themselves.
+      checkedOn: 2026-12-30
+    - source: defra-deer-2026
+      for: Deer have a negative impact on 33% of English woodlands, and a lack of natural predators is one
+        cause.
+      citedBy: added
+      result: confirmed
+      read: page
+      checkedOn: 2026-12-30
+rebuttals:
+  - headline: It couldn't feed more than a few people
+    body: By weight, wild animals make up only 5% of the world's mammals. The other 95% are people and
+      farm animals. If we all swapped farmed meat for hunted meat, there would soon be no wild
+      animals left to hunt.
+    kind: evidence
+    videos:
+      - id: wofGtcft92E
+        start: 337
+    citations:
+      - source: owid-mammals
+        for: Wild mammals are about 5% of the world's mammals by weight. People and livestock are 95%.
+        citedBy: added
+        result: confirmed
+        read: page
+        checkedOn: 2026-12-30
+  - headline: Farming isn't the only thing to compare it with
+    body: Being better than a factory farm is a low bar. For most people the other choice isn't a farmed
+      animal but a meal without one. Some people do have to hunt to live, and that's a different
+      situation from hunting when there are shops nearby.
+    kind: reasoning
+    videos:
+      - id: 6-xrxrhXUuU
+        start: 398
+      - id: UWp9qBTz1a8
+        start: 339
+    citations: []
+  - headline: A quick death isn't a favour
+    body: Wild animals can die slowly from hunger, disease or predators. So can people, and nobody
+      thinks that makes it kind to shoot a healthy person first.
+    kind: reasoning
+    videos:
+      - id: je7q1iKgpEc
+        start: 459
+    citations: []

@@ -1,0 +1,62 @@
+claim: Lab-grown meat is made of cancer cells
+aka:
+  - cultivated meat
+  - cultured meat
+  - cell-based meat
+  - immortalised cells
+  - lab meat is a tumour
+  - lab-grown meat is unsafe
+  - franken-meat
+aspects:
+  - meat-alternatives
+shortAnswer: Some of it comes from cells that can keep dividing, but that alone doesn't make them
+  cancer. United Nations food and health experts looked for a way that eating them could cause a
+  tumour and found none that was credible.
+truePart:
+  kind: evidence
+  text: Tumour cells also divide without limit, which is where the idea comes from. Serum from unborn
+    calves can be used to feed the cells, so it isn't always free of animals. Its footprint could
+    even be bigger than beef's if it needs highly purified ingredients.
+  citations:
+    - source: fao-who-cell-based-food-2023
+      for: Serum from animals, such as calf serum, may be added to help the cells grow.
+      citedBy: added
+      result: confirmed
+      read: full-text
+      checkedOn: 2026-12-30
+    - source: risner-2025
+      for: If highly refined ingredients are used, the environmental impact could be much higher than
+        beef's.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      checkedOn: 2026-12-30
+rebuttals:
+  - headline: Dividing for longer isn't the same as cancer
+    body: Cancer cells have other features too, such as unstable genes and the ability to invade the
+      body. Researchers have grown chicken cells that carried on dividing without genetic
+      engineering, and the cells stayed genetically stable. A joint panel of the UN's food agency
+      and the World Health Organization also asked whether eating such cells could cause a tumour.
+      They would have to survive cooking and digestion, get past the immune system and then grow in
+      a different species. The panel found no credible way for that to happen.
+    kind: evidence
+    videos:
+      - id: YoIqbXXEfmU
+        start: 483
+      - id: YoIqbXXEfmU
+        start: 514
+    citations:
+      - source: pasitka-2023
+        for: Chicken cells that kept dividing without genetic modification were genetically stable.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        checkedOn: 2026-12-30
+      - source: fao-who-cell-based-food-2023
+        for: The panel could not identify a credible pathway from eating cell-based food to a tumour.
+        citedBy: added
+        result: confirmed
+        read: full-text
+        note: It also noted that ordinary meat can contain tiny tumours, with no reported case of harm like
+          this.
+        checkedOn: 2026-12-30

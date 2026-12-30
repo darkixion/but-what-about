@@ -1,0 +1,48 @@
+claim: I could never give up cheese
+aka:
+  - I love cheese
+  - cheese is addictive
+  - I'd go vegan but for cheese
+  - bacon tastes too good
+  - I love the taste of meat
+  - vegan cheese is disgusting
+aspects:
+  - dairy
+  - choice-and-morality
+shortAnswer: Then start with everything else. Giving up meat, milk and eggs but not cheese is still
+  a big change. Enjoying the taste explains why it's hard to stop, but it doesn't settle whether
+  it's right.
+truePart:
+  kind: evidence
+  text: Cheese is hard to replace. A US study of 245 vegan cheeses found that only 3% had at least 5 g
+    of protein a serving, and 19% had added calcium. Almost 60% were high in saturated fat. Tofu,
+    beans and fortified plant milks are better sources of protein and calcium.
+  citations:
+    - source: craig-2022
+      for: Of 245 plant-based cheeses, 3% had 5 g or more of protein, 19% had added calcium and almost 60%
+        were high in saturated fat.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      checkedOn: 2026-12-30
+rebuttals:
+  - headline: One food needn't stop you changing the rest
+    body: If cheese is the only thing in the way, you can change everything else now and come back to
+      cheese later. Few people change every meal overnight. Leaving out most animal products spares
+      far more animals than waiting until you're ready to leave out all of them.
+    kind: reasoning
+    videos:
+      - id: mAY__PdYn4Y
+        start: 0
+    citations: []
+  - headline: Taste isn't a good enough reason on its own
+    body: Most people oppose dog fighting, even though some people enjoy it. We don't usually accept
+      that one person's pleasure makes up for an animal's suffering. Cheese tastes good, but to make
+      the milk, cows are made pregnant again and again, and their calves are taken away.
+    kind: reasoning
+    videos:
+      - id: mAY__PdYn4Y
+        start: 150
+      - id: lyQyI280YEo
+        start: 62
+    citations: []

@@ -1,0 +1,50 @@
+claim: Vegans think they're better than everyone else
+aka:
+  - vegans are preachy
+  - self-righteous
+  - smug vegans
+  - moral superiority
+  - virtue signalling
+  - holier than thou
+  - veganism is a cult
+  - pushy vegans
+  - vegans judge people
+aspects:
+  - vegan-stereotypes
+shortAnswer: Some do, but it tells you nothing about whether they're right. Someone who wanted to
+  feel superior wouldn't spend their time trying to get everyone else to join them.
+truePart:
+  kind: reasoning
+  text: Some vegans do look down on other people, and it puts many off. Being vegan doesn't make
+    someone a good person in every other way. Most vegans ate meat for years, so they have good
+    reason to be patient.
+  citations: []
+rebuttals:
+  - headline: You don't recruit people if you want to be above them
+    body: If the aim were to feel better than others, the last thing you'd do is persuade them to become
+      vegan too, because then you'd be equal. People who campaign on any issue think they're right
+      about it. That's true of those who campaign against racism or child abuse as well.
+    kind: reasoning
+    videos:
+      - id: 1jbu8cLnhjw
+        start: 123
+      - id: 1jbu8cLnhjw
+        start: 154
+      - id: B-RcjuHjDF4
+        start: 31
+    citations: []
+  - headline: It's often a way to avoid the question
+    body: Calling someone smug lets you skip what they're saying. In one study, meat eaters who were
+      first asked how vegetarians would judge them went on to rate vegetarians less kindly. Some of
+      the dislike seems to come from expecting to be judged.
+    kind: evidence
+    videos:
+      - id: B-RcjuHjDF4
+        start: 92
+    citations:
+      - source: minson-2011
+        for: Meat eaters rated vegetarians less positively after imagining how vegetarians judged them.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        checkedOn: 2026-12-30

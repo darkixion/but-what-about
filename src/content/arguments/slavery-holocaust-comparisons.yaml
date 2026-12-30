@@ -1,0 +1,49 @@
+claim: Comparing farming to slavery or the Holocaust is offensive
+aka:
+  - Holocaust comparison
+  - slavery comparison
+  - animal holocaust
+  - PETA Holocaust on your plate
+  - comparing people to animals
+aspects:
+  - animal-rights
+shortAnswer: Many people find it deeply hurtful, and the case for veganism doesn't need it. People
+  who make the comparison usually mean that some methods are alike, not that the victims are worth
+  the same.
+truePart:
+  kind: evidence
+  text: Calling people animals has long been used to excuse violence against them, so the comparison
+    can wound. In 2003 the Anti-Defamation League called one campaign "outrageous". A Jewish writer
+    who campaigns for vegetarianism urged the group behind it to apologise.
+  citations:
+    - source: jta-2003
+      for: Jewish groups condemned PETA's campaign, and Richard Schwartz, the author of a book on Judaism
+        and vegetarianism, urged it to apologise.
+      citedBy: added
+      result: confirmed
+      read: page
+      note: One of the campaign's creators was also Jewish and had lost relatives in the Holocaust.
+      checkedOn: 2026-12-30
+rebuttals:
+  - headline: Comparing two things doesn't make them equal
+    body: You can say that two events share a feature without saying that they're the same or equally
+      bad. Danny Ishay, who is Jewish, makes the comparison himself. He also says that how people
+      weigh human and animal suffering depends on their own views.
+    kind: reasoning
+    videos:
+      - id: ML7gsRhjdPQ
+        start: 90
+      - id: p94sNhD0_MU
+        start: 487
+      - id: p94sNhD0_MU
+        start: 578
+    citations: []
+  - headline: The argument works without it
+    body: Most people already believe that it's wrong to hurt animals without need. That's enough to
+      start from. Whether we need to eat them is a question anyone can think about without bringing
+      human tragedies into it.
+    kind: reasoning
+    videos:
+      - id: UWp9qBTz1a8
+        start: 402
+    citations: []

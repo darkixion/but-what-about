@@ -1,0 +1,50 @@
+claim: Animals can't have rights, because they aren't human
+aka:
+  - animal rights
+  - rights are for humans
+  - animals don't have duties
+  - social contract
+  - animals can't respect our rights
+  - a lion wouldn't give you rights
+  - speciesism
+  - they're only animals
+aspects:
+  - animal-rights
+shortAnswer: Nobody is asking for pigs to vote. The right that matters is not being hurt or killed
+  without need. Babies can't return the favour or understand rights either, and we still protect
+  them.
+truePart:
+  kind: evidence
+  text: Many rights, such as voting, make no sense for animals, and people disagree about whether
+    animals have rights at all. In law, farm animals are property. UK law does now recognise that
+    animals with backbones, along with octopuses, crabs and their relatives, can feel.
+  citations:
+    - source: sentience-act-2022
+      for: The Act covers vertebrates other than humans, cephalopods such as octopuses, and decapods such
+        as crabs.
+      citedBy: added
+      result: confirmed
+      read: page
+      note: The Act makes ministers consider animals' welfare in policy. It doesn't give animals rights.
+      checkedOn: 2026-12-30
+rebuttals:
+  - headline: We don't ask people to earn their rights
+    body: A wolf wouldn't respect your rights, and it doesn't know that you have any. The same is true
+      of a newborn baby, or of someone with severe dementia. We protect them because they can be
+      harmed, not because they can keep their side of a deal.
+    kind: reasoning
+    videos:
+      - id: FNCtGNIhWrM
+        start: 583
+      - id: zvjttwKLzP4
+        start: 90
+    citations: []
+  - headline: Not being human isn't a reason in itself
+    body: Imagine meeting someone from another planet who can feel pain and fear just as you can. It
+      wouldn't be all right to kill them for a burger because they aren't human. There has to be a
+      difference that explains why it's acceptable, and being a different species doesn't do that.
+    kind: reasoning
+    videos:
+      - id: 0vuyoyMdbDo
+        start: 1008
+    citations: []
