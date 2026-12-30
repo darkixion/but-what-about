@@ -7,6 +7,8 @@ aka:
   - plant defence chemicals
   - carnivore diet
   - vegetables are bad for you
+  - most plants are poisonous
+  - almost all animals are edible
 aspects:
   - lectins-and-phytates
 shortAnswer: Plants do make defence chemicals. Yet across dozens of long-term studies, people who
@@ -47,3 +49,14 @@ rebuttals:
         result: confirmed
         read: abstract
         checkedOn: 2026-12-29
+  - headline: Most water is undrinkable too
+    body: Most of the water on Earth is salty or dirty, and nobody gives up water because of it. We
+      drink the kind we know is safe. Food plants are the same. Plenty of wild plants are poisonous,
+      but the ones in the shops aren't wild plants picked at random. Some animals are poisonous too.
+    kind: reasoning
+    videos:
+      - id: K-BOOWiyZrE
+        start: 183
+      - id: K-BOOWiyZrE
+        start: 214
+    citations: []

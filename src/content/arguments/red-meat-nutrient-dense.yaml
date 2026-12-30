@@ -1,0 +1,78 @@
+claim: Red meat is the most nutrient-dense food
+aka:
+  - nutrient density
+  - most nutritious food
+  - superfood
+  - steak has everything you need
+  - beef nutrients
+  - micronutrients
+  - meat is the perfect food
+aspects:
+  - carnivore-diet
+  - red-meat
+shortAnswer: Beef scores well, but dark leafy greens got the same top rating in a global comparison.
+  Beef has no fibre and very little calcium or folate. No single food covers everything, so the
+  whole diet is what matters.
+truePart:
+  kind: evidence
+  text: Beef is rich in iron, zinc and B12, and the body absorbs its iron well. The same comparison
+    rated it well above beans and lentils for the nutrients that people around the world most often
+    lack.
+  citations:
+    - source: beal-2022
+      for: Beef was rated very high for six nutrients people often lack, and pulses were rated lower.
+      citedBy: added
+      result: confirmed
+      read: full-text
+      checkedOn: 2026-12-30
+rebuttals:
+  - headline: Leafy greens got the same top rating
+    body: Researchers rated foods by how little you need to eat to get useful amounts of vitamin A,
+      folate, B12, calcium, iron and zinc. Dark leafy greens and beef were both in the top group,
+      along with liver, small dried fish, shellfish, eggs and milk. Fortified foods were left out.
+    kind: evidence
+    videos:
+      - id: kFK_DF3JX-c
+        start: 30
+      - id: kFK_DF3JX-c
+        start: 155
+    citations:
+      - source: beal-2022
+        for: Dark green leafy vegetables and beef were both rated very high for women of childbearing age.
+        citedBy: added
+        result: confirmed
+        read: full-text
+        note: Leafy greens contain no B12.
+        checkedOn: 2026-12-30
+  - headline: Beef is short of several things you need
+    body: By that study's figures, 100 g of beef has 8 mg of calcium and 4 μg of folate. The same weight
+      of dark leafy greens has 148 mg and 57 μg. When researchers planned four carnivore menus, all
+      of them fell short of vitamin C, calcium, magnesium and fibre.
+    kind: evidence
+    videos:
+      - id: kCnL2hKNHxo
+        start: 486
+    citations:
+      - source: beal-2022
+        for: Per 100 g, beef has 8 mg of calcium and 4 μg of folate, and dark leafy greens have 148 mg and
+          57 μg.
+        citedBy: added
+        result: confirmed
+        read: full-text
+        checkedOn: 2026-12-30
+      - source: goedeke-2024
+        for: Four carnivore meal plans fell short of thiamin, magnesium, calcium and vitamin C, with very
+          little fibre.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        checkedOn: 2026-12-30
+  - headline: Nobody lives on one food
+    body: A food can be rich in a nutrient without being the only place to find it. Vegans get iron and
+      zinc from beans, wholegrains, nuts and seeds, and B12 from fortified foods or a supplement.
+      The question is whether the whole diet covers what you need.
+    kind: reasoning
+    videos:
+      - id: kFK_DF3JX-c
+        start: 62
+    citations: []

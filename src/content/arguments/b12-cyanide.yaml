@@ -1,0 +1,57 @@
+claim: B12 supplements contain cyanide
+aka:
+  - cyanocobalamin
+  - cyanocobalamin is toxic
+  - synthetic B12 is poison
+  - methylcobalamin is better
+  - B12 tablets are dangerous
+aspects:
+  - vitamin-b12
+shortAnswer: They do, but far too little to harm you. A 1,000 μg tablet of cyanocobalamin holds
+  about 19 μg of cyanide. For a 70 kg adult, the European safety limit for one day is 1,400 μg.
+truePart:
+  kind: evidence
+  text: Cyanide makes up about 2% of cyanocobalamin, the form of B12 in many supplements. The European
+    limit covers a single day, because there was too little evidence to set one for long-term
+    intake. Other forms, such as methylcobalamin, contain none.
+  citations:
+    - source: pubchem-cyanocobalamin
+      for: Cyanocobalamin has a molecular weight of 1,355.4. Cyanide's is 26.0, or about 2% of that.
+      citedBy: video
+      result: confirmed
+      read: page
+      checkedOn: 2026-12-30
+    - source: efsa-cyanide-2019
+      for: The evidence was too limited to set a safety limit for long-term cyanide intake.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      checkedOn: 2026-12-30
+rebuttals:
+  - headline: You would need more than 70 tablets in a day
+    body: Whether something is poisonous depends on the dose. Foods such as linseed, cassava and almonds
+      contain substances that release cyanide too. The European Food Safety Authority's limit is 20
+      μg of cyanide per kilogram of body weight in a day. A 70 kg adult would have to take more than
+      70 tablets of 1,000 μg to reach it.
+    kind: evidence
+    videos:
+      - id: txeSzLIfgqg
+        start: 458
+      - id: txeSzLIfgqg
+        start: 489
+    citations:
+      - source: efsa-cyanide-2019
+        for: The safety limit for a single day is 20 μg of cyanide per kg of body weight, whatever food it
+          comes from.
+        citedBy: added
+        result: confirmed
+        read: full-text
+        note: The video uses a higher figure, for the dose that poisons people. The entry uses the safety
+          limit.
+        checkedOn: 2026-12-30
+      - source: pubchem-cyanocobalamin
+        for: About 2% of cyanocobalamin by weight is cyanide, so 1,000 μg contains about 19 μg.
+        citedBy: video
+        result: confirmed
+        read: page
+        checkedOn: 2026-12-30

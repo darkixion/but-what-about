@@ -1,0 +1,81 @@
+claim: Vegan food causes bloating and gut problems
+aka:
+  - IBS
+  - irritable bowel syndrome
+  - bloated
+  - wind
+  - gas
+  - farting
+  - beans give you gas
+  - FODMAP
+  - Crohn's disease
+  - colitis
+  - too much fibre
+  - I can't digest plants
+aspects:
+  - gut-health
+shortAnswer: Beans do give some people wind, but it usually settles within weeks. Bloating and pain
+  have many possible causes. The low-FODMAP diet, which did best in trials for irritable bowel
+  syndrome, can be vegan with some planning.
+truePart:
+  kind: evidence
+  text: In two trials, about half of people noticed more wind in their first week of daily pinto or
+    baked beans. By week eight it was about 1 in 15. In a French study, 106 long-term vegetarians
+    had more irritable bowel syndrome, though vegetarians overall didn't.
+  citations:
+    - source: winham-2011
+      for: Reports of more wind fell from 50% to 6% with pinto beans, and from 47% to 7% with baked beans,
+        over eight weeks.
+      citedBy: added
+      result: confirmed
+      read: full-text
+      note: The two trials were small, with 17 and 29 people.
+      checkedOn: 2026-12-30
+    - source: buscail-2017
+      for: Vegetarians overall had no higher risk of IBS, but the 106 who had been vegetarian for longest
+        had 2.6 times the odds.
+      citedBy: added
+      result: confirmed
+      read: full-text
+      note: This was a snapshot, so it can't show whether the diet or the IBS came first.
+      checkedOn: 2026-12-30
+rebuttals:
+  - headline: You can manage IBS on a vegan diet
+    body: Irritable bowel syndrome (IBS) often flares up with certain carbohydrates, known as FODMAPs,
+      in foods such as beans, onions and wheat. A diet low in them came out best in a review of 13
+      trials. Researchers measured 35 plant foods and found that 20 were low enough to fit,
+      including tempeh, seitan and canned coconut milk. Canning and pickling lowered the amount in
+      others. It takes planning, and a dietitian can help you find your triggers and still get
+      everything you need.
+    kind: evidence
+    videos:
+      - id: bY-0TxoK_J4
+        start: 583
+      - id: bY-0TxoK_J4
+        start: 1770
+    citations:
+      - source: tuck-2018
+        for: Twenty of 35 plant-based foods were low in FODMAPs, and canning and pickling cut the amount
+          most.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        checkedOn: 2026-12-30
+      - source: black-2022
+        for: A low-FODMAP diet ranked first for easing IBS symptoms across 13 trials.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        checkedOn: 2026-12-30
+  - headline: See a doctor before you blame your diet
+    body: Pain, bloating and urgent trips to the toilet have many possible causes, and some of them need
+      treatment. Danny Ishay had severe symptoms while he was vegan. Tests showed that he had
+      Crohn's disease, and medicine brought it under control. His first symptoms came before he went
+      vegan.
+    kind: reasoning
+    videos:
+      - id: bY-0TxoK_J4
+        start: 460
+      - id: bY-0TxoK_J4
+        start: 613
+    citations: []

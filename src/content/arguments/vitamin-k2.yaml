@@ -1,0 +1,73 @@
+claim: Vegans don't get vitamin K2
+aka:
+  - vitamin K
+  - menaquinone
+  - MK-4
+  - MK-7
+  - K2 is only in animal foods
+  - natto
+  - goose liver
+  - calcium in the arteries
+  - strong teeth and jaws
+aspects:
+  - vitamin-k
+shortAnswer: Your body turns some of the vitamin K1 in leafy greens into K2. Europe's food safety
+  authority sets a daily target for K1 only, because it found too little evidence to set one for K2.
+truePart:
+  kind: evidence
+  text: Apart from fermented foods such as natto, K2 comes mostly from animal foods. A Dutch study
+    linked K2, but not K1, with fewer deaths from heart disease. A larger Danish study linked both
+    with less artery disease. Few studies have measured vitamin K in vegans.
+  citations:
+    - source: geleijnse-2004
+      for: People with the highest K2 intake had 57% fewer deaths from coronary heart disease than those
+        with the lowest. K1 showed no link.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      checkedOn: 2026-12-30
+    - source: bellinge-2021
+      for: The highest K1 intakes went with 21% fewer hospital stays for artery disease, and the highest
+        K2 intakes with 14% fewer.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      checkedOn: 2026-12-30
+rebuttals:
+  - headline: The official target is for K1, which is in leafy greens
+    body: The European Food Safety Authority reviewed vitamin K in 2017 and set a daily target of 70 μg
+      of K1 for adults. It found that the evidence on K2 was too thin to set a target. It also noted
+      that people turn some K1 into MK-4, the kind of K2 found in meat and eggs.
+    kind: evidence
+    videos:
+      - id: U6Ak7a13pSQ
+        start: 1265
+      - id: xhEstYpyhvc
+        start: 616
+    citations:
+      - source: efsa-vitamin-k-2017
+        for: The daily target covers K1 only, at 70 μg for adults, and people make MK-4 from K1.
+        citedBy: added
+        result: confirmed
+        read: full-text
+        checkedOn: 2026-12-30
+  - headline: Fermented soya has the kind that is absorbed best
+    body: Natto, a Japanese dish of fermented soya beans, is exceptionally rich in MK-7, another kind of
+      K2. In a trial, women took the same dose of MK-7 and of MK-4, the kind found in meat and eggs.
+      MK-7 stayed in their blood for two days. MK-4 never showed up.
+    kind: evidence
+    videos:
+      - id: u640WKiB0zs
+        start: 1626
+      - id: U6Ak7a13pSQ
+        start: 1295
+    citations:
+      - source: sato-2012
+        for: A 420 μg dose of MK-7 was well absorbed, and the same dose of MK-4 could not be detected in the
+          blood.
+        citedBy: video
+        result: confirmed
+        read: full-text
+        note: The trial used purified vitamins in capsules, not food. The lead author works for the company
+          that prepared them.
+        checkedOn: 2026-12-30

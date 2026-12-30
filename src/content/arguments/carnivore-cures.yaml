@@ -1,0 +1,100 @@
+claim: The carnivore diet cured my illness
+aka:
+  - carnivore diet
+  - lion diet
+  - autoimmune disease
+  - all-meat diet
+  - meat healed me
+  - arthritis
+  - Mikhaila Peterson
+  - plants made me ill
+  - meat-only diet
+aspects:
+  - carnivore-diet
+shortAnswer: Some people do feel better on it, but it hasn't been properly tested. A 2026 review
+  found only nine studies, with no control groups. Any strict diet can help if it cuts out a food
+  that was causing trouble.
+truePart:
+  kind: evidence
+  text: Ten people with Crohn's disease or ulcerative colitis reported big improvements on very
+    low-carb diets, mostly meat. The researchers only looked for people who had improved, so nobody
+    knows how many others tried it and didn't.
+  citations:
+    - source: norwitz-2024
+      for: Ten people with inflammatory bowel disease improved on ketogenic diets, most of them carnivore
+        diets.
+      citedBy: added
+      result: confirmed
+      read: full-text
+      note: People were found through social media, and only those who had responded to the diet were
+        included.
+      checkedOn: 2026-12-30
+rebuttals:
+  - headline: Most of the evidence is people's own accounts
+    body: In the largest study, 2,029 people who had stuck to the diet for at least six months filled in
+      an online survey. Nearly all said their health had improved. The authors warn that people who
+      felt worse had probably given up, so the survey would have missed them.
+    kind: evidence
+    videos:
+      - id: wMNbbxhsLBw
+        start: 30
+      - id: U6Ak7a13pSQ
+        start: 1204
+    citations:
+      - source: lennerz-2021
+        for: 95% reported better overall health, but people who had bad effects had probably stopped and
+          were not counted.
+        citedBy: added
+        result: confirmed
+        read: full-text
+        checkedOn: 2026-12-30
+      - source: lietz-2026
+        for: Nine human studies were found, with small samples, short durations and no control groups.
+        citedBy: added
+        result: confirmed
+        read: full-text
+        checkedOn: 2026-12-30
+  - headline: A vegan elimination diet helped people with arthritis
+    body: In a trial, 44 people with rheumatoid arthritis went vegan, then cut out more foods and
+      brought them back one at a time. On average, their swollen joints fell from 7.0 to 3.3. While
+      they took a placebo instead, there was no improvement. Cutting foods out may be what helps,
+      whether or not the diet includes meat.
+    kind: evidence
+    videos:
+      - id: U6Ak7a13pSQ
+        start: 1204
+    citations:
+      - source: barnard-2025
+        for: Swollen joints fell from 7.0 to 3.3 during the vegan elimination diet and did not improve with
+          the placebo.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        note: A small trial, run by a group that promotes vegan diets. Joints were worse at the start of the
+          diet phase, and some people also changed their medicine.
+        checkedOn: 2026-12-30
+  - headline: The diet has its own risks
+    body: Among people in the survey who gave their results, LDL cholesterol was typically 172 mg/dL
+      (4.4 mmol/L), which the authors call markedly raised. Four sample carnivore menus fell short
+      of vitamin C, calcium, magnesium and fibre. Whatever diet you try, talk to your doctor before
+      you stop taking a medicine.
+    kind: evidence
+    videos:
+      - id: P5764oy7ltk
+        start: 519
+      - id: kCnL2hKNHxo
+        start: 486
+    citations:
+      - source: lennerz-2021
+        for: LDL cholesterol was markedly raised, at 172 mg/dL, in people who reported current results.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        checkedOn: 2026-12-30
+      - source: goedeke-2024
+        for: Four carnivore meal plans fell short of thiamin, magnesium, calcium and vitamin C, with very
+          little fibre.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        checkedOn: 2026-12-30

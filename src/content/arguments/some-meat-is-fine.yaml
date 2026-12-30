@@ -1,0 +1,84 @@
+claim: A healthy diet with some meat is just as good
+aka:
+  - balanced diet
+  - everything in moderation
+  - flexitarian
+  - pescatarian
+  - Mediterranean diet
+  - a little meat won't hurt
+  - vegans are only healthier than people who eat junk food
+aspects:
+  - overall-health
+shortAnswer: For your health, it may be close. In one long-term study, people who ate fish but no
+  other meat did about as well as vegans. That makes meat a choice, not something your body needs.
+truePart:
+  kind: evidence
+  text: This is largely true. Among 73,000 Adventists, people who ate fish but no other meat were 19%
+    less likely to die than meat eaters. For vegans it was 15%, which could be chance. In the UK,
+    vegetarians and similar meat eaters had similar death rates.
+  citations:
+    - source: orlich-2013
+      for: Compared with meat eaters, the risk of death was 19% lower in people who ate fish but no other
+        meat, and 15% lower in vegans.
+      citedBy: video
+      result: partly
+      read: full-text
+      note: The video calls the vegan result significant for men and women together. In the paper it was
+        significant only for men.
+      checkedOn: 2026-12-30
+    - source: appleby-2016
+      for: Death rates were similar in UK vegetarians and comparable meat eaters.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      checkedOn: 2026-12-30
+rebuttals:
+  - headline: The vegan twins did better, though both diets were healthy
+    body: Stanford researchers gave 22 pairs of identical twins healthy diets for eight weeks, one twin
+      vegan and the other with meat. Both were told to eat plenty of vegetables and few processed
+      foods. The vegan twins' LDL cholesterol fell by 14 mg/dL (0.36 mmol/L) more, and they lost 1.9
+      kg more.
+    kind: evidence
+    videos:
+      - id: XSSx9ErITUI
+        start: 93
+      - id: XSSx9ErITUI
+        start: 217
+    citations:
+      - source: landry-2023
+        for: On healthy diets, the vegan twins had larger drops in LDL cholesterol, fasting insulin and
+          weight.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        note: The study lasted eight weeks, and the vegan twins also ate fewer calories.
+        checkedOn: 2026-12-30
+  - headline: Cholesterol was higher on chicken as well as beef
+    body: In a trial, 113 people ate diets based on red meat, white meat or non-meat protein for four
+      weeks each. LDL cholesterol was higher on both kinds of meat than on the non-meat diet. That
+      was true whether the diets were high or low in saturated fat.
+    kind: evidence
+    videos:
+      - id: Jt4SHX6i05I
+        start: 518
+      - id: Jt4SHX6i05I
+        start: 548
+    citations:
+      - source: bergeron-2019
+        for: LDL cholesterol was higher with red and white meat than with non-meat protein, whatever the
+          level of saturated fat.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        note: Most of the difference was in large LDL particles. The number of small and medium ones didn't
+          change.
+        checkedOn: 2026-12-30
+  - headline: Being healthy either way takes health out of it
+    body: If you can be healthy with or without meat, health is no longer a reason to eat it. The choice
+      then comes down to other things, such as what happens to the animals and how much land and
+      water their food takes.
+    kind: reasoning
+    videos:
+      - id: Nu3J_qmGfTo
+        start: 547
+    citations: []

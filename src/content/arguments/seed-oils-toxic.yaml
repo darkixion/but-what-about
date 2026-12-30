@@ -1,0 +1,94 @@
+claim: Vegan food is full of toxic seed oils
+aka:
+  - vegetable oils are poison
+  - canola oil
+  - rapeseed oil
+  - sunflower oil
+  - omega-6
+  - linoleic acid
+  - seed oils cause inflammation
+  - butter is healthier
+  - oil in oat milk
+aspects:
+  - seed-oils
+  - cholesterol
+shortAnswer: Trials haven't shown that they cause inflammation. In large studies, people who used
+  the most plant oils were less likely to die early, and people who ate the most butter were more
+  likely to.
+truePart:
+  kind: evidence
+  text: In an old US trial, swapping animal fat for corn oil lowered cholesterol but didn't save
+    lives. A Cochrane review found that more omega-6 fat made little or no difference to deaths.
+    These oils are also in many fried and ultra-processed foods.
+  citations:
+    - source: ramsden-2016
+      for: Replacing saturated fat with corn oil lowered cholesterol but did not reduce deaths.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      checkedOn: 2026-12-30
+    - source: hooper-2018
+      for: Eating more omega-6 fat may make little or no difference to deaths from any cause.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      note: The reviewers rated this evidence as low quality.
+      checkedOn: 2026-12-30
+rebuttals:
+  - headline: Trials found no rise in inflammation
+    body: Most worries about seed oils are about linoleic acid, an omega-6 fat. A review of 15
+      randomised trials in healthy people found almost no evidence that eating more of it raises
+      markers of inflammation. A later review of 30 trials found the same overall, though one marker
+      may rise when people eat a lot more.
+    kind: evidence
+    videos:
+      - id: 5QYd7CA9lgM
+        start: 703
+    citations:
+      - source: johnson-2012
+        for: Across 15 trials in healthy people, more linoleic acid did not raise inflammatory markers.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        checkedOn: 2026-12-30
+      - source: su-2017
+        for: Across 30 trials, more linoleic acid had no significant effect on inflammatory markers.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        note: C-reactive protein may rise when linoleic acid intake goes up a lot.
+        checkedOn: 2026-12-30
+  - headline: Plant oils come out better than butter
+    body: Researchers followed 221,000 US adults for up to 33 years. Those who ate the most plant oils
+      were 16% less likely to die during the study than those who ate the least. Those who ate the
+      most butter were 15% more likely to. A study of 521,000 people also found lower death rates
+      where rapeseed, corn or olive oil took the place of butter.
+    kind: evidence
+    videos:
+      - id: 5QYd7CA9lgM
+        start: 673
+    citations:
+      - source: zhang-2025
+        for: The highest plant oil intakes went with a 16% lower risk of death, and the highest butter
+          intakes with a 15% higher risk.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        note: Olive oil was counted as a plant oil. Rapeseed and soya oil were each linked with lower risk
+          too.
+        checkedOn: 2026-12-30
+      - source: zhang-2021
+        for: Replacing butter with canola, corn or olive oil went with lower death rates.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        checkedOn: 2026-12-30
+  - headline: Vegan food doesn't have to contain much oil
+    body: Beans, grains, vegetables, fruit and nuts have no seed oil added. You can cook with olive oil,
+      or with none at all. Crisps, chips and takeaways are often fried in seed oil whether they are
+      vegan or not.
+    kind: reasoning
+    videos:
+      - id: 5QYd7CA9lgM
+        start: 918
+    citations: []

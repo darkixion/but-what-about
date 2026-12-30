@@ -6,6 +6,7 @@ aka:
   - forward-facing eyes
   - stomach acid
   - our ancestors ate meat
+  - we have the stomach acid of a carnivore
 aspects:
   - nature-and-evolution
 shortAnswer: Humans can eat meat, and our ancestors did. That shows we're able to, not that we have
@@ -38,3 +39,20 @@ rebuttals:
       - id: YJtSoZPgaz0
         start: 124
     citations: []
+  - headline: Stomach acid doesn't settle it
+    body: Human stomachs are very acidic, with a pH of about 1.5. That is closer to scavengers than to
+      most plant eaters, and it may be a sign that our ancestors ate old meat. But a review of 68
+      species put beavers at 1.7 and rabbits at 1.9, and both live on plants. Strong acid helps to
+      kill germs. It doesn't show what we need to eat today.
+    kind: evidence
+    videos:
+      - id: u640WKiB0zs
+        start: 2853
+    citations:
+      - source: beasley-2015
+        for: Average stomach pH was 1.5 in humans, 1.7 in beavers and 1.9 in rabbits.
+        citedBy: added
+        result: confirmed
+        read: full-text
+        note: The video gives rabbits a pH of 1.6 and names no source.
+        checkedOn: 2026-12-30

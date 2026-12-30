@@ -1,0 +1,104 @@
+claim: Nutrition studies only show links, so they prove nothing
+aka:
+  - observational studies
+  - epidemiology
+  - correlation isn't causation
+  - correlation does not equal causation
+  - healthy user bias
+  - food questionnaires
+  - nutrition science is weak
+  - no randomised trials
+aspects:
+  - overall-health
+  - red-meat
+shortAnswer: A link on its own isn't proof, but that doesn't make it worthless. When researchers
+  matched long-term studies with randomised trials on the same questions, the results were close on
+  average. Vegan diets have also been tested in trials.
+truePart:
+  kind: evidence
+  text: One study of this kind can't prove a cause. Vegetarians in these studies often smoke less and
+    exercise more, and researchers can't allow for everything. The BMJ team warned that any single
+    comparison could still be well out, in either direction.
+  citations:
+    - source: orlich-2013
+      for: Vegetarians tended to smoke less, drink less alcohol, exercise more and be thinner than meat
+        eaters.
+      citedBy: added
+      result: confirmed
+      read: full-text
+      checkedOn: 2026-12-30
+    - source: schwingshackl-2021
+      for: Important differences or bias in individual comparisons can't be ruled out.
+      citedBy: added
+      result: confirmed
+      read: full-text
+      checkedOn: 2026-12-30
+rebuttals:
+  - headline: Long-term studies and trials mostly agree
+    body: A team writing in the BMJ matched the two kinds of study on 97 questions about diet and
+      health. Together they covered more than 950 trials and 750 long-term studies. On average the
+      results differed by little. When both kinds looked at what people ate, the results were almost
+      the same. The biggest gaps came from matching supplements in trials with nutrient levels in
+      people's blood.
+    kind: evidence
+    videos:
+      - id: 6wVlA4QXKTQ
+        start: 92
+      - id: 6wVlA4QXKTQ
+        start: 245
+    citations:
+      - source: schwingshackl-2021
+        for: Across 97 matched questions, results from trials and long-term studies differed by little on
+          average.
+        citedBy: video
+        result: confirmed
+        read: full-text
+        note: The video says the results agreed in 69% of cases. In the paper, that figure describes how
+          closely the study questions matched, not the results.
+        checkedOn: 2026-12-30
+      - source: beyerbach-2022
+        for: In 49 comparisons, 88% of the results from trials and long-term studies were statistically
+          compatible.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        note: On a second measure, which looked at the whole range of each estimate, only 24% agreed.
+        checkedOn: 2026-12-30
+  - headline: Vegan diets have been tested in trials too
+    body: Researchers have pooled 30 trials that compared vegetarian or vegan diets with diets that
+      included meat. The plant-based diets lowered LDL cholesterol by 0.30 mmol/L more. In a
+      separate trial, one of each pair of identical twins went vegan, and that twin's LDL
+      cholesterol fell further.
+    kind: evidence
+    videos:
+      - id: j1UZ_w5t20U
+        start: 0
+      - id: XSSx9ErITUI
+        start: 217
+    citations:
+      - source: koch-2023
+        for: Across 30 randomised trials, vegetarian and vegan diets lowered LDL cholesterol by 0.30 mmol/L
+          more than diets with meat.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        checkedOn: 2026-12-30
+      - source: landry-2023
+        for: The vegan twins had a larger drop in LDL cholesterol after eight weeks.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        note: The study lasted eight weeks and involved 22 pairs of twins.
+        checkedOn: 2026-12-30
+  - headline: There is no 50-year trial of smoking either
+    body: You can't pick thousands of people and make them smoke, or eat a set diet, for 50 years.
+      Nobody doubts that smoking causes cancer, and much of that evidence comes from following
+      people over time. Diet has to be judged in the same way. It also isn't fair to dismiss these
+      studies when they favour plants and then quote them when they favour meat.
+    kind: reasoning
+    videos:
+      - id: K7TzYd1Am5Y
+        start: 122
+      - id: K7TzYd1Am5Y
+        start: 1439
+    citations: []
