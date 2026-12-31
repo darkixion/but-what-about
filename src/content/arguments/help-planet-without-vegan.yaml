@@ -1,0 +1,51 @@
+claim: I can help the planet without going vegan
+aka:
+  - sustainable meat
+  - eat less meat
+  - veganism is about the environment
+  - flexitarian
+  - reducetarian
+  - Meat Free Monday
+  - local meat
+  - farming could be sustainable
+  - environmental vegans
+aspects:
+  - climate
+  - animal-rights
+shortAnswer: You can, and it's worth doing. But veganism is about animals more than the planet. If
+  meat had no footprint at all, it would still mean using and killing animals when most of us don't
+  need to.
+truePart:
+  kind: evidence
+  text: Eating less meat makes a real difference. In a UK study of 55,504 people, those who ate a
+    little meat had at least 30% less impact than those who ate a lot, on most measures. Vegan diets
+    caused about a quarter of the emissions of high-meat diets.
+  citations:
+    - source: scarborough-2023
+      for: On most measures, low and high meat eaters differed by at least 30%. Vegans' emissions were
+        25.1% of those of high meat eaters.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      checkedOn: 2026-12-31
+rebuttals:
+  - headline: It answers a different question
+    body: Veganism is an objection to using and killing animals. The environment is a good reason to
+      change what you eat, but it's a separate one. A perfectly sustainable farm would solve the
+      environmental problem and leave the vegan one exactly where it was.
+    kind: reasoning
+    videos:
+      - id: Nu3J_qmGfTo
+        start: 150
+      - id: Nu3J_qmGfTo
+        start: 180
+    citations: []
+  - headline: Sustainable isn't the same as right
+    body: If someone found a sustainable way to harm people, we wouldn't say that made it acceptable.
+      Whether something can be kept up for ever and whether it should be done at all are two
+      different questions. Vegans think that the second one applies to animals too.
+    kind: reasoning
+    videos:
+      - id: Nu3J_qmGfTo
+        start: 484
+    citations: []

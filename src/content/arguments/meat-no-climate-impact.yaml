@@ -55,3 +55,14 @@ rebuttals:
         result: confirmed
         read: abstract
         checkedOn: 2026-12-29
+  - headline: Veganism doesn't depend on the climate
+    body: Vegans object to meat because an animal is used and killed for it. That would be just as true
+      if meat caused no emissions at all. The smaller footprint is a good reason to eat this way,
+      but it isn't the main reason to be vegan.
+    kind: reasoning
+    videos:
+      - id: Nu3J_qmGfTo
+        start: 150
+      - id: Nu3J_qmGfTo
+        start: 180
+    citations: []

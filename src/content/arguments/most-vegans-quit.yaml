@@ -64,3 +64,22 @@ rebuttals:
         read: page
         note: The video gives a much lower figure for health. This one is from the survey's own summary.
         checkedOn: 2026-12-29
+  - headline: People who do it for the animals seem to stay
+    body: The survey asked about diet, not about veganism as a whole. Of the people still on the diet,
+      68% gave protecting animals as a reason. Of those who had stopped, 27% did. Among people who
+      had stopped, health was the only reason that most of them gave for starting.
+    kind: evidence
+    videos:
+      - id: nl89ShdLVPQ
+        start: 93
+      - id: nl89ShdLVPQ
+        start: 184
+    citations:
+      - source: faunalytics-2014
+        for: 68% of current vegetarians and vegans, and 27% of former ones, said that animal protection was
+          a reason.
+        citedBy: video
+        result: confirmed
+        read: full-text
+        note: People who had stopped may have played down the reasons they once had, as the report says.
+        checkedOn: 2026-12-31

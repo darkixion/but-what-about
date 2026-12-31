@@ -16,7 +16,7 @@ shortAnswer: It would mean less cropland, not more. Farm animals eat a large sha
 truePart:
   kind: reasoning
   text: Growing one crop over a huge area, year after year, can wear out the soil and leave little
-    room for wildlife. Vegans eat plenty of food grown that way. Going vegan doesn't fix how crops
+    room for wildlife. Vegans eat plenty of food grown that way. A vegan diet doesn't fix how crops
     are farmed, only how many are needed.
   citations: []
 rebuttals:
@@ -71,3 +71,14 @@ rebuttals:
         note: The figure was 37% with a second method of measuring it. One author has had funding from
           Danone and a plant-based meat company for other work.
         checkedOn: 2026-12-30
+  - headline: Better farming and veganism can go together
+    body: Rotating crops, looking after the soil and leaving room for wildlife would all make farming
+      better, and vegans can ask for them too. None of that needs animals to be killed. Faults in
+      the way we grow plants aren't a reason to eat animals.
+    kind: reasoning
+    videos:
+      - id: Nu3J_qmGfTo
+        start: 150
+      - id: Nu3J_qmGfTo
+        start: 180
+    citations: []

@@ -40,3 +40,14 @@ rebuttals:
         read: page
         note: These are world averages. Rainfall makes a big difference locally.
         checkedOn: 2026-12-29
+  - headline: Water isn't why vegans avoid dairy
+    body: Dairy cows are made pregnant again and again, lose their calves and are killed when they stop
+      being profitable. That's the objection to milk. If almond milk did use more water than dairy,
+      the answer would be a different plant milk, not cow's milk.
+    kind: reasoning
+    videos:
+      - id: Nu3J_qmGfTo
+        start: 150
+      - id: Nu3J_qmGfTo
+        start: 180
+    citations: []

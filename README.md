@@ -1,6 +1,6 @@
 # But What About
 
-A well-planned vegan diet is a healthy choice for adults. This site takes the common arguments against veganism one at a time, each with a short answer, the part that is true, the rebuttals and the studies behind them.
+Veganism means avoiding using or harming animals, as far as is practical, and a well-planned vegan diet is a healthy choice for adults. This site takes the common arguments against veganism one at a time, each with a short answer, the part that is true, the rebuttals and the studies behind them.
 
 Live at https://darkixion.github.io/but-what-about/
 

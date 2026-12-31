@@ -32,7 +32,7 @@ Every rebuttal on the site comes from one of these videos.
 | [White Vegans Are The Worst? (Responding to Imani Barbarin)](https://www.youtube.com/watch?v=ML7gsRhjdPQ) | 2023-11-06 | animal-rights, farmers, other-causes, vegan-stereotypes |
 | [ANTI-VEGANS COPING OVER NEW VEGAN TWIN STUDY! (DEBUNKED)](https://www.youtube.com/watch?v=XSSx9ErITUI) | 2023-12-18 | overall-health, red-meat |
 | [VEGAN NON-STOP ROASTING RIGHT WING MEAT-EATER IN DEBATE!](https://www.youtube.com/watch?v=6-xrxrhXUuU) | 2023-12-22 | hunting |
-| [Did This Cornell Professor Just Debunk Veganism?](https://www.youtube.com/watch?v=Nu3J_qmGfTo) | 2024-01-23 | overall-health |
+| [Did This Cornell Professor Just Debunk Veganism?](https://www.youtube.com/watch?v=Nu3J_qmGfTo) | 2024-01-23 | animal-rights, climate, grazing, land-use, overall-health, soil, soya, soya-and-deforestation, water |
 | [JOE ROGAN THINKS B12 SUPPLEMENTS ARE TOXIC! (Debunked)](https://www.youtube.com/watch?v=txeSzLIfgqg) | 2024-02-02 | vitamin-b12 |
 | [These Anti-Vegan Arguments Are Actually Challenging! (Please Help)](https://www.youtube.com/watch?v=je7q1iKgpEc) | 2024-02-12 | hunting |
 | [Shawn Baker Responds to Dr. Matthew Nagra! (Full Response)](https://www.youtube.com/watch?v=K7TzYd1Am5Y) | 2024-02-28 | overall-health, red-meat |

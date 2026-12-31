@@ -73,3 +73,14 @@ rebuttals:
         result: confirmed
         read: abstract
         checkedOn: 2026-12-29
+  - headline: A greener farm still kills the animals
+    body: Imagine that grass-fed beef had no footprint at all. The cattle would still be killed young,
+      for food that most of us don't need. That is the vegan objection to it, and better grazing
+      doesn't answer it.
+    kind: reasoning
+    videos:
+      - id: Nu3J_qmGfTo
+        start: 150
+      - id: Nu3J_qmGfTo
+        start: 180
+    citations: []

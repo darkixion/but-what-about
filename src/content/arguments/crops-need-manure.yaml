@@ -81,3 +81,14 @@ rebuttals:
         result: confirmed
         read: page
         checkedOn: 2026-12-30
+  - headline: Manure isn't a reason to kill animals
+    body: Suppose crops really did need manure. Cows, pigs and chickens produce it while they're alive.
+      Needing manure wouldn't explain why the animals have to be bred in such numbers, kept as they
+      are and then killed for meat.
+    kind: reasoning
+    videos:
+      - id: Nu3J_qmGfTo
+        start: 150
+      - id: Nu3J_qmGfTo
+        start: 180
+    citations: []

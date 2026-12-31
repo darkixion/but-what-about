@@ -37,11 +37,13 @@ test.describe('search', () => {
   });
 });
 
-test('the home page opens with the case for vegan health, and steps aside for results', async ({ page }) => {
+test('the home page says what veganism is and that the diet is healthy, and steps aside for results', async ({ page }) => {
   await page.goto(at('/'));
-  const intro = page.getByText('A well-planned vegan diet is a healthy choice for adults.');
+  const intro = page.getByText('Veganism means avoiding using or harming animals, as far as is practical.');
   await expect(intro).toBeVisible();
-  await expect(page.getByRole('link', { name: 'See the evidence' })).toHaveAttribute('href', at('/arguments/vegan-diet-unhealthy'));
+  await expect(page.getByText('a well-planned vegan diet is a healthy choice for adults')).toBeVisible();
+  await expect(page.getByRole('link', { name: 'What veganism means' })).toHaveAttribute('href', at('/how-this-works#veganism'));
+  await expect(page.getByRole('link', { name: 'see the evidence on health' })).toHaveAttribute('href', at('/arguments/vegan-diet-unhealthy'));
   await page.getByLabel(search).fill('protein');
   await expect(page.getByText(content.arguments['not-enough-protein']!.shortAnswer)).toBeVisible();
   await expect(intro).toBeHidden();
@@ -144,6 +146,8 @@ test('the method page is open about its limits', async ({ page }) => {
   await expect(main).toContainText('mostly from abstracts');
   await expect(main).toContainText('mainly from vegan creators');
   await expect(main).toContainText('This site makes the case for veganism');
+  await expect(main.getByRole('heading', { name: 'What veganism means' })).toHaveAttribute('id', 'veganism');
+  await expect(main).toContainText('The environment is a separate question');
   await expect(main).toContainText('not medical advice');
 });
 

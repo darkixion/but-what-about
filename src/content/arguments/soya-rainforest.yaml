@@ -48,3 +48,14 @@ rebuttals:
         read: page
         note: Our World in Data now marks this 2021 article as outdated.
         checkedOn: 2026-12-29
+  - headline: Avoiding soya is no reason to eat animals
+    body: Anyone worried about soya can eat other beans, lentils or nuts, or choose soya grown
+      elsewhere. Even if vegan food did drive this deforestation, that would be a reason to change
+      the crop. It wouldn't make it right to kill animals.
+    kind: reasoning
+    videos:
+      - id: Nu3J_qmGfTo
+        start: 150
+      - id: Nu3J_qmGfTo
+        start: 180
+    citations: []
