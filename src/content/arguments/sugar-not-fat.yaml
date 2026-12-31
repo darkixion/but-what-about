@@ -1,0 +1,65 @@
+claim: Sugar causes heart disease, not saturated fat
+aka:
+  - the sugar industry paid scientists
+  - saturated fat is fine
+  - butter is back
+  - Ancel Keys
+  - sugar industry conspiracy
+  - fat was blamed for sugar
+aspects:
+  - cholesterol
+shortAnswer: Too much of either is bad for you. The sugar industry did fund a review that blamed fat
+  in the 1960s. But trials have tested saturated fat directly, and cutting down led to 17% fewer
+  heart and circulation problems.
+truePart:
+  kind: evidence
+  text: The industry set the aim of that review, chose papers for it and saw drafts, and its role was
+    kept quiet. Sugar does harm too. In a US study, people who ate the most added sugar were more
+    likely to die of heart disease.
+  citations:
+    - source: kearns-2016
+      for: The Sugar Research Foundation set the review's objective, supplied articles and received
+        drafts, and its role was not disclosed.
+      citedBy: video
+      result: confirmed
+      read: full-text
+      checkedOn: 2026-12-31
+    - source: yang-2014
+      for: Higher added sugar intake went with more deaths from heart and circulatory disease.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      checkedOn: 2026-12-31
+rebuttals:
+  - headline: The case doesn't rest on that review
+    body: A Cochrane review combined 15 trials with more than 56,000 people. Eating less saturated fat
+      for at least two years cut heart attacks, strokes and similar problems by 17%. The bigger the
+      cut, the bigger the benefit. It made little or no difference to the number of deaths.
+    kind: evidence
+    videos:
+      - id: 1i3VeVp0aoo
+        start: 122
+    citations:
+      - source: hooper-2020
+        for: Eating less saturated fat cut cardiovascular events by 17%, with little or no effect on deaths.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        checkedOn: 2026-12-31
+  - headline: Slanted isn't the same as made up
+    body: The researchers who uncovered the payments don't say that anyone faked results. They describe
+      an industry paying for a review that played down the evidence against sugar. That's a good
+      reason to be wary of who pays for studies, including the meat, egg and dairy industries.
+    kind: evidence
+    videos:
+      - id: 1i3VeVp0aoo
+        start: 31
+    citations:
+      - source: kearns-2016
+        for: The industry paid for research that cast doubt on the harms of sugar and promoted fat as the
+          culprit.
+        citedBy: video
+        result: confirmed
+        read: full-text
+        note: We searched the paper and found no claim that data were falsified.
+        checkedOn: 2026-12-31

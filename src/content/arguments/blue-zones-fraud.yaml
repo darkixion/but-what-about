@@ -1,0 +1,71 @@
+claim: The blue zones are a fraud
+aka:
+  - blue zones debunked
+  - Okinawa
+  - Sardinia
+  - Ikaria
+  - centenarians
+  - pension fraud
+  - Ig Nobel
+  - blue zones eat meat
+aspects:
+  - overall-health
+shortAnswer: Some records of very old people are wrong, and researchers still argue about blue
+  zones. But the case for vegan diets doesn't depend on them. It comes from trials, and from studies
+  that follow people for years.
+truePart:
+  kind: evidence
+  text: A researcher found that records of extreme old age cluster in poor areas and on suspicious
+    birth dates, which suggests mistakes and fraud. Most people in the blue zones weren't vegan
+    either.
+  citations:
+    - source: newman-2019
+      for: Records of extreme age are concentrated in poorer regions and on birth dates divisible by five,
+        which suggests error and fraud.
+      citedBy: video
+      result: confirmed
+      read: abstract
+      note: This is a preprint, which means it had not been checked by other scientists when it was
+        posted.
+      checkedOn: 2026-12-31
+rebuttals:
+  - headline: Okinawa's records held up
+    body: In 2010 the Japanese government went looking for people over 100 who were on the books but
+      couldn't be found. It found 584 across the country, out of about 44,000. In Okinawa it found
+      none out of 922. An earlier study that checked ages there also found the records reliable.
+    kind: evidence
+    videos:
+      - id: 4NKT_Eu0BEI
+        start: 302
+      - id: 4NKT_Eu0BEI
+        start: 333
+    citations:
+      - source: saito-2012
+        for: Of 584 missing centenarians in Japan, none of the 922 registered in Okinawa was missing.
+        citedBy: video
+        result: confirmed
+        read: full-text
+        checkedOn: 2026-12-31
+      - source: willcox-2008
+        for: The high number of centenarians reported in Okinawa was found to be valid.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        checkedOn: 2026-12-31
+  - headline: Other evidence points the same way
+    body: You can take the blue zones away completely. A review of studies that followed more than two
+      million people found that those with the most plant-based diets were 16% less likely to die
+      during the study. Those people came from ordinary populations, and their ages weren't in
+      doubt.
+    kind: evidence
+    videos:
+      - id: 4NKT_Eu0BEI
+        start: 794
+    citations:
+      - source: wang-2023
+        for: The most plant-based diets went with a 16% lower risk of death from any cause.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        note: These diets were mostly plants. Most of the people were not vegan.
+        checkedOn: 2026-12-31

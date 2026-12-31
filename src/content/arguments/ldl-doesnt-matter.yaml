@@ -71,3 +71,23 @@ rebuttals:
         result: confirmed
         read: abstract
         checkedOn: 2026-12-29
+  - headline: High-fat, low-carb diets went with more heart attacks
+    body: A UK study compared 305 people on a low-carb, high-fat diet with 1,220 people eating normally.
+      More of the low-carb group had very high LDL cholesterol. Over about 12 years, they were
+      roughly twice as likely to have a heart attack, a stroke or a similar problem, after allowing
+      for weight, smoking, diabetes and blood pressure.
+    kind: evidence
+    videos:
+      - id: OE-nrBkb2pw
+        start: 31
+      - id: OE-nrBkb2pw
+        start: 61
+    citations:
+      - source: iatan-2024
+        for: People on a low-carb, high-fat diet had 2.18 times the risk of major cardiovascular events.
+        citedBy: video
+        result: confirmed
+        read: full-text
+        note: Some people recorded their food for only one day, and "low-carb" allowed up to 100 g of
+          carbohydrate a day. The study shows a link.
+        checkedOn: 2026-12-31

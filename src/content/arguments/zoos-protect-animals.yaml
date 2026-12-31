@@ -1,0 +1,86 @@
+claim: Zoos protect animals
+aka:
+  - zoos save endangered species
+  - conservation
+  - breeding programmes
+  - zoos are educational
+  - aquariums
+  - safari parks
+aspects:
+  - zoos
+shortAnswer: Some zoos have helped to save species. But most of the kinds of animal kept in zoos
+  aren't threatened, and they spend their lives in enclosures for people to look at. Wild animals
+  can be protected where they live.
+truePart:
+  kind: evidence
+  text: The Arabian oryx died out in the wild and was brought back using animals bred in zoos and
+    private collections. Zoos have also improved. Elephants in them live longer than they did in the
+    past.
+  citations:
+    - source: al-rawahi-2022
+      for: The Arabian oryx was rescued from extinction in the wild by captive breeding in zoos and
+        private collections.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      checkedOn: 2026-12-31
+    - source: scherer-2023
+      for: Adult elephants in zoos in Europe and North America survive for longer than they used to.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      checkedOn: 2026-12-31
+rebuttals:
+  - headline: Most zoo animals aren't endangered
+    body: A study of an international network of zoos counted 3,955 species of land animals with
+      backbones. Of those, 691, or about one in six, were threatened with extinction. The authors
+      said that zoos were keeping only a small share of the species that may need breeding
+      programmes.
+    kind: evidence
+    videos:
+      - id: p3l87NywToQ
+        start: 247
+      - id: p3l87NywToQ
+        start: 615
+    citations:
+      - source: conde-2013
+        for: Of 3,955 land vertebrate species in the zoo network, 691 were threatened.
+        citedBy: added
+        result: partly
+        read: full-text
+        note: The paper calls this 23%, but its own numbers come to 17%, so we used the count.
+        checkedOn: 2026-12-31
+  - headline: Captivity can be hard on animals
+    body: A 2008 study of more than 4,500 elephants found that those in European zoos lived about half
+      as long as those in protected areas in Africa and Asia. The researchers pointed to stress and
+      obesity as likely causes. A later study found that zoos have improved. Their elephants now
+      live longer than some other groups, though not all.
+    kind: evidence
+    videos:
+      - id: p3l87NywToQ
+        start: 185
+    citations:
+      - source: clubb-2008
+        for: Elephants in European zoos had about half the median lifespan of those in protected
+          populations.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        checkedOn: 2026-12-31
+      - source: scherer-2023
+        for: Zoo elephants now survive for longer than some other populations and not as long as others.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        checkedOn: 2026-12-31
+  - headline: There are other ways to help
+    body: Money given straight to groups that protect wild animals and their habitats goes to that work,
+      not to running an attraction. If saving a species does need captive breeding, that can be done
+      in places set up for the animals and not for visitors.
+    kind: reasoning
+    videos:
+      - id: p3l87NywToQ
+        start: 649
+      - id: p3l87NywToQ
+        start: 679
+    citations: []

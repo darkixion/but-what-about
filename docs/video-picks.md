@@ -2,11 +2,12 @@
 
 Every rebuttal on the site comes from one of these videos.
 
-## Danny Ishay (32)
+## Danny Ishay (34)
 
 | Video | Date | Topics |
 |---|---|---|
 | [White Veganism FULLY DEBUNKED (Completely Obliterated)](https://www.youtube.com/watch?v=p94sNhD0_MU) | 2021-07-30 | animal-rights, farmers, other-causes, vegan-stereotypes |
+| [Is Abortion Vegan? Can Vegans be Pro-Choice?](https://www.youtube.com/watch?v=6JJjSrzGkjk) | 2021-08-20 | animal-rights, choice-and-morality |
 | [Are Vegans Morally Superior to Meat-Eaters? (Yes)](https://www.youtube.com/watch?v=B-RcjuHjDF4) | 2021-09-03 | vegan-stereotypes |
 | [The ONE Argument Vegans Can’t Respond to!](https://www.youtube.com/watch?v=qNcfX0fF0Co) | 2022-01-04 | animal-rights, farm-animal-lives |
 | [Debunking CROP DEATHS THO (Vegans Kill Animals Too)](https://www.youtube.com/watch?v=m8wnIFDSJgE) | 2022-01-07 | crop-deaths |
@@ -32,14 +33,15 @@ Every rebuttal on the site comes from one of these videos.
 | [White Vegans Are The Worst? (Responding to Imani Barbarin)](https://www.youtube.com/watch?v=ML7gsRhjdPQ) | 2023-11-06 | animal-rights, farmers, other-causes, vegan-stereotypes |
 | [ANTI-VEGANS COPING OVER NEW VEGAN TWIN STUDY! (DEBUNKED)](https://www.youtube.com/watch?v=XSSx9ErITUI) | 2023-12-18 | overall-health, red-meat |
 | [VEGAN NON-STOP ROASTING RIGHT WING MEAT-EATER IN DEBATE!](https://www.youtube.com/watch?v=6-xrxrhXUuU) | 2023-12-22 | hunting |
-| [Did This Cornell Professor Just Debunk Veganism?](https://www.youtube.com/watch?v=Nu3J_qmGfTo) | 2024-01-23 | animal-rights, climate, grazing, land-use, overall-health, soil, soya, soya-and-deforestation, water |
+| [Did This Cornell Professor Just Debunk Veganism?](https://www.youtube.com/watch?v=Nu3J_qmGfTo) | 2024-01-23 | animal-rights, climate, fish, grazing, land-use, overall-health, soil, soya, soya-and-deforestation, water |
 | [JOE ROGAN THINKS B12 SUPPLEMENTS ARE TOXIC! (Debunked)](https://www.youtube.com/watch?v=txeSzLIfgqg) | 2024-02-02 | vitamin-b12 |
 | [These Anti-Vegan Arguments Are Actually Challenging! (Please Help)](https://www.youtube.com/watch?v=je7q1iKgpEc) | 2024-02-12 | hunting |
 | [Shawn Baker Responds to Dr. Matthew Nagra! (Full Response)](https://www.youtube.com/watch?v=K7TzYd1Am5Y) | 2024-02-28 | overall-health, red-meat |
 | [The Argument That Made Me Quit Being Vegan](https://www.youtube.com/watch?v=zvjttwKLzP4) | 2024-07-19 | animal-rights, farm-animal-lives, meat-alternatives |
 | [The Hardest Argument Against Veganism](https://www.youtube.com/watch?v=mAY__PdYn4Y) | 2024-07-25 | choice-and-morality, dairy, meat-alternatives |
+| [Feminist Addresses Veganism (it's bad)](https://www.youtube.com/watch?v=wLrW7KbmHUs) | 2025-07-11 | making-a-difference, other-causes |
 
-## Dr. Matthew Nagra, ND (24)
+## Dr. Matthew Nagra, ND (28)
 
 | Video | Date | Topics |
 |---|---|---|
@@ -64,11 +66,15 @@ Every rebuttal on the site comes from one of these videos.
 | [Does Soy Cause Cancer?!](https://www.youtube.com/watch?v=w8PJDIG-Mqs) | 2024-03-31 | soya |
 | [Does LDL Matter If You’re Otherwise Healthy?](https://www.youtube.com/watch?v=oIW7vLfM-WM) | 2024-04-05 | cholesterol |
 | [Responding to Oxalate Fear-Mongering (spinach, almonds...and kale?)](https://www.youtube.com/watch?v=y85YQjopCPE) | 2024-05-02 | oxalates |
+| [Did the Sugar Industry Pay Researchers To Blame Saturated Fat and Cholesterol?@anthonychaffeemd](https://www.youtube.com/watch?v=1i3VeVp0aoo) | 2024-06-07 | cholesterol |
+| [Low Carb, High Fat Diets and Cardiovascular Risk (NEW STUDY)](https://www.youtube.com/watch?v=OE-nrBkb2pw) | 2024-06-19 | cholesterol |
+| [Ghee vs. Canola Oil for Liver and Heart Health](https://www.youtube.com/watch?v=93mjyGY0jTQ) | 2024-07-11 | cholesterol, seed-oils |
 | [Vegans and Vegetarians Have Lower Risk of Premature Death! (NEW STUDY)](https://www.youtube.com/watch?v=FCmwzZVMSL4) | 2024-08-09 | overall-health |
 | [New Meta-Analysis Says Animal Protein is Superior!](https://www.youtube.com/watch?v=E8Hg1OvkZoc) | 2024-09-25 | protein, sport |
+| [The TRUTH About Raw Milk!](https://www.youtube.com/watch?v=GGfnGYJp4fg) | 2024-10-04 | dairy |
 | [Vegans Are Protein Deficient!" (RESPONSE)](https://www.youtube.com/watch?v=f-nbOlUliFI) | 2024-10-09 | protein, sport |
 
-## Earthling Ed (32)
+## Earthling Ed (37)
 
 | Video | Date | Topics |
 |---|---|---|
@@ -96,16 +102,21 @@ Every rebuttal on the site comes from one of these videos.
 | [This is the truth about the UK dairy industry.](https://www.youtube.com/watch?v=x9sSDTbJ8WI) | 2019-11-19 | dairy |
 | [Why don't vegans eat honey?](https://www.youtube.com/watch?v=clMNw_VO1xo) | 2020-07-19 | eggs-and-honey |
 | [Is there actually an ethical reason to not eat fish?](https://www.youtube.com/watch?v=y8Nj1-YZDlc) | 2020-08-24 | fish |
+| [What eating fish does to the planet, explained](https://www.youtube.com/watch?v=UfZ4vCx3pF4) | 2020-08-30 | climate, fish |
 | [Why don't vegans eat backyard eggs?](https://www.youtube.com/watch?v=7YFz99OT18k) | 2020-09-12 | eggs-and-honey |
 | [Is grazing animals good for the environment? Regenerative animal agriculture, explained](https://www.youtube.com/watch?v=OSAz-A7S8ow) | 2020-10-24 | climate, grazing |
+| [Vegan men: fragile, weak and feminised](https://www.youtube.com/watch?v=xcUNse0nhZ0) | 2020-12-01 | vegan-stereotypes |
+| [The Argument for Eating Insects (Instead of Going Vegan)](https://www.youtube.com/watch?v=TVWuw0QlctQ) | 2021-07-20 | animal-rights, meat-alternatives |
 | [The Truth About Plant Milks: Displacement of Indigenous People, Destruction & Deforestation](https://www.youtube.com/watch?v=GfiZ026XkZk) | 2021-08-14 | soya, soya-and-deforestation, water |
 | [Greenwashing? It's time to talk about humane washing](https://www.youtube.com/watch?v=VZtqs2hjFs0) | 2021-09-20 | humane-farming |
+| [Why SHOULDN'T we support zoos and their conservation work?](https://www.youtube.com/watch?v=p3l87NywToQ) | 2021-10-14 | zoos |
 | [Natural Vitamin B12: The Nail in the Malnourished Vegan Coffin](https://www.youtube.com/watch?v=UUyiiNwDNLU) | 2022-01-24 | vitamin-b12 |
 | [Student confronts vegan about indigenous culture / HEATED DEBATE](https://www.youtube.com/watch?v=UWp9qBTz1a8) | 2022-02-03 | animal-rights, culture-and-religion, hunting |
 | [Relatable farmers PROVE that dairy is ethical (sorry vegans).](https://www.youtube.com/watch?v=-Kvl9E4Pft8) | 2023-05-25 | dairy |
+| [But vegans own iPhones AND wear fast fashion? Campus debate.](https://www.youtube.com/watch?v=gD-3-Yeotdw) | 2023-07-26 | making-a-difference, other-causes |
 | [“Corporations should change, not consumers!” - are vegans missing the point?](https://www.youtube.com/watch?v=NN-nDYeafIU) | 2024-06-11 | making-a-difference |
 
-## Mic the Vegan (37)
+## Mic the Vegan (41)
 
 | Video | Date | Topics |
 |---|---|---|
@@ -140,8 +151,12 @@ Every rebuttal on the site comes from one of these videos.
 | [New Study: Vegan vs Meat Eater Muscle Soreness and Recovery](https://www.youtube.com/watch?v=qz2bY-5cfvs) | 2024-08-09 | sport |
 | [Beef Industry Study Finds Plant Protein Equal to Meat](https://www.youtube.com/watch?v=YBlr3QHlgXQ) | 2024-11-15 | protein, sport |
 | [Elon Musk: Steak has NO IMPACT on Climate / Debunked Hard](https://www.youtube.com/watch?v=3ySBNDB4WlU) | 2024-11-29 | climate |
+| [The Blue Zones are Fraud Debunked](https://www.youtube.com/watch?v=4NKT_Eu0BEI) | 2024-12-06 | overall-health |
+| [Why Vegans Have Smaller Brains" Debunked](https://www.youtube.com/watch?v=GU5dw13EzG0) | 2025-01-11 | mental-health, vitamin-b12 |
+| [Study: 20,000 Gut Tests Show Vegan vs Meat Eater Results](https://www.youtube.com/watch?v=zH5pHHCs5fw) | 2025-02-10 | gut-health |
 | [It's Official, Vegans Absorb More Iron From Plants](https://www.youtube.com/watch?v=5Q8PtgBa9k8) | 2025-05-10 | iron, lectins-and-phytates, vitamin-b12 |
 | [Where do you get your protein?" The Ultimate Response 2025](https://www.youtube.com/watch?v=uRGxyuTtzBY) | 2025-06-14 | protein, sport |
+| [High Fat Dairy Lowers Dementia Risk? Not So Fats](https://www.youtube.com/watch?v=uXYMvNj7Twc) | 2025-12-27 | dairy, mental-health |
 | [Headlines: Vegans Have HIGHER Cancer Now? Let’s Check the Science](https://www.youtube.com/watch?v=kNVUwiwahZQ) | 2026-03-07 | cancer |
 | [New Vegan Studies: Lower Cancer, Food Cost, Aging Epigenetics, and More](https://www.youtube.com/watch?v=0AflQr7vj3o) | 2026-04-03 | cancer, cost, land-use, soil |
 | [Creatine Study Finds Unique Fat Loss in Vegans](https://www.youtube.com/watch?v=nIgUkxgEPlc) | 2026-09-04 | creatine, sport |

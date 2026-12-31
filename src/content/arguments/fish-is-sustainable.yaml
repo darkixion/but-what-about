@@ -1,0 +1,78 @@
+claim: Eating fish is sustainable
+aka:
+  - fishing
+  - sustainable fish
+  - MSC certified
+  - wild-caught fish
+  - farmed salmon
+  - overfishing
+  - fish is better than meat
+  - line-caught fish
+  - bycatch
+aspects:
+  - fish
+  - climate
+shortAnswer: Some of it has a small footprint. But more than a third of the fish stocks the UN
+  tracks are overfished, and nets kill many other animals. A fish caught sustainably is also still
+  an animal that was killed.
+truePart:
+  kind: evidence
+  text: It varies a lot. Farmed mussels and small fish such as sardines have a low impact. About 77%
+    of the catch from the stocks that the UN tracks comes from ones fished at a sustainable level.
+  citations:
+    - source: gephart-2021
+      for: Farmed bivalves had the lowest impact, and small pelagic fish had lower emissions than farmed
+        fish that are given feed.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      checkedOn: 2026-12-31
+    - source: fao-fisheries-2024
+      for: An estimated 76.9% of landings from monitored stocks came from sustainably fished stocks.
+      citedBy: added
+      result: confirmed
+      read: page
+      checkedOn: 2026-12-31
+rebuttals:
+  - headline: Overfishing is getting worse
+    body: The UN's food agency found that 62.3% of the stocks it checks were being fished at a
+      sustainable level in 2021. The other 37.7% were not. That was 2.3 percentage points worse than
+      two years earlier.
+    kind: evidence
+    videos:
+      - id: UfZ4vCx3pF4
+        start: 218
+    citations:
+      - source: fao-fisheries-2024
+        for: The share of fish stocks within sustainable levels fell to 62.3% in 2021, 2.3 points lower than
+          in 2019.
+        citedBy: added
+        result: confirmed
+        read: page
+        note: The video gives older and higher figures.
+        checkedOn: 2026-12-31
+  - headline: Fishing kills more than the fish you eat
+    body: Whales, dolphins, seals, turtles and sharks get caught in nets and on lines meant for
+      something else. A 2006 study made a rough estimate that hundreds of thousands of marine
+      mammals die this way every year.
+    kind: evidence
+    videos:
+      - id: UfZ4vCx3pF4
+        start: 122
+    citations:
+      - source: read-2006
+        for: The global bycatch of marine mammals was estimated to be in the hundreds of thousands.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        note: The authors call it a crude first estimate, based on US figures.
+        checkedOn: 2026-12-31
+  - headline: Sustainable for whom?
+    body: A sustainable fishery is one that can go on killing fish for ever. That protects the
+      population, not the individual fish. If it's wrong to hurt an animal without need, it doesn't
+      become right because there are plenty more of them.
+    kind: reasoning
+    videos:
+      - id: Nu3J_qmGfTo
+        start: 484
+    citations: []

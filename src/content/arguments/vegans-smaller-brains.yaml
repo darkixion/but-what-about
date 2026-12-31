@@ -1,0 +1,75 @@
+claim: Vegan diets shrink your brain
+aka:
+  - vegans have smaller brains
+  - brain shrinkage
+  - brain atrophy
+  - dementia
+  - Alzheimer's
+  - cognitive decline
+  - memory loss
+  - brain fog
+aspects:
+  - mental-health
+  - vitamin-b12
+shortAnswer: The study behind this didn't compare diets. It found that older people with low B12
+  lost brain volume faster. That's a good reason for vegans to take B12, and those who do have
+  healthy levels.
+truePart:
+  kind: evidence
+  text: Low B12 matters. In that study, people with the lowest levels had about six times the odds of
+    faster brain loss, and vegans who don't take B12 often run low. In a large US study, older
+    vegetarians were also slightly more likely to die with dementia.
+  citations:
+    - source: vogiatzoglou-2008
+      for: Among 107 people aged 61 to 87, those with the lowest B12 had 6.2 times the odds of faster
+        brain volume loss.
+      citedBy: video
+      result: confirmed
+      read: abstract
+      note: The estimate is very uncertain, with a range from 1.3 to 30.
+      checkedOn: 2026-12-31
+    - source: pawlak-2013
+      for: Low B12 was found across all ages of vegetarian, with higher rates in vegans.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      checkedOn: 2026-12-31
+    - source: abris-2024
+      for: Vegetarians had 13% more deaths from dementia, estimated at age 85.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      checkedOn: 2026-12-31
+rebuttals:
+  - headline: Nobody in the study was grouped by diet
+    body: Researchers followed 107 older people for five years, measuring their blood and scanning their
+      brains. They compared people by their B12 levels, not by what they ate. The claim that the
+      vegans in it had the smallest brains is wrong, because there was no vegan group.
+    kind: evidence
+    videos:
+      - id: GU5dw13EzG0
+        start: 183
+      - id: GU5dw13EzG0
+        start: 213
+    citations:
+      - source: vogiatzoglou-2008
+        for: The study compared people by markers of B12 in their blood, not by diet.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        checkedOn: 2026-12-31
+  - headline: Vegans can keep their B12 up
+    body: In a German study, 36 vegans and 36 meat eaters had similar B12 levels, probably because
+      nearly all the vegans took supplements. Anyone can run low, especially later in life, and a
+      tablet or fortified food puts it right.
+    kind: evidence
+    videos:
+      - id: GU5dw13EzG0
+        start: 275
+    citations:
+      - source: weikert-2020
+        for: B12 levels were similarly good in vegans and meat eaters, probably because of supplements.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        checkedOn: 2026-12-31

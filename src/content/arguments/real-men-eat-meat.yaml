@@ -1,0 +1,70 @@
+claim: Real men eat meat
+aka:
+  - meat is manly
+  - soy boy
+  - masculinity
+  - vegan men are weak
+  - men need meat
+  - alpha male
+  - hunters and gatherers
+aspects:
+  - vegan-stereotypes
+shortAnswer: What you eat doesn't make you a man. The link between meat and manliness comes mostly
+  from habit and advertising. If the worry is about hormones, vegan men have about as much
+  testosterone as other men.
+truePart:
+  kind: evidence
+  text: Many people do see meat as a man's food, and that makes it harder for men to stop eating it.
+    In a US survey, men were less willing than women to cut down on meat.
+  citations:
+    - source: nakagawa-2019
+      for: Men were less willing than women to reduce how much meat they eat.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      checkedOn: 2026-12-31
+rebuttals:
+  - headline: It's about feeling secure, not needing meat
+    body: In two experiments, researchers made some men feel that their masculinity was in doubt. Those
+      men went on to show a stronger preference for meat. That suggests that meat works as a way to
+      feel manly, not that men's bodies need it.
+    kind: evidence
+    videos:
+      - id: xcUNse0nhZ0
+        start: 92
+      - id: xcUNse0nhZ0
+        start: 123
+    citations:
+      - source: nakagawa-2019
+        for: Threatening men's sense of masculinity made them more attached to meat in two experiments.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        note: The video says that the men ate more meat. The summary of the study talks about attachment and
+          preference.
+        checkedOn: 2026-12-31
+  - headline: Vegan men's hormones are normal
+    body: A UK study measured the blood of nearly 700 men. Vegans had slightly more testosterone overall
+      than meat eaters, and the same amount that was free for the body to use.
+    kind: evidence
+    videos:
+      - id: xcUNse0nhZ0
+        start: 184
+    citations:
+      - source: allen-2000
+        for: Vegan men had higher total testosterone and no difference in free testosterone.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        checkedOn: 2026-12-31
+  - headline: Hunting was about looking after people
+    body: If hunting ever made someone a good man, it was because it fed their family. Buying a burger
+      takes no strength or courage. Providing for people and protecting those who can't protect
+      themselves doesn't need meat, and it's hard to square with hurting animals for no good reason.
+    kind: reasoning
+    videos:
+      - id: xcUNse0nhZ0
+        start: 30
+      - id: xcUNse0nhZ0
+        start: 61
+    citations: []

@@ -67,6 +67,26 @@ rebuttals:
         result: confirmed
         read: abstract
         checkedOn: 2026-12-30
+  - headline: Vegans' gut bacteria look healthy
+    body: Researchers compared gut bacteria from 21,561 people, including 656 vegans. The bacteria most
+      typical of vegans went with better signs of heart health, such as cholesterol and blood sugar.
+      Those most typical of people who ate a lot of red meat went with worse ones. Meat eaters who
+      ate more plants had more of the helpful kinds too.
+    kind: evidence
+    videos:
+      - id: zH5pHHCs5fw
+        start: 31
+      - id: zH5pHHCs5fw
+        start: 91
+    citations:
+      - source: fackelmann-2025
+        for: Bacteria typical of vegans were linked with favourable cardiometabolic markers, and those
+          typical of omnivores with less favourable ones.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        note: This shows a link. It doesn't measure bloating or other symptoms.
+        checkedOn: 2026-12-31
   - headline: See a doctor before you blame your diet
     body: Pain, bloating and urgent trips to the toilet have many possible causes, and some of them need
       treatment. Danny Ishay had severe symptoms while he was vegan. Tests showed that he had

@@ -1,0 +1,60 @@
+claim: Vegans who are pro-choice are hypocrites
+aka:
+  - abortion
+  - pro-life
+  - vegans care about animals but not babies
+  - foetus
+  - fetus
+  - unborn
+aspects:
+  - animal-rights
+  - choice-and-morality
+shortAnswer: The two views can fit together. Veganism is about beings that can feel, and most
+  abortions happen long before a foetus is thought to be able to. This site doesn't take a side on
+  abortion itself.
+truePart:
+  kind: evidence
+  text: People disagree deeply about this, and some vegans oppose abortion. It isn't certain when a
+    foetus can first feel pain. A 2020 paper, by two authors with different views on abortion, said
+    that pain before 24 weeks can't be ruled out.
+  citations:
+    - source: derbyshire-2020
+      for: Neuroscience cannot definitively rule out fetal pain before 24 weeks.
+      citedBy: video
+      result: confirmed
+      read: abstract
+      checkedOn: 2026-12-31
+rebuttals:
+  - headline: Being able to feel is a reasonable place to draw a line
+    body: Many vegans care about animals because animals can suffer. A 2005 review of the evidence found
+      that a foetus is unlikely to feel pain before the last third of pregnancy. In the US in 2022,
+      93% of abortions took place by 13 weeks. Someone can apply the same rule to both without
+      contradicting themselves.
+    kind: evidence
+    videos:
+      - id: 6JJjSrzGkjk
+        start: 242
+      - id: 6JJjSrzGkjk
+        start: 272
+    citations:
+      - source: lee-2005
+        for: Fetal perception of pain is unlikely before the third trimester.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        checkedOn: 2026-12-31
+      - source: ramer-2024
+        for: In 2022, 92.8% of abortions reported in the US were at 13 weeks or earlier.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        checkedOn: 2026-12-31
+  - headline: Pregnancy is a different situation
+    body: A pregnancy happens inside someone's body, and ending it is a decision about that body.
+      Leaving a farm animal alone asks nothing like that of anyone. So a person can think that the
+      two cases are different without being inconsistent, whether or not you agree with them.
+    kind: reasoning
+    videos:
+      - id: 6JJjSrzGkjk
+        start: 334
+    citations: []

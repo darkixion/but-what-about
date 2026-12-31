@@ -1,0 +1,63 @@
+claim: We should eat insects instead
+aka:
+  - insect protein
+  - crickets
+  - mealworms
+  - edible insects
+  - insect farming
+  - eat bugs
+  - insects don't feel pain
+aspects:
+  - meat-alternatives
+  - animal-rights
+shortAnswer: Insects may have a smaller footprint than beef, but plants do the same job without
+  farming animals. There is growing evidence that insects may feel pain, and farming them for food
+  means killing huge numbers.
+truePart:
+  kind: evidence
+  text: Nobody knows for certain whether insects can suffer, and it's likely to vary between species.
+    If you had to choose, they would probably be better for the climate than cattle. People in many
+    parts of the world already eat them.
+  citations:
+    - source: klobucar-2023
+      for: Evidence is mounting that insects may feel something like pain, but many questions remain.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      checkedOn: 2026-12-31
+rebuttals:
+  - headline: Plants already do this better
+    body: Farmed insects have to be fed, often on the same maize and soya as chickens, so some of the
+      food is lost on the way. A 2025 review found that insect foods are unlikely to replace much
+      meat, because few people want them. It said that plant-based foods had a better chance.
+    kind: evidence
+    videos:
+      - id: TVWuw0QlctQ
+        start: 61
+      - id: TVWuw0QlctQ
+        start: 92
+    citations:
+      - source: biteau-2025
+        for: Insect-based foods are unlikely to cut meat consumption much, particularly compared with
+          plant-based alternatives.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        checkedOn: 2026-12-31
+  - headline: They may be able to suffer
+    body: In one experiment, crickets given morphine took longer to escape from a hot box, and a drug
+      that blocks morphine cancelled the effect. That isn't proof of pain. But when billions of
+      animals are involved, a fair chance that they can suffer is a good reason to leave them alone.
+    kind: evidence
+    videos:
+      - id: TVWuw0QlctQ
+        start: 307
+      - id: TVWuw0QlctQ
+        start: 338
+    citations:
+      - source: zabala-1991
+        for: Morphine delayed crickets' escape from heat, and naloxone blocked the effect.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        checkedOn: 2026-12-31

@@ -1,0 +1,61 @@
+claim: Full-fat dairy protects your brain
+aka:
+  - cheese prevents dementia
+  - high-fat cheese
+  - cream and dementia
+  - dairy and Alzheimer's
+  - Swedish dairy study
+aspects:
+  - dairy
+  - mental-health
+shortAnswer: One Swedish study linked high-fat cheese and cream with less dementia. The same study
+  linked butter with more Alzheimer's disease, and found no link with whole milk. That doesn't show
+  that dairy fat protects anyone.
+truePart:
+  kind: evidence
+  text: It was a big study, following 27,670 people for about 25 years. Those who ate at least 50 g of
+    high-fat cheese a day were 13% less likely to get dementia, and the result held up when the
+    researchers left out people who were already ill.
+  citations:
+    - source: du-2026
+      for: At least 50 g a day of high-fat cheese went with a 13% lower risk of dementia.
+      citedBy: video
+      result: confirmed
+      read: full-text
+      checkedOn: 2026-12-31
+rebuttals:
+  - headline: Butter went the other way
+    body: People who ate at least 40 g of butter a day had a 27% higher risk of Alzheimer's disease than
+      people who ate none. Whole milk, fermented milk and low-fat cheese made no difference to
+      dementia overall. If dairy fat protected the brain, you'd expect these to point the same way.
+    kind: evidence
+    videos:
+      - id: uXYMvNj7Twc
+        start: 154
+    citations:
+      - source: du-2026
+        for: At least 40 g of butter a day went with a 27% higher risk of Alzheimer's disease. Whole milk
+          showed no link with dementia.
+        citedBy: video
+        result: confirmed
+        read: full-text
+        checkedOn: 2026-12-31
+  - headline: The cheese eaters were healthier to begin with
+    body: People who ate the most high-fat cheese had more education and a lower weight. They were also
+      less likely to have diabetes, high blood pressure or heart disease. The researchers allowed
+      for this and still found the link. Even so, a study like this can't rule out that something
+      else about these people explains it.
+    kind: evidence
+    videos:
+      - id: uXYMvNj7Twc
+        start: 339
+      - id: uXYMvNj7Twc
+        start: 673
+    citations:
+      - source: du-2026
+        for: People who ate the most high-fat cheese had lower BMI, more education and less diabetes, high
+          blood pressure and heart disease.
+        citedBy: video
+        result: confirmed
+        read: full-text
+        checkedOn: 2026-12-31

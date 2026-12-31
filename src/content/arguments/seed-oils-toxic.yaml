@@ -1,5 +1,6 @@
 claim: Vegan food is full of toxic seed oils
 aka:
+  - fatty liver
   - vegetable oils are poison
   - canola oil
   - rapeseed oil
@@ -83,6 +84,24 @@ rebuttals:
         result: confirmed
         read: abstract
         checkedOn: 2026-12-30
+  - headline: Rapeseed oil was easier on the liver than ghee
+    body: Seed oils are sometimes blamed for fatty liver disease. In a 12-week trial, 110 people who had
+      it were told either to carry on using ghee, which is a kind of butter, or to swap it for
+      rapeseed oil. The rapeseed oil group ended up with less fat in their livers and lower LDL
+      cholesterol.
+    kind: evidence
+    videos:
+      - id: 93mjyGY0jTQ
+        start: 0
+      - id: 93mjyGY0jTQ
+        start: 31
+    citations:
+      - source: maleki-sedgi-2024
+        for: Swapping ghee for rapeseed oil reduced liver fat and LDL cholesterol over 12 weeks.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        checkedOn: 2026-12-31
   - headline: Vegan food doesn't have to contain much oil
     body: Beans, grains, vegetables, fruit and nuts have no seed oil added. You can cook with olive oil,
       or with none at all. Crisps, chips and takeaways are often fried in seed oil whether they are

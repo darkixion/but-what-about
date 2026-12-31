@@ -1,0 +1,84 @@
+claim: Raw milk is healthier
+aka:
+  - unpasteurised milk
+  - unpasteurized milk
+  - raw dairy
+  - pasteurisation destroys nutrients
+  - natural milk
+  - farm fresh milk
+aspects:
+  - dairy
+shortAnswer: It's much riskier. In the United States, only about 3% of people drink raw milk, yet
+  raw milk and cheese caused 96% of the illness traced to contaminated dairy. Nobody needs cow's
+  milk at all, raw or not.
+truePart:
+  kind: evidence
+  text: In a study of rural areas of Europe, children who drank raw farm milk had less asthma and hay
+    fever, and boiled milk didn't show the same link. Outbreaks are also rare. In the US they caused
+    about 760 illnesses a year.
+  citations:
+    - source: loss-2011
+      for: Children who drank raw farm milk had lower odds of asthma and hay fever. Boiled farm milk
+        showed no such effect.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      note: This shows a link. The authors were looking for the part of milk responsible, not recommending
+        raw milk.
+      checkedOn: 2026-12-31
+    - source: costard-2017
+      for: Outbreaks linked to dairy caused an average of 760 illnesses a year in the US.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      checkedOn: 2026-12-31
+rebuttals:
+  - headline: The risk from each glass is far higher
+    body: US researchers looked at outbreaks from 1993 to 2006. For the same amount consumed, raw dairy
+      caused about 150 times as many outbreaks as pasteurised dairy. A later study put raw dairy at
+      840 times as many illnesses. Under-20s were hit especially hard.
+    kind: evidence
+    videos:
+      - id: GGfnGYJp4fg
+        start: 92
+      - id: GGfnGYJp4fg
+        start: 122
+    citations:
+      - source: langer-2012
+        for: Raw dairy caused about 150 times as many outbreaks per unit consumed, and affected people under
+          20 more.
+        citedBy: video
+        result: confirmed
+        read: full-text
+        checkedOn: 2026-12-31
+      - source: costard-2017
+        for: Raw milk and cheese caused 96% of illnesses from contaminated dairy, and 840 times more illness
+          than pasteurised products.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        checkedOn: 2026-12-31
+  - headline: Salad can carry germs too, but they often start with animals
+    body: People point out that leafy greens cause outbreaks as well. That's true, and washing them
+      matters. But the bacteria involved usually live in the guts of animals. A review of the
+      research found evidence that growing vegetables near livestock may raise the risk.
+    kind: evidence
+    videos:
+      - id: GGfnGYJp4fg
+        start: 153
+    citations:
+      - source: dogan-2023
+        for: Being close to livestock might be a risk factor for contaminated leafy greens.
+        citedBy: video
+        result: partly
+        read: abstract
+        note: The authors say that more research is needed to measure how much livestock contributes.
+        checkedOn: 2026-12-31
+  - headline: It's still milk meant for a calf
+    body: Leaving out the heat treatment changes nothing for the cow. She still has to be made pregnant
+      to produce milk, and her calf is usually taken away so that people can have it.
+    kind: reasoning
+    videos:
+      - id: x9sSDTbJ8WI
+        start: 61
+    citations: []
