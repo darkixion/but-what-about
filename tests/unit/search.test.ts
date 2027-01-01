@@ -108,7 +108,7 @@ test.each([
   ['lab-grown meat', ['Meat alternatives']],
   ['zoo', ['Zoos']],
   ['leather', ['Leather, wool and fur']],
-  ['thyroid', ['Thyroid health']],
+  ['thyroid', ['Thyroid issues']],
   ['arsenic', ['Heavy metals']],
   ['vegan cat', ['Vegan pets']],
 ])('on the full catalogue, "%s" suggests only topics that fit', async (query, expected) => {
