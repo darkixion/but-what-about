@@ -97,9 +97,22 @@ test('the main journey works by keyboard alone, with visible focus', async ({ pa
   await tabTo(async () => (await focusedText()).includes('Plant iron is barely absorbed'));
   await page.keyboard.press('Enter');
   await expect(page).toHaveURL(at('/arguments/plant-iron-absorption'));
+  // On an answer's own page every section starts open, so the links can be reached straight away.
   await tabTo(async () => /^\d+ sources/.test(await focusedText()));
-  await page.keyboard.press('Enter');
   await tabTo(async () => (await focused.getAttribute('href'))?.startsWith('http') ?? false);
+});
+
+test('closing a section and pressing Tab at once does not lose the focus', async ({ page, isMobile }) => {
+  test.skip(isMobile, 'keyboard');
+  await page.goto(at('/arguments/plant-iron-absorption'));
+  const sources = page.getByRole('group').filter({ hasText: /^\d+ sources/ });
+  await sources.locator('summary').focus();
+  await page.keyboard.press('Enter');
+  await page.keyboard.press('Tab');
+  await expect(sources).not.toHaveAttribute('open');
+  // Wait for the closing animation, which is when the links inside disappear.
+  await page.evaluate(() => Promise.all(document.getAnimations().map(({ finished }) => finished)));
+  await expect(page.locator(':focus')).toHaveText('Copy answer and sources');
 });
 
 test.describe('with reduced motion', () => {

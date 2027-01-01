@@ -103,9 +103,8 @@
     /* Clipped throughout, or the text covers the next card while it opens. The margin leaves room for focus outlines. */
     overflow: clip;
     overflow-clip-margin: 8px;
-    transition:
-      block-size 180ms ease-out,
-      content-visibility 180ms allow-discrete;
+    /* Only the height is animated. Keeping the text until the end lets Tab reach links that are about to disappear. */
+    transition: block-size 180ms ease-out;
   }
 
   details[open]::details-content {
