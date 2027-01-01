@@ -2,10 +2,18 @@
 
 Every rebuttal on the site comes from one of these videos.
 
-## Danny Ishay (35)
+## Bite Size Vegan (2)
 
 | Video | Date | Topics |
 |---|---|---|
+| [Horse Racing Exposed: From Cradle to Grave](https://www.youtube.com/watch?v=MrT0h6NXjcA) | 2014-11-26 | horses |
+| [Is Horse Riding Cruel? Vegan? (Rethinking the Debate That Just Won't Die)](https://www.youtube.com/watch?v=eZrPkuR6AhA) | 2023-05-17 | horses |
+
+## Danny Ishay (36)
+
+| Video | Date | Topics |
+|---|---|---|
+| [Is The COVID-19 Vaccine Ethically Vegan? Ft. Vegan Doctor](https://www.youtube.com/watch?v=rLbym2ThTvw) | 2021-01-01 | animal-testing, making-a-difference |
 | [Can Vegans Ever Wear Leather? Well...](https://www.youtube.com/watch?v=mwYvaBcQvjc) | 2021-05-31 | clothing, making-a-difference |
 | [White Veganism FULLY DEBUNKED (Completely Obliterated)](https://www.youtube.com/watch?v=p94sNhD0_MU) | 2021-07-30 | animal-rights, farmers, other-causes, vegan-stereotypes |
 | [Is Abortion Vegan? Can Vegans be Pro-Choice?](https://www.youtube.com/watch?v=6JJjSrzGkjk) | 2021-08-20 | animal-rights, choice-and-morality |
@@ -42,7 +50,7 @@ Every rebuttal on the site comes from one of these videos.
 | [The Hardest Argument Against Veganism](https://www.youtube.com/watch?v=mAY__PdYn4Y) | 2024-07-25 | choice-and-morality, dairy, meat-alternatives |
 | [Feminist Addresses Veganism (it's bad)](https://www.youtube.com/watch?v=wLrW7KbmHUs) | 2025-07-11 | making-a-difference, other-causes |
 
-## Dr. Matthew Nagra, ND (28)
+## Dr. Matthew Nagra, ND (29)
 
 | Video | Date | Topics |
 |---|---|---|
@@ -74,8 +82,9 @@ Every rebuttal on the site comes from one of these videos.
 | [New Meta-Analysis Says Animal Protein is Superior!](https://www.youtube.com/watch?v=E8Hg1OvkZoc) | 2024-09-25 | protein, sport |
 | [The TRUTH About Raw Milk!](https://www.youtube.com/watch?v=GGfnGYJp4fg) | 2024-10-04 | dairy |
 | [Vegans Are Protein Deficient!" (RESPONSE)](https://www.youtube.com/watch?v=f-nbOlUliFI) | 2024-10-09 | protein, sport |
+| [20 Meat Eaters vs. 1 Vegan: What They Got WRONG!](https://www.youtube.com/watch?v=cNc0Xkt7z60) | 2026-04-23 | animal-testing |
 
-## Earthling Ed (38)
+## Earthling Ed (39)
 
 | Video | Date | Topics |
 |---|---|---|
@@ -114,6 +123,7 @@ Every rebuttal on the site comes from one of these videos.
 | [Why SHOULDN'T we support zoos and their conservation work?](https://www.youtube.com/watch?v=p3l87NywToQ) | 2021-10-14 | zoos |
 | [Natural Vitamin B12: The Nail in the Malnourished Vegan Coffin](https://www.youtube.com/watch?v=UUyiiNwDNLU) | 2022-01-24 | vitamin-b12 |
 | [Student confronts vegan about indigenous culture / HEATED DEBATE](https://www.youtube.com/watch?v=UWp9qBTz1a8) | 2022-02-03 | animal-rights, culture-and-religion, hunting |
+| [Criticising the monarchy and horse use on live TV](https://www.youtube.com/watch?v=AvnTJ5Uc6NY) | 2023-04-13 | horses |
 | [Relatable farmers PROVE that dairy is ethical (sorry vegans).](https://www.youtube.com/watch?v=-Kvl9E4Pft8) | 2023-05-25 | dairy |
 | [But vegans own iPhones AND wear fast fashion? Campus debate.](https://www.youtube.com/watch?v=gD-3-Yeotdw) | 2023-07-26 | making-a-difference, other-causes |
 | [“Corporations should change, not consumers!” - are vegans missing the point?](https://www.youtube.com/watch?v=NN-nDYeafIU) | 2024-06-11 | making-a-difference |
@@ -167,3 +177,9 @@ Every rebuttal on the site comes from one of these videos.
 | [New Heavy Metal Analysis Results on Vegans vs Omnivores](https://www.youtube.com/watch?v=3vntGhFNqvM) | 2026-07-31 | heavy-metals |
 | [Creatine Study Finds Unique Fat Loss in Vegans](https://www.youtube.com/watch?v=nIgUkxgEPlc) | 2026-09-04 | creatine, sport |
 | [Cholesterol is barely relevant to heart disease" Dr Fung Debunked](https://www.youtube.com/watch?v=nRCvB04E7uI) | 2026-10-09 | cholesterol |
+
+## Unnatural Vegan (1)
+
+| Video | Date | Topics |
+|---|---|---|
+| [Is medicine vegan? What about animal testing & animal ingredients?](https://www.youtube.com/watch?v=99SCllinP4E) | 2016-09-24 | animal-testing, making-a-difference |

@@ -111,10 +111,23 @@ test.each([
   ['thyroid', ['Thyroid issues']],
   ['arsenic', ['Heavy metals']],
   ['vegan cat', ['Vegan pets']],
+  ['vaccines', ['Animal testing and medicines']],
+  ['animal testing', ['Animal testing and medicines']],
+  ['horse racing', ['Horse riding and racing']],
+  ['racism', ['Vegan stereotypes']],
+  ['racist', ['Vegan stereotypes']],
+  ['makeup', ['Animal testing and medicines']],
 ])('on the full catalogue, "%s" suggests only topics that fit', async (query, expected) => {
   const { content } = await loadContent(join(import.meta.dirname, '../../src/content'));
   const topics = createSearch(buildDocs(content))(query).filter(({ kind }) => kind === 'aspect');
   expect(topics.map(({ title }) => title)).toEqual(expected);
+});
+
+test.each(['racism', 'racist'])('on the full catalogue, "%s" is not taken for a misspelling of racing', async (query) => {
+  const { content } = await loadContent(join(import.meta.dirname, '../../src/content'));
+  const found = createSearch(buildDocs(content))(query).map(({ title }) => title);
+  expect(found).toContain('Veganism is for white people');
+  expect(found).not.toContain('Racehorses are treated like royalty');
 });
 
 test.each([

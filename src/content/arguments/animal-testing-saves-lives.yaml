@@ -1,0 +1,102 @@
+claim: Animal testing saves lives, so we have to use animals
+aka:
+  - vivisection
+  - animal experiments
+  - animal research
+  - lab rats
+  - lab mice
+  - beagles
+  - testing on monkeys
+  - testing on animals is necessary
+  - cosmetics testing
+  - cure for cancer
+aspects:
+  - animal-testing
+shortAnswer: Animal research has helped to produce medicines. But most treatments tested on animals
+  never get approved for people, and the UK aims to phase nearly all of it out. Needing it for
+  medicine wouldn't justify eating or wearing animals.
+truePart:
+  kind: evidence
+  text: Some tests can't be replaced yet. The review that found few treatments get approved also found
+    that good results in animals and people agreed 86% of the time. Its authors think that animal
+    studies may do better than critics say.
+  citations:
+    - source: ineichen-2024
+      for: Positive results in animal and human studies agreed 86% of the time, and translation may be
+        more successful than previously reported.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      checkedOn: 2027-01-01
+    - source: uk-replacing-animals-2025
+      for: The use of animals in science has contributed to life-saving drugs, and replacing some tests
+        remains complex.
+      citedBy: added
+      result: confirmed
+      read: page
+      checkedOn: 2027-01-01
+rebuttals:
+  - headline: Most treatments fail on the way to patients
+    body: That review covered 367 treatments for 54 diseases. Half of them went on to be tried in
+      people, but only 5% were approved. Treatments fail for many reasons, and poor study design is
+      one of them. Still, success in an animal is a weak sign that a treatment will ever reach
+      anyone.
+    kind: evidence
+    videos:
+      - id: cNc0Xkt7z60
+        start: 310
+    citations:
+      - source: ineichen-2024
+        for: 50% of treatments went from animal studies to human studies, and 5% were approved.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        note: In the video, one person quotes the 86% figure and another quotes about 5%. This review found
+          both.
+        checkedOn: 2027-01-01
+  - headline: Animal tests are being replaced
+    body: The UK banned testing cosmetics on animals in 1998. In 2025 it set out a plan to end animal
+      use in science in all but exceptional cases. A year later, its regulators no longer asked for
+      animal tests for skin irritation, and no commercial batches of Botox-type products were being
+      tested with the old lethal test on mice.
+    kind: evidence
+    videos:
+      - id: cNc0Xkt7z60
+        start: 372
+    citations:
+      - source: uk-replacing-animals-2025
+        for: The UK banned the use of animals in testing cosmetics in 1998, and aims to end animal use in
+          science in all but exceptional circumstances.
+        citedBy: added
+        result: confirmed
+        read: page
+        checkedOn: 2027-01-01
+      - source: uk-replacing-animals-2026
+        for: UK regulators no longer require animal tests for skin irritation, and no lethal-dose tests are
+          done on commercial batches of botulinum toxin in the UK.
+        citedBy: added
+        result: confirmed
+        read: page
+        checkedOn: 2027-01-01
+  - headline: Most of the animals we use aren't for medicine
+    body: About 2.5 million procedures were carried out on living animals in Great Britain in 2025. In
+      2025 to 2026, more than a billion animals were killed in slaughterhouses in England and Wales,
+      or around 400 for each procedure. Even if medicine needs animals, most of us can do without
+      meat.
+    kind: evidence
+    videos:
+      - id: 99SCllinP4E
+        start: 331
+    citations:
+      - source: home-office-procedures-2025
+        for: 2.54 million procedures involving living animals were carried out in Great Britain in 2025.
+        citedBy: added
+        result: confirmed
+        read: page
+        checkedOn: 2027-01-01
+      - source: fsa-animal-welfare-2026
+        for: 1.036 billion animals were slaughtered in 2025/26.
+        citedBy: added
+        result: confirmed
+        read: page
+        checkedOn: 2027-01-01

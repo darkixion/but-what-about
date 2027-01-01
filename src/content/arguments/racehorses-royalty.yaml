@@ -1,0 +1,132 @@
+claim: Racehorses are treated like royalty
+aka:
+  - horse racing
+  - racehorses love to run
+  - racehorses are well looked after
+  - the whip doesn't hurt
+  - horses have thick skin
+  - Grand National
+  - Cheltenham
+  - Kentucky Derby
+  - Melbourne Cup
+  - Royal Ascot
+  - betting on horses
+  - a day at the races
+aspects:
+  - horses
+shortAnswer: Good food and expert care don't cancel out the risk. Racing's own figures show that 191
+  horses died because of races in Britain in 2025. They're bred and raced for money and sport, and
+  they don't get a say.
+truePart:
+  kind: evidence
+  text: Most racehorses checked in British yards were in good physical health. In Britain about one
+    run in 450 ends in death, and in North America the rate has nearly halved since 2009. In two
+    Australian studies, most retired racehorses found new homes.
+  citations:
+    - source: annan-2026
+      for: 737 racehorses in British training yards were generally in good physical health.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      note: The checks were done by assessors from the racing industry.
+      checkedOn: 2027-01-01
+    - source: bha-equine-safety-2025
+      for: There were 191 deaths from 86,281 runs in 2025.
+      citedBy: added
+      result: confirmed
+      read: full-text
+      note: These are the report's figures for each type of race, added together.
+      checkedOn: 2027-01-01
+    - source: equine-injury-database-2025
+      for: The North American rate fell to 1.07 deaths per 1,000 starts in 2025, 47% lower than in 2009.
+      citedBy: added
+      result: confirmed
+      read: page
+      checkedOn: 2027-01-01
+    - source: crawford-2021
+      for: 98% of 110 horses retired from racing in Queensland were given a new use.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      checkedOn: 2027-01-01
+    - source: shrestha-2021
+      for: Of 1,750 inactive Australian racehorses, 45% had been retired or rehomed and 5% had died,
+        including three sent to an abattoir.
+      citedBy: added
+      result: confirmed
+      read: full-text
+      note: This relies on what trainers said.
+      checkedOn: 2027-01-01
+rebuttals:
+  - headline: More than three horses die every week
+    body: The sport's own report counts 191 deaths in Britain in 2025. Racing over jumps is the most
+      dangerous, and about one run in 210 ended in death that year. Those figures only cover race
+      days and the two days after, so they leave out horses that died in training.
+    kind: evidence
+    videos:
+      - id: MrT0h6NXjcA
+        start: 223
+      - id: MrT0h6NXjcA
+        start: 245
+    citations:
+      - source: bha-equine-safety-2025
+        for: In 2025 there were 47 deaths in steeplechases, 76 over hurdles, 9 in National Hunt flat races
+          and 59 in flat racing.
+        citedBy: added
+        result: confirmed
+        read: full-text
+        note: The video gives older figures for other countries.
+        checkedOn: 2027-01-01
+  - headline: The whip can hurt
+    body: Some people say that horses have thick skin. Researchers compared it with ours and found just
+      as many nerve endings in an outer layer that's just as thin. The thicker part is underneath,
+      so it doesn't protect them from pain. A study of five races found that whipping didn't help
+      horses to finish in a better place.
+    kind: evidence
+    videos:
+      - id: eZrPkuR6AhA
+        start: 673
+      - id: MrT0h6NXjcA
+        start: 410
+    citations:
+      - source: tong-2020
+        for: Horse and human skin have similar numbers of nerve endings in an outer layer of similar
+          thickness, and the thicker layer below doesn't protect against pain.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        checkedOn: 2027-01-01
+      - source: evans-mcgreevy-2011
+        for: More whipping was not linked with changes in speed that predicted a better finish.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        note: This covered five races in Australia.
+        checkedOn: 2027-01-01
+  - headline: Most racehorses don't get out every day
+    body: The same check of British yards looked at 737 horses. Only 27% were let out in a field or
+      paddock every day, and just over half were let out at least once a week. Fewer than half could
+      touch another horse from their stable. Horses are herd animals, so that matters to them.
+    kind: evidence
+    videos:
+      - id: MrT0h6NXjcA
+        start: 451
+    citations:
+      - source: annan-2026
+        for: Daily turnout was available to 27% of horses, 55% were turned out at least weekly, and 47% had
+          physical contact with others when stabled.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        checkedOn: 2027-01-01
+  - headline: Liking to run isn't the same as choosing to race
+    body: Horses do like to run. In a field, they decide when to start, how fast to go and when to stop.
+      In a race, someone else decides all of that, and money rides on the result. A horse can't
+      agree to the risk, and it can't retire.
+    kind: reasoning
+    videos:
+      - id: MrT0h6NXjcA
+        start: 21
+      - id: eZrPkuR6AhA
+        start: 283
+    citations: []

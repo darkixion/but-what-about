@@ -1,0 +1,65 @@
+claim: You take medicine, so you're not really vegan
+aka:
+  - medicine tested on animals
+  - are vaccines vegan
+  - vegans and vaccines
+  - lactose in tablets
+  - gelatine capsules
+  - gelatin capsules
+  - insulin
+  - antidepressants
+  - the pill
+  - heparin
+  - is medicine vegan
+aspects:
+  - animal-testing
+  - making-a-difference
+shortAnswer: Veganism means avoiding harm to animals as far as is practical, and going without
+  medicine you need isn't practical. The Vegan Society encourages vegans to look after their health,
+  and says they can ask for an animal-free version.
+truePart:
+  kind: evidence
+  text: Medicines are routinely tested on animals, and some contain lactose, gelatine or other animal
+    ingredients. Vegans can push for that to change, but for now they can't avoid it. Some vegans
+    find that upsetting, and that's a fair response too.
+  citations:
+    - source: vegan-society-medications
+      for: Medications have to pass safety tests, which are routinely carried out on animals, and animal
+        products may be used to make them.
+      citedBy: added
+      result: confirmed
+      read: page
+      checkedOn: 2027-01-01
+rebuttals:
+  - headline: The definition allows for this
+    body: The Vegan Society says that there's sometimes no alternative, and that a different medicine
+      may work less well or have more side effects. It tells people never to stop taking a
+      prescribed medicine without talking to a doctor. A pharmacist may be able to find you a
+      version without lactose or gelatine.
+    kind: evidence
+    videos:
+      - id: 99SCllinP4E
+        start: 75
+      - id: 99SCllinP4E
+        start: 241
+    citations:
+      - source: vegan-society-medications
+        for: The definition of veganism recognises that it isn't always possible or practicable to avoid
+          animal use, and sometimes there's no alternative medicine.
+        citedBy: added
+        result: confirmed
+        read: page
+        checkedOn: 2027-01-01
+  - headline: Taking a medicine doesn't bring on the next test
+    body: A company that tests make-up on animals uses today's sales to pay for tomorrow's tests. A
+      medicine has already been tested by the time you can get it, and one more patient doesn't mean
+      one more animal. The line isn't perfectly clean, because drug sales help to pay for new
+      research and a few products are tested batch by batch. But refusing the medicine won't bring
+      those animals back.
+    kind: reasoning
+    videos:
+      - id: rLbym2ThTvw
+        start: 310
+      - id: rLbym2ThTvw
+        start: 341
+    citations: []

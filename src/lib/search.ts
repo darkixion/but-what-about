@@ -26,8 +26,8 @@ const ignored = new Set(
 /** Words found all over the catalogue. They count, but far less than the words around them. */
 const common = new Set(['animal', 'animals', 'diet', 'eat', 'eating', 'food', 'meat', 'milk', 'plant', 'plants']);
 
-/** Everyday words that are one letter away from "heme". */
-const notTypos = new Set(['hemp', 'home', 'theme']);
+/** Everyday words that look like misspellings of "heme" or "racing". */
+const notTypos = new Set(['hemp', 'home', 'racism', 'racist', 'theme']);
 
 function tokenise(text: string): string[] {
   return text

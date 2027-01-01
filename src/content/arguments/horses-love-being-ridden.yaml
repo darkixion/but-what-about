@@ -1,0 +1,96 @@
+claim: Horses love being ridden
+aka:
+  - horse riding is good exercise
+  - horseback riding
+  - riding doesn't hurt horses
+  - my horse enjoys it
+  - bits
+  - saddles
+  - bond with my horse
+  - is horse riding vegan
+  - horses need exercise
+  - riding school
+  - pony
+aspects:
+  - horses
+shortAnswer: A horse may enjoy getting out, but it didn't choose a rider, and riders can miss the
+  signs that it hurts. In one study of 60 horses whose owners thought they were comfortable, 73%
+  were mildly lame.
+truePart:
+  kind: evidence
+  text: Many riders love their horses and look after them well, and horses do need exercise. Most of
+    these studies are small, and the lameness in this one was mild. Experts don't agree on how much
+    harm careful riding does.
+  citations:
+    - source: dyson-pollard-2020
+      for: 73% of 60 horses were lame in at least one leg, with a grade of 2 out of 8 or less.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      checkedOn: 2027-01-01
+rebuttals:
+  - headline: Riders often miss the signs of pain
+    body: The 60 horses were sports and riding school horses in regular work, each with its usual rider.
+      In an earlier study of 506 sports horses in normal work, 46% were lame or moved stiffly.
+      Nobody had to be cruel for that to happen. The people who rode them just hadn't noticed.
+    kind: evidence
+    videos:
+      - id: eZrPkuR6AhA
+        start: 427
+      - id: eZrPkuR6AhA
+        start: 760
+    citations:
+      - source: dyson-pollard-2020
+        for: The horses were in regular work and their owners assumed that they were working comfortably.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        checkedOn: 2027-01-01
+      - source: greve-dyson-2014
+        for: 45.7% of 506 sports horses in normal work were lame, had a shortened stride or had a stiff
+          canter.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        checkedOn: 2027-01-01
+  - headline: Bits can hurt their mouths
+    body: Researchers in Finland looked inside the mouths of 208 horses after a cross-country event.
+      Just over half had fresh sores where the bit goes, and about 30% had moderate or severe ones.
+      Bridles without a bit avoid that, but they still steer a horse by putting pressure on its
+      head.
+    kind: evidence
+    videos:
+      - id: eZrPkuR6AhA
+        start: 592
+      - id: eZrPkuR6AhA
+        start: 614
+    citations:
+      - source: tuomola-2021
+        for: 52% of 208 event horses had fresh sores in the bit area. They were moderate in 26% and severe
+          in 4%.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        checkedOn: 2027-01-01
+  - headline: Exercise doesn't need a rider
+    body: Horses need exercise, company and something to do. So do dogs, and nobody climbs on them to
+      provide it. If being ridden is the best part of a horse's day, that says more about the rest
+      of its day than about the riding.
+    kind: reasoning
+    videos:
+      - id: eZrPkuR6AhA
+        start: 118
+      - id: eZrPkuR6AhA
+        start: 217
+    citations: []
+  - headline: It's done for the rider
+    body: Even if it never hurt, riding is something people do for themselves. Veganism asks whether
+      animals are ours to use at all. You can love a horse, feed it, walk with it and give it a
+      field to run in without ever getting on its back.
+    kind: reasoning
+    videos:
+      - id: eZrPkuR6AhA
+        start: 965
+      - id: AvnTJ5Uc6NY
+        start: 151
+    citations: []
