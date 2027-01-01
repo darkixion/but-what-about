@@ -1,4 +1,4 @@
-name: Fertility
+name: Fertility and periods
 group: health
 aka:
   - sperm count
@@ -11,4 +11,7 @@ aka:
   - sex drive
   - libido
   - erectile dysfunction
-summary: Whether a vegan diet makes it harder to have children.
+  - periods
+  - menstruation
+  - menstrual cycle
+summary: Whether a vegan diet affects periods or makes it harder to have children.

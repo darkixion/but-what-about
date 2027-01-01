@@ -14,6 +14,12 @@ aka:
   - flavor
   - burgers
   - delicious
+  - I'd miss out on foods
+  - missing out
+  - I like trying new food
+  - food is an experience
+  - foodie
+  - trying everything
 aspects:
   - choice-and-morality
 shortAnswer: It does taste good, and most vegans used to enjoy it too. But we don't usually think
@@ -54,4 +60,16 @@ rebuttals:
     videos:
       - id: mAY__PdYn4Y
         start: 150
+    citations: []
+  - headline: New experiences have limits too
+    body: Some people say that trying every kind of food makes life richer, and that going vegan would
+      mean missing out. It does close some doors. But Ed Winters asks whether any experience would
+      be worth it if someone else had to be killed for it. There are also thousands of plant dishes
+      from around the world that most of us have never tried.
+    kind: reasoning
+    videos:
+      - id: Lpn32JSrwUA
+        start: 491
+      - id: Lpn32JSrwUA
+        start: 585
     citations: []

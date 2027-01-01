@@ -47,19 +47,25 @@ const isHere = (path: string) => here === (href(path).replace(/\/$/, '') || '/')
     <header class="band bg-band text-white">
       <nav
         aria-label="Main"
-        class="mx-auto flex max-w-5xl flex-wrap items-center gap-x-1 px-2 pt-1 sm:px-5"
+        class="mx-auto flex max-w-5xl flex-wrap items-center gap-x-1 px-3 pt-1 sm:px-5"
       >
         {
           pages.map(({ path, name }) => (
             <a
               href={href(path)}
               aria-current={isHere(path) ? 'page' : undefined}
-              class="inline-flex min-h-11 min-w-11 items-center px-3 text-[0.9375rem] text-white no-underline hover:underline aria-[current=page]:font-bold"
+              class="inline-flex min-h-11 min-w-11 items-center px-2 text-[0.9375rem] sm:px-3 text-white no-underline hover:underline aria-[current=page]:font-bold"
             >
               {name}
             </a>
           ))
         }
+        <a
+          href="https://darkixion.github.io/plant_based_info/"
+          class="inline-flex min-h-11 min-w-11 items-center px-2 text-[0.9375rem] sm:px-3 text-white no-underline hover:underline"
+        >
+          Nutrients
+        </a>
       </nav>
       <div class="mx-auto max-w-5xl px-5 pb-6 pt-2 sm:px-8 sm:pb-9 sm:pt-5">
         <slot name="band" />

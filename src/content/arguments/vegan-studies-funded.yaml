@@ -1,0 +1,66 @@
+claim: Vegan studies are paid for by fake meat companies
+aka:
+  - who funds vegan studies
+  - vegan studies are biased
+  - biased studies
+  - conflict of interest
+  - Beyond Meat funded the study
+  - plant-based industry funding
+  - vegan propaganda studies
+  - Stanford twin study
+  - twin study
+  - the scientists are vegan
+aspects:
+  - overall-health
+  - meat-alternatives
+shortAnswer: Some are, and it's right to check. But the well-known Stanford twin study was
+  paid for by a charitable foundation and public grants, and the funders had no say in the results.
+truePart:
+  kind: evidence
+  text: Beyond Meat helped to pay for a Stanford trial of its own products, which we cite on this
+    site. The same professor led the twin study, and its paper says that he has had money from
+    Beyond Meat for other work. Readers should know that.
+  citations:
+    - source: crimarco-2020
+      for: Beyond Meat helped to fund the trial.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      checkedOn: 2027-01-01
+    - source: landry-2023
+      for: Dr Gardner reported receiving funding from Beyond Meat outside the submitted work.
+      citedBy: added
+      result: confirmed
+      read: full-text
+      checkedOn: 2027-01-01
+rebuttals:
+  - headline: The twin study wasn't paid for by a food company
+    body: Its money came from the Vogt Foundation, a Stanford research award and the US National Heart,
+      Lung, and Blood Institute. The paper says that the funders had no role in the design, the
+      analysis or the decision to publish. None of the other authors declared money from a food
+      company. Dr Nagra notes that the foundation does support plant-based eating.
+    kind: evidence
+    videos:
+      - id: 0CrRH8LdMl8
+        start: 8
+      - id: 0CrRH8LdMl8
+        start: 29
+    citations:
+      - source: landry-2023
+        for: The study was funded by the Vogt Foundation, Stanford Clinical and Translational Science Award
+          grants and the National Heart, Lung, and Blood Institute, and the funders had no role in
+          it.
+        citedBy: added
+        result: confirmed
+        read: full-text
+        checkedOn: 2027-01-01
+  - headline: The same test applies to meat
+    body: Who paid is a good question to ask about every study, and meat is a far bigger business than
+      plant-based meat. Money from a company is a reason to look harder at the methods. It doesn't
+      show that the result is wrong. On this site, we say so under a study when a company with
+      something to sell has paid for it.
+    kind: reasoning
+    videos:
+      - id: 0CrRH8LdMl8
+        start: 63
+    citations: []

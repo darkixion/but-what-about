@@ -1,0 +1,76 @@
+claim: Eating local is better than going vegan
+aka:
+  - food miles
+  - local meat
+  - local food
+  - eat local
+  - buy local
+  - locally sourced
+  - imported food
+  - imported vegetables
+  - shipping food around the world
+  - support local farmers
+  - transport emissions
+aspects:
+  - climate
+shortAnswer: For the climate, what you eat matters far more than how far it came. Most of meat's
+  emissions happen on the farm. And buying from a farm down the road doesn't change what happens to
+  the animal.
+truePart:
+  kind: evidence
+  text: Distance does count for food that comes by plane, which causes about 50 times the emissions of
+    sending it by ship. That's mostly fresh food that spoils quickly. But very little food is flown,
+    and avocados and almonds usually come by sea.
+  citations:
+    - source: owid-food-miles
+      for: Air freight emits about 50 times more than a boat per tonne-kilometre, and accounts for 0.16%
+        of food miles.
+      citedBy: added
+      result: confirmed
+      read: page
+      checkedOn: 2027-01-01
+rebuttals:
+  - headline: Transport is a small part of the footprint
+    body: For most foods, transport causes less than 10% of the emissions. For beef from beef herds it's
+      0.5%. Most of the rest comes from the land, the feed and the animals themselves.
+    kind: evidence
+    videos:
+      - id: F8go7Qrb11A
+        start: 105
+      - id: F8go7Qrb11A
+        start: 145
+    citations:
+      - source: owid-food-miles
+        for: Transport is less than 10% of emissions for most food products and 0.5% for beef from beef
+          herds.
+        citedBy: added
+        result: confirmed
+        read: page
+        note: The figures come from Poore and Nemecek's study of farms around the world.
+        checkedOn: 2027-01-01
+  - headline: Beef from next door isn't much better
+    body: Our World in Data compared beef shipped 9,000 km to the UK with beef from the farm next door.
+      The shipped beef came to about 60 kg of greenhouse gases for each kilogram. The local beef
+      came to 59.8 kg. Avocados sent by sea from Mexico still caused far less than meat and dairy
+      produced nearby.
+    kind: evidence
+    videos:
+      - id: F8go7Qrb11A
+        start: 173
+    citations:
+      - source: owid-food-miles
+        for: Beef averages about 60 kg of CO2 equivalent per kg, of which shipping it 9,000 km adds about
+          0.2 kg.
+        citedBy: added
+        result: confirmed
+        read: page
+        checkedOn: 2027-01-01
+  - headline: The animal doesn't know how near you live
+    body: Buying local can be a good way to support people nearby, and you can do that with vegetables,
+      bread and beans as well. But a short journey to the shop doesn't make it right to kill an
+      animal that you don't need to eat.
+    kind: reasoning
+    videos:
+      - id: F8go7Qrb11A
+        start: 461
+    citations: []

@@ -7,6 +7,9 @@ aka:
   - mulesing
   - lambswool
   - sheep would die without shearing
+  - sheep need shearing
+  - vegans want sheep to suffer
+  - helping sheep
 aspects:
   - clothing
 shortAnswer: Sheep need shearing only because people bred them to grow too much wool. Lambs are
@@ -28,6 +31,8 @@ rebuttals:
         start: 363
       - id: RE2mhaoUNaE
         start: 371
+      - id: tdl6qz_OlnQ
+        start: 26
     citations:
       - source: jackson-2020
         for: Wild sheep shed their coats every year. Domestic sheep were bred for denser, continuously
@@ -83,4 +88,16 @@ rebuttals:
         start: 348
       - id: RE2mhaoUNaE
         start: 356
+    citations: []
+  - headline: Shearing can be a kindness without a business
+    body: Vegans don't want sheep to be left in heavy fleeces. Animal sanctuaries shear the sheep
+      they've rescued, because those sheep need it. What vegans object to is breeding more of them
+      to sell what grows on their backs. We could look after the sheep that are here now and stop
+      making more.
+    kind: reasoning
+    videos:
+      - id: tdl6qz_OlnQ
+        start: 33
+      - id: tdl6qz_OlnQ
+        start: 81
     citations: []

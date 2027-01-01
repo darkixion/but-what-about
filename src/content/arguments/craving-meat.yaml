@@ -1,0 +1,80 @@
+claim: I crave meat, so my body must need it
+aka:
+  - cravings
+  - craving
+  - meat cravings
+  - my body needs meat
+  - my body craves meat
+  - my body told me to eat meat
+  - listen to your body
+  - intuitive eating
+  - pregnancy cravings
+  - I crave steak
+  - meat is addictive
+aspects:
+  - overall-health
+shortAnswer: A craving is rarely a sign that you're short of something. People mostly crave foods
+  that they know and enjoy, and chocolate comes top. If you're worried about iron or B12, a blood
+  test will tell you more.
+truePart:
+  kind: evidence
+  text: There is one well-known exception. People who crave things that aren't food, such as ice,
+    earth or raw starch, have more than twice the odds of being anaemic. It's called pica, and it's
+    a good reason to see a doctor.
+  citations:
+    - source: miao-2015
+      for: Pica was associated with 2.35 times greater odds of anaemia across 43 studies.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      note: The studies can't show whether the shortage causes the craving or the other way round.
+      checkedOn: 2027-01-01
+rebuttals:
+  - headline: A shortage rarely explains a craving
+    body: A 2020 review found little evidence that cravings come from missing nutrients. In one study,
+      people on a liquid diet that had everything they needed craved food more than before, because
+      it was boring. In another, people who were already full could bring on a craving by imagining
+      their favourite food.
+    kind: evidence
+    videos:
+      - id: rf2R92eFmm8
+        start: 732
+      - id: rf2R92eFmm8
+        start: 774
+    citations:
+      - source: meule-2020
+        for: Evidence that food cravings are driven by a nutrient deficiency is relatively poor. Chocolate
+          is the food that people crave most often.
+        citedBy: video
+        result: confirmed
+        read: full-text
+        checkedOn: 2027-01-01
+  - headline: Cravings can fade
+    body: When people are told to avoid one food, most studies find that they want it more for a week or
+      two. But over the longer term, people on weight-loss diets had fewer cravings, not more. The
+      review's author thinks that a craving is mostly a habit, and that habits can be unlearned.
+    kind: evidence
+    videos:
+      - id: rf2R92eFmm8
+        start: 676
+    citations:
+      - source: meule-2020
+        for: Avoiding a food for 1 to 14 days usually increased cravings for it. Restricting calories over
+          the long term reduced cravings.
+        citedBy: added
+        result: confirmed
+        read: full-text
+        note: These studies were of chocolate and other foods and of weight loss, not of people giving up
+          meat.
+        checkedOn: 2027-01-01
+  - headline: Test it, don't guess
+    body: Mic the Vegan points out that kale has magnesium too, yet nobody seems to long for it in the
+      way that they long for chocolate. If you feel tired or unwell after changing your diet, take
+      it seriously. A blood test can show what you're short of. A craving can't.
+    kind: reasoning
+    videos:
+      - id: rf2R92eFmm8
+        start: 781
+      - id: rf2R92eFmm8
+        start: 968
+    citations: []

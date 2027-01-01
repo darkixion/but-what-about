@@ -11,6 +11,13 @@ aka:
   - invasive species
   - culling
   - pest control
+  - fox hunting
+  - foxes
+  - trail hunting
+  - hunting with dogs
+  - hunting is wildlife management
+  - hunters only take the weak
+  - the hunting ban
 aspects:
   - hunting
 shortAnswer: Kinder than a factory farm, probably. But most of us don't need to kill a wild animal
@@ -70,3 +77,29 @@ rebuttals:
       - id: je7q1iKgpEc
         start: 459
     citations: []
+  - headline: Fox hunting isn't nature at work
+    kind: evidence
+    body: Supporters say that hounds only catch weak foxes, as wolves would. Ed Winters answers that
+      people breed the dogs and take them there, so it isn't natural selection. Hunting foxes with a
+      pack of dogs has been against the law in England and Wales since 2005, with a few exceptions.
+      In 2024, 79% of people in Britain wanted it to stay that way. Most of them eat meat.
+    videos:
+      - id: DWmbvrNgl3A
+        start: 564
+      - id: DWmbvrNgl3A
+        start: 604
+    citations:
+      - source: yougov-hunting-2024
+        for: 79% of Britons believed that the fox hunting ban should stay, and 12% that it should be made
+          legal again.
+        citedBy: added
+        result: confirmed
+        read: page
+        checkedOn: 2027-01-01
+      - source: cps-hunting-act
+        for: The Hunting Act 2004 has been in force since 18 February 2005. It makes it an offence to hunt a
+          wild mammal with a dog unless the hunting is exempt.
+        citedBy: added
+        result: confirmed
+        read: page
+        checkedOn: 2027-01-01

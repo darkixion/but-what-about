@@ -1,0 +1,41 @@
+claim: Animals don't know they're being exploited
+aka:
+  - animals don't know any different
+  - animals don't know they'll be killed
+  - ignorance is bliss
+  - they don't know what's coming
+  - animals don't understand death
+  - animals don't know they're going to die
+  - they've never known anything else
+aspects:
+  - animal-minds
+  - farm-animal-lives
+shortAnswer: Perhaps not in those words. But an animal can suffer without having a name for what's
+  happening to it, and not understanding can make fear worse. We don't use this reasoning about
+  babies.
+truePart:
+  kind: reasoning
+  text: A cow probably doesn't know what a farm business is, or that a date has been set for her
+    death. In that way, people can suffer from dread of the future in a way that she may not.
+  citations: []
+rebuttals:
+  - headline: Not knowing doesn't make it fair
+    body: You could take advantage of a small child, or of someone with severe dementia, without them
+      ever realising. Most people think that makes it worse, because they can't object. What matters
+      is what's done to them, not whether they can describe it.
+    kind: reasoning
+    videos:
+      - id: NQHbDsAbJuM
+        start: 1145
+      - id: NQHbDsAbJuM
+        start: 1186
+    citations: []
+  - headline: Not understanding can be frightening
+    body: If you have to go into hospital, someone can explain why it hurts and when it will be over.
+      Nobody can explain a lorry or a slaughterhouse to a pig. Ed Winters suggests that fear of
+      something unknown may be worse for an animal, because it has no way to make sense of it.
+    kind: reasoning
+    videos:
+      - id: NQHbDsAbJuM
+        start: 1202
+    citations: []

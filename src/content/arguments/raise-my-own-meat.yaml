@@ -1,0 +1,56 @@
+claim: I raise my own animals for meat, so it's humane
+aka:
+  - homesteading
+  - homestead
+  - smallholding
+  - backyard farming
+  - rabbits
+  - rabbit meat
+  - rabbit farming
+  - I raise my own meat
+  - I kill my own meat
+  - I'd kill it myself
+  - I'd be happy to kill it myself
+  - quick and humane
+  - we love our animals
+  - home slaughter
+  - self-sufficient
+aspects:
+  - humane-farming
+shortAnswer: Looking after an animal well doesn't make it kind to kill it. It's still killed young, by
+  someone it trusts, when there was something else to eat.
+truePart:
+  kind: reasoning
+  text: Someone who raises and kills their own animals isn't hiding from what meat is. Some people in
+    remote places also depend on it.
+  citations: []
+rebuttals:
+  - headline: Being quick doesn't make it kind
+    body: A rabbit killed in a second suffers less than one killed slowly. But Danny Ishay asks whether
+      it's compassionate at all to kill a healthy animal that wants to live. We wouldn't say it
+      about a healthy dog, however fast it was.
+    kind: reasoning
+    videos:
+      - id: QLPviShK5Ig
+        start: 48
+    citations: []
+  - headline: Caring for them makes it harder to explain
+    body: People who keep a few animals often say that they love them. Most of us think that loving an
+      animal means wanting it to live. A good life is worth giving, but it doesn't create a debt
+      that the animal has to pay back with its body.
+    kind: reasoning
+    videos:
+      - id: QLPviShK5Ig
+        start: 58
+    citations: []
+  - headline: Doing it yourself doesn't settle it
+    body: Some people feel that meat is fine if you're willing to kill it yourself. Ed Winters turns the
+      question round. If you couldn't do it, is it all right to pay someone else? And if you could,
+      that shows that you're able to, not that the animal had to die.
+    kind: reasoning
+    videos:
+      - id: dYwk1Pd-g4s
+        start: 61
+      - id: NQHbDsAbJuM
+        start: 172
+    citations: []

@@ -1,0 +1,46 @@
+claim: Veganism is a privilege
+aka:
+  - privilege
+  - privileged vegans
+  - vegan privilege
+  - rich people can be vegan
+  - vegans are privileged
+  - vegans are rich
+  - elitist
+  - veganism is elitist
+  - check your privilege
+  - only rich people can be vegan
+aspects:
+  - cost
+  - vegan-stereotypes
+shortAnswer: Being able to choose what you eat is a privilege. That applies to choosing meat as
+  well. If you have that choice, the question is what you do with it.
+truePart:
+  kind: reasoning
+  text: Plenty of people have little say in what they eat, because of money, time, health or what the
+    nearest shop sells. Nobody should lecture them about it. Having a kitchen, a good supermarket
+    and time to cook makes going vegan a lot easier.
+  citations: []
+rebuttals:
+  - headline: Choosing is the privilege, not being vegan
+    body: Anyone who can stand in a supermarket and decide between beef and beans has the same freedom,
+      whichever one they pick. Mic the Vegan says that it's odd to notice the privilege only when
+      somebody picks the beans.
+    kind: reasoning
+    videos:
+      - id: 6El3Jo1BT_k
+        start: 43
+      - id: 6El3Jo1BT_k
+        start: 308
+    citations: []
+  - headline: A privilege can be used well
+    body: Going to school is a privilege in much of the world. Nobody gives it up for that reason. We
+      try to use it, and to help more people get it. The same goes for good food. People who can
+      choose could make cheap, healthy plant foods easier for everyone to buy.
+    kind: reasoning
+    videos:
+      - id: 6El3Jo1BT_k
+        start: 163
+      - id: 6El3Jo1BT_k
+        start: 481
+    citations: []

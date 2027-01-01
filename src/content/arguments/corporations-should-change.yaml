@@ -5,6 +5,11 @@ aka:
   - the meat is already dead
   - supply and demand
   - governments should act
+  - the cow would die anyway
+  - animals die anyway
+  - the animal is already dead
+  - it's already dead
+  - it would have died anyway
 aspects:
   - making-a-difference
 shortAnswer: Companies sell what people buy. No single shopper decides that, but shoppers together
@@ -25,4 +30,17 @@ rebuttals:
         start: 91
       - id: NN-nDYeafIU
         start: 122
+    citations: []
+  - headline: It died because people buy meat
+    body: The cow behind the steak in the shop is dead whatever you do. But she was killed because the
+      shop expected somebody to buy it. What you buy today helps to decide how many animals are bred
+      next. Ed Winters makes the same point about paying someone else to do it.
+    kind: reasoning
+    videos:
+      - id: NQHbDsAbJuM
+        start: 110
+      - id: NQHbDsAbJuM
+        start: 124
+      - id: NQHbDsAbJuM
+        start: 172
     citations: []

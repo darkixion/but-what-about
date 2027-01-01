@@ -1,0 +1,53 @@
+claim: Synthetic clothes are plastic, so wool is better
+aka:
+  - polyester
+  - nylon
+  - acrylic
+  - plastic clothes
+  - vegan clothes are plastic
+  - synthetic clothes
+  - synthetics
+  - microfibres
+  - microfibers
+  - fleece
+  - faux fur is plastic
+  - fast fashion
+  - wool is better than plastic
+  - wool is natural
+aspects:
+  - clothing
+shortAnswer: Plastic clothes do pollute, and that's a good reason to buy fewer of them. But it isn't
+  a choice between plastic and sheep. Cotton, linen, hemp and Tencel all come from plants.
+truePart:
+  kind: evidence
+  text: Polyester, nylon and acrylic are plastic, and they shed tiny fibres when they're washed.
+    Between 200,000 and 500,000 tonnes of microplastic from textiles reach the sea each year. Most
+    of it comes off in the first few washes, so cheap clothes that are soon thrown away are the
+    worst.
+  citations:
+    - source: eea-microfibres
+      for: Between 200,000 and 500,000 tonnes of microplastics from textiles enter the global marine
+        environment each year, mostly from the first few washes.
+      citedBy: added
+      result: confirmed
+      read: page
+      checkedOn: 2027-01-01
+rebuttals:
+  - headline: There are plant fibres too
+    body: Danny Ishay suggests cotton, hemp and Tencel, which is made from wood. They have costs of
+      their own, and cotton can need a lot of water. But none of them is plastic, and none of them
+      needs an animal. Wearing what you already have for longer helps whatever it's made of.
+    kind: reasoning
+    videos:
+      - id: tdl6qz_OlnQ
+        start: 49
+    citations: []
+  - headline: Plastic's faults don't fix wool's
+    body: Pollution from polyester is a reason to avoid polyester. It doesn't change what happens to
+      sheep, who are bred to grow too much wool and usually killed when their fleece is worth less.
+      You can care about the sea and the sheep.
+    kind: reasoning
+    videos:
+      - id: RE2mhaoUNaE
+        start: 348
+    citations: []

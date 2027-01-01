@@ -5,6 +5,11 @@ aka:
   - Jesus ate fish
   - halal
   - religion
+  - God made them tasty
+  - why are animals so tasty
+  - why did God make animals so tasty
+  - why are animals made of meat
+  - if we weren't meant to eat animals
 aspects:
   - culture-and-religion
 shortAnswer: Major religions allow eating animals, but few tell you that you must. If you believe
@@ -35,4 +40,15 @@ rebuttals:
         start: 60
       - id: 2-R1yJeFtHE
         start: 152
+    citations: []
+  - headline: Being tasty doesn't make it a gift
+    body: If God didn't want us to eat animals, why are they made of meat? Ed Winters points out that
+      people are made of meat too, and nobody takes that as permission. Much of the taste also comes
+      from cooking, salt and spices. Something can taste good without being ours to take.
+    kind: reasoning
+    videos:
+      - id: Sni79kg-B_0
+        start: 24
+      - id: Sni79kg-B_0
+        start: 32
     citations: []

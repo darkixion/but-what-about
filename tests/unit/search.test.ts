@@ -147,7 +147,7 @@ test.each([
   ['factory farming', ['Humane farming']],
   ['avocado', ['Almonds and avocados']],
   ['almonds', ['Almonds and avocados']],
-  ['sperm count', ['Fertility']],
+  ['sperm count', ['Fertility and periods']],
   ['plant milk', ['Milk and dairy']],
   ['dementia', ['Mental health']],
   ['cutting down', ['Making a difference']],
@@ -162,11 +162,19 @@ test.each([
   ['selenium', ['Selenium']],
   ["i don't care", []],
   ['facing', []],
-  ['libido', ['Fertility']],
+  ['libido', ['Fertility and periods']],
   ['heartburn', ['Gut health']],
   ['legal', ['Personal choice and morality']],
   ['allergies', ['Other causes and extreme cases']],
   ['do animals feel pain', ['Animal intelligence and pain']],
+  ['periods', ['Fertility and periods']],
+  ['polyester', ['Leather, wool and fur']],
+  ['cravings', ['Overall health']],
+  ['fox hunting', ['Hunting']],
+  ['homesteading', ['Humane farming']],
+  ['GMO', ['Soya']],
+  ['food miles', ['Climate']],
+  ['agave', []],
 ])('on the full catalogue, "%s" suggests only topics that fit', (query, expected) => {
   const topics = searchAll(query).filter(({ kind }) => kind === 'aspect');
   expect(topics.map(({ title }) => title)).toEqual(expected);
@@ -202,6 +210,22 @@ test.each([
   ['animals would eat me', "Lions eat meat, so why shouldn't I?"],
   ['bigger problems in the world', 'Human problems should come first'],
   ['oil', 'Vegan food is full of toxic seed oils'],
+  ['food miles', 'Eating local is better than going vegan'],
+  ['my body craves meat', 'I crave meat, so my body must need it'],
+  ['vegan food is bland', 'Vegan food tastes bad'],
+  ['lost my period', 'A vegan diet stops your periods'],
+  ['amenorrhea', 'A vegan diet stops your periods'],
+  ['vegan studies are biased', 'Vegan studies are paid for by fake meat companies'],
+  ['soy and memory', 'Tofu is bad for your memory'],
+  ['I raise my own meat', "I raise my own animals for meat, so it's humane"],
+  ['no ethical consumption', 'Capitalism is the real problem'],
+  ['privilege', 'Veganism is a privilege'],
+  ["animals don't know any different", "Animals don't know they're being exploited"],
+  ['polyester', 'Synthetic clothes are plastic, so wool is better'],
+  ['the cow would die anyway', 'One person makes no difference'],
+  ['God made them tasty', 'God gave us animals to eat'],
+  ['fake meat spikes blood sugar', 'Fake meat is ultra-processed junk'],
+  ['agave', 'Eating honey helps to save the bees'],
 ])('on the full catalogue, "%s" puts the right answer first', (query, expected) => {
   const answers = searchAll(query).filter(({ kind }) => kind === 'argument');
   expect(answers[0]?.title).toBe(expected);
@@ -219,6 +243,7 @@ test.each([
   ['planet', 'plants'],
   ['flight', 'rights'],
   ['flights', 'rights'],
+  ['agave', 'gave '],
 ])('on the full catalogue, "%s" is not taken for a misspelling of %s', (query, other) => {
   const titles = searchAll(query).map(({ title }) => title.toLowerCase());
   expect(titles.filter((title) => title.includes(other.slice(0, -1)) && !title.includes(query))).toEqual([]);

@@ -1,0 +1,72 @@
+claim: Tofu is bad for your memory
+aka:
+  - tofu causes dementia
+  - soya causes dementia
+  - tofu shrinks your brain
+  - tofu and the brain
+  - soya and memory
+  - tofu and Alzheimer's
+  - tofu impairs cognitive function
+  - brain health
+aspects:
+  - soya
+shortAnswer: A few small studies found worse memory in older people who ate a lot of tofu. Studies
+  that follow people over time haven't found that, and in trials the plant compounds in soya
+  slightly helped.
+truePart:
+  kind: evidence
+  text: The worry does come from real research. Among 719 older people in Indonesia, and 517 in
+    Shanghai, those who ate the most tofu did worse in memory tests. These studies looked at one
+    moment, so they can't show which came first.
+  citations:
+    - source: hogervorst-2008
+      for: High tofu consumption was associated with worse memory in 719 older people, while tempeh went
+        with better memory.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      checkedOn: 2027-01-01
+    - source: xu-2015
+      for: Higher weekly tofu intake was associated with worse memory performance in 517 older people.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      checkedOn: 2027-01-01
+rebuttals:
+  - headline: In trials, soya compounds slightly helped
+    body: A review brought together 16 trials with 1,386 people, whose average age was 60. Those who
+      were given isoflavones, the plant compounds that people worry about in soya, did slightly
+      better in tests of memory and thinking. The trials tested isoflavones in various forms, not
+      tofu in particular, so they don't tell us everything.
+    kind: evidence
+    videos:
+      - id: nCXJn2O48Ek
+        start: 22
+    citations:
+      - source: cui-2020
+        for: Soya isoflavones improved overall cognitive function and memory by a small amount in 16
+          randomised trials.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        checkedOn: 2027-01-01
+  - headline: Following people over time shows no harm
+    body: A 2025 review covered six studies in Japan and Singapore that followed 68,691 people for
+      years. Tofu had no clear link with dementia in either direction. Soya foods taken together
+      went with a slightly lower risk.
+    kind: evidence
+    videos:
+      - id: nCXJn2O48Ek
+        start: 54
+      - id: nCXJn2O48Ek
+        start: 98
+    citations:
+      - source: yu-2025
+        for: High tofu intake had no significant link with major neurocognitive disorder. For total soya
+          products the odds ratio was 0.92.
+        citedBy: video
+        result: confirmed
+        read: full-text
+        note: Only two studies looked at tofu separately. Milder problems with thinking were slightly more
+          common with more soya, but that could be chance.
+        checkedOn: 2027-01-01

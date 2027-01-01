@@ -4,6 +4,11 @@ aka:
   - bees make extra honey
   - beekeepers save bees
   - save the bees
+  - agave
+  - agave is worse than honey
+  - agave syrup
+  - maple syrup
+  - honey alternatives
 aspects:
   - eggs-and-honey
 shortAnswer: Honeybees are farmed animals, and they aren't the bees in trouble. Cambridge
@@ -43,4 +48,16 @@ rebuttals:
         start: 30
       - id: clMNw_VO1xo
         start: 122
+    citations: []
+  - headline: Agave being worse would be a different problem
+    body: Some people say that agave syrup is grown in huge single-crop fields, so honey is the greener
+      choice. Danny Ishay answers that vegans leave out honey because it means using bees, and that
+      how a crop is grown can be improved. You don't have to buy agave either. Maple syrup, date
+      syrup and plain sugar all do the same job.
+    kind: reasoning
+    videos:
+      - id: F8go7Qrb11A
+        start: 285
+      - id: F8go7Qrb11A
+        start: 301
     citations: []
