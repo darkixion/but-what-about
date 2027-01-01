@@ -28,7 +28,7 @@ const common = new Set(['animal', 'animals', 'diet', 'eat', 'eating', 'food', 'm
 
 /** Words that are right as they stand, but look like misspellings of others here. "Goat" isn't "gout". */
 const notTypos = new Set(
-  'ants crickets goat goats hemp home pale pugs racism racist skinny spiders theme'.split(' '),
+  'ants ban bans bill cream crickets france goat goats hemp home pale pugs racism racist skinny spiders theme'.split(' '),
 );
 
 function tokenise(text: string): string[] {

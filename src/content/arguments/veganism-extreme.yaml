@@ -1,0 +1,60 @@
+claim: Veganism is extreme
+aka:
+  - vegans are extreme
+  - vegans are extremists
+  - vegan extremists
+  - veganism is too extreme
+  - radical vegans
+  - taking it too far
+  - everything in moderation
+  - vegans are fanatics
+  - extreme diet
+aspects:
+  - vegan-stereotypes
+shortAnswer: It only looks extreme because most people eat meat. Not wanting animals killed for your
+  dinner is a mild idea. Compare what vegans do with what happens in a slaughterhouse, and ask which
+  is more extreme.
+truePart:
+  kind: reasoning
+  text: Some vegan protests put people off, and Ed Winters agrees that not every tactic helps.
+    Changing what you eat, wear and buy can also feel like a lot at first.
+  citations: []
+rebuttals:
+  - headline: The harm is the extreme part
+    body: Ed Winters was asked about this on live television. He said that it's far more extreme to
+      force animals into gas chambers than to stand in the street with a placard asking people to
+      stop. In England and Wales, 93% of pigs are stunned with carbon dioxide gas.
+    kind: evidence
+    videos:
+      - id: rT8Co2lDGrQ
+        start: 321
+      - id: rT8Co2lDGrQ
+        start: 329
+    citations:
+      - source: defra-2026
+        for: 93% of pigs were stunned with high concentration carbon dioxide.
+        citedBy: added
+        result: confirmed
+        read: full-text
+        checkedOn: 2027-01-01
+  - headline: Most people already agree with the basic idea
+    body: Almost everyone says that they're against cruelty to animals, and people are outraged when
+      someone hurts a kitten. Veganism asks for the same concern to cover pigs, cows and chickens.
+      That's a small step, not a strange new belief.
+    kind: reasoning
+    videos:
+      - id: rT8Co2lDGrQ
+        start: 197
+      - id: hR2FMEAazj4
+        start: 210
+    citations: []
+  - headline: What's normal can still be cruel
+    body: If you saw someone kick a pig, you'd want them stopped. Yet gassing the pig is legal and
+      happens every day, so we hardly notice it. Being used to something doesn't make it reasonable.
+    kind: reasoning
+    videos:
+      - id: hR2FMEAazj4
+        start: 62
+      - id: hR2FMEAazj4
+        start: 84
+    citations: []

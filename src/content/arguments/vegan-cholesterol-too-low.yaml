@@ -1,0 +1,120 @@
+claim: Vegans' cholesterol is too low
+aka:
+  - low cholesterol is dangerous
+  - cholesterol too low
+  - your body needs cholesterol
+  - your brain needs cholesterol
+  - hormones need cholesterol
+  - low LDL causes cancer
+  - you need to eat cholesterol
+  - vegans have low cholesterol
+  - cholesterol makes testosterone
+aspects:
+  - cholesterol
+shortAnswer: Your body makes all the cholesterol it needs. Plant-based diets lower LDL by a modest
+  amount. Drugs can push it far lower than that, and a 2026 review of trials found no clear sign of
+  serious harm.
+truePart:
+  kind: evidence
+  text: You do need some cholesterol, to make hormones and vitamin D. There's also one open question.
+    A UK study found more strokes from bleeding in vegetarians, and its authors said that low
+    cholesterol might be part of the reason.
+  citations:
+    - source: medlineplus-cholesterol
+      for: Your body needs some cholesterol to make hormones, vitamin D and substances that help you
+        digest food.
+      citedBy: added
+      result: confirmed
+      read: page
+      checkedOn: 2027-01-01
+    - source: tong-2019
+      for: Vegetarians had 20% higher rates of total stroke, mostly due to haemorrhagic stroke.
+      citedBy: added
+      result: confirmed
+      read: full-text
+      note: The vegetarian group included vegans. The authors point to two trials of statins in which
+        lower LDL went with more bleeding strokes.
+      checkedOn: 2027-01-01
+rebuttals:
+  - headline: You don't need to eat any
+    body: The US National Library of Medicine says that your body makes all the cholesterol it needs. It
+      doesn't have to come from food. A plant-based diet brings LDL down by about 0.3 mmol/L on
+      average, which is a modest drop.
+    kind: evidence
+    videos:
+      - id: xhEstYpyhvc
+        start: 525
+    citations:
+      - source: medlineplus-cholesterol
+        for: Your body makes all the cholesterol it needs.
+        citedBy: added
+        result: confirmed
+        read: page
+        checkedOn: 2027-01-01
+      - source: koch-2023
+        for: Vegetarian and vegan diets lowered LDL cholesterol by 0.30 mmol/L on average across 30 trials.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        checkedOn: 2027-01-01
+  - headline: The illness can come first
+    body: Some older studies found more cancer in people with low cholesterol. A study of 29,093 men
+      explains why. The link disappeared when the researchers left out cancers found in the first
+      nine years. That suggests that cancers nobody had noticed yet were already bringing those
+      men's cholesterol down.
+    kind: evidence
+    videos:
+      - id: 5ouIx2NQwWI
+        start: 202
+      - id: 5ouIx2NQwWI
+        start: 258
+    citations:
+      - source: ahn-2009
+        for: The link between low total cholesterol and cancer was no longer significant without cases from
+          the first nine years.
+        citedBy: added
+        result: confirmed
+        read: full-text
+        note: The men were all Finnish smokers.
+        checkedOn: 2027-01-01
+  - headline: Very low levels have been tested
+    body: Modern drugs can bring LDL down much further than any diet. A 2026 review of those trials
+      found no clear sign that it leads to cancer, memory problems or hormone problems that matter.
+      It also found no clear rise in bleeding in the brain, though some earlier trials did.
+    kind: evidence
+    videos:
+      - id: 5ouIx2NQwWI
+        start: 412
+      - id: 5ouIx2NQwWI
+        start: 449
+    citations:
+      - source: zarate-correa-2026
+        for: Trials do not support increased risks of cognitive impairment, cancer, brain haemorrhage or
+          clinically relevant hormonal problems, even at very low LDL.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        note: These were drug trials, mostly in people at high risk of heart disease. The review did find
+          slightly more diabetes with statins, and some muscle symptoms.
+        checkedOn: 2027-01-01
+  - headline: Normal isn't the same as healthy
+    body: A vegan's cholesterol can look low because so many other people's is high. In a study of
+      middle-aged people with no obvious risk factors, half already had some plaque in their
+      arteries. The higher their LDL, the more likely it was, even within the range that counts as
+      normal.
+    kind: evidence
+    videos:
+      - id: 5ouIx2NQwWI
+        start: 80
+      - id: 5ouIx2NQwWI
+        start: 354
+      - id: nRCvB04E7uI
+        start: 987
+    citations:
+      - source: fernandez-friera-2017
+        for: Plaque was present in 49.7% of people free of risk factors, and LDL was independently linked
+          with it even at levels considered normal.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        checkedOn: 2027-01-01

@@ -1,0 +1,94 @@
+claim: India is mostly vegetarian and full of diabetes
+aka:
+  - India is the diabetes capital of the world
+  - Indians are vegetarian
+  - vegetarian countries are unhealthy
+  - Indian vegetarians
+  - Indian diet
+  - South Asians and diabetes
+aspects:
+  - diabetes-and-carbs
+shortAnswer: Most people in India aren't vegetarian. South Asian people also tend to get type 2
+  diabetes at a lower body weight than others, whatever they eat. In trials, vegetarian and vegan
+  diets have helped people to control it.
+truePart:
+  kind: evidence
+  text: Diabetes is a serious problem there. A national survey found that 11.4% of adults had it.
+    Leaving out meat won't protect anyone who lives on white rice, sweets and fried food, as
+    unhealthy plant-based diets go with more diabetes.
+  citations:
+    - source: indiab-2023
+      for: 11.4% of adults in India had diabetes, in a survey of 113,043 people from 2008 to 2020.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      checkedOn: 2027-01-01
+    - source: wang-2023
+      for: Unhealthy plant-based diets went with a higher risk of disease, including type 2 diabetes.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      checkedOn: 2027-01-01
+rebuttals:
+  - headline: You can't blame it on vegetarians
+    body: Only 39% of adults in India told a large survey that they were vegetarian. Diabetes has many
+      causes, including body weight, exercise and where people live. A high rate in a country with
+      plenty of vegetarians doesn't tell you that the vegetarians are the ones getting it.
+    kind: evidence
+    videos:
+      - id: jiqqdzuY07Y
+        start: 77
+    citations:
+      - source: pew-india-2021
+        for: 39% of Indian adults describe themselves as vegetarian.
+        citedBy: added
+        result: confirmed
+        read: page
+        note: People used their own definition. 81% limit meat in some way, such as on certain days.
+        checkedOn: 2027-01-01
+  - headline: It starts at a lower weight
+    body: A study of 1.5 million people in England compared their risk of type 2 diabetes. South Asian
+      people with a BMI of 23.9 had the same risk as white people with a BMI of 30. So diabetes can
+      be common even where people don't look overweight, and that isn't down to avoiding meat.
+    kind: evidence
+    videos:
+      - id: jiqqdzuY07Y
+        start: 22
+      - id: jiqqdzuY07Y
+        start: 30
+    citations:
+      - source: caleyachetty-2021
+        for: The risk of type 2 diabetes at a BMI of 30 in white people was reached at a BMI of 23.9 in
+          South Asian people.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        checkedOn: 2027-01-01
+  - headline: Plant-based diets help people who have it
+    body: A review of trials in people with type 2 diabetes found that vegetarian and vegan diets
+      lowered HbA1c, a measure of blood sugar over a few months, by 0.4 points. They also lost
+      weight. Among South Asian people in the US, those who ate more healthy plant foods seemed less
+      likely to develop it in the first place.
+    kind: evidence
+    videos:
+      - id: jiqqdzuY07Y
+        start: 45
+      - id: jiqqdzuY07Y
+        start: 62
+    citations:
+      - source: guest-2024
+        for: Vegetarian and vegan diets lowered HbA1c by 0.40 percentage points and BMI by 0.96, with
+          moderate certainty.
+        citedBy: added
+        result: confirmed
+        read: full-text
+        note: If you have diabetes, talk to your doctor before changing your diet, because your medicine may
+          need to change.
+        checkedOn: 2027-01-01
+      - source: bhupathiraju-2022
+        for: Each step up a healthy plant-based diet score went with an 18% lower risk of type 2 diabetes.
+        citedBy: video
+        result: partly
+        read: abstract
+        note: The result was borderline, so it could be chance.
+        checkedOn: 2027-01-01

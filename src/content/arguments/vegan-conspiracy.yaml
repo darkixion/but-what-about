@@ -1,0 +1,91 @@
+claim: Veganism is a plot by the elites
+aka:
+  - veganism is a psyop
+  - psyop
+  - Bill Gates
+  - Bill Gates wants us to stop eating meat
+  - World Economic Forum
+  - globalists
+  - elites want us to eat bugs
+  - conspiracy
+  - vegan agenda
+  - veganism is a cult
+  - vegan cult
+  - vegan propaganda
+  - big vegan
+  - new world order
+aspects:
+  - vegan-stereotypes
+shortAnswer: Most vegans are ordinary people who don't want animals killed for them. If you want to
+  see serious money being spent on changing minds, look at the meat industry.
+truePart:
+  kind: evidence
+  text: In 2021, Bill Gates said that all rich countries should move to 100% synthetic beef, and he
+    was an early investor in companies that make meat substitutes. Vegan food companies advertise
+    too, as you'd expect.
+  citations:
+    - source: gates-synthetic-beef-2021
+      for: '"I do think all rich countries should move to 100% synthetic beef."'
+      citedBy: added
+      result: confirmed
+      read: page
+      checkedOn: 2027-01-01
+    - source: gates-cheeseburgers-2024
+      for: Gates was an early investor in Impossible Foods, Beyond Meat and Upside Foods.
+      citedBy: added
+      result: confirmed
+      read: page
+      checkedOn: 2027-01-01
+rebuttals:
+  - headline: Bill Gates isn't even vegan
+    body: Gates was talking about cutting greenhouse gases, not about animals. In 2024 he wrote that
+      cheeseburgers were his favourite food, and that he wished they weren't because of what they do
+      to the environment. One rich man with an opinion isn't a plot.
+    kind: evidence
+    videos:
+      - id: dt0Z0nZPkbE
+        start: 357
+      - id: l7brZrkXT5g
+        start: 986
+    citations:
+      - source: gates-cheeseburgers-2024
+        for: Gates wrote on his blog that cheeseburgers were his favourite food.
+        citedBy: added
+        result: confirmed
+        read: page
+        checkedOn: 2027-01-01
+  - headline: The beef industry does this openly
+    body: US farmers pay $1 into a fund for each animal they sell, under a law from 1985, and some of it
+      goes on promoting beef. The fund pays for a free course that trains people to speak up for
+      beef. By 2024, about 25,000 had finished it. Nobody calls that a secret plot.
+    kind: evidence
+    videos:
+      - id: dt0Z0nZPkbE
+        start: 234
+      - id: dt0Z0nZPkbE
+        start: 270
+    citations:
+      - source: beef-checkoff-mba-2022
+        for: The checkoff was set up by the 1985 Farm Bill, takes $1 a head on sales of cattle and funds the
+          Masters of Beef Advocacy course.
+        citedBy: added
+        result: confirmed
+        read: page
+        checkedOn: 2027-01-01
+      - source: agrinews-mba-2024
+        for: The course had 25,000 graduates by June 2024.
+        citedBy: added
+        result: confirmed
+        read: page
+        checkedOn: 2027-01-01
+  - headline: It's an idea you can check for yourself
+    body: People call it a cult, but there's no leader to obey and nothing to join. Everyone has biases,
+      and that includes vegans. What they're asking is simple, though. If you can live well without
+      hurting animals, why hurt them? You don't have to trust anyone to think about that.
+    kind: reasoning
+    videos:
+      - id: dt0Z0nZPkbE
+        start: 394
+      - id: dt0Z0nZPkbE
+        start: 412
+    citations: []

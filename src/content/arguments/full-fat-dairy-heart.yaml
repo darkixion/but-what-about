@@ -1,0 +1,110 @@
+claim: Full-fat dairy is good for your heart
+aka:
+  - butter is good for you
+  - butter is back
+  - cheese is good for your heart
+  - whole milk is healthier
+  - full-fat milk
+  - dairy fat is healthy
+  - dairy fat lowers heart disease
+  - saturated fat in dairy is different
+  - US dietary guidelines full-fat dairy
+  - cream
+  - ghee
+aspects:
+  - dairy
+  - cholesterol
+shortAnswer: The study behind the headlines used a blood test that fibre can affect too. In US
+  research, replacing dairy fat with the polyunsaturated fats in nuts, seeds and vegetable oils went
+  with less heart disease.
+truePart:
+  kind: evidence
+  text: An analysis of 18 studies linked higher blood levels of two fats found in dairy with 12 to 14%
+    less heart disease and stroke. In US research, dairy fat did no worse than starches and sugars.
+    US guidelines now recommend full-fat dairy.
+  citations:
+    - source: trieu-2021
+      for: The highest third for two dairy fats in the blood had 12% and 14% lower risk of cardiovascular
+        disease than the lowest third.
+      citedBy: video
+      result: confirmed
+      read: full-text
+      checkedOn: 2027-01-01
+    - source: chen-dairy-fat-2016
+      for: Dairy fat was not significantly related to cardiovascular disease, compared with carbohydrates
+        other than fruit and vegetables.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      checkedOn: 2027-01-01
+    - source: harvard-us-guidelines-2026
+      for: US guidelines published in January 2026 promote full-fat dairy, and keep the limit on saturated
+        fat at 10% of calories.
+      citedBy: added
+      result: confirmed
+      read: page
+      note: Harvard works out that three servings of full-fat dairy would use up 17 g of a 22 g limit.
+      checkedOn: 2027-01-01
+rebuttals:
+  - headline: Fibre raises the same fats in the blood
+    body: The researchers used two fats in people's blood as a sign that they'd eaten dairy. But in a
+      trial, those same fats rose when people were given inulin, a kind of fibre, or propionate,
+      which gut bacteria make from fibre. So high levels might partly be a sign of eating plants. A
+      third fat from dairy, which fibre isn't known to raise, showed no benefit.
+    kind: evidence
+    videos:
+      - id: 7qGGDU3Umug
+        start: 156
+      - id: 7qGGDU3Umug
+        start: 351
+      - id: 7qGGDU3Umug
+        start: 447
+    citations:
+      - source: weitkunat-2017
+        for: Inulin and propionate raised the levels of both fats in people's blood.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        checkedOn: 2027-01-01
+      - source: trieu-2021
+        for: The third dairy fat measured was not linked with cardiovascular disease (1.01, with a range
+          from 0.91 to 1.12).
+        citedBy: video
+        result: confirmed
+        read: full-text
+        checkedOn: 2027-01-01
+  - headline: What matters is what you eat instead
+    body: Three long US studies looked at what happened when 5% of people's calories came from one fat
+      rather than another. Polyunsaturated fat in place of dairy fat went with 24% less heart
+      disease and stroke. Any vegetable fat in place of dairy fat went with 10% less.
+    kind: evidence
+    videos:
+      - id: uXYMvNj7Twc
+        start: 369
+      - id: 7qGGDU3Umug
+        start: 655
+    citations:
+      - source: chen-dairy-fat-2016
+        for: Replacing 5% of calories from dairy fat with polyunsaturated fat went with a 24% lower risk,
+          and with vegetable fat a 10% lower risk.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        note: A calculation from people's diets, not a trial.
+        checkedOn: 2027-01-01
+  - headline: Cutting saturated fat has been tested
+    body: Butter, cream and cheese are rich in saturated fat. A review of trials with about 54,000
+      people found that eating less saturated fat for at least two years cut heart attacks, strokes
+      and similar problems by 17%. It made little or no difference to the number of deaths.
+    kind: evidence
+    videos:
+      - id: 7qGGDU3Umug
+        start: 535
+    citations:
+      - source: hooper-2020
+        for: Eating less saturated fat cut cardiovascular events by 17%, with little or no effect on deaths.
+        citedBy: added
+        result: confirmed
+        read: full-text
+        note: The video gives 21%, from an earlier version of this review.
+        checkedOn: 2027-01-01

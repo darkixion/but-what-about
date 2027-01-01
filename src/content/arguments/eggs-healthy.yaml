@@ -1,0 +1,132 @@
+claim: Eggs are good for you
+aka:
+  - eggs are healthy
+  - are eggs bad for you
+  - eggs are a superfood
+  - an egg a day
+  - eggs raise cholesterol
+  - eggs and heart disease
+  - cholesterol in eggs
+  - egg whites
+  - FDA says eggs are healthy
+  - eggs are the perfect protein
+aspects:
+  - eggs-and-honey
+  - cholesterol
+shortAnswer: An egg now and then probably won't hurt your heart. But in trials, eating more eggs
+  raised LDL cholesterol, and you don't need eggs to be healthy. Hens and male chicks are killed to
+  produce them.
+truePart:
+  kind: evidence
+  text: The evidence on heart disease is mixed. An analysis covering 1.7 million people found no link
+    with heart disease or stroke at up to one egg a day. Since a rule change in 2024, plain eggs can
+    be labelled "healthy" in the US.
+  citations:
+    - source: drouin-chartier-2020
+      for: An increase of one egg a day was not associated with cardiovascular disease, in 1,720,108
+        people.
+      citedBy: added
+      result: confirmed
+      read: full-text
+      note: In Asian studies, people who ate more eggs had slightly less of it.
+      checkedOn: 2027-01-01
+    - source: fda-healthy-2024
+      for: Eggs with nothing added automatically qualify for the "healthy" label.
+      citedBy: added
+      result: confirmed
+      read: page
+      checkedOn: 2027-01-01
+rebuttals:
+  - headline: Eating more eggs raises LDL cholesterol
+    body: An analysis of 13 trials found that people given more eggs ended up with LDL cholesterol about
+      8 mg/dL (0.2 mmol/L) higher. LDL is the kind that leads to heart disease. Some people react
+      far more than others, and Dr Matthew Nagra points out that saturated fat has a bigger effect
+      overall.
+    kind: evidence
+    videos:
+      - id: kOu8LsopH9c
+        start: 40
+      - id: kOu8LsopH9c
+        start: 8
+    citations:
+      - source: li-eggs-2020
+        for: People who ate more eggs had LDL cholesterol 8.14 mg/dL higher.
+        citedBy: added
+        result: confirmed
+        read: full-text
+        note: The trials were in healthy people, and the number of eggs varied.
+        checkedOn: 2027-01-01
+  - headline: Some studies do find more heart disease
+    body: Researchers followed nearly 30,000 US adults for about 17 years. For each extra half an egg a
+      day, people were 6% more likely to get heart disease or have a stroke, and 8% more likely to
+      die. The link faded once the cholesterol in people's food was taken into account, which
+      suggests that it was the cholesterol in the eggs that mattered.
+    kind: evidence
+    videos:
+      - id: IS_DwCxgOqU
+        start: 935
+      - id: kOu8LsopH9c
+        start: 56
+    citations:
+      - source: zhong-2019
+        for: Each extra half an egg a day went with a 6% higher risk of cardiovascular disease and an 8%
+          higher risk of death.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        note: This is a link, and people reported their own diets. The links were no longer significant
+          after adjusting for dietary cholesterol.
+        checkedOn: 2027-01-01
+  - headline: Better than bacon isn't the same as good
+    body: Eggs can look fine in studies because people often eat them instead of something worse. In the
+      2020 analysis, swapping an egg for red meat went with more heart disease. Swapping it for
+      beans, nuts or whole grains made no clear difference either way.
+    kind: evidence
+    videos:
+      - id: kOu8LsopH9c
+        start: 64
+    citations:
+      - source: drouin-chartier-2020
+        for: Replacing an egg a day with red meat went with a higher risk. Replacing it with legumes, nuts
+          or whole grains was not associated with risk.
+        citedBy: added
+        result: confirmed
+        read: full-text
+        checkedOn: 2027-01-01
+  - headline: Look at who paid for the research
+    body: By the 2010s, 60% of studies on diet and cholesterol in one review were paid for by industry.
+      In nearly half of the industry's trials of eggs, cholesterol went up but the conclusion was
+      favourable anyway. That was true of 13% of the others.
+    kind: evidence
+    videos:
+      - id: IS_DwCxgOqU
+        start: 814
+      - id: IS_DwCxgOqU
+        start: 518
+    citations:
+      - source: barnard-funding-2021
+        for: 49% of industry-funded trials had conclusions that didn't match their results, against 13% of
+          other trials.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        note: The authors include doctors from a group that promotes plant-based diets.
+        checkedOn: 2027-01-01
+  - headline: Somebody pays for every egg
+    body: Healthy or not, eggs come from hens that are killed at about 80 weeks old, when they lay less.
+      About 6.5 billion male chicks are killed around the world each year because they can't lay at
+      all.
+    kind: evidence
+    videos:
+      - id: IS_DwCxgOqU
+        start: 1065
+      - id: rT8Co2lDGrQ
+        start: 148
+    citations:
+      - source: fwi-chick-culling
+        for: 6.5 billion male chicks are culled worldwide every year, and laying hens are culled at about 80
+          weeks old.
+        citedBy: added
+        result: confirmed
+        read: page
+        checkedOn: 2027-01-01

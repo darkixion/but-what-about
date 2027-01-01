@@ -1,0 +1,96 @@
+claim: The French eat butter and cheese and have less heart disease
+aka:
+  - French paradox
+  - the French eat lots of butter
+  - heart disease in France
+  - red wine protects your heart
+  - why do the French have less heart disease
+  - people in France eat cheese
+aspects:
+  - cholesterol
+shortAnswer: Comparing whole countries can't show what butter does. About twice as many adults use
+  tobacco in France as in the US, and nobody thinks that protects their hearts. Studies that compare
+  similar people still favour plant fats.
+truePart:
+  kind: evidence
+  text: The gap was real. In 1992, men aged 55 to 64 in France died of heart disease about a quarter
+    as often as men in Britain. Scientists still don't agree on all of the reasons.
+  citations:
+    - source: law-wald-1999
+      for: In 1992, deaths from ischaemic heart disease per 100,000 men aged 55 to 64 were 128 in France
+        and 487 in Britain.
+      citedBy: added
+      result: confirmed
+      read: full-text
+      checkedOn: 2027-01-01
+rebuttals:
+  - headline: The same logic would clear smoking
+    body: In 2024, about 34% of adults in France used tobacco, against 16% in the US. Nobody would say
+      that this makes smoking safe. Countries differ in hundreds of ways, including how much people
+      walk, drink and earn, so you can't pick one and give it the credit.
+    kind: evidence
+    videos:
+      - id: DWQhwvTgudk
+        start: 40
+      - id: DWQhwvTgudk
+        start: 24
+    citations:
+      - source: owid-smoking
+        for: 33.6% of adults in France and 15.8% in the US used tobacco in 2024.
+        citedBy: added
+        result: confirmed
+        read: page
+        checkedOn: 2027-01-01
+  - headline: The butter came later
+    body: Until 1970, people in France ate less animal fat than people in Britain, and had lower
+      cholesterol. They only caught up during the 1970s. Two researchers argued that heart disease
+      takes at least 25 years to show up in the figures, just as lung cancer does with smoking.
+      Others thought that they'd been too quick to rule out alcohol.
+    kind: evidence
+    videos:
+      - id: DWQhwvTgudk
+        start: 74
+      - id: DgwshhRsJPE
+        start: 704
+    citations:
+      - source: law-wald-1999
+        for: Animal fat intake and cholesterol in France rose to British levels only between 1970 and 1980,
+          and the time lag is at least 25 years.
+        citedBy: added
+        result: confirmed
+        read: full-text
+        note: This is the authors' explanation. Commentaries published with it suggested others.
+        checkedOn: 2027-01-01
+  - headline: Some of the deaths were missed
+    body: Doctors in France sometimes wrote down a vaguer cause when someone had died of heart disease.
+      The same researchers worked out that this could account for about a fifth of the gap with
+      Britain. That doesn't explain all of it, but it makes the difference smaller than it looked.
+    kind: evidence
+    videos:
+      - id: DWQhwvTgudk
+        start: 90
+      - id: DgwshhRsJPE
+        start: 704
+    citations:
+      - source: law-wald-1999
+        for: Under-certification in France could account for about 20% of the difference.
+        citedBy: added
+        result: confirmed
+        read: full-text
+        checkedOn: 2027-01-01
+  - headline: Compare people who live in the same place
+    body: A better test is to follow people in one country and allow for smoking, exercise and the rest
+      of their diet. Three long US studies did that. Getting calories from polyunsaturated fat
+      instead of dairy fat went with 24% less heart disease and stroke.
+    kind: evidence
+    videos:
+      - id: DWQhwvTgudk
+        start: 138
+    citations:
+      - source: chen-dairy-fat-2016
+        for: Replacing 5% of calories from dairy fat with polyunsaturated fat went with a 24% lower risk of
+          cardiovascular disease.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        checkedOn: 2027-01-01
