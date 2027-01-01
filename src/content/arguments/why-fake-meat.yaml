@@ -7,6 +7,15 @@ aka:
   - imitation meat
   - vegan bacon
   - vegans miss meat
+  - just eat meat
+  - why not just eat real meat
+  - food that tastes like meat
+  - why do vegans want it to taste like meat
+  - meat substitutes
+  - mock meat
+  - veggie burgers
+  - why call it a burger
+  - if you don't like meat
 aspects:
   - meat-alternatives
 shortAnswer: Most vegans never objected to the taste. They object to how meat is made. A vegan
@@ -34,4 +43,24 @@ rebuttals:
         start: 150
       - id: zvjttwKLzP4
         start: 0
+    citations: []
+  - headline: '"Just eat meat" gets it the wrong way round'
+    body: If two burgers taste alike, and only one of them needed an animal to be killed, that's a
+      reason to choose the other one. The closer the vegan version gets, the harder it is to explain
+      why anyone needs the meat.
+    kind: reasoning
+    videos:
+      - id: Vs_nXVmyP1E
+        start: 184
+      - id: mAY__PdYn4Y
+        start: 150
+    citations: []
+  - headline: Burgers and sausages are just shapes
+    body: No animal has a burger or a sausage inside it. Someone minces the meat, adds salt and spices,
+      and presses it into a shape that's easy to cook and eat. You can do the same with beans, soya
+      or mushrooms.
+    kind: reasoning
+    videos:
+      - id: Vs_nXVmyP1E
+        start: 154
     citations: []

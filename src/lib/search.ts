@@ -67,8 +67,12 @@ export function buildDocs(content: Pick<Content, 'aspects' | 'arguments'>): Sear
   return [...aspects, ...claims];
 }
 
+/** The whole text in one form, ignored words included, so "just eat meat" differs from "eat meat". */
+const phrase = (text: string) => tokenise(text).map(sameSpelling).join(' ');
+
 export function createSearch(docs: SearchDoc[]): (query: string) => SearchDoc[] {
   const byId = new Map(docs.map((doc) => [doc.id, doc]));
+  const phrases = new Map(docs.map(({ id, title, aka }) => [id, new Set([title, ...aka].map(phrase))]));
   const index = new MiniSearch<SearchDoc>({
     fields: ['title', 'aka', 'aspectNames'],
     extractField: (doc, field) => {
@@ -90,14 +94,19 @@ export function createSearch(docs: SearchDoc[]): (query: string) => SearchDoc[] 
   index.addAll(docs);
 
   return (query) => {
+    const typed = phrase(query);
+    // One word usually means the whole topic, so it takes a longer wording to put a single answer first.
+    const canBeExact = (doc: SearchDoc) => doc.kind === 'aspect' || typed.includes(' ');
     const results = index.search(query).flatMap(({ id, score }) => {
       const doc = byId.get(String(id));
-      return doc ? [{ doc, score }] : [];
+      return doc ? [{ doc, score, exact: canBeExact(doc) && phrases.get(doc.id)!.has(typed) }] : [];
     });
     const best = (kind: SearchDoc['kind']) => results.find(({ doc }) => doc.kind === kind)?.score ?? 0;
     // Any one shared word counts as a match, so drop what barely fits. Topics are held to a higher bar,
     // because an unrelated one looks like a mistake.
     const lowest = { aspect: best('aspect') * 0.7, argument: best('argument') * 0.15 };
-    return results.filter(({ doc, score }) => score >= lowest[doc.kind]).map(({ doc }) => doc);
+    const fits = results.filter(({ doc, score }) => score >= lowest[doc.kind]);
+    // Someone who types a title or one of its other wordings exactly wants that one first.
+    return [...fits.filter(({ exact }) => exact), ...fits.filter(({ exact }) => !exact)].map(({ doc }) => doc);
   };
 }

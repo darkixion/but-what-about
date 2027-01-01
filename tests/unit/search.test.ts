@@ -5,6 +5,8 @@ import { loadContent } from '../../src/lib/load-content.ts';
 import { buildDocs, createSearch, type SearchDoc } from '../../src/lib/search.ts';
 
 let search: (query: string) => SearchDoc[];
+/** Searches everything that is published. */
+let searchAll: (query: string) => SearchDoc[];
 
 const b12: SearchDoc = {
   id: 'aspects/test-b12',
@@ -26,6 +28,7 @@ beforeAll(async () => {
     ),
   };
   search = createSearch([...buildDocs(some), b12]);
+  searchAll = createSearch(buildDocs(content));
 });
 
 const titles = (query: string) => search(query).map(({ title }) => title);
@@ -116,6 +119,7 @@ test.each([
   ['horse racing', ['Horse riding and racing']],
   ['racism', ['Vegan stereotypes']],
   ['gout', ['Gout']],
+  ['meat substitutes', ['Meat alternatives']],
   ['antibiotics', ['Antibiotics, hormones and germs']],
   ['factory farming', ['Humane farming']],
   ['avocado', ['Almonds and avocados']],
@@ -126,15 +130,17 @@ test.each([
   ['cutting down', ['Making a difference']],
   ['racist', ['Vegan stereotypes']],
   ['makeup', ['Animal testing and medicines']],
-])('on the full catalogue, "%s" suggests only topics that fit', async (query, expected) => {
-  const { content } = await loadContent(join(import.meta.dirname, '../../src/content'));
-  const topics = createSearch(buildDocs(content))(query).filter(({ kind }) => kind === 'aspect');
+])('on the full catalogue, "%s" suggests only topics that fit', (query, expected) => {
+  const topics = searchAll(query).filter(({ kind }) => kind === 'aspect');
   expect(topics.map(({ title }) => title)).toEqual(expected);
 });
 
-test.each(['racism', 'racist'])('on the full catalogue, "%s" is not taken for a misspelling of racing', async (query) => {
-  const { content } = await loadContent(join(import.meta.dirname, '../../src/content'));
-  const found = createSearch(buildDocs(content))(query).map(({ title }) => title);
+test('one word puts the whole topic above a single answer', () => {
+  expect(searchAll('religion')[0]).toMatchObject({ kind: 'aspect', title: 'Culture and religion' });
+});
+
+test.each(['racism', 'racist'])('on the full catalogue, "%s" is not taken for a misspelling of racing', (query) => {
+  const found = searchAll(query).map(({ title }) => title);
   expect(found).toContain('Veganism is for white people');
   expect(found).not.toContain('Racehorses are treated like royalty');
 });
@@ -149,9 +155,8 @@ test.each([
   ['omega 3', 'Omega-3'],
   ['oxolates', 'Oxalates'],
   ['iodene', 'Iodine'],
-])('on the full catalogue, "%s" finds %s', async (query, expected) => {
-  const { content } = await loadContent(join(import.meta.dirname, '../../src/content'));
-  expect(createSearch(buildDocs(content))(query).find(({ kind }) => kind === 'aspect')?.title).toBe(expected);
+])('on the full catalogue, "%s" finds %s', (query, expected) => {
+  expect(searchAll(query).find(({ kind }) => kind === 'aspect')?.title).toBe(expected);
 });
 
 test.each([
@@ -165,6 +170,12 @@ test.each([
   ["alzheimer's", 'Meat protects you from dementia'],
   ['oat milk', 'Swapping to plant milk leaves you short of nutrients'],
   ['hormones in meat', 'Meat is natural, but vegan food is full of chemicals'],
+  ['why do vegans want food that tastes like meat', "If vegans don't want meat, why do they eat fake meat?"],
+  ['just eat meat', "If vegans don't want meat, why do they eat fake meat?"],
+  ['why not just eat real meat', "If vegans don't want meat, why do they eat fake meat?"],
+  ['meat substitutes', "If vegans don't want meat, why do they eat fake meat?"],
+  ['mock meat', "If vegans don't want meat, why do they eat fake meat?"],
+  ['why call it a burger', "If vegans don't want meat, why do they eat fake meat?"],
   ['vegans are preachy', 'Vegans force their beliefs on everyone'],
   ['stop forcing your opinions on me', 'Vegans force their beliefs on everyone'],
   ['militant vegans', 'Vegans force their beliefs on everyone'],
@@ -172,9 +183,8 @@ test.each([
   ["it's just the food chain", "We're at the top of the food chain"],
   ['piers morgan bees', "Almonds and avocados aren't vegan, because bees die for them"],
   ['avocado food miles', 'Avocados are worse for the planet than meat'],
-])('"%s" finds "%s" first', async (query, expected) => {
-  const { content } = await loadContent(join(import.meta.dirname, '../../src/content'));
-  const [first] = createSearch(buildDocs(content))(query).filter(({ kind }) => kind === 'argument');
+])('"%s" finds "%s" first', (query, expected) => {
+  const [first] = searchAll(query).filter(({ kind }) => kind === 'argument');
   expect(first?.title).toBe(expected);
 });
 
@@ -245,13 +255,11 @@ describe('US and British spelling', () => {
     ['soy estrogen', 'soya oestrogen', 'Soya feminises men'],
     ['iodized salt', 'iodised salt', undefined],
     ['hemorrhagic stroke', 'haemorrhagic stroke', undefined],
-  ])('on the full catalogue, "%s" and "%s" give the same results', async (us, british, first) => {
-    const { content } = await loadContent(join(import.meta.dirname, '../../src/content'));
-    const find = createSearch(buildDocs(content));
-    const found = find(us).map(({ title }) => title);
+  ])('on the full catalogue, "%s" and "%s" give the same results', (us, british, first) => {
+    const found = searchAll(us).map(({ title }) => title);
     expect(found).not.toEqual([]);
-    expect(find(british).map(({ title }) => title)).toEqual(found);
-    if (first) expect(find(us).find(({ kind }) => kind === 'argument')?.title).toBe(first);
+    expect(searchAll(british).map(({ title }) => title)).toEqual(found);
+    if (first) expect(searchAll(us).find(({ kind }) => kind === 'argument')?.title).toBe(first);
   });
 });
 
@@ -263,14 +271,12 @@ describe('spelling rules leave ordinary words alone', () => {
     ['algal', "You can't get proper omega-3 without eating fish"],
     ['algae', "You can't get proper omega-3 without eating fish"],
     ['eating disorder', 'Veganism is just an eating disorder'],
-  ])('"%s" finds the right argument', async (query, expected) => {
-    const { content } = await loadContent(join(import.meta.dirname, '../../src/content'));
-    const found = createSearch(buildDocs(content))(query).filter(({ kind }) => kind === 'argument');
+  ])('"%s" finds the right argument', (query, expected) => {
+    const found = searchAll(query).filter(({ kind }) => kind === 'argument');
     expect(found.map(({ title }) => title)).toContain(expected);
   });
-  test.each(['home', 'theme', 'hemp'])('"%s" is not mistaken for heme', async (query) => {
-    const { content } = await loadContent(join(import.meta.dirname, '../../src/content'));
-    expect(createSearch(buildDocs(content))(query).map(({ title }) => title)).not.toContain('Iron');
+  test.each(['home', 'theme', 'hemp'])('"%s" is not mistaken for heme', (query) => {
+    expect(searchAll(query).map(({ title }) => title)).not.toContain('Iron');
   });
   test.each(['constructor', 'toString', '__proto__'])('"%s" does not break the search', (query) => {
     expect(() => search(query)).not.toThrow();

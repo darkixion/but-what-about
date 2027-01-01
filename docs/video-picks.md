@@ -113,7 +113,7 @@ Every rebuttal on the site comes from one of these videos.
 | [What About Farmer's Jobs?](https://www.youtube.com/watch?v=l3-OxcOlMJ0) | 2018-01-23 | farmers |
 | [Eating Animals is the Circle of Life](https://www.youtube.com/watch?v=iL5M6Kc27SU) | 2018-01-24 | nature-and-evolution |
 | [Soya Farming is Destroying the Environment](https://www.youtube.com/watch?v=SzOeOfNFpts) | 2018-01-26 | soya, soya-and-deforestation |
-| [Going Vegan is Expensive and Restrictive](https://www.youtube.com/watch?v=Vs_nXVmyP1E) | 2018-01-27 | cost |
+| [Going Vegan is Expensive and Restrictive](https://www.youtube.com/watch?v=Vs_nXVmyP1E) | 2018-01-27 | cost, meat-alternatives |
 | [We're Omnivores/We Have Canine Teeth](https://www.youtube.com/watch?v=Hq23d8aI5LE) | 2018-01-28 | nature-and-evolution |
 | [God Says That I Can Eat Animals](https://www.youtube.com/watch?v=2-R1yJeFtHE) | 2018-01-30 | culture-and-religion |
 | [Vegan Speech at Google New York Headquarters - What About Free Range Eggs & Local Meat?](https://www.youtube.com/watch?v=Wek7Lc7x0h4) | 2019-08-12 | choice-and-morality, vegan-stereotypes |
