@@ -16,49 +16,27 @@ aspects:
   - antibiotics-hormones-germs
   - meat-alternatives
 shortAnswer: All food is made of chemicals, and natural doesn't mean safe. Meat is a major source of
-  food poisoning, and using antibiotics on farms helps drug-resistant germs to spread. Beans, grains
-  and vegetables are natural too.
+  food poisoning, and using antibiotics on farms helps drug-resistant germs to spread. In the US and
+  Canada, cattle can be given growth hormones.
 truePart:
   kind: evidence
-  text: Some vegan food is highly processed. UK meat is also better controlled than many people think.
-    Growth hormones are banned in the UK and EU, though not in the US or Canada. UK farm antibiotic
-    sales have more than halved since 2014, and cooking kills the germs.
+  text: Some vegan food is highly processed, with a long list of ingredients. In a large UK study,
+    ultra-processed foods made from plants went with a 5% higher risk of heart disease for each
+    extra tenth of the diet. Less processed plant foods went with a lower risk.
   citations:
-    - source: ec-hormones-meat
-      for: The EU has banned hormones for growth promotion in farm animals since 1981, and the ban covers
-        imports.
+    - source: rauber-2024
+      for: Each extra 10% of the diet from plant-based ultra-processed food went with a 5% higher risk of
+        cardiovascular disease. Less processed plant foods went with a lower risk.
       citedBy: added
       result: confirmed
-      read: page
-      checkedOn: 2027-01-01
-    - source: welsh-hormone-rules-2026
-      for: Substances with a hormonal action may not be kept on farms in Wales unless a vet has prescribed
-        them, and animals are sampled for residues.
-      citedBy: added
-      result: confirmed
-      read: page
-      note: This page covers Wales. Scotland publishes the same rule.
-      checkedOn: 2027-01-01
-    - source: health-canada-hormones
-      for: Hormonal growth promoters are approved for beef cattle in Canada and the US. Health Canada says
-        that research hasn't shown them to be a threat to health.
-      citedBy: added
-      result: confirmed
-      read: page
-      note: The EU's scientists said that no safe level could be set.
-      checkedOn: 2027-01-01
-    - source: uk-varss-2025
-      for: Sales of antibiotics for UK food-producing animals were 56% lower in 2025 than in 2014,
-        allowing for the number of animals.
-      citedBy: added
-      result: confirmed
-      read: page
+      read: abstract
       checkedOn: 2027-01-01
 rebuttals:
   - headline: One ingredient doesn't mean safe
     body: Pure alcohol has one ingredient, and so does deadly nightshade. Any food can be written out as
       a long list of chemicals, including a steak or an apple. What matters is what a food does to
-      you and how much of it you eat, not how short its label is.
+      you and how much of it you eat, not how short its label is. And if natural is what counts,
+      beans, grains and vegetables are natural too.
     kind: reasoning
     videos:
       - id: r6j9l3r-ICU
@@ -95,19 +73,36 @@ rebuttals:
         result: confirmed
         read: abstract
         checkedOn: 2027-01-01
-  - headline: Antibiotics on farms help superbugs to spread
-    body: Each time a drug is used, the germs that survive it multiply. Worldwide, animals get about
-      three times as much of these drugs as people do. In UK tests on healthy pigs and poultry at
-      slaughter in 2024 and 2025, 29% of the E. coli could resist at least three types of
-      antibiotic. That's half the share of ten years earlier. Drug residues in the meat itself are
-      rare, and broke the limits in only 0.13% of EU samples.
+  - headline: Farm animals are given drugs
+    body: In the US and Canada, beef cattle can be given hormones to make them grow faster. Antibiotics
+      are used on farms around the world, and animals get about three times as much of them as
+      people do. Each time one is used, the germs that survive it multiply. In recent UK tests on
+      healthy pigs and poultry at slaughter, 29% of the E. coli could resist at least three types of
+      antibiotic. The bigger worry is these germs, not drugs left in the meat, which EU tests rarely
+      find over the limits.
     kind: evidence
     videos:
+      - id: bjoAFmYkd4k
+        start: 44
       - id: bjoAFmYkd4k
         start: 76
       - id: _-GiunnmUIY
         start: 1154
     citations:
+      - source: health-canada-hormones
+        for: Hormones to speed up growth are approved for beef cattle in Canada and the US.
+        citedBy: added
+        result: confirmed
+        read: page
+        note: Health Canada says that research hasn't shown them to be a threat to health.
+        checkedOn: 2027-01-01
+      - source: ec-hormones-meat
+        for: The EU's scientists said that no safe daily amount could be set for any of the six hormones
+          used this way.
+        citedBy: added
+        result: confirmed
+        read: page
+        checkedOn: 2027-01-01
       - source: van-boeckel-2019
         for: Antimicrobial use in animals is three times that in humans.
         citedBy: added
