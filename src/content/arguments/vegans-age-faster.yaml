@@ -1,0 +1,61 @@
+claim: Vegans age faster
+aka:
+  - vegans look old
+  - vegans look older
+  - ageing faster
+  - premature ageing
+  - biological age
+  - anti-ageing
+  - telomeres
+  - wrinkled vegans
+  - a vegan diet ages you
+aspects:
+  - overall-health
+shortAnswer: There's no good evidence of it. In a trial with identical twins, blood markers of
+  ageing improved on the vegan diet and not on the one with meat. But it only lasted eight weeks.
+truePart:
+  kind: evidence
+  text: Nobody has followed vegans for decades to see how they age on these tests. In the twin trial,
+    the vegans also ate fewer calories, and that may explain some of the change. The firm that ran
+    the tests employs several of the authors.
+  citations:
+    - source: dwaraka-2024
+      for: A short-term vegan diet was associated with epigenetic age benefits and reduced calorie intake.
+        Several authors work for TruDiagnostic, which did the testing.
+      citedBy: added
+      result: confirmed
+      read: full-text
+      checkedOn: 2027-01-01
+rebuttals:
+  - headline: One twin went vegan and the other didn't
+    body: Stanford researchers put one of each pair of 21 identical twins on a healthy vegan diet and
+      the other on a healthy diet with meat. After eight weeks, tests on the vegans' DNA gave a
+      younger biological age than at the start. The twins who ate meat showed no such change. We
+      don't know whether it lasts, or whether it means a longer life.
+    kind: evidence
+    videos:
+      - id: 7eMubbP6vWo
+        start: 97
+      - id: 7eMubbP6vWo
+        start: 252
+      - id: 7eMubbP6vWo
+        start: 297
+    citations:
+      - source: dwaraka-2024
+        for: The vegan group showed significant decreases in overall epigenetic age acceleration over eight
+          weeks.
+        citedBy: video
+        result: confirmed
+        read: full-text
+        checkedOn: 2027-01-01
+  - headline: Skin has more to do with sun
+    body: Looks are a poor guide to health. Mic the Vegan says that sunlight does most to make skin look
+      old, whatever you eat. Smoking doesn't help either. People also tend to see what they expect
+      to see when they know that somebody is vegan.
+    kind: reasoning
+    videos:
+      - id: 7eMubbP6vWo
+        start: 338
+      - id: 7eMubbP6vWo
+        start: 346
+    citations: []

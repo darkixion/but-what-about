@@ -4,6 +4,11 @@ aka:
   - animals are dumb
   - animals don't know they're going to die
   - they're just animals
+  - octopus
+  - I would never eat octopus
+  - I don't eat clever animals
+  - whales and dolphins
+  - some animals are too intelligent to eat
 aspects:
   - animal-minds
 shortAnswer: We are, but we don't treat people worse for being less clever. What matters is whether
@@ -30,4 +35,16 @@ rebuttals:
     videos:
       - id: -6qhtS5moFM
         start: 30
+    citations: []
+  - headline: Knowing you isn't the test
+    body: Some people won't eat octopus because it's clever, or because one seemed to remember them, but
+      they'll eat lamb. Danny Ishay asks whether it would be all right to eat a dog that couldn't
+      remember you. Sheep, cows, pigs and chickens can tell people apart as well. Most of us just
+      never get the chance to find out.
+    kind: reasoning
+    videos:
+      - id: X0a3Rvcink0
+        start: 24
+      - id: X0a3Rvcink0
+        start: 35
     citations: []

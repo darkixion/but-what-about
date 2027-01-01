@@ -6,6 +6,10 @@ aka:
   - Sunday roast
   - heritage
   - veganism is colonial
+  - holiday meals
+  - Christmas dinner without turkey
+  - Thanksgiving turkey
+  - barbecues bring people together
 aspects:
   - culture-and-religion
 shortAnswer: Traditions matter to people, but age doesn't make a custom right. Every culture has
@@ -36,4 +40,16 @@ rebuttals:
     videos:
       - id: UWp9qBTz1a8
         start: 122
+    citations: []
+  - headline: The company is what matters
+    body: People often say that it wouldn't be Christmas without the turkey. But ask what they remember
+      about it, and it's usually who was there. Ed Winters says that everything worth celebrating
+      can stay, and that nobody has to be killed for it. Plenty of families now put a nut roast or a
+      pie in the middle of the table.
+    kind: reasoning
+    videos:
+      - id: tN7_xnyghx8
+        start: 424
+      - id: tN7_xnyghx8
+        start: 441
     citations: []

@@ -1,0 +1,71 @@
+claim: Chicken is healthy, it's only red meat that's bad
+aka:
+  - chicken is healthy
+  - white meat is healthy
+  - white meat
+  - chicken is lean protein
+  - chicken breast
+  - turkey is healthy
+  - lean meat
+  - I only eat chicken
+  - I only eat white meat
+aspects:
+  - cholesterol
+  - red-meat
+shortAnswer: For cholesterol, chicken was no better than red meat in a trial. Beans, nuts and soya
+  beat both. And swapping beef for chicken means that far more animals are killed.
+truePart:
+  kind: evidence
+  text: The case against red and processed meat is stronger, because they've been linked to bowel
+    cancer too. In the trial below, most of the rise was also in large LDL particles, which some
+    researchers think matter less.
+  citations:
+    - source: who-red-meat
+      for: Processed meat causes bowel cancer, and red meat probably does.
+      citedBy: added
+      result: confirmed
+      read: page
+      checkedOn: 2027-01-01
+    - source: bergeron-2019
+      for: The increase in LDL was due primarily to large LDL particles. Small and medium particles were
+        unaffected by protein source.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      checkedOn: 2027-01-01
+rebuttals:
+  - headline: It raised LDL as much as red meat did
+    body: In a US trial, 113 people spent four weeks each eating mostly red meat, mostly white meat and
+      mostly plant protein. LDL, the "bad" cholesterol, was higher on both kinds of meat than on
+      plants. Red and white meat didn't differ. It happened even when the amount of saturated fat
+      was the same.
+    kind: evidence
+    videos:
+      - id: b2_R85-rf2w
+        start: 122
+      - id: b2_R85-rf2w
+        start: 380
+    citations:
+      - source: bergeron-2019
+        for: LDL cholesterol and apoB were higher with red and white meat than with nonmeat, whatever the
+          saturated fat content, and did not differ between red and white meat.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        note: People in every group still ate eggs and dairy.
+        checkedOn: 2027-01-01
+  - headline: It costs far more lives
+    body: It takes about 200 chickens to give as much meat as one cow. Most of them live for a few weeks
+      in crowded sheds. If you're giving up red meat for your health, lentils, beans and tofu do the
+      job without that.
+    kind: evidence
+    videos:
+      - id: KgxIVHye_OU
+        start: 76
+    citations:
+      - source: owid-welfare-tradeoffs
+        for: It takes about 200 chickens to produce the same amount of meat as one cow.
+        citedBy: added
+        result: confirmed
+        read: page
+        checkedOn: 2027-01-01

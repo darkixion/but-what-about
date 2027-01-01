@@ -1,0 +1,78 @@
+claim: Humans have always drunk milk
+aka:
+  - we evolved to drink milk
+  - humans evolved to drink milk
+  - lactose intolerance
+  - lactose intolerant
+  - lactase persistence
+  - people have drunk milk for thousands of years
+  - milk is natural
+  - we've always drunk milk
+  - history of milk
+aspects:
+  - dairy
+  - nature-and-evolution
+shortAnswer: Not always, and not everywhere. Dairy farming began about 10,000 years ago, and humans
+  are far older than that. Some people then evolved to digest milk as adults. That shows it helped
+  them survive, not that we need it.
+truePart:
+  kind: evidence
+  text: People have used milk for a very long time. Pots from around 9,000 years ago still hold traces
+    of milk fat. The ability to digest milk as an adult also spread quickly in Europe and parts of
+    Africa and Asia.
+  citations:
+    - source: evershed-2022
+      for: The earliest milk residues in pottery date from the 7th millennium BCE. Lactase persistence is
+        the most strongly selected single-gene trait of the past 10,000 years.
+      citedBy: added
+      result: confirmed
+      read: full-text
+      checkedOn: 2027-01-01
+rebuttals:
+  - headline: The first milk drinkers weren't adapted to it
+    body: Like other mammals, most people once stopped making lactase, the enzyme that breaks down milk
+      sugar, as they grew up. Ancient DNA shows that the ability to keep making it only became
+      common in Europe about 4,000 years ago. By then, people there had used milk for thousands of
+      years.
+    kind: evidence
+    videos:
+      - id: qXiu2kjQOJw
+        start: 165
+      - id: qXiu2kjQOJw
+        start: 205
+    citations:
+      - source: evershed-2022
+        for: Most early farmers were lactase non-persistent. The gene variant reached appreciable
+          frequencies only around 2,000 BCE.
+        citedBy: added
+        result: confirmed
+        read: full-text
+        checkedOn: 2027-01-01
+  - headline: Hunger and disease may have spread the gene
+    body: Scientists used to think that the gene spread because milk was so good for people. In 2022, a
+      large study found that how much milk people used didn't explain it. Famine and disease fitted
+      better. Milk sugar can cause diarrhoea, which is a nuisance to healthy people but can kill
+      someone who is starving.
+    kind: evidence
+    videos:
+      - id: qXiu2kjQOJw
+        start: 196
+    citations:
+      - source: evershed-2022
+        for: How much milk people used explained the spread of the gene no better than steady selection would. Signs of famine and exposure to disease explained it better.
+        citedBy: added
+        result: confirmed
+        read: full-text
+        checkedOn: 2027-01-01
+  - headline: A long history isn't a need
+    body: Milk kept people alive when there was little else, and some still depend on it. Ed Winters
+      points out that it only became an everyday drink for most people in the West in the 19th
+      century. If you can buy fortified soya milk, you aren't in the position that those early
+      farmers were in.
+    kind: reasoning
+    videos:
+      - id: qXiu2kjQOJw
+        start: 247
+      - id: qXiu2kjQOJw
+        start: 554
+    citations: []

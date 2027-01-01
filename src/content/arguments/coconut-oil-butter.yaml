@@ -1,0 +1,56 @@
+claim: Coconut oil is as bad as butter
+aka:
+  - coconut oil
+  - coconut oil is bad for you
+  - coconut oil is healthy
+  - coconut oil and cholesterol
+  - plant saturated fat
+  - palm oil and cholesterol
+  - coconut fat
+  - vegan food is high in saturated fat
+aspects:
+  - seed-oils
+  - cholesterol
+shortAnswer: It isn't a health food, but butter raised cholesterol more in a UK trial. Nobody needs
+  either of them to be vegan. Rapeseed, sunflower and olive oil are better for everyday cooking.
+truePart:
+  kind: evidence
+  text: Coconut oil is mostly saturated fat. A review of 16 trials found that it raises LDL, the "bad"
+    cholesterol, by about 0.27 mmol/L compared with other plant oils. A lot of vegan cheese is made
+    with it.
+  citations:
+    - source: neelakantan-2020
+      for: Coconut oil raised LDL cholesterol by 10.47 mg/dL compared with nontropical vegetable oils.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      note: 10.47 mg/dL is about 0.27 mmol/L.
+      checkedOn: 2027-01-01
+rebuttals:
+  - headline: Butter did worse in a UK trial
+    body: The BBC and researchers in Cambridge asked 94 people to eat 50 g a day of coconut oil, butter
+      or olive oil for four weeks. Butter raised LDL by about 0.4 mmol/L more than either of the
+      others. Coconut oil didn't differ from olive oil. Other trials have been less kind to it, so
+      this isn't a reason to eat more.
+    kind: evidence
+    videos:
+      - id: b2_R85-rf2w
+        start: 314
+    citations:
+      - source: khaw-2018
+        for: LDL rose by 0.42 mmol/L more with butter than with coconut oil, and by 0.38 more than with
+          olive oil. Coconut oil and olive oil did not differ.
+        citedBy: added
+        result: confirmed
+        read: full-text
+        note: 91 people finished. They were aged 50 to 75, and four weeks is short.
+        checkedOn: 2027-01-01
+  - headline: It's easy to leave out
+    body: Mic the Vegan thinks that coconut oil is the main reason why some vegans have high LDL. If
+      yours is high, check the labels on your spread, cheese and ready meals. You can swap coconut
+      oil for rapeseed or olive oil in most cooking and stay vegan.
+    kind: reasoning
+    videos:
+      - id: b2_R85-rf2w
+        start: 538
+    citations: []

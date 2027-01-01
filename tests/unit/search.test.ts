@@ -175,6 +175,14 @@ test.each([
   ['GMO', ['Soya']],
   ['food miles', ['Climate']],
   ['agave', []],
+  ['magnesium', ['Overall health']],
+  ['nori', ['Vitamin B12']],
+  ['octopus', ['Animal intelligence and pain']],
+  ['hair loss', ['Creatine, carnosine and taurine']],
+  ['lactose intolerance', ['Milk and dairy']],
+  ['dating', ['Friends and family']],
+  ['overweight', ['Overall health']],
+  ['oil', ['Seed oils']],
 ])('on the full catalogue, "%s" suggests only topics that fit', (query, expected) => {
   const topics = searchAll(query).filter(({ kind }) => kind === 'aspect');
   expect(topics.map(({ title }) => title)).toEqual(expected);
@@ -209,7 +217,6 @@ test.each([
   ['humane meat', 'I only buy high-welfare meat'],
   ['animals would eat me', "Lions eat meat, so why shouldn't I?"],
   ['bigger problems in the world', 'Human problems should come first'],
-  ['oil', 'Vegan food is full of toxic seed oils'],
   ['food miles', 'Eating local is better than going vegan'],
   ['my body craves meat', 'I crave meat, so my body must need it'],
   ['vegan food is bland', 'Vegan food tastes bad'],
@@ -226,6 +233,20 @@ test.each([
   ['God made them tasty', 'God gave us animals to eat'],
   ['fake meat spikes blood sugar', 'Fake meat is ultra-processed junk'],
   ['agave', 'Eating honey helps to save the bees'],
+  ['vegans are overweight', 'A vegan diet makes you fat'],
+  ['magnesium', "Vegans don't get enough magnesium"],
+  ['does creatine cause hair loss', 'Creatine makes your hair fall out'],
+  ['spirulina', 'You can get B12 from seaweed, spirulina or tempeh'],
+  ['chicken is healthy', "Chicken is healthy, it's only red meat that's bad"],
+  ['coconut oil', 'Coconut oil is as bad as butter'],
+  ['vegans look old', 'Vegans age faster'],
+  ['lactose intolerance', 'Humans have always drunk milk'],
+  ['where do you draw the line', "It's just where you draw the line"],
+  ["it's easier to eat meat", "I agree with vegans, but I'm not going to change"],
+  ['would a vegan date a meat eater', "Vegans won't date meat eaters"],
+  ['octopus', "We're more intelligent than animals"],
+  ['balance of nature', "Lions eat meat, so why shouldn't I?"],
+  ['cramps', "Vegans don't get enough magnesium"],
 ])('on the full catalogue, "%s" puts the right answer first', (query, expected) => {
   const answers = searchAll(query).filter(({ kind }) => kind === 'argument');
   expect(answers[0]?.title).toBe(expected);
@@ -244,6 +265,7 @@ test.each([
   ['flight', 'rights'],
   ['flights', 'rights'],
   ['agave', 'gave '],
+  ['cramps', 'crops'],
 ])('on the full catalogue, "%s" is not taken for a misspelling of %s', (query, other) => {
   const titles = searchAll(query).map(({ title }) => title.toLowerCase());
   expect(titles.filter((title) => title.includes(other.slice(0, -1)) && !title.includes(query))).toEqual([]);

@@ -6,6 +6,9 @@ aka:
   - holistic management
   - White Oak Pastures
   - Kiss the Ground
+  - carbon negative beef
+  - regenerative beef is better than plant burgers
+  - regenerative farming
 aspects:
   - grazing
   - climate
@@ -42,6 +45,24 @@ rebuttals:
         result: confirmed
         read: full-text
         checkedOn: 2026-12-29
+  - headline: "\"Carbon negative\" doesn't match the published study"
+    kind: evidence
+    body: Some people say that beef from regenerative farms takes more carbon out of the air than it
+      puts in, so it beats a plant burger. The claim comes from a company report in 2019. When the
+      study of the same farm was published a year later, the beef still had a footprint. It was 66%
+      smaller than that of ordinary beef, but well above zero.
+    videos:
+      - id: d1mZxtiZZUI
+        start: 22
+      - id: d1mZxtiZZUI
+        start: 44
+    citations:
+      - source: rowntree-2020
+        for: The net footprint was 66% lower than conventional production, and not negative.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        checkedOn: 2027-01-01
   - headline: The soil fills up
     body: Soil stores extra carbon only until it reaches a balance. After that, nothing more is stored,
       but the animals go on producing methane every year.

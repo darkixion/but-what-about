@@ -12,6 +12,9 @@ aka:
   - colitis
   - too much fibre
   - I can't digest plants
+  - fibre makes IBS worse
+  - soluble fibre
+  - insoluble fibre
 aspects:
   - gut-health
 shortAnswer: Beans do give some people wind, but it usually settles within weeks. Bloating and pain
@@ -67,6 +70,25 @@ rebuttals:
         result: confirmed
         read: abstract
         checkedOn: 2026-12-30
+  - headline: The kind of fibre makes a difference
+    kind: evidence
+    body: Some fibre can make irritable bowel syndrome worse, especially the rough kind in wheat bran.
+      Another kind, called soluble fibre, often helps. The NHS suggests getting more of it from
+      oats, pulses, carrots, peeled potatoes and linseeds. All of those are plants. Add them slowly,
+      and if pulses set you off, start with the others.
+    videos:
+      - id: -P-WAa12yp0
+        start: 403
+      - id: -P-WAa12yp0
+        start: 411
+    citations:
+      - source: nhs-ibs-diet
+        for: Increase soluble fibre if you have IBS. Good foods include oats, pulses, carrots, peeled
+          potatoes and linseeds.
+        citedBy: added
+        result: confirmed
+        read: page
+        checkedOn: 2027-01-01
   - headline: Vegans' gut bacteria look healthy
     body: Researchers compared gut bacteria from 21,561 people, including 656 vegans. The bacteria most
       typical of vegans went with better signs of heart health, such as cholesterol and blood sugar.

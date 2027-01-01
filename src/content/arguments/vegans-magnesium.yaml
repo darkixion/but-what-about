@@ -1,0 +1,63 @@
+claim: Vegans don't get enough magnesium
+aka:
+  - magnesium
+  - magnesium deficiency
+  - low magnesium
+  - where do vegans get magnesium
+  - phytates block magnesium
+  - magnesium supplements
+  - muscle cramps
+  - leg cramps
+aspects:
+  - overall-health
+  - lectins-and-phytates
+shortAnswer: They usually get more of it than anyone else. Seeds, nuts, beans, wholegrains and leafy
+  greens are the main sources, and there's very little in meat.
+truePart:
+  kind: evidence
+  text: It's still possible to run short. In more than a quarter of the studies of vegetarians in one
+    review, they weren't eating enough. White bread, white rice and sugar have lost most of the
+    magnesium that was in the plant.
+  citations:
+    - source: neufingerl-2021
+      for: Magnesium intake was inadequate in more than 25% of the studies in vegetarians.
+      citedBy: added
+      result: confirmed
+      read: full-text
+      checkedOn: 2027-01-01
+rebuttals:
+  - headline: Vegans ate the most in a large review
+    body: The review covered 26 studies that had measured magnesium. Vegans averaged 503 mg a day,
+      vegetarians 373 mg and meat eaters 302 mg. In all ten studies of vegans that could be judged,
+      they were eating enough on average. In more than half of those of meat eaters, they weren't.
+    kind: evidence
+    videos:
+      - id: ONMhc8pXGFU
+        start: 312
+      - id: ONMhc8pXGFU
+        start: 335
+    citations:
+      - source: neufingerl-2021
+        for: Average magnesium intake was 503 mg a day in vegans, 373 in vegetarians and 302 in meat eaters.
+        citedBy: added
+        result: confirmed
+        read: full-text
+        note: Both authors worked for Unilever, which sells fortified and plant-based foods.
+        checkedOn: 2027-01-01
+  - headline: The body seems to get enough of it
+    body: Plants also contain phytates and oxalates, which can hold on to minerals. So it's fair to ask
+      whether the magnesium gets through. Four of the studies measured how much people had in their
+      bodies. Three of them left out people who took supplements, and those found no significant
+      difference between vegans, vegetarians and meat eaters.
+    kind: evidence
+    videos:
+      - id: ONMhc8pXGFU
+        start: 458
+    citations:
+      - source: neufingerl-2021
+        for: Four studies reported on magnesium status. Three excluded supplement users and found no
+          significant differences among diet groups.
+        citedBy: added
+        result: confirmed
+        read: full-text
+        checkedOn: 2027-01-01

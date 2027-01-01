@@ -1,0 +1,55 @@
+claim: I agree with vegans, but I'm not going to change
+aka:
+  - I agree but I won't change
+  - I know it's wrong but
+  - I agree with vegans but
+  - you're right but I still eat meat
+  - it's easier to eat meat
+  - I'd feel guilty but
+  - I know I should be vegan
+  - I could never do it
+aspects:
+  - choice-and-morality
+  - making-a-difference
+shortAnswer: That's an honest thing to say, and a good place to start. You don't need new values,
+  because you already have them. You could begin with the next meal and see how it goes.
+truePart:
+  kind: reasoning
+  text: Changing a habit is hard, and harder when everyone around you carries on as before. Most
+    vegans spent years eating meat, and many of them agreed with the arguments long before they did
+    anything about it.
+  citations: []
+rebuttals:
+  - headline: Your habits haven't caught up yet
+    body: Ed Winters tells people in this position that there's nothing wrong with their ethics. They
+      already think that hurting animals without needing to is wrong. What's left is the practical
+      part, such as what to buy and what to cook, and that gets easier every week.
+    kind: reasoning
+    videos:
+      - id: Hq5mvqrG1f8
+        start: 876
+      - id: Hq5mvqrG1f8
+        start: 891
+    citations: []
+  - headline: We do harder things when they matter
+    body: People study, train, look after relatives and get up early for work, none of which is the easy
+      option. Ease is a poor guide to what's worth doing. The effort here is yours, but most of the
+      benefit goes to the animals.
+    kind: reasoning
+    videos:
+      - id: Hq5mvqrG1f8
+        start: 907
+      - id: Hq5mvqrG1f8
+        start: 930
+    citations: []
+  - headline: You don't have to promise for ever
+    body: A lifelong change can feel daunting when you look at all of it at once. Ed Winters suggests
+      taking it one day at a time. If you slip up, carry on with the next meal. Nobody has to get it
+      perfect from the first day.
+    kind: reasoning
+    videos:
+      - id: 4bNMBHPctvo
+        start: 986
+      - id: 4bNMBHPctvo
+        start: 1010
+    citations: []

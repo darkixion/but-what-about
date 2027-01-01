@@ -1,0 +1,65 @@
+claim: You can get B12 from seaweed, spirulina or tempeh
+aka:
+  - nori
+  - spirulina
+  - chlorella
+  - tempeh B12
+  - seaweed B12
+  - B12 in plants
+  - plant sources of B12
+  - B12 in mushrooms
+  - B12 from soil
+  - B12 in kombucha
+  - fermented foods B12
+  - natural vegan B12
+  - I don't need to take B12
+aspects:
+  - vitamin-b12
+shortAnswer: Don't rely on it. Take a supplement or eat fortified food. Some plant foods do contain
+  a little B12, but the amount changes from batch to batch, and some of it is a form that the body
+  can't use.
+truePart:
+  kind: reasoning
+  text: B12 is made by bacteria, so it does turn up in some fermented foods, mushrooms and seaweeds.
+    People may have got some that way in the past, and researchers are still studying it. That
+    doesn't make any of these foods a safe choice today.
+  citations: []
+rebuttals:
+  - headline: People who tried it began to run short
+    body: In one study, ten vegans relied on nori seaweed and wild mushrooms instead of a supplement.
+      After eight months, a blood marker that rises when B12 is short was too high. In 20 vegans who
+      took supplements, it was normal.
+    kind: evidence
+    videos:
+      - id: Wc5xIvKbgxk
+        start: 878
+      - id: Wc5xIvKbgxk
+        start: 907
+    citations:
+      - source: schwarz-2014
+        for: Vegans without supplementation had raised methylmalonic acid and a borderline supply of B12.
+          Those who took supplements had normal values.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        note: A small study.
+        checkedOn: 2027-01-01
+  - headline: Some of it can get in the way
+    body: The Vegan Society says that studies of vegans have shown spirulina, dried nori and most other
+      seaweeds to be inadequate. They can contain look-alikes that show up as B12 in some tests but
+      don't do its job. It recommends at least 3 µg a day from fortified foods, or a supplement of
+      10 µg a day or 2,000 µg a week.
+    kind: evidence
+    videos:
+      - id: Wc5xIvKbgxk
+        start: 145
+      - id: Wc5xIvKbgxk
+        start: 1175
+    citations:
+      - source: vegan-society-b12
+        for: Direct studies of vegans have shown spirulina, dried nori and most other seaweeds to be
+          inadequate sources of B12.
+        citedBy: added
+        result: confirmed
+        read: page
+        checkedOn: 2027-01-01

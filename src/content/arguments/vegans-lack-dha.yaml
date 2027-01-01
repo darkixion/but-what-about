@@ -8,6 +8,9 @@ aka:
   - omega 3 deficiency
   - algae oil
   - algal oil
+  - is flaxseed enough for omega-3
+  - walnuts omega-3
+  - converting ALA to DHA
 aspects:
   - omega-3
 shortAnswer: Fish get their omega-3 from algae, and you can too. In a two-week trial, algae oil
@@ -38,6 +41,34 @@ rebuttals:
         result: confirmed
         read: abstract
         checkedOn: 2026-12-29
+  - headline: Flaxseed helps a bit if you have enough
+    kind: evidence
+    body: A newer German study is more hopeful about flaxseed. People took just over a teaspoon of the oil every day, with 3 g of ALA, the omega-3 found in plants. After nine months their DHA had gone up by 13 to 26%, whether they were vegan or not. But among 70 vegans and vegetarians who were just
+      asked what they ate, those who ate more flax and walnuts didn't have more DHA. Algae oil is
+      the surer way.
+    videos:
+      - id: kiqSAKIN5oU
+        start: 414
+      - id: kiqSAKIN5oU
+        start: 446
+      - id: kiqSAKIN5oU
+        start: 511
+    citations:
+      - source: klein-2025
+        for: Flaxseed oil with 3 g of ALA a day for nine months raised DHA in red blood cells by 12.8 to
+          26.0% across all diets.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        note: There was no group without the oil to compare with, and everyone's diet was planned for them
+          as well.
+        checkedOn: 2027-01-01
+      - source: symington-2026
+        for: How much ALA-rich food people said they ate was not linked with their DHA.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        checkedOn: 2027-01-01
   - headline: The brain claims are not settled
     body: One trial of fish oil in healthy older adults found better thinking and signs of benefit in
       brain scans. A larger trial of DHA in people with Alzheimer's disease found no benefit at all.

@@ -18,6 +18,9 @@ aka:
   - we evolved to eat meat
   - our ancestors ate meat
   - humans have always eaten meat
+  - hunter-gatherers lived long lives
+  - hunter-gatherers were healthy
+  - hunter-gatherers had no heart disease
 aspects:
   - nature-and-evolution
 shortAnswer: Some did and some didn't. For most of the people buried in one cave in Morocco, plants
@@ -112,4 +115,28 @@ rebuttals:
         result: confirmed
         read: page
         note: Checked against the summary kept by Yale University, not the full paper.
+        checkedOn: 2027-01-01
+  - headline: Living to 72 was common, and so was dying young
+    kind: evidence
+    body: You may have read that hunter-gatherers who reached adulthood usually lived to 72. That was
+      the most common age for an adult to die, but it wasn't typical. Dr Nagra points out that many
+      adults died at every age before it, and almost none reached 85. They weren't free of long-term
+      illness either. It caused about 9% of the deaths that were studied, and some of those were
+      from heart disease and cancer.
+    videos:
+      - id: Kpltkiv2lcg
+        start: 40
+      - id: Kpltkiv2lcg
+        start: 70
+      - id: Kpltkiv2lcg
+        start: 103
+    citations:
+      - source: gurven-kaplan-2007
+        for: The average modal age of adult death for hunter-gatherers was 72. Degenerative diseases caused
+          9% of all deaths in the sample.
+        citedBy: video
+        result: confirmed
+        read: full-text
+        note: The figures come from a few groups studied in recent times, and causes of death were often
+          guessed from what relatives said.
         checkedOn: 2027-01-01

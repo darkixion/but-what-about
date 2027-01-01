@@ -1,0 +1,64 @@
+claim: A vegan diet makes you fat
+aka:
+  - vegans are overweight
+  - vegans are fat
+  - gaining weight on a vegan diet
+  - weight gain
+  - carbs make you fat
+  - too many carbs make you fat
+  - vegan diet made me obese
+  - obesity
+  - obese
+  - can you lose weight on a vegan diet
+  - weight loss
+  - lose weight
+aspects:
+  - overall-health
+  - diabetes-and-carbs
+shortAnswer: It usually goes the other way. In trials, people who switched to a vegan diet lost more
+  weight than people who didn't. You can still gain weight on it, because crisps, biscuits and chips
+  can all be vegan.
+truePart:
+  kind: evidence
+  text: Some vegans are overweight, and "vegan" on a packet doesn't mean healthy. The difference in
+    everyday life is also small. In a UK study, people gained about 400 g a year on average, and
+    vegans gained about 300 g.
+  citations:
+    - source: rosell-2006
+      for: Average weight gain was about 400 g a year. In vegans it was 284 g in men and 303 g in women.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      note: People reported their own weights.
+      checkedOn: 2027-01-01
+rebuttals:
+  - headline: People lost weight in trials
+    body: A review brought together 11 trials in which people who were overweight or had type 2 diabetes
+      ate a vegan diet for at least 12 weeks. On average, they lost about 4 kg more than people on
+      other diets. Part of the reason is probably that they ate fewer calories.
+    kind: evidence
+    videos:
+      - id: WKJMsYs4wZg
+        start: 274
+      - id: WKJMsYs4wZg
+        start: 283
+    citations:
+      - source: termannsen-2022
+        for: Vegan diets lowered body weight by 4.1 kg more than control diets across 11 trials with 796
+          people.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        note: Some of the authors have worked for, had grants from or own shares in drug and food companies.
+        checkedOn: 2027-01-01
+  - headline: Carbs aren't the problem by themselves
+    body: Vegans do tend to eat more carbohydrate. But beans, potatoes, fruit and wholegrains are full
+      of water and fibre, so they fill you up on fewer calories. Sugary drinks and sweets don't.
+      Putting on weight comes from eating more than you use, whatever the food is.
+    kind: reasoning
+    videos:
+      - id: WKJMsYs4wZg
+        start: 210
+      - id: WKJMsYs4wZg
+        start: 369
+    citations: []

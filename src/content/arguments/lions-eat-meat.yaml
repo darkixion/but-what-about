@@ -13,6 +13,12 @@ aka:
   - they'd eat me if they could
   - a lion would eat me
   - animals would eat us
+  - balance of nature
+  - the natural balance
+  - natural order
+  - we keep nature in balance
+  - the food web
+  - predator and prey
 aspects:
   - nature-and-evolution
 shortAnswer: Lions have no choice, and they can't weigh up right and wrong. Most of us can do both.
@@ -79,4 +85,16 @@ rebuttals:
     videos:
       - id: X6xcH4u_1oU
         start: 766
+    citations: []
+  - headline: Farms aren't part of the balance
+    body: Wild predators help to keep numbers of their prey steady. Farming works the other way round.
+      We breed the animals ourselves, in far greater numbers than would ever live in the wild. Ed
+      Winters adds that clearing forests and emptying the sea to feed ourselves with animals does
+      more to upset the balance of nature than to keep it.
+    kind: reasoning
+    videos:
+      - id: tN7_xnyghx8
+        start: 789
+      - id: tN7_xnyghx8
+        start: 901
     citations: []
