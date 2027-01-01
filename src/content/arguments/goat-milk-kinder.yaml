@@ -1,0 +1,88 @@
+claim: Goat's milk is kinder than cow's milk
+aka:
+  - goat milk
+  - goats milk
+  - goat's cheese
+  - goat cheese
+  - goat farming
+  - dairy goats
+  - goats
+  - goats are treated better
+  - goat milk is ethical
+aspects:
+  - dairy
+shortAnswer: Goats have to give birth to make milk too. Their kids are usually taken away soon
+  afterwards. Most of the males are raised for meat, and some are killed soon after they're born.
+truePart:
+  kind: evidence
+  text: Goat farming is much smaller than cow farming. There were about 45,000 goats on commercial
+    dairy farms in England and Wales in 2017. Farmers are also trying to milk goats for longer after
+    each birth, which means fewer unwanted kids.
+  citations:
+    - source: awc-goats-2020
+      for: Commercial dairy goat farms in England and Wales held 44,782 goats in December 2017. Breeders
+        were aiming for longer lactations and fewer pregnancies.
+      citedBy: added
+      result: confirmed
+      read: full-text
+      checkedOn: 2027-01-01
+rebuttals:
+  - headline: The milk was meant for her kids
+    body: Like cows and people, goats make milk to feed their young. On most commercial dairy goat farms
+      it's normal to take the kids away soon after they're born, so that the milk can be sold.
+    kind: evidence
+    videos:
+      - id: GUXGTaOZfzg
+        start: 29
+      - id: GUXGTaOZfzg
+        start: 34
+    citations:
+      - source: goat-weaning-2023
+        for: On most commercial dairy goat farms, it is standard to separate kids from their mothers soon
+          after birth.
+        citedBy: added
+        result: confirmed
+        read: full-text
+        checkedOn: 2027-01-01
+  - headline: There's little use for the males
+    body: Dairy farms need very few male goats. UK vets estimate that 50 to 75% of the surplus males are
+      raised for meat. They think that about 3,000 kids a year are killed shortly after birth,
+      though nobody keeps a proper count.
+    kind: evidence
+    videos:
+      - id: GUXGTaOZfzg
+        start: 70
+      - id: GUXGTaOZfzg
+        start: 77
+    citations:
+      - source: awc-goats-2020
+        for: The Goat Veterinary Society estimated that 50 to 75% of surplus male kids from dairy farms are
+          reared for meat.
+        citedBy: added
+        result: confirmed
+        read: full-text
+        checkedOn: 2027-01-01
+      - source: bva-surplus-males-2019
+        for: The Goat Veterinary Society estimated that about 3,000 kids a year are killed shortly after
+          birth. The real number is unknown.
+        citedBy: added
+        result: confirmed
+        read: full-text
+        checkedOn: 2027-01-01
+  - headline: The mothers are slaughtered as well
+    body: A dairy goat is kept for as long as she makes enough milk. Around one in five would be
+      expected to be replaced each year, and the industry says that about 90% of those go to a
+      slaughterhouse.
+    kind: evidence
+    videos:
+      - id: GUXGTaOZfzg
+        start: 279
+    citations:
+      - source: awc-goats-2020
+        for: Commercial culling was expected to be around 20% a year. The Milking Goat Association estimated
+          that 90% of culled females go to slaughterhouses, and that the rest are killed on the
+          farm.
+        citedBy: added
+        result: confirmed
+        read: full-text
+        checkedOn: 2027-01-01

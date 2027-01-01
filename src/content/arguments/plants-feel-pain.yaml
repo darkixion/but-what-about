@@ -5,6 +5,8 @@ aka:
   - vegans murder plants
   - plant consciousness
   - carrots have feelings
+  - plants are living things too
+  - plants have a right to life
 aspects:
   - plant-pain
 shortAnswer: Plants react to damage, but they have no brain or nerves to feel it with. If plants did
@@ -58,3 +60,14 @@ rebuttals:
         result: confirmed
         read: page
         checkedOn: 2026-12-29
+  - headline: Being alive isn't the same as being able to suffer
+    body: Vegans don't say that every living thing is off limits. Bacteria are alive, and nobody feels
+      guilty about washing their hands. What matters is whether someone can feel what's done to
+      them. A cow can, and there's no good reason to think that a carrot can.
+    kind: reasoning
+    videos:
+      - id: aHN2KCVx8og
+        start: 885
+      - id: O5HQm7P7gDY
+        start: 914
+    citations: []

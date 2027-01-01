@@ -1,0 +1,108 @@
+claim: There's nothing wrong with buying from a good breeder
+aka:
+  - buying a puppy
+  - buying a dog
+  - dog breeders
+  - puppy farms
+  - puppy mills
+  - pedigree dogs
+  - rescue dogs
+  - adopt, don't shop
+  - why don't vegans buy pets
+  - is it wrong to own pets
+  - can vegans have pets
+  - French bulldogs
+  - pugs
+  - flat-faced dogs
+  - designer dogs
+aspects:
+  - pets
+shortAnswer: Some breeders do look after their animals. But shelters are full of cats and dogs that
+  need a home, and breeding for looks has left many dogs struggling to breathe. Taking in a rescue
+  helps without paying for more breeding.
+truePart:
+  kind: evidence
+  text: Where you buy does matter. In a UK study of 985 puppies, those sold before six weeks old, or
+    to someone who hadn't seen the mother, tended to have more health problems later. And a rescue
+    animal won't suit every home.
+  citations:
+    - source: dale-2026
+      for: Puppies sold under six weeks old, or without the buyer having seen the mother, were more likely
+        to have more health disorders at 21 months.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      note: Based on what owners reported.
+      checkedOn: 2027-01-01
+rebuttals:
+  - headline: Plenty of animals already need a home
+    body: In 2025, about 5.8 million cats and dogs went into US shelters and rescues, and about 597,000
+      were put down. UK councils put down an estimated 3,374 of the dogs they took in during the
+      year to March 2025, many because of their behaviour or a banned breed.
+    kind: evidence
+    videos:
+      - id: g8Thb4E8_HY
+        start: 47
+      - id: g8Thb4E8_HY
+        start: 244
+    citations:
+      - source: aspca-shelters-2025
+        for: 5.8 million cats and dogs entered US shelters and rescues in 2025, and approximately 597,000
+          were euthanised.
+        citedBy: added
+        result: confirmed
+        read: page
+        checkedOn: 2027-01-01
+      - source: dogs-trust-strays-2025
+        for: An estimated 3,374 dogs taken in by UK councils were put to sleep in 2024 to 2025.
+        citedBy: added
+        result: confirmed
+        read: full-text
+        note: The reason was recorded for about 60% of them. Of those, 37% were for behaviour, 35% under the
+          Dangerous Dogs Act and 23% for ill health.
+        checkedOn: 2027-01-01
+  - headline: Breeding for looks makes dogs suffer
+    body: In a study of over 24,000 UK dogs, French bulldogs had about 31 times the odds of a breathing
+      disorder caused by their flat faces. A 2026 study looked at 14 other short-faced breeds. In 12
+      of them, at least some of the dogs had significant breathing problems.
+    kind: evidence
+    videos:
+      - id: g8Thb4E8_HY
+        start: 285
+    citations:
+      - source: oneill-2021
+        for: French bulldogs had 30.89 times the odds of brachycephalic obstructive airway syndrome.
+        citedBy: added
+        result: confirmed
+        read: full-text
+        note: They were more prone to 20 of the 43 disorders studied, and less prone to 11.
+        checkedOn: 2027-01-01
+      - source: tomlinson-2026
+        for: Of the 14 breeds, only the Maltese and the Pomeranian had no dogs with clinically significant
+          disease.
+        citedBy: added
+        result: confirmed
+        read: full-text
+        checkedOn: 2027-01-01
+  - headline: The puppies are still a product
+    body: Even a small breeder is running a business. The mother is used for her puppies, and they're
+      given a price and sold. Vegans object to breeding animals for what we can get out of them,
+      whether that's milk, wool or company.
+    kind: reasoning
+    videos:
+      - id: g8Thb4E8_HY
+        start: 221
+      - id: g8Thb4E8_HY
+        start: 237
+    citations: []
+  - headline: Vegans can still live with animals
+    body: Being vegan doesn't mean having no pets. Giving a home to an animal that already needs one is
+      good for the animal, and it doesn't create demand for more. That's what people mean by "adopt,
+      don't shop".
+    kind: reasoning
+    videos:
+      - id: g8Thb4E8_HY
+        start: 349
+      - id: g8Thb4E8_HY
+        start: 364
+    citations: []

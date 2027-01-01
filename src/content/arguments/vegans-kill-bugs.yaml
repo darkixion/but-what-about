@@ -1,0 +1,71 @@
+claim: Vegans kill bugs too
+aka:
+  - vegans kill insects
+  - killing insects
+  - killing bugs
+  - swatting flies
+  - mosquitoes
+  - cockroaches
+  - ants in the house
+  - spiders
+  - wasps
+  - fleas and ticks
+  - pest control
+  - infestation
+  - exterminator
+  - stepping on ants
+  - what about insects
+aspects:
+  - animal-rights
+shortAnswer: Sometimes they do, by accident or because they have to. Being vegan means avoiding harm
+  where you reasonably can. Clearing cockroaches out of your kitchen isn't the same as having an
+  animal killed because you like the taste.
+truePart:
+  kind: evidence
+  text: Nobody gets through life without killing insects, and some vegans do swat flies or call in
+    pest control. It isn't nothing, either. There is growing evidence that insects may feel
+    something like pain, though a lot is still unknown.
+  citations:
+    - source: klobucar-2023
+      for: Evidence is mounting that insects may feel something like pain, but many questions remain.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      checkedOn: 2027-01-01
+rebuttals:
+  - headline: Protecting yourself is different
+    body: Cockroaches can carry germs that cause food poisoning, and mosquitoes spread disease. Most of
+      us accept that you can defend yourself, even against a person. The cow in a burger wasn't a
+      threat to anyone.
+    kind: evidence
+    videos:
+      - id: aHN2KCVx8og
+        start: 946
+      - id: 8cIKstgGU2g
+        start: 563
+    citations:
+      - source: donkor-2020
+        for: About a quarter of the microbes found on cockroaches can cause food-borne disease.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        note: The review says that how often cockroaches make people ill is poorly understood.
+        checkedOn: 2027-01-01
+  - headline: If you can avoid it, you should
+    body: A single spider or beetle can be put outside. Danny Ishay says that he would do that, and
+      would only call pest control for a real infestation. It's the same approach that vegans take
+      to everything else.
+    kind: reasoning
+    videos:
+      - id: aHN2KCVx8og
+        start: 931
+    citations: []
+  - headline: An accident isn't the same as a choice
+    body: If you step on an ant without seeing it, nobody would blame you. If you see it and stamp on
+      it, that's another matter. Buying meat is a choice, and most of us get to make it several
+      times a day.
+    kind: reasoning
+    videos:
+      - id: elLPtQjqddQ
+        start: 101
+    citations: []

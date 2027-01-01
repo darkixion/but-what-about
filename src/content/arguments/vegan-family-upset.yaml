@@ -1,0 +1,83 @@
+claim: Going vegan will upset your family
+aka:
+  - my family won't accept it
+  - my parents won't let me be vegan
+  - non-vegan family
+  - non-vegan friends
+  - vegan at Christmas
+  - Christmas dinner
+  - Thanksgiving
+  - losing friends
+  - vegans are awkward guests
+  - vegan dinner guest
+  - veganism ruins your social life
+  - dating a vegan
+  - vegans are difficult
+aspects:
+  - friends-and-family
+shortAnswer: It can be awkward at first, but it doesn't have to come between you. Giving up meat
+  isn't a judgement on the people you love. Many vegans learned to care about others from their
+  family in the first place.
+truePart:
+  kind: evidence
+  text: This is a real worry. In US focus groups, students who weren't vegan expected people to look
+    down on them if they ate like a vegan. Food is part of how families show love, so turning a dish
+    down can feel like turning down the person who made it.
+  citations:
+    - source: markowski-2019
+      for: Non-vegans expected to be stigmatised for eating like vegans.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      checkedOn: 2027-01-01
+rebuttals:
+  - headline: They may be reacting to their own doubts
+    body: Just having a vegan at the table can make people think about what's on their own plate. Ed
+      Winters believes that's why relatives who are usually kind can turn to jokes or arguments. It
+      doesn't mean that the vegan has done something wrong.
+    kind: reasoning
+    videos:
+      - id: 985POhVqSyw
+        start: 254
+      - id: 985POhVqSyw
+        start: 271
+    citations: []
+  - headline: Disagreeing with a meal isn't rejecting a person
+    body: You can think that something is wrong without thinking that the people doing it are bad. Most
+      vegans ate meat for years, so they know how normal it feels. Nobody lives perfectly, and that
+      includes vegans.
+    kind: reasoning
+    videos:
+      - id: 985POhVqSyw
+        start: 574
+      - id: 985POhVqSyw
+        start: 644
+    citations: []
+  - headline: Most vegans aren't looking for a row
+    body: People picture vegans lecturing everyone over dinner. In one experiment, vegans and
+      vegetarians were asked to sign a petition for more meat-free food after most of the group had
+      said no. They tended to keep quiet and go along with the others.
+    kind: evidence
+    videos:
+      - id: 985POhVqSyw
+        start: 399
+    citations:
+      - source: bolderdijk-2022
+        for: Vegans and vegetarians avoided signing a petition for more meat-free options after most of the
+          group had declined.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        note: They were willing to sign once the experimenter had backed it.
+        checkedOn: 2027-01-01
+  - headline: You can still eat together
+    body: You can sit at the same table, go to the same restaurants and bring a dish to share. Ed
+      Winters advises against cutting yourself off from friends and family who aren't vegan. He also
+      suggests getting to know some other vegans, so that you aren't the only one.
+    kind: reasoning
+    videos:
+      - id: UMLZevCwXC4
+        start: 2008
+      - id: UMLZevCwXC4
+        start: 1888
+    citations: []

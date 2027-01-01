@@ -1,0 +1,106 @@
+claim: Vegans look pale and ill
+aka:
+  - vegans look unhealthy
+  - vegans look sick
+  - pale vegans
+  - skinny vegans
+  - gaunt
+  - grey skin
+  - malnourished vegans
+  - vegans are always tired
+  - tired all the time
+  - no energy
+  - vegans are always ill
+  - vegans get sick more often
+  - weak immune system
+  - are you often ill
+aspects:
+  - overall-health
+  - vegan-stereotypes
+shortAnswer: Anyone who eats too little can look ill, whatever their diet. In a UK study of 60,000
+  people, vegetarians and vegans were no more likely to die early than similar people who ate meat.
+truePart:
+  kind: evidence
+  text: It's easy to eat too little by accident, because plant foods tend to be filling and low in
+    calories. Running short of iron or B12 can leave you tired, and low iron can make you pale. If
+    that sounds like you, see a doctor.
+  citations:
+    - source: hall-2021
+      for: People ate 689 fewer calories a day on a plant-based, low-fat diet than on an animal-based
+        ketogenic diet.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      note: Twenty adults stayed in a clinic and ate as much as they wanted of each diet for two weeks.
+      checkedOn: 2027-01-01
+    - source: nhs-iron-anaemia
+      for: Symptoms of iron deficiency anaemia include tiredness and skin that's paler than usual.
+      citedBy: added
+      result: confirmed
+      read: page
+      checkedOn: 2027-01-01
+    - source: nhs-b12-anaemia
+      for: Symptoms of B12 deficiency anaemia include extreme tiredness.
+      citedBy: added
+      result: confirmed
+      read: page
+      checkedOn: 2027-01-01
+rebuttals:
+  - headline: The usual mistake is not eating enough
+    body: Animal foods pack in more calories, so people who cut them out without replacing them can end
+      up short. Mic the Vegan says that's the most common reason for a vegan diet to go wrong. Three
+      proper meals help, and so do foods with plenty of calories, such as nuts, avocado, tofu and
+      bread.
+    kind: reasoning
+    videos:
+      - id: cfPt5BrmJgI
+        start: 259
+      - id: cNc0Xkt7z60
+        start: 279
+    citations: []
+  - headline: Long-term studies are reassuring
+    body: In the UK study, death rates were much the same whether people ate meat or not. A US study
+      gave people a score for how many healthy plant foods they ate. Those with the highest scores
+      were 13% less likely to go into hospital with an infection than those with the lowest.
+    kind: evidence
+    videos:
+      - id: HDJCwx6gT2I
+        start: 713
+      - id: cNc0Xkt7z60
+        start: 248
+    citations:
+      - source: appleby-2016
+        for: Death rates were similar in UK vegetarians, including vegans, and comparable meat eaters.
+        citedBy: added
+        result: confirmed
+        read: full-text
+        note: Only 2,228 of the 60,310 people were vegan, so the results for vegans alone are less certain.
+          Other UK research has found that vegans break more bones.
+        checkedOn: 2027-01-01
+      - source: kendrick-2023
+        for: People who ate the most healthy plant foods had a 13% lower risk of going into hospital with an
+          infection.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        note: The study didn't single out vegans, and it can't show that the food was the reason.
+        checkedOn: 2027-01-01
+  - headline: People see what they expect to see
+    body: Mic the Vegan's mother told him that his bones looked about to snap. He weighed the same as he
+      had before going vegan. In one study, about three more portions of fruit and vegetables a day
+      were enough to give skin a colour that looked healthier to others.
+    kind: evidence
+    videos:
+      - id: cfPt5BrmJgI
+        start: 451
+      - id: cfPt5BrmJgI
+        start: 401
+    citations:
+      - source: whitehead-2012
+        for: It took about 2.91 more portions of fruit and vegetables a day to change skin colour enough to
+          look healthier.
+        citedBy: added
+        result: confirmed
+        read: full-text
+        note: A small study of young people, nearly all of them white. It didn't look at vegans.
+        checkedOn: 2027-01-01

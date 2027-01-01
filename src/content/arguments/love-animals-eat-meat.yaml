@@ -1,0 +1,80 @@
+claim: I love animals, I just eat meat
+aka:
+  - I'm an animal lover
+  - animal lover
+  - I love animals
+  - you can love animals and eat them
+  - would you eat a dog
+  - why not eat dogs
+  - pets are different from food animals
+  - dogs and pigs
+  - we love our pets
+  - farmers love their animals
+  - I could never kill an animal
+  - the meat paradox
+  - cognitive dissonance
+aspects:
+  - choice-and-morality
+  - animal-minds
+shortAnswer: Most people do care about animals, and vegans were no different before they changed. If
+  you'd hate to see a dog treated the way that a pig is, then what you feel and what you pay for
+  don't match.
+truePart:
+  kind: reasoning
+  text: The feeling is real. People who eat meat can be devoted to their pets and hate cruelty. You
+    don't have to love animals to be vegan, either. It's enough to think that they shouldn't be hurt
+    without a good reason.
+  citations: []
+rebuttals:
+  - headline: Love doesn't usually end in a slaughterhouse
+    body: When we say we love a dog, we mean that we want good things for it. We'd be shocked if someone
+      said that and then had the dog killed at a few months old to sell the meat. It's hard to see
+      why the word should mean something else for a pig.
+    kind: reasoning
+    videos:
+      - id: PqXQoSeKYAo
+        start: 854
+      - id: BAureuZASpk
+        start: 184
+    citations: []
+  - headline: The difference is habit, not the animal
+    body: Ed Winters asks people why they'd eat a pig but not a dog. They tend to say that it's
+      cultural, or that dogs are part of the family. The same people agree that pigs can feel
+      emotions too. What separates the two is how we've been brought up to see them.
+    kind: reasoning
+    videos:
+      - id: HDJCwx6gT2I
+        start: 93
+      - id: HDJCwx6gT2I
+        start: 183
+    citations: []
+  - headline: We play down their minds to feel better
+    body: In a study of 959 meat eaters, people were shown a cow and a lamb. They were told that one
+      would stay in the field, and that the other would be killed for meat. They gave a lower rating
+      to the mind of the one that was going to be eaten. An earlier study had found the same thing.
+    kind: evidence
+    videos:
+      - id: 985POhVqSyw
+        start: 254
+      - id: BAureuZASpk
+        start: 214
+    citations:
+      - source: jacobs-2024
+        for: Learning that an animal will be used for food led people to rate its mental abilities lower.
+          This repeated the finding of a 2012 study.
+        citedBy: added
+        result: confirmed
+        read: full-text
+        note: The effect was small, and a little weaker than in the first study.
+        checkedOn: 2027-01-01
+  - headline: If you couldn't do it, why pay for it?
+    body: Ed Winters asks one man whether he could kill a pig, a chicken or a cow himself. He says that
+      he couldn't, but he doesn't have to, because he can go to the supermarket. Paying someone else
+      doesn't change what happens to the animal.
+    kind: reasoning
+    videos:
+      - id: HDJCwx6gT2I
+        start: 491
+      - id: HDJCwx6gT2I
+        start: 642
+    citations: []

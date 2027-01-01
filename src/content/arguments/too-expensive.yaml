@@ -5,6 +5,10 @@ aka:
   - privilege
   - vegan cheese price
   - can't afford it
+  - why is meat so cheap
+  - meat is cheaper
+  - farm subsidies
+  - subsidised meat
 aspects:
   - cost
 shortAnswer: Meat substitutes and vegan cheese can cost more. Beans, lentils, rice, oats and
@@ -50,3 +54,24 @@ rebuttals:
       - id: Vs_nXVmyP1E
         start: 92
     citations: []
+  - headline: Taxes help to keep meat cheap
+    body: The price on the packet isn't the whole cost. In 2013, 82% of the EU's farm subsidies went to
+      animal foods, counting the feed that animals ate. Those foods supplied 35% of people's
+      calories. Shoppers had already paid for part of their meat and milk through their taxes.
+    kind: evidence
+    videos:
+      - id: bvX14U3gopU
+        start: 8
+      - id: bvX14U3gopU
+        start: 65
+      - id: TY8FUUUVUKs
+        start: 924
+    citations:
+      - source: kortleve-2024
+        for: Animal-based foods used 82% of EU farm subsidies, 38% directly and 44% for feed, and supplied
+          35% of calories.
+        citedBy: added
+        result: confirmed
+        read: full-text
+        note: They also supplied 65% of protein. The figures are for 2013, when the UK was still in the EU.
+        checkedOn: 2027-01-01

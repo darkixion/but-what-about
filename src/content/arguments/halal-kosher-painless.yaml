@@ -1,0 +1,84 @@
+claim: Halal and kosher slaughter is painless
+aka:
+  - halal meat
+  - kosher meat
+  - halal slaughter
+  - kosher slaughter
+  - shechita
+  - dhabihah
+  - zabiha
+  - ritual slaughter
+  - religious slaughter
+  - slaughter without stunning
+  - non-stun slaughter
+  - a sharp knife doesn't hurt
+  - throat cutting
+  - halal is humane
+aspects:
+  - humane-farming
+  - culture-and-religion
+shortAnswer: The EU's food safety authority says that cattle cut without being stunned feel severe
+  pain until they pass out. Many halal animals are stunned first. But no method makes it kind to
+  kill an animal we don't need to eat.
+truePart:
+  kind: evidence
+  text: It can be quick. A 2026 review of studies on cattle found that, in the most direct brain
+    recordings, they lost consciousness about 7 to 11 seconds after the cut on average. Other ways
+    of measuring it have given longer times.
+  citations:
+    - source: haut-2026
+      for: In studies that recorded directly from the brain, average times to loss of consciousness were
+        7.5 to 10.8 seconds.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      note: The review judged the overall risk of bias in the studies to be moderate.
+      checkedOn: 2027-01-01
+rebuttals:
+  - headline: Without stunning, it hurts
+    body: In 2020 the EU's food safety authority reviewed how cattle are slaughtered. It said that most
+      of those cut without stunning seem to lose consciousness within 5 to 90 seconds, and that
+      until then they feel severe pain, fear and distress. It concluded that this kind of slaughter
+      shouldn't be practised.
+    kind: evidence
+    videos:
+      - id: elLPtQjqddQ
+        start: 180
+    citations:
+      - source: efsa-cattle-slaughter-2020
+        for: Animals slaughtered without stunning experience severe pain, fear and distress while they
+          remain conscious, so it should not be practised.
+        citedBy: added
+        result: confirmed
+        read: full-text
+        note: Haut and colleagues, cited above, put more weight on the studies with the shortest times.
+        checkedOn: 2027-01-01
+  - headline: This isn't only about religion
+    body: In a 2026 survey, most of the cattle, sheep and chickens killed for halal meat in England and
+      Wales were stunned before the cut. Ordinary slaughter has its own problems, and 93% of pigs
+      there are gassed with carbon dioxide. It isn't a reason to single out Muslims or Jews.
+    kind: evidence
+    videos:
+      - id: elLPtQjqddQ
+        start: 196
+    citations:
+      - source: defra-2026
+        for: "Halal slaughter with stunning against without: 10.6% and 0.5% of all cattle, 46.4% and 31.3%
+          of sheep, 14.4% and 1.6% of meat chickens. 93% of pigs were stunned with carbon dioxide."
+        citedBy: added
+        result: confirmed
+        read: full-text
+        note: Animals slaughtered for kosher meat are never stunned first. They were 1.8% of cattle, 0.3% of
+          sheep and 0.3% of meat chickens.
+        checkedOn: 2027-01-01
+  - headline: '"Humane" means kind'
+    body: Ask people what "humane" means and they say kind, or compassionate. Killing an animal is hard
+      to call either of those when you could have eaten something else. That goes for every kind of
+      slaughter, whether it's religious or not.
+    kind: reasoning
+    videos:
+      - id: elLPtQjqddQ
+        start: 258
+      - id: elLPtQjqddQ
+        start: 305
+    citations: []
