@@ -1,0 +1,74 @@
+claim: Plant foods are full of heavy metals
+aka:
+  - lead in protein powder
+  - arsenic in rice
+  - cadmium
+  - mercury
+  - toxic vegetables
+  - vegan protein powder
+  - heavy metal poisoning
+  - spinach cadmium
+aspects:
+  - heavy-metals
+shortAnswer: Some plant foods do contain them, and so does some fish. When German researchers tested
+  people's urine, vegans had less than half as much arsenic as meat eaters, and a similar amount of
+  lead.
+truePart:
+  kind: evidence
+  text: That was one small study. In it, vegans had 42% more cadmium on one measure, but not on
+    another. Elsewhere, 40% of 133 protein powders tested had raised levels of metals, though a
+    later analysis found that normal servings shouldn't do harm.
+  citations:
+    - source: koeder-2026
+      for: Vegans had 42% higher cadmium, but levels were similar after adjusting for creatinine.
+      citedBy: video
+      result: confirmed
+      read: abstract
+      checkedOn: 2027-01-01
+    - source: bandara-2020
+      for: One study found raised levels of heavy metals in 40% of 133 protein powders. This analysis
+        found that typical amounts would not harm health.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      note: This covers every kind of protein powder. Whey came out lowest.
+      checkedOn: 2027-01-01
+rebuttals:
+  - headline: Vegans had less arsenic
+    body: The study compared 38 vegans, 37 vegetarians and 40 people who ate meat. Arsenic was 54% lower
+      in the vegans, and 59% lower when the researchers allowed for how dilute the samples were.
+      That goes against the idea that eating a lot of rice and grains builds up arsenic.
+    kind: evidence
+    videos:
+      - id: 3vntGhFNqvM
+        start: 226
+      - id: 3vntGhFNqvM
+        start: 234
+    citations:
+      - source: koeder-2026
+        for: Arsenic was 54% lower in vegans than in omnivores, and 59% lower after adjusting for
+          creatinine.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        note: Much of the arsenic in fish is in a form thought to be harmless, which may explain part of the
+          gap.
+        checkedOn: 2027-01-01
+  - headline: Lead was about the same, and mercury was no higher
+    body: There was no real difference in lead. Mercury, which people get mainly from fish, was 48%
+      lower in vegans on the first measure, but that gap disappeared on the second. Neither way of
+      looking at it showed vegans carrying more.
+    kind: evidence
+    videos:
+      - id: 3vntGhFNqvM
+        start: 132
+      - id: 3vntGhFNqvM
+        start: 355
+    citations:
+      - source: koeder-2026
+        for: Lead was similar between groups. Mercury was 48% lower in vegans, but similar after adjusting
+          for creatinine.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        checkedOn: 2027-01-01

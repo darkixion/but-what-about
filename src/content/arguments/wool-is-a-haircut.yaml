@@ -1,0 +1,87 @@
+claim: Wool is just a haircut for sheep
+aka:
+  - sheep need to be shorn
+  - shearing doesn't hurt
+  - wool is ethical
+  - merino
+  - mulesing
+  - lambswool
+  - sheep would die without shearing
+aspects:
+  - clothing
+shortAnswer: Sheep need shearing only because people bred them to grow too much wool. Lambs are
+  often cut in painful ways first, and sheep kept for wool are usually killed when they stop paying
+  their way.
+truePart:
+  kind: evidence
+  text: A wool sheep does have to be shorn, and would suffer if it weren't. Some breeds still shed
+    their coats. Many farmers do try to limit pain. In Australia, 94% of those who cut skin from
+    Merino lambs to prevent flystrike say they use pain relief.
+  citations:
+    - source: awi-merino-2023
+      for: 94% of Merino producers who mules their lambs use pain management.
+      citedBy: added
+      result: confirmed
+      read: full-text
+      note: This comes from a survey by the wool industry.
+      checkedOn: 2027-01-01
+rebuttals:
+  - headline: We bred the problem into them
+    body: Wild sheep grow a coat and shed it every year. People chose sheep with thicker fleeces that
+      never stop growing, and the Merino is the extreme case. So shearing solves a problem that we
+      created, and breeding more of them carries it on.
+    kind: evidence
+    videos:
+      - id: RE2mhaoUNaE
+        start: 363
+      - id: RE2mhaoUNaE
+        start: 371
+    citations:
+      - source: jackson-2020
+        for: Wild sheep shed their coats every year. Domestic sheep were bred for denser, continuously
+          growing wool.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        checkedOn: 2027-01-01
+  - headline: Lambs are cut to protect the wool business
+    body: The folds of skin on Merino sheep attract flies that eat into the flesh. To prevent that, 58%
+      of Australia's Merino farmers sliced skin from around their female lambs' tails in 2023. This
+      is called mulesing. In one trial, lambs still showed signs of pain five hours later. Pain
+      relief made no clear difference there, though it helped in another trial.
+    kind: evidence
+    videos:
+      - id: RE2mhaoUNaE
+        start: 380
+      - id: RE2mhaoUNaE
+        start: 387
+    citations:
+      - source: awi-merino-2023
+        for: 58% of Merino producers mulesed their ewe lambs in 2023, and 49% their male lambs.
+        citedBy: added
+        result: confirmed
+        read: full-text
+        checkedOn: 2027-01-01
+      - source: hancock-2021
+        for: Lambs showed signs of pain one and five hours after mulesing, with or without pain relief.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        checkedOn: 2027-01-01
+      - source: small-2018
+        for: Pain relief reduced abnormal behaviour after mulesing.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        checkedOn: 2027-01-01
+  - headline: There's no retirement for old sheep
+    body: A haircut doesn't end in a slaughterhouse. Sheep kept for wool are usually sent for meat when
+      they're a few years old and their fleece is worth less, although they could live much longer.
+      Buying wool helps to pay for that.
+    kind: reasoning
+    videos:
+      - id: RE2mhaoUNaE
+        start: 348
+      - id: RE2mhaoUNaE
+        start: 356
+    citations: []

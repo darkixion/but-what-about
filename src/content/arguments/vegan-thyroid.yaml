@@ -1,0 +1,79 @@
+claim: Vegan diets damage your thyroid
+aka:
+  - hypothyroidism
+  - underactive thyroid
+  - goitrogens
+  - kale is bad for your thyroid
+  - soya and thyroid
+  - cabbage
+  - broccoli
+  - Hashimoto's
+  - iodine
+aspects:
+  - thyroid
+  - iodine
+shortAnswer: The main risk is getting too little iodine, and a supplement can fix that. In a study
+  of 65,981 people in North America, vegans were no more likely than meat eaters to have an
+  underactive thyroid.
+truePart:
+  kind: evidence
+  text: Your thyroid can't work without iodine, and many vegans don't get enough. In a German study, a
+    third of the vegans were very low. Soya may also stop some thyroid medicine being absorbed, so
+    ask a doctor or pharmacist about it if you take any.
+  citations:
+    - source: weikert-2020
+      for: One third of the vegans were below the WHO threshold for severe iodine deficiency.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      checkedOn: 2027-01-01
+    - source: wiesner-2021
+      for: There is limited evidence that soya products reduce the absorption of levothyroxine.
+      citedBy: added
+      result: confirmed
+      read: full-text
+      checkedOn: 2027-01-01
+rebuttals:
+  - headline: Vegans didn't have more thyroid disease
+    body: The Adventist study asked people whether they had an underactive thyroid, then checked again a
+      few years later. Both times vegans came out slightly lower than meat eaters, though the gap
+      was small enough to be chance. An overactive thyroid was about half as common in vegans.
+    kind: evidence
+    videos:
+      - id: Ud2UfUHZm4w
+        start: 221
+    citations:
+      - source: tonstad-2013b
+        for: Vegans tended to have less hypothyroidism than omnivores, but the difference was not
+          statistically significant.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        note: People who ate eggs and dairy but no meat were slightly more likely to have it.
+        checkedOn: 2027-01-01
+      - source: tonstad-2015
+        for: A vegan diet was associated with half the prevalence of hyperthyroidism compared with an
+          omnivorous diet.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        note: Based on what people reported at one point in time.
+        checkedOn: 2027-01-01
+  - headline: Cabbage and kale are fine
+    body: Cabbage, kale, broccoli and sprouts contain compounds that can affect the thyroid in
+      laboratory tests. A review of 123 papers found that eating them does no harm to the thyroid,
+      especially if you get enough iodine.
+    kind: evidence
+    videos:
+      - id: eEovaSz1pjs
+        start: 549
+      - id: F6KqvhObITE
+        start: 436
+    citations:
+      - source: galanty-2024
+        for: Brassica vegetables in the daily diet have no adverse effect on thyroid function, particularly
+          with adequate iodine.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        checkedOn: 2027-01-01

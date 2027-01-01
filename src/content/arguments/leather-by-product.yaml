@@ -1,0 +1,52 @@
+claim: Leather is only a by-product
+aka:
+  - the cow was killed anyway
+  - leather would go to waste
+  - using the whole animal
+  - co-product
+  - waste not want not
+  - hides
+aspects:
+  - clothing
+shortAnswer: Hides are sold, and the money goes to the businesses that raise and kill the animals.
+  Meat and milk bring in far more, but selling the skin makes each animal worth a little more.
+truePart:
+  kind: reasoning
+  text: Most cattle are raised for meat or milk, not for their skin. If people gave up leather and
+    nothing else, most of the same animals would still be killed.
+  citations: []
+rebuttals:
+  - headline: The skin is part of what the animal is worth
+    body: A US report says that everything besides the meat makes up about 10% of what a beef animal is
+      worth, and that hides have usually been about half of that. It also found that cattle prices
+      fall when hide prices do. The effect is small, but it does reach the farmer.
+    kind: evidence
+    videos:
+      - id: CNQgcBUGD3g
+        start: 940
+      - id: CNQgcBUGD3g
+        start: 1003
+    citations:
+      - source: brester-2020
+        for: Byproducts are about 10% of the value of a live beef animal, and hides have been about half of
+          that. Lower hide values go with lower cattle prices.
+        citedBy: added
+        result: confirmed
+        read: full-text
+        note: The Leather and Hide Council of America helped to pay for this report. It links hides to a
+          6.5% fall in cattle prices in 2020, which is more than the hides themselves lost in value,
+          so the entry leaves that figure out.
+        checkedOn: 2027-01-01
+  - headline: Being left over doesn't make it right to buy
+    body: If a shop sold coats made from the skins of dogs killed for their meat, most of us wouldn't
+      buy one just because the dogs were already dead. Buying what's left over from something still
+      supports it, and says that it's normal.
+    kind: reasoning
+    videos:
+      - id: RE2mhaoUNaE
+        start: 45
+      - id: RE2mhaoUNaE
+        start: 71
+      - id: CNQgcBUGD3g
+        start: 1033
+    citations: []

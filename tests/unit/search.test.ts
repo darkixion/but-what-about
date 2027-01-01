@@ -107,6 +107,10 @@ test.each([
   ['preachy', ['Vegan stereotypes']],
   ['lab-grown meat', ['Meat alternatives']],
   ['zoo', ['Zoos']],
+  ['leather', ['Leather, wool and fur']],
+  ['thyroid', ['Thyroid health']],
+  ['arsenic', ['Heavy metals']],
+  ['vegan cat', ['Vegan pets']],
 ])('on the full catalogue, "%s" suggests only topics that fit', async (query, expected) => {
   const { content } = await loadContent(join(import.meta.dirname, '../../src/content'));
   const topics = createSearch(buildDocs(content))(query).filter(({ kind }) => kind === 'aspect');

@@ -1,0 +1,86 @@
+claim: Fur, down and silk are natural, so they're fine
+aka:
+  - fur farming
+  - duck down
+  - goose down
+  - feather pillows
+  - silkworms
+  - mink
+  - angora
+  - cashmere
+  - down jacket
+  - duvet
+  - live plucking
+aspects:
+  - clothing
+shortAnswer: Natural doesn't mean harmless. Farmed mink and foxes live in small cages, birds can be
+  hurt when feathers are taken from them alive, and silkworms are usually killed inside their
+  cocoons. There are alternatives to all of them.
+truePart:
+  kind: evidence
+  text: Most down comes from ducks and geese that are killed for meat. Ripe feathers can be taken from
+    live geese without pain, if it's done carefully at the right time. Nobody knows for certain
+    whether silkworms can suffer.
+  citations:
+    - source: efsa-goose-down-2010
+      for: Feathers that are ripe because of moulting can be gathered from live geese without causing
+        pain.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      checkedOn: 2027-01-01
+    - source: klobucar-2023
+      for: Evidence is mounting that insects may feel something like pain, but many questions remain.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      checkedOn: 2027-01-01
+rebuttals:
+  - headline: Fur farms can't give animals what they need
+    body: The European Food Safety Authority reviewed the welfare of mink, foxes, raccoon dogs and
+      chinchillas in 2025. It found that the cages stop them moving, exploring and foraging as they
+      need to. In most cases, it said, the problems can't be prevented, or even much reduced, with
+      cages like these.
+    kind: evidence
+    videos:
+      - id: RE2mhaoUNaE
+        start: 489
+      - id: RE2mhaoUNaE
+        start: 496
+    citations:
+      - source: efsa-fur-2025
+        for: In most cases the main welfare problems can't be prevented or substantially reduced in the
+          current cage system.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        checkedOn: 2027-01-01
+  - headline: Taking feathers from live birds can hurt them
+    body: The same authority looked at down taken from live geese. It drew a line between gathering
+      feathers that are already loose and plucking, which pulls them out by force and leaves the
+      skin bleeding. On real farms, it said, at least some pain and injury can't be avoided.
+    kind: evidence
+    videos:
+      - id: RE2mhaoUNaE
+        start: 608
+      - id: RE2mhaoUNaE
+        start: 616
+    citations:
+      - source: efsa-goose-down-2010
+        for: At least minor suffering from pain and injuries seems unavoidable under commercial conditions.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        note: This was written in 2010, so practice may have changed since.
+        checkedOn: 2027-01-01
+  - headline: Making silk usually kills the silkworm
+    body: A silkworm spins its cocoon so that it can turn into a moth. If the moth gets out, it breaks
+      the thread, so most are boiled or steamed inside first. It takes thousands of them to make a
+      garment. We can't be sure what they feel, but nobody needs silk.
+    kind: reasoning
+    videos:
+      - id: RE2mhaoUNaE
+        start: 663
+      - id: RE2mhaoUNaE
+        start: 671
+    citations: []

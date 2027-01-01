@@ -1,0 +1,43 @@
+claim: You still own leather, so you're not really vegan
+aka:
+  - old leather shoes
+  - second-hand leather
+  - vintage leather
+  - leather sofa
+  - leather car seats
+  - vegans are hypocrites
+  - wool jumper
+aspects:
+  - clothing
+  - making-a-difference
+shortAnswer: The harm comes from buying leather, because that pays for more of it. Wearing out shoes
+  you already own doesn't. Plenty of new vegans do that, and others give them away. Either is
+  reasonable.
+truePart:
+  kind: reasoning
+  text: Vegans disagree about this. Some think that wearing leather makes it look normal, and others
+    can't bear to wear skin. Second-hand leather is a grey area as well, because buying it may leave
+    someone else to buy new.
+  citations: []
+rebuttals:
+  - headline: Throwing it away doesn't help an animal
+    body: The cow is already dead, and the money was spent long ago. Binning a good pair of boots means
+      buying another pair, which uses more materials. What changes things is the next pair you buy.
+    kind: reasoning
+    videos:
+      - id: mwYvaBcQvjc
+        start: 1238
+      - id: mwYvaBcQvjc
+        start: 1281
+    citations: []
+  - headline: Veganism isn't about being spotless
+    body: It means avoiding harm to animals as far as is practical. People change their lives a bit at a
+      time, and a wardrobe takes longer than a shopping list. Waiting for someone to be perfect
+      before you'll listen to them is a way of not listening.
+    kind: reasoning
+    videos:
+      - id: mwYvaBcQvjc
+        start: 1322
+      - id: 1nDCx8AdZKI
+        start: 92
+    citations: []

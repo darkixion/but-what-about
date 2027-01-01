@@ -2,10 +2,11 @@
 
 Every rebuttal on the site comes from one of these videos.
 
-## Danny Ishay (34)
+## Danny Ishay (35)
 
 | Video | Date | Topics |
 |---|---|---|
+| [Can Vegans Ever Wear Leather? Well...](https://www.youtube.com/watch?v=mwYvaBcQvjc) | 2021-05-31 | clothing, making-a-difference |
 | [White Veganism FULLY DEBUNKED (Completely Obliterated)](https://www.youtube.com/watch?v=p94sNhD0_MU) | 2021-07-30 | animal-rights, farmers, other-causes, vegan-stereotypes |
 | [Is Abortion Vegan? Can Vegans be Pro-Choice?](https://www.youtube.com/watch?v=6JJjSrzGkjk) | 2021-08-20 | animal-rights, choice-and-morality |
 | [Are Vegans Morally Superior to Meat-Eaters? (Yes)](https://www.youtube.com/watch?v=B-RcjuHjDF4) | 2021-09-03 | vegan-stereotypes |
@@ -28,7 +29,7 @@ Every rebuttal on the site comes from one of these videos.
 | [The New Argument Against Veganism I Can’t Debunk (not clickbait)](https://www.youtube.com/watch?v=K-BOOWiyZrE) | 2023-07-14 | lectins-and-phytates |
 | [Leo Venus Sounds Like an Ex-Vegan… (My Full Response)](https://www.youtube.com/watch?v=0vuyoyMdbDo) | 2023-08-21 | animal-rights |
 | [Viral Anti-Vegan Says Lab-Grown Meat is Edible Cancer (DEBUNKED)](https://www.youtube.com/watch?v=YoIqbXXEfmU) | 2023-08-25 | meat-alternatives |
-| [ANTI-NUTRIENTS IN PLANTS ARE KILLING YOU! (FULLY DEBUNKED)](https://www.youtube.com/watch?v=eEovaSz1pjs) | 2023-09-08 | oxalates, soya |
+| [ANTI-NUTRIENTS IN PLANTS ARE KILLING YOU! (FULLY DEBUNKED)](https://www.youtube.com/watch?v=eEovaSz1pjs) | 2023-09-08 | iodine, oxalates, soya, thyroid |
 | [VEGAN DOCTOR NON-STOP ROASTING CARNIVORE DOCTOR IN DEBATE!](https://www.youtube.com/watch?v=U6Ak7a13pSQ) | 2023-10-06 | carnivore-diet, vitamin-k |
 | [White Vegans Are The Worst? (Responding to Imani Barbarin)](https://www.youtube.com/watch?v=ML7gsRhjdPQ) | 2023-11-06 | animal-rights, farmers, other-causes, vegan-stereotypes |
 | [ANTI-VEGANS COPING OVER NEW VEGAN TWIN STUDY! (DEBUNKED)](https://www.youtube.com/watch?v=XSSx9ErITUI) | 2023-12-18 | overall-health, red-meat |
@@ -74,7 +75,7 @@ Every rebuttal on the site comes from one of these videos.
 | [The TRUTH About Raw Milk!](https://www.youtube.com/watch?v=GGfnGYJp4fg) | 2024-10-04 | dairy |
 | [Vegans Are Protein Deficient!" (RESPONSE)](https://www.youtube.com/watch?v=f-nbOlUliFI) | 2024-10-09 | protein, sport |
 
-## Earthling Ed (37)
+## Earthling Ed (38)
 
 | Video | Date | Topics |
 |---|---|---|
@@ -91,7 +92,7 @@ Every rebuttal on the site comes from one of these videos.
 | [Why Farmed Animals Should be Grateful](https://www.youtube.com/watch?v=pueLyA1lIcA) | 2018-01-15 | farm-animal-lives |
 | [Can't We Just Improve the Welfare of Animals?](https://www.youtube.com/watch?v=02GNr5DnPCk) | 2018-01-16 | humane-farming |
 | [Morality is Subjective](https://www.youtube.com/watch?v=xG4CHQdrSpc) | 2018-01-17 | choice-and-morality |
-| [You Can't Be 100% Vegan](https://www.youtube.com/watch?v=1nDCx8AdZKI) | 2018-01-19 | crop-deaths, making-a-difference |
+| [You Can't Be 100% Vegan](https://www.youtube.com/watch?v=1nDCx8AdZKI) | 2018-01-19 | clothing, crop-deaths, making-a-difference |
 | [What if a Vegan Was Stranded on a Desert Island?](https://www.youtube.com/watch?v=eqAiCOzHAPY) | 2018-01-20 | other-causes |
 | [What About Farmer's Jobs?](https://www.youtube.com/watch?v=l3-OxcOlMJ0) | 2018-01-23 | farmers |
 | [Eating Animals is the Circle of Life](https://www.youtube.com/watch?v=iL5M6Kc27SU) | 2018-01-24 | nature-and-evolution |
@@ -106,6 +107,7 @@ Every rebuttal on the site comes from one of these videos.
 | [Why don't vegans eat backyard eggs?](https://www.youtube.com/watch?v=7YFz99OT18k) | 2020-09-12 | eggs-and-honey |
 | [Is grazing animals good for the environment? Regenerative animal agriculture, explained](https://www.youtube.com/watch?v=OSAz-A7S8ow) | 2020-10-24 | climate, grazing |
 | [Vegan men: fragile, weak and feminised](https://www.youtube.com/watch?v=xcUNse0nhZ0) | 2020-12-01 | vegan-stereotypes |
+| [Animals in fashion: everything you need to know in 12 minutes](https://www.youtube.com/watch?v=RE2mhaoUNaE) | 2021-03-26 | clothing |
 | [The Argument for Eating Insects (Instead of Going Vegan)](https://www.youtube.com/watch?v=TVWuw0QlctQ) | 2021-07-20 | animal-rights, meat-alternatives |
 | [The Truth About Plant Milks: Displacement of Indigenous People, Destruction & Deforestation](https://www.youtube.com/watch?v=GfiZ026XkZk) | 2021-08-14 | soya, soya-and-deforestation, water |
 | [Greenwashing? It's time to talk about humane washing](https://www.youtube.com/watch?v=VZtqs2hjFs0) | 2021-09-20 | humane-farming |
@@ -116,7 +118,7 @@ Every rebuttal on the site comes from one of these videos.
 | [But vegans own iPhones AND wear fast fashion? Campus debate.](https://www.youtube.com/watch?v=gD-3-Yeotdw) | 2023-07-26 | making-a-difference, other-causes |
 | [“Corporations should change, not consumers!” - are vegans missing the point?](https://www.youtube.com/watch?v=NN-nDYeafIU) | 2024-06-11 | making-a-difference |
 
-## Mic the Vegan (41)
+## Mic the Vegan (45)
 
 | Video | Date | Topics |
 |---|---|---|
@@ -126,7 +128,8 @@ Every rebuttal on the site comes from one of these videos.
 | [Why Vegan Diet Failed In Land Use Study](https://www.youtube.com/watch?v=TcTVklSZHA4) | 2016-08-17 | land-use |
 | [Antinutrients: The Dark Side of Plants?](https://www.youtube.com/watch?v=7HbsyF-xBkc) | 2017-02-08 | iron, lectins-and-phytates, oxalates, zinc |
 | [Is Vegan Pregnancy Dangerous?](https://www.youtube.com/watch?v=1il0E6h3giA) | 2017-07-02 | children-and-pregnancy |
-| [Healthline: "Detrimental" Vitamin A Deficiency for Vegans](https://www.youtube.com/watch?v=Ud2UfUHZm4w) | 2017-08-09 | vitamin-a |
+| [Healthline: "Detrimental" Vitamin A Deficiency for Vegans](https://www.youtube.com/watch?v=Ud2UfUHZm4w) | 2017-08-09 | iodine, thyroid, vitamin-a |
+| [Can Diet Cure Hypothyroidism?](https://www.youtube.com/watch?v=F6KqvhObITE) | 2018-01-25 | iodine, thyroid |
 | [Do Vegans Get More Eating Disorders?](https://www.youtube.com/watch?v=Ee0DhaTW2W0) | 2019-02-13 | mental-health |
 | [Vegan Diet Risks Brain Health? Choline Paper Debunked](https://www.youtube.com/watch?v=OzI53UdcBdk) | 2019-09-05 | choline |
 | [Higher Stroke Risk of Vegans and Vegetarians Debunked](https://www.youtube.com/watch?v=LFAOdAmGoho) | 2019-09-06 | stroke |
@@ -140,6 +143,8 @@ Every rebuttal on the site comes from one of these videos.
 | [Protein is Not Protein? What I've Learned Debunked](https://www.youtube.com/watch?v=cWdWC0RdFmg) | 2022-01-22 | protein, sport |
 | [New Frailty Study: Animal vs Plant Protein](https://www.youtube.com/watch?v=s3o0WtISuxQ) | 2022-04-07 | protein |
 | [Genes That Make It Impossible To Go Vegan](https://www.youtube.com/watch?v=7OLgqP18bYA) | 2022-04-16 | overall-health |
+| [Is Vegan Leather Worse for the Planet?](https://www.youtube.com/watch?v=CNQgcBUGD3g) | 2022-10-28 | climate, clothing |
+| [New Study on Vegan Diets for Cats and Dogs](https://www.youtube.com/watch?v=MlTlxwlplwU) | 2023-02-04 | pets |
 | ['Plants are trying to kill you!' Debunked](https://www.youtube.com/watch?v=ytHiXCRvUco) | 2023-04-15 | lectins-and-phytates |
 | [Creatine: Are Vegans Deficient?](https://www.youtube.com/watch?v=ee-lML3g7o8) | 2023-10-20 | creatine, sport |
 | [Red Meat is NOT Bad For You / Jimmy Dore Response](https://www.youtube.com/watch?v=l7brZrkXT5g) | 2024-02-16 | cholesterol, red-meat |
@@ -159,5 +164,6 @@ Every rebuttal on the site comes from one of these videos.
 | [High Fat Dairy Lowers Dementia Risk? Not So Fats](https://www.youtube.com/watch?v=uXYMvNj7Twc) | 2025-12-27 | dairy, mental-health |
 | [Headlines: Vegans Have HIGHER Cancer Now? Let’s Check the Science](https://www.youtube.com/watch?v=kNVUwiwahZQ) | 2026-03-07 | cancer |
 | [New Vegan Studies: Lower Cancer, Food Cost, Aging Epigenetics, and More](https://www.youtube.com/watch?v=0AflQr7vj3o) | 2026-04-03 | cancer, cost, land-use, soil |
+| [New Heavy Metal Analysis Results on Vegans vs Omnivores](https://www.youtube.com/watch?v=3vntGhFNqvM) | 2026-07-31 | heavy-metals |
 | [Creatine Study Finds Unique Fat Loss in Vegans](https://www.youtube.com/watch?v=nIgUkxgEPlc) | 2026-09-04 | creatine, sport |
 | [Cholesterol is barely relevant to heart disease" Dr Fung Debunked](https://www.youtube.com/watch?v=nRCvB04E7uI) | 2026-10-09 | cholesterol |

@@ -1,0 +1,72 @@
+claim: Vegan leather is worse for the planet than real leather
+aka:
+  - pleather
+  - faux leather
+  - plastic leather
+  - fake leather
+  - PU leather
+  - PVC
+  - leather is natural
+  - leather lasts longer
+  - microplastics
+aspects:
+  - clothing
+  - climate
+shortAnswer: Not for the climate. A 2026 review found that cow leather causes more than 12 times the
+  emissions of vegan leather, weight for weight. Most vegan leather is plastic, which has problems
+  of its own, but you don't need either.
+truePart:
+  kind: evidence
+  text: Plastic leather is made from oil and doesn't rot away, and PVC, one common kind, is polluting
+    to make. Real leather is tougher too. When researchers tested it against artificial leather and
+    nine plant-based or other alternatives, none matched it for all-round performance.
+  citations:
+    - source: meyer-2021
+      for: None of the leather alternatives tested showed the all-round performance of leather.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      checkedOn: 2027-01-01
+rebuttals:
+  - headline: Most of leather's footprint comes from the cow
+    body: Researchers combined earlier studies with farming data from the UN. They put cow leather at
+      187 kg of greenhouse gases for each kilogram, against 15 kg for vegan leather. Even without
+      the farming, tanning and finishing came to about 48 kg, which is still three times as much.
+    kind: evidence
+    videos:
+      - id: CNQgcBUGD3g
+        start: 425
+      - id: CNQgcBUGD3g
+        start: 448
+    citations:
+      - source: roncevich-2026
+        for: Cow leather caused 187.1 kg of CO2 equivalent per kg, more than twelve times as much as vegan
+          leather at 14.9 kg.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        note: The figure for tanning comes from a summary of the study by Faunalytics. The video uses older
+          figures.
+        checkedOn: 2027-01-01
+  - headline: Lasting longer doesn't make up for it
+    body: Good leather can last for decades, and cheap leather falls apart just as cheap plastic does.
+      Nobody seems to have measured this fairly. But with a gap of 12 times, a leather jacket would
+      have to outlast a whole row of vegan ones to come out even.
+    kind: reasoning
+    videos:
+      - id: CNQgcBUGD3g
+        start: 556
+      - id: CNQgcBUGD3g
+        start: 1087
+    citations: []
+  - headline: The footprint isn't why vegans avoid it
+    body: Leather is skin, and an animal was killed for it. That would be true if it had no footprint at
+      all. And the choice isn't only between skin and plastic. Canvas, cork and newer materials made
+      partly from cactus, pineapple leaves or mushrooms are all used for shoes and bags.
+    kind: reasoning
+    videos:
+      - id: CNQgcBUGD3g
+        start: 70
+      - id: CNQgcBUGD3g
+        start: 787
+    citations: []

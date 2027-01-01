@@ -4,6 +4,8 @@ aka:
   - natural B12
   - vegans need supplements
   - B12 only comes from animals
+  - B12 acne
+  - B12 spots
 aspects:
   - vitamin-b12
 shortAnswer: Vegans do need B12 from a supplement or fortified food. But bacteria make it, not
@@ -11,7 +13,8 @@ shortAnswer: Vegans do need B12 from a supplement or fortified food. But bacteri
 truePart:
   kind: evidence
   text: Vegans need a reliable source. A review of 18 studies found that vegetarians of every age can
-    run low on B12, and that vegans do so more often.
+    run low on B12, and that vegans do so more often. In one small study, one person in ten
+    came out in spots a week after a B12 injection.
   citations:
     - source: pawlak-2013
       for: Low B12 was found across all ages of vegetarian, with higher rates in vegans.
@@ -19,6 +22,12 @@ truePart:
       result: confirmed
       read: abstract
       checkedOn: 2026-12-29
+    - source: kang-2015
+      for: One of ten healthy people developed acne a week after an injection of vitamin B12.
+      citedBy: added
+      result: confirmed
+      read: full-text
+      checkedOn: 2027-01-01
 rebuttals:
   - headline: Supplements do the job
     body: A German study of 36 vegans and 36 meat eaters found similar B12 levels in both groups, even

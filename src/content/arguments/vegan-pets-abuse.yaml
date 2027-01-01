@@ -1,0 +1,96 @@
+claim: Feeding a cat or dog a vegan diet is abuse
+aka:
+  - vegan dog food
+  - vegan cat food
+  - cats are obligate carnivores
+  - taurine
+  - dogs are carnivores
+  - dogs need meat
+  - forcing your beliefs on pets
+aspects:
+  - pets
+shortAnswer: For dogs, not if the food is complete. UK vets accept that it can be done with care.
+  Cats are different. On current evidence, the same vets say, a vegan diet can't give cats
+  everything they need.
+truePart:
+  kind: evidence
+  text: Cats need nutrients such as taurine, which they normally get from meat. Without it, their eyes
+    and hearts can fail. Most of the research on vegan pets is small or relies on what owners say. A
+    badly balanced diet will harm any animal.
+  citations:
+    - source: bva-pet-diets-2024
+      for: It isn't currently possible to form a complete vegan diet for cats, which are obligate
+        carnivores. It is possible for dogs, with care.
+      citedBy: added
+      result: confirmed
+      read: full-text
+      checkedOn: 2027-01-01
+    - source: dominguez-oliva-2023
+      for: Cats need taurine in their diet to prevent damage to the eyes and heart. The certainty of the
+        evidence on vegan diets was mostly low or very low.
+      citedBy: video
+      result: confirmed
+      read: full-text
+      checkedOn: 2027-01-01
+rebuttals:
+  - headline: Dogs have done well on complete vegan food
+    body: Unlike wolves, dogs have adapted to eating starch alongside people. In a US study, 15 healthy
+      dogs ate a commercial plant-based food for a year. Their blood tests, hearts and vitamin
+      levels stayed healthy. It was small, and there was no comparison group.
+    kind: evidence
+    videos:
+      - id: MlTlxwlplwU
+        start: 324
+      - id: MlTlxwlplwU
+        start: 454
+    citations:
+      - source: axelsson-2013
+        for: Dogs are better at digesting starch than wolves, because of genetic changes during
+          domestication.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        checkedOn: 2027-01-01
+      - source: linde-2024
+        for: Fifteen healthy dogs stayed healthy on a commercial plant-based food for twelve months.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        checkedOn: 2027-01-01
+  - headline: Studies so far haven't shown clear harm
+    body: A review of 16 studies of cats and dogs found no overwhelming evidence that these diets are
+      harmful. In a survey of the owners of 1,369 cats, 127 of them on vegan food, illness was about
+      as common in both groups. But owners may not notice problems, or may not report them, which is
+      why vets are still cautious about cats.
+    kind: evidence
+    videos:
+      - id: MlTlxwlplwU
+        start: 575
+      - id: MlTlxwlplwU
+        start: 826
+    citations:
+      - source: dominguez-oliva-2023
+        for: There was no overwhelming evidence of harm from vegan diets, and some evidence of benefits.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        note: The authors advise caution, and commercial foods made for the species.
+        checkedOn: 2027-01-01
+      - source: knight-2023
+        for: No general measure of illness differed significantly between cats on vegan and meat-based
+          diets.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        note: Based on what owners reported.
+        checkedOn: 2027-01-01
+  - headline: It isn't a contradiction to feed a cat meat
+    body: Veganism means avoiding harm to animals as far as is practical, and a cat in your home is one
+      of them. If it can't be healthy without meat, feeding it meat is part of looking after it. The
+      vegan who made this video says that if they had a cat, they might give it some meat to be
+      safe.
+    kind: reasoning
+    videos:
+      - id: MlTlxwlplwU
+        start: 972
+    citations: []
