@@ -1,0 +1,61 @@
+claim: A vegan diet lowers your sperm count
+aka:
+  - vegan men are infertile
+  - male fertility
+  - sperm quality
+  - soya lowers sperm count
+  - infertility
+  - semen
+aspects:
+  - fertility
+shortAnswer: There's no good evidence that it does. A review of 20 studies found no difference
+  between vegetarians and meat eaters in sperm count, or in how well the sperm swim. Nobody can
+  claim a clear advantage either way.
+truePart:
+  kind: evidence
+  text: Most of this research is about vegetarians rather than vegans, and it can only show links. In
+    some studies, soya went with poorer sperm quality, and fish, chicken and low-fat milk went with
+    better. Zinc and omega-3 seem to matter too, so make sure you get them.
+  citations:
+    - source: salas-huetos-2017
+      for: Fish, poultry and low-fat dairy were linked with better sperm quality, and soya foods with
+        worse in some studies. So were diets rich in zinc and omega-3.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      checkedOn: 2027-01-01
+rebuttals:
+  - headline: Put together, the studies show no difference
+    body: Researchers pooled the results of 16 studies. Total count, concentration, shape and movement
+      were all about the same in vegetarians and meat eaters. One German study of 20 men found that
+      vegans had nearly twice the count, but that's far too few people to rely on.
+    kind: evidence
+    videos:
+      - id: eV2JPsyZzyQ
+        start: 107
+      - id: eV2JPsyZzyQ
+        start: 196
+    citations:
+      - source: samimisedeh-2024
+        for: There were no significant differences in sperm count, movement, shape or concentration.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        checkedOn: 2027-01-01
+  - headline: Fruit and vegetables go with better sperm
+    body: A review of 35 studies found that men who ate more fruit, vegetables and cereals tended to
+      have healthier sperm. Processed meat, sugary drinks, alcohol and full-fat dairy went the other
+      way in some of them. What you eat overall seems to matter more than whether there's meat in
+      it.
+    kind: evidence
+    videos:
+      - id: eV2JPsyZzyQ
+        start: 410
+    citations:
+      - source: salas-huetos-2017
+        for: Vegetables, fruit and cereals were linked with better sperm quality. Processed meat, full-fat
+          dairy, alcohol and sugary drinks were linked with worse in some studies.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        checkedOn: 2027-01-01

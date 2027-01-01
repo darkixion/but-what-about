@@ -1,0 +1,85 @@
+claim: Swapping to plant milk leaves you short of nutrients
+aka:
+  - plant milk has no nutrients
+  - oat milk
+  - soya milk
+  - almond milk
+  - cow's milk is more nutritious
+  - dropping milk is bad for you
+  - iodine in milk
+  - riboflavin
+  - vitamin B2
+  - fortified milk
+  - oat milk is unhealthy
+aspects:
+  - dairy
+  - iodine
+  - calcium-and-bones
+shortAnswer: It can, if you buy one with nothing added. A 2026 UK study worked out that swapping
+  would lower iodine, calcium, B2 and B12, and that adding them to plant milk prevents it. Check the
+  label, especially for iodine.
+truePart:
+  kind: evidence
+  text: Only about 12% of plant-based alternatives to dairy in the UK have iodine added. Too little
+    iodine is common already, and worst among teenage girls. In this study, about 59% of them would
+    still fall short even if every plant milk had iodine in it.
+  citations:
+    - source: nicol-2026
+      for: 12% of plant-based dairy alternatives contain added iodine. Iodine intake stayed inadequate in
+        59% of adolescent females even with mandatory fortification.
+      citedBy: video
+      result: confirmed
+      read: full-text
+      checkedOn: 2027-01-01
+rebuttals:
+  - headline: Nobody's health was tested
+    body: The study was a calculation. It took what people in the UK eat now, swapped the dairy for
+      plant versions gram for gram, and left the rest of the diet alone. People who give up dairy
+      often change other things too, such as eating more tofu, beans and greens. The paper doesn't
+      mention vegans at all.
+    kind: evidence
+    videos:
+      - id: TzrS68EFwo4
+        start: 133
+      - id: TzrS68EFwo4
+        start: 230
+    citations:
+      - source: nicol-2026
+        for: This was a modelling study that replaced dairy on a gram-for-gram basis.
+        citedBy: video
+        result: confirmed
+        read: full-text
+        checkedOn: 2027-01-01
+  - headline: It's easy to put right
+    body: When the researchers assumed that all plant versions had iodine, calcium, B2 and B12 added,
+      people's intakes didn't fall. Some already have them. Look for all four on the label, or take
+      a multivitamin that includes iodine and B12.
+    kind: evidence
+    videos:
+      - id: TzrS68EFwo4
+        start: 420
+      - id: TzrS68EFwo4
+        start: 516
+    citations:
+      - source: nicol-2026
+        for: Mandatory fortification prevented the falls in iodine, calcium, riboflavin and B12.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        checkedOn: 2027-01-01
+  - headline: Cow's milk gets its iodine from additives too
+    body: Dairy is rich in iodine largely because farmers add it to the cows' feed. Putting it straight
+      into plant milk does the same job without the cow.
+    kind: evidence
+    videos:
+      - id: TzrS68EFwo4
+        start: 290
+      - id: TzrS68EFwo4
+        start: 313
+    citations:
+      - source: nicol-2026
+        for: Iodine is often given to cattle in their feed, which makes dairy a rich source.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        checkedOn: 2027-01-01

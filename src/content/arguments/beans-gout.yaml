@@ -1,0 +1,85 @@
+claim: Beans and soya give you gout
+aka:
+  - gout
+  - purines
+  - uric acid
+  - lentils and gout
+  - vegan gout
+  - tofu and gout
+  - spinach and gout
+  - high-purine foods
+aspects:
+  - gout
+shortAnswer: Beans do contain purines, which turn into uric acid. But vegetarians and vegans don't
+  seem to get more gout. In two Taiwanese studies of nearly 14,000 people, vegetarians were 39% and
+  67% less likely to get it.
+truePart:
+  kind: evidence
+  text: Not every plant-based diet helps. In a US study, people who filled up on sugary drinks and
+    other unhealthy plant foods had 17% more gout. People who ate more dairy had less. If you
+    already have gout or kidney disease, there's less evidence, so ask a doctor.
+  citations:
+    - source: rai-2024
+      for: The least healthy plant-based diets went with a 17% higher risk of gout, and each daily serving
+        of dairy with a 14% lower risk.
+      citedBy: video
+      result: confirmed
+      read: abstract
+      checkedOn: 2027-01-01
+    - source: jakse-2019
+      for: More data is needed for people with high uric acid, especially those with chronic kidney
+        disease.
+      citedBy: video
+      result: confirmed
+      read: abstract
+      checkedOn: 2027-01-01
+rebuttals:
+  - headline: Purines from plants don't seem to do the same harm
+    body: A 2019 review looked at plant foods that are high in purines, such as some soya foods, seaweed
+      and cabbage-family vegetables. Most of the studies it covered found less gout in vegetarians.
+      Uric acid stayed in the normal range even in people who ate only plants.
+    kind: evidence
+    videos:
+      - id: ZFN_ax1OJ9o
+        start: 249
+      - id: ZFN_ax1OJ9o
+        start: 305
+    citations:
+      - source: jakse-2019
+        for: Most studies showed a lower risk of gout with vegetarian diets, and uric acid stayed normal on
+          exclusively plant-based diets.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        checkedOn: 2027-01-01
+  - headline: Vegetarians got less gout in larger studies too
+    body: Another study in Taiwan followed 76,972 people for 19 years on average, and vegetarians were
+      13% less likely to get gout. In a US study of 122,679 people, those who scored highest for a
+      healthy plant-based diet were 21% less likely to get it than those who scored lowest.
+    kind: evidence
+    videos:
+      - id: ZFN_ax1OJ9o
+        start: 329
+      - id: EJGELi9E62g
+        start: 0
+    citations:
+      - source: chiu-2020-gout
+        for: Vegetarians had 67% less gout in one group of 4,903 people and 39% less in another of 9,032.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        note: The study put vegans and vegetarians together.
+        checkedOn: 2027-01-01
+      - source: yen-2023
+        for: Vegetarians were 13% less likely to develop gout.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        checkedOn: 2027-01-01
+      - source: rai-2024
+        for: People with the highest scores for a healthy plant-based diet had a 21% lower risk than those
+          with the lowest.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        checkedOn: 2027-01-01

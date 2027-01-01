@@ -1,0 +1,54 @@
+claim: Meat tastes too good to give up
+aka:
+  - bacon
+  - I love meat
+  - I love bacon
+  - I love steak
+  - I like the taste of meat
+  - I couldn't live without meat
+  - taste
+  - flavour
+  - flavor
+  - burgers
+  - delicious
+aspects:
+  - choice-and-morality
+shortAnswer: It does taste good, and most vegans used to enjoy it too. But we don't usually think
+  that our pleasure makes up for harm to someone else. The taste lasts a few minutes. It costs the
+  animal its life.
+truePart:
+  kind: reasoning
+  text: Habits are hard to change, and food is tied up with family and comfort. Some vegan versions
+    don't match the original, and people rarely stick to food that they don't like. It's fair to
+    find this difficult.
+  citations: []
+rebuttals:
+  - headline: Enjoying something doesn't make it right
+    body: Some people enjoy dog fighting, and most of us still think that it's cruel. Nobody would
+      accept "but I like it" as a reason for hurting a dog. If it isn't a good enough reason there,
+      it's hard to see why it would be for a pig.
+    kind: reasoning
+    videos:
+      - id: rS0F4WeG0eo
+        start: 62
+      - id: rS0F4WeG0eo
+        start: 343
+    citations: []
+  - headline: It's a few minutes against a whole life
+    body: A meal is soon over, and there'll be another one tomorrow. For the animal, it was everything.
+      Most of us wouldn't choose to trade a life for a few minutes of taste if we had to make that
+      choice with the animal in front of us.
+    kind: reasoning
+    videos:
+      - id: rS0F4WeG0eo
+        start: 75
+    citations: []
+  - headline: You can keep most of the flavour
+    body: Much of what people like about meat comes from salt, fat, smoke, spices and how it's cooked.
+      All of those work on other foods too. Vegan burgers, sausages and bacon are there for people
+      who miss the taste, because most vegans never objected to the taste.
+    kind: reasoning
+    videos:
+      - id: mAY__PdYn4Y
+        start: 150
+    citations: []

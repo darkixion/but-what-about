@@ -1,0 +1,72 @@
+claim: Just 100 companies cause 71% of emissions
+aka:
+  - blame corporations not people
+  - blame companies
+  - big companies are to blame
+  - individual action is pointless
+  - system change
+  - capitalism
+  - carbon footprint was invented by BP
+  - oil companies
+aspects:
+  - climate
+  - making-a-difference
+shortAnswer: Those companies sell fossil fuels, and the figure counts what happens when their
+  customers burn them. It also leaves out methane from farming. And veganism is mainly about
+  animals, so even a perfect figure wouldn't settle it.
+truePart:
+  kind: evidence
+  text: Fossil fuel producers have a lot to answer for, and governments can change more than any one
+    shopper can. The figure is real, too. Of the emissions that the report counted between 1988 and
+    2015, 71% came from fuel that 100 producers sold.
+  citations:
+    - source: full-fact-100-companies
+      for: 71% of the emissions counted between 1988 and 2015 originated from 100 fossil fuel producers.
+      citedBy: added
+      result: confirmed
+      read: page
+      checkedOn: 2027-01-01
+rebuttals:
+  - headline: The figure includes the fuel in your car
+    body: It comes from a report on oil, coal and gas producers. If you fill up your car and drive it,
+      the fumes are counted against the producer that sold the fuel. So the figure shows where the
+      fuel came from, not who used it. It doesn't mean that the rest of us play no part.
+    kind: evidence
+    videos:
+      - id: Z0U9iuVeyuo
+        start: 414
+      - id: Z0U9iuVeyuo
+        start: 460
+    citations:
+      - source: full-fact-100-companies
+        for: The figure includes emissions released when customers used the fossil fuels they bought.
+        citedBy: added
+        result: confirmed
+        read: page
+        checkedOn: 2027-01-01
+  - headline: It leaves out farming's methane
+    body: The report didn't count methane from farming, or carbon from clearing land. Those are major
+      ways in which meat and milk heat the planet. So whatever the figure says about oil, it can't
+      tell you whether what you eat matters.
+    kind: evidence
+    videos:
+      - id: Z0U9iuVeyuo
+        start: 440
+    citations:
+      - source: full-fact-100-companies
+        for: The figure excludes carbon dioxide from land use and forestry, and methane from agriculture.
+        citedBy: added
+        result: confirmed
+        read: page
+        checkedOn: 2027-01-01
+  - headline: Meat companies sell what people buy
+    body: Petrol can be hard to avoid, but for most people meat is easy to leave on the shelf. Farms
+      breed animals because someone will pay for them. Holding companies to account includes not
+      giving them your money, and it doesn't stop you voting or campaigning as well.
+    kind: reasoning
+    videos:
+      - id: Z0U9iuVeyuo
+        start: 500
+      - id: Z0U9iuVeyuo
+        start: 519
+    citations: []

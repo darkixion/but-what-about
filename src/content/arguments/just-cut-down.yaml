@@ -1,0 +1,62 @@
+claim: Eating less meat is enough
+aka:
+  - I'll just cut down
+  - cutting down
+  - cutting down on meat
+  - eat less meat
+  - I don't eat much meat
+  - I hardly eat meat
+  - flexitarian
+  - reducetarian
+  - meat free Monday
+  - meatless Monday
+  - moderation
+  - part-time vegan
+  - Veganuary
+aspects:
+  - making-a-difference
+  - animal-rights
+shortAnswer: Eating less is better than eating the same, and it's how many vegans began. But nothing
+  has changed for the animals still being used. If harming them without need is wrong, doing it less
+  is a step, not the finish.
+truePart:
+  kind: evidence
+  text: Cutting down makes a real difference. In a UK study of 55,504 people, those who ate a little
+    meat did at least 30% less harm to the environment than those who ate a lot, on most measures.
+    For some people, it's the most they can manage.
+  citations:
+    - source: scarborough-2023
+      for: Low meat eaters had at least 30% less impact than high meat eaters on most measures.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      checkedOn: 2027-01-01
+rebuttals:
+  - headline: It doesn't help the ones who are left
+    body: Imagine that the number of farmed animals fell by half. That would be very good news, but it
+      wouldn't be any comfort to a pig in the other half. Its life and its death would be just the
+      same. What happens to each animal matters, not only how many there are.
+    kind: reasoning
+    videos:
+      - id: uk23pkqJUmk
+        start: 101
+      - id: uk23pkqJUmk
+        start: 123
+    citations: []
+  - headline: We don't treat other harm this way
+    body: If someone who hit their dog every day cut down to once a week, we'd be glad for the dog. We
+      still wouldn't say that it was enough. We'd ask them to stop, and help them to do it.
+    kind: reasoning
+    videos:
+      - id: uk23pkqJUmk
+        start: 156
+    citations: []
+  - headline: Aiming for vegan leaves every step open
+    body: If you ask people to go vegan, some will do it and others will cut down. If you only ask them
+      to cut down, they may never think about going further. You can aim for the whole thing and
+      still be pleased about each change that someone makes on the way.
+    kind: reasoning
+    videos:
+      - id: uk23pkqJUmk
+        start: 228
+    citations: []

@@ -1,0 +1,100 @@
+claim: Meat protects you from dementia
+aka:
+  - vegetarians get dementia
+  - dementia
+  - Alzheimer's
+  - alzheimers
+  - meatless diets cause dementia
+  - memory loss
+  - red meat is good for your brain
+  - brain health
+aspects:
+  - mental-health
+  - red-meat
+shortAnswer: One big UK study did link unprocessed red meat with less dementia. But it linked
+  processed meat with more, and studies elsewhere point the other way. That isn't enough to say that
+  meat protects anyone.
+truePart:
+  kind: evidence
+  text: It was a large study, of 493,888 people. Each extra 50 g a day of unprocessed red meat went
+    with 19% less dementia. No diet has been proved to prevent it, though. A three-year trial of a
+    diet rich in plants made no clear difference.
+  citations:
+    - source: zhang-2021-dementia
+      for: Each extra 50 g a day of unprocessed red meat went with a 19% lower risk of dementia.
+      citedBy: video
+      result: confirmed
+      read: abstract
+      checkedOn: 2027-01-01
+    - source: barnes-2023
+      for: The MIND diet didn't slow cognitive decline more than a control diet over three years.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      note: People on both diets ate a little less.
+      checkedOn: 2027-01-01
+rebuttals:
+  - headline: The same study found the opposite for bacon
+    body: Each extra 25 g a day of processed meat, which is about a rasher of bacon, went with 44% more
+      dementia. For all meat taken together, there was no clear trend. What the researchers stressed
+      was the risk from processed meat.
+    kind: evidence
+    videos:
+      - id: wvCMA9FRSu4
+        start: 291
+      - id: wvCMA9FRSu4
+        start: 313
+    citations:
+      - source: zhang-2021-dementia
+        for: Each extra 25 g a day of processed meat went with a 44% higher risk of dementia. The trend for
+          total meat was not significant.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        checkedOn: 2027-01-01
+  - headline: Studies elsewhere don't back it up
+    body: A US study followed 133,771 people, some for more than 40 years. Processed red meat went with
+      13% more dementia, and people who ate the most unprocessed red meat were 16% more likely to
+      say that their thinking was getting worse. In Taiwan, vegetarians were 33% less likely to get
+      dementia. Older US vegetarians, though, were slightly more likely to die with it.
+    kind: evidence
+    videos:
+      - id: wvCMA9FRSu4
+        start: 245
+    citations:
+      - source: li-2025-dementia
+        for: Processed red meat went with 13% more dementia, and unprocessed red meat with 16% more
+          self-reported decline.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        checkedOn: 2027-01-01
+      - source: tsai-2022
+        for: Vegetarians had a 33% lower risk of dementia.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        note: The video says 40%.
+        checkedOn: 2027-01-01
+      - source: abris-2024
+        for: Vegetarians had 13% more deaths from dementia, estimated at age 85.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        checkedOn: 2027-01-01
+  - headline: Dementia can change what people eat
+    body: Dementia comes on slowly, often over many years. Someone in the early stages may cook less and
+      eat differently, long before anyone spots it. The UK researchers left out people who were
+      diagnosed within a year of joining, but that may not have been long enough.
+    kind: evidence
+    videos:
+      - id: wvCMA9FRSu4
+        start: 397
+    citations:
+      - source: zhang-2021-dementia
+        for: Cases in the first year were left out to limit the effect of changes in diet before diagnosis.
+        citedBy: video
+        result: confirmed
+        read: full-text
+        note: They also tried leaving out the first three years.
+        checkedOn: 2027-01-01

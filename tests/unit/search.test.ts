@@ -115,6 +115,11 @@ test.each([
   ['animal testing', ['Animal testing and medicines']],
   ['horse racing', ['Horse riding and racing']],
   ['racism', ['Vegan stereotypes']],
+  ['gout', ['Gout']],
+  ['sperm count', ['Fertility']],
+  ['plant milk', ['Milk and dairy']],
+  ['dementia', ['Mental health']],
+  ['cutting down', ['Making a difference']],
   ['racist', ['Vegan stereotypes']],
   ['makeup', ['Animal testing and medicines']],
 ])('on the full catalogue, "%s" suggests only topics that fit', async (query, expected) => {
@@ -145,10 +150,20 @@ test.each([
   expect(createSearch(buildDocs(content))(query).find(({ kind }) => kind === 'aspect')?.title).toBe(expected);
 });
 
-test.each(['beef heart health', 'beef bloodwork', 'is beef good for your heart'])('"%s" finds the answer on beef first', async (query) => {
+test.each([
+  ['beef heart health', 'Beef is good for your heart'],
+  ['beef bloodwork', 'Beef is good for your heart'],
+  ['why not just be vegetarian', 'Being vegetarian is enough'],
+  ['cutting down on meat', 'Eating less meat is enough'],
+  ['bacon', 'Meat tastes too good to give up'],
+  ['100 companies', 'Just 100 companies cause 71% of emissions'],
+  ['child labor', "Vegans' B12 tablets use cobalt mined by children"],
+  ["alzheimer's", 'Meat protects you from dementia'],
+  ['oat milk', 'Swapping to plant milk leaves you short of nutrients'],
+])('"%s" finds "%s" first', async (query, expected) => {
   const { content } = await loadContent(join(import.meta.dirname, '../../src/content'));
   const [first] = createSearch(buildDocs(content))(query).filter(({ kind }) => kind === 'argument');
-  expect(first?.title).toBe('Beef is good for your heart');
+  expect(first?.title).toBe(expected);
 });
 
 describe('US and British spelling', () => {

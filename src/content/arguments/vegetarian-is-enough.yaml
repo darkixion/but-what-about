@@ -1,0 +1,100 @@
+claim: Being vegetarian is enough
+aka:
+  - why not just be vegetarian
+  - vegetarians
+  - vegetarianism
+  - animals aren't killed for milk or eggs
+  - eggs and milk don't hurt animals
+  - veggie
+  - male chicks
+  - male calves
+  - veal
+aspects:
+  - dairy
+  - eggs-and-honey
+  - animal-rights
+shortAnswer: It spares many animals, but milk and eggs kill animals too. Most male chicks are killed
+  soon after they hatch, and many male calves die young. The cows and hens themselves are
+  slaughtered when they stop making enough money.
+truePart:
+  kind: evidence
+  text: Going vegetarian is a real step, and many vegans started there. Some things are getting better
+    as well. Germany has banned the routine killing of male chicks. In Britain, the number of male
+    calves killed before two months old fell from about 79,000 in 2022 to 70,000 in 2024.
+  citations:
+    - source: fwi-chick-culling
+      for: Germany banned routine male chick killing.
+      citedBy: added
+      result: confirmed
+      read: page
+      checkedOn: 2027-01-01
+    - source: rpa-male-calves-2025
+      for: 79,492 male calves were killed under two months old in 2022, and 69,556 in 2024.
+      citedBy: added
+      result: confirmed
+      read: full-text
+      note: Our sum of the farm and slaughterhouse figures. They cover all male calves, not only those
+        from dairy herds.
+      checkedOn: 2027-01-01
+rebuttals:
+  - headline: The males are killed because they can't make milk or eggs
+    body: About 6.5 billion male chicks are killed around the world each year. They can't lay, and they
+      don't put on enough meat to be worth keeping. Male calves from dairy herds give no milk
+      either. In Britain, nearly half of the young male calves killed in 2024 were killed on a farm,
+      not in a slaughterhouse.
+    kind: evidence
+    videos:
+      - id: pUsqS1k8Bu0
+        start: 316
+      - id: pUsqS1k8Bu0
+        start: 390
+    citations:
+      - source: fwi-chick-culling
+        for: 6.5 billion male chicks are culled worldwide every year, because layer breeds are unsuitable
+          for meat.
+        citedBy: added
+        result: confirmed
+        read: page
+        checkedOn: 2027-01-01
+      - source: rpa-male-calves-2025
+        for: 32,540 male calves under two months old were killed on farms in 2024, and 37,016 in
+          slaughterhouses.
+        citedBy: added
+        result: confirmed
+        read: full-text
+        note: The video gives 95,000 to 150,000 a year, which is out of date.
+        checkedOn: 2027-01-01
+  - headline: The females are killed in the end
+    body: Dairy cows are milked for about three to four years on average, then culled, though they could
+      live much longer. Laying hens are killed at about 80 weeks old. They go to slaughter just as
+      animals raised for meat do.
+    kind: evidence
+    videos:
+      - id: pUsqS1k8Bu0
+        start: 38
+      - id: pUsqS1k8Bu0
+        start: 490
+    citations:
+      - source: de-vries-2020
+        for: Cows are milked for about three to four years on average, far short of their natural lifespan.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        checkedOn: 2027-01-01
+      - source: fwi-chick-culling
+        for: Laying hens are culled at about 80 weeks old.
+        citedBy: added
+        result: confirmed
+        read: page
+        checkedOn: 2027-01-01
+  - headline: The reason for giving up meat applies here too
+    body: Many people go vegetarian because they don't want animals killed for them. Milk and eggs end
+      the same way, and the animals are often used for longer first. If that was the reason for
+      giving up meat, it's a reason to give up milk and eggs as well.
+    kind: reasoning
+    videos:
+      - id: pUsqS1k8Bu0
+        start: 32
+      - id: pUsqS1k8Bu0
+        start: 518
+    citations: []

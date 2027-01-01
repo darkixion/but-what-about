@@ -1,0 +1,91 @@
+claim: Vegans' B12 tablets use cobalt mined by children
+aka:
+  - cobalt
+  - child slavery
+  - child labour
+  - child labor
+  - Congo
+  - DRC
+  - B12 is unethical
+  - mining
+  - cobalt slavery
+aspects:
+  - vitamin-b12
+  - other-causes
+shortAnswer: Child labour in cobalt mines is real and wrong. But a B12 tablet holds only a speck of
+  cobalt. If everyone on Earth took one a day, it would use less than a thousandth of the cobalt
+  sold each year.
+truePart:
+  kind: evidence
+  text: There is cobalt in every B12 supplement, and nobody can be sure where it came from. In 2016,
+    Amnesty International said that around 40,000 children worked in the part of the Democratic
+    Republic of Congo where cobalt is mined, and that some child miners were as young as seven.
+  citations:
+    - source: amnesty-cobalt-2016
+      for: Around 40,000 children work in southern DRC, where the cobalt is mined. Some child miners are
+        as young as seven.
+      citedBy: added
+      result: confirmed
+      read: page
+      checkedOn: 2027-01-01
+    - source: pubchem-cyanocobalamin
+      for: Cyanocobalamin contains one cobalt atom in each molecule.
+      citedBy: added
+      result: confirmed
+      read: page
+      checkedOn: 2027-01-01
+rebuttals:
+  - headline: Almost all of the cobalt goes elsewhere
+    body: Cobalt makes up about 4% of the weight of B12, so a year of strong daily tablets contains
+      about 16 milligrams. For every person alive, that would come to about 130 tonnes a year. The
+      world used 276,000 tonnes in 2025, and a third of that went into phones and other portable
+      devices.
+    kind: evidence
+    videos:
+      - id: Tkktah2kJko
+        start: 103
+      - id: Tkktah2kJko
+        start: 136
+    citations:
+      - source: pubchem-cyanocobalamin
+        for: Cobalt is 4.3% of the weight of cyanocobalamin.
+        citedBy: added
+        result: confirmed
+        read: page
+        note: Our own sum, for 1,000 micrograms a day and 8.2 billion people.
+        checkedOn: 2027-01-01
+      - source: cobalt-market-report-2025
+        for: Cobalt demand was 276,000 tonnes in 2025, of which 93,000 tonnes went into portable
+          electronics.
+        citedBy: added
+        result: confirmed
+        read: full-text
+        checkedOn: 2027-01-01
+  - headline: Farm animals need cobalt as well
+    body: Sheep and cattle need cobalt so that the bacteria in their gut can make B12. Where the land is
+      short of it, farmers give it to them in tablets, drenches or feed. So swapping a B12 tablet
+      for beef or lamb doesn't get you away from cobalt.
+    kind: evidence
+    videos:
+      - id: Tkktah2kJko
+        start: 260
+    citations:
+      - source: sruc-trace-elements
+        for: Farmers in Scotland are advised on giving sheep cobalt supplements.
+        citedBy: added
+        result: partly
+        read: page
+        note: This covers sheep in Scotland. It doesn't show how common supplements are across all farm
+          animals.
+        checkedOn: 2027-01-01
+  - headline: The answer is to end child labour
+    body: That means laws that are enforced, companies that check their suppliers, and recycling old
+      batteries. People who raise this rarely suggest that anyone should give up phones or electric
+      cars. If it's a reason to act, it's a reason to act where the cobalt is going.
+    kind: reasoning
+    videos:
+      - id: Tkktah2kJko
+        start: 57
+      - id: Tkktah2kJko
+        start: 318
+    citations: []
