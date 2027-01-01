@@ -5,6 +5,8 @@ aka:
   - natural order
   - survival of the fittest
   - might makes right
+  - I wouldn't mind being eaten
+  - if something bigger ate me
 aspects:
   - nature-and-evolution
 shortAnswer: Food chains describe who eats whom in the wild. Farms aren't part of one. Being
@@ -40,4 +42,13 @@ rebuttals:
         start: 91
       - id: iL5M6Kc27SU
         start: 121
+    citations: []
+  - headline: It's easy to say when nothing is hunting you
+    body: Some people say that they'd accept being eaten if something stronger came along. Ed Winters
+      points out that it's easy to say that when nothing will. If it did happen, you'd want it to
+      stop. You wouldn't think that being stronger than you made it right.
+    kind: reasoning
+    videos:
+      - id: 287vMTsVhhw
+        start: 148
     citations: []

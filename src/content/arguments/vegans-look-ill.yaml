@@ -14,6 +14,10 @@ aka:
   - vegans get sick more often
   - weak immune system
   - are you often ill
+  - brain fog
+  - vegan brain fog
+  - foggy
+  - can't concentrate
 aspects:
   - overall-health
   - vegan-stereotypes
@@ -58,6 +62,32 @@ rebuttals:
       - id: cNc0Xkt7z60
         start: 279
     citations: []
+  - headline: Brain fog has many causes
+    body: Too little iron or B12 can leave you tired and forgetful. So can stress, poor sleep and
+      illnesses that have nothing to do with food. Mic the Vegan's advice is to see a doctor and
+      have a blood test, rather than guess. If you do turn out to be short of something, a
+      supplement can put it right without any meat.
+    kind: evidence
+    videos:
+      - id: Ze94cNMCNrw
+        start: 548
+      - id: Ze94cNMCNrw
+        start: 571
+    citations:
+      - source: nhs-b12-anaemia
+        for: A shortage of B12 or folate can cause extreme tiredness and problems with memory, understanding
+          and judgement.
+        citedBy: added
+        result: confirmed
+        read: page
+        checkedOn: 2027-01-01
+      - source: nhs-iron-anaemia
+        for: Iron deficiency anaemia can cause tiredness and a lack of energy. It is treated with iron
+          tablets.
+        citedBy: added
+        result: confirmed
+        read: page
+        checkedOn: 2027-01-01
   - headline: Long-term studies are reassuring
     body: In the UK study, death rates were much the same whether people ate meat or not. A US study
       gave people a score for how many healthy plant foods they ate. Those with the highest scores

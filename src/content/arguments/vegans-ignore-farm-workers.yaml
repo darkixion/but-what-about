@@ -3,10 +3,12 @@ aka:
   - migrant workers
   - fruit pickers
   - avocados
-  - quinoa farmers
   - vegan food is not cruelty-free
   - no ethical consumption
   - human exploitation
+  - cashews
+  - cashew nuts
+  - cashew workers
 aspects:
   - other-causes
   - farmers
@@ -62,3 +64,23 @@ rebuttals:
         read: abstract
         note: The authors call for more rigorous research.
         checkedOn: 2026-12-30
+  - headline: Cashew workers deserve better, whoever buys the nuts
+    body: Cashew shells contain a caustic oil that can burn people's hands. In a study of 350 women who
+      work with cashews in Kerala, India, nearly all reported a health problem in the past year,
+      mostly pain in their backs and joints. It's worth looking for Fairtrade nuts, or leaving them
+      out. It isn't a reason to eat meat, because slaughterhouses harm their workers too.
+    kind: evidence
+    videos:
+      - id: jyka-Lj6MD0
+        start: 715
+      - id: jyka-Lj6MD0
+        start: 740
+    citations:
+      - source: wilson-cashew-2025
+        for: Burns are among the known problems. 97.7% of 350 women cashew workers reported at least one
+          health problem in the past year, and 89.7% had muscle or joint problems.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        note: The women were all over 45.
+        checkedOn: 2027-01-01

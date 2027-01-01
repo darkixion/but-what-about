@@ -1,0 +1,88 @@
+claim: Being vegan is too hard
+aka:
+  - veganism is too hard
+  - being vegan is difficult
+  - it's inconvenient
+  - inconvenient
+  - convenience
+  - too much effort
+  - I don't have time
+  - I don't have time to cook
+  - I can't cook
+  - eating out
+  - vegan at a restaurant
+  - there's nothing to eat
+  - nothing vegan on the menu
+  - travelling as a vegan
+  - I could never be vegan
+  - I don't have the willpower
+aspects:
+  - friends-and-family
+  - ex-vegans
+shortAnswer: It does take some effort at first, mostly because the people around you aren't vegan.
+  The food itself is no harder to cook or eat. It gets easier with practice, and an animal's life is
+  worth some trouble.
+truePart:
+  kind: evidence
+  text: Plenty of people find it difficult. In a US survey of people who'd stopped being vegetarian or
+    vegan, 43% said it was too hard to keep to a "pure" diet, and 63% disliked standing out. It's
+    harder still if you're short of money, time or good shops.
+  citations:
+    - source: faunalytics-former-2014
+      for: 43% of former vegetarians and vegans found it too difficult to keep to a "pure" diet, and 63%
+        disliked that it made them stick out from the crowd.
+      citedBy: added
+      result: confirmed
+      read: page
+      checkedOn: 2027-01-01
+rebuttals:
+  - headline: The hard part is other people
+    body: A veggie burger isn't any harder to chew than a beef one. Mic the Vegan says that being vegan
+      isn't what's hard. What's hard is living among people who aren't. Menus, weddings and family
+      dinners are planned around meat, and most of us like to fit in with whoever we're eating with.
+    kind: reasoning
+    videos:
+      - id: BvU-khX-AWo
+        start: 68
+      - id: BvU-khX-AWo
+        start: 172
+    citations: []
+  - headline: A bit of support goes a long way
+    body: In the same survey, a third of the people who'd stopped were living with a partner who ate
+      meat at the time. So it helps to agree on some meals that you can share, to cook for your
+      friends, or to get to know a few other vegans.
+    kind: evidence
+    videos:
+      - id: BvU-khX-AWo
+        start: 347
+      - id: BvU-khX-AWo
+        start: 372
+    citations:
+      - source: faunalytics-former-2014
+        for: A third of all former vegetarians and vegans were living with a partner who wasn't one when
+          they went back to eating meat.
+        citedBy: video
+        result: confirmed
+        read: page
+        checkedOn: 2027-01-01
+  - headline: You already know how to make most of it
+    body: Pasta with tomato sauce, beans on toast, vegetable curry and peanut butter sandwiches are all
+      vegan, or nearly. Most supermarkets now sell plant milk, vegan sausages and ready meals as
+      well. The first few weeks of reading labels are the slowest, and after that you know what to
+      buy.
+    kind: reasoning
+    videos:
+      - id: BvU-khX-AWo
+        start: 397
+    citations: []
+  - headline: Weigh it against a life
+    body: Ed Winters asks people to picture a set of scales. Taste, habit and convenience go on one
+      side, and an animal's life goes on the other. If someone said that it was too much bother to
+      stop hurting a dog, we wouldn't think much of the excuse.
+    kind: reasoning
+    videos:
+      - id: tCwdk6hkfQk
+        start: 252
+      - id: N81I2wLwwVY
+        start: 505
+    citations: []

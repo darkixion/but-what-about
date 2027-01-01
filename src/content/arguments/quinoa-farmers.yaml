@@ -1,0 +1,90 @@
+claim: Quinoa for vegans starves farmers in Peru
+aka:
+  - quinoa
+  - quinoa farmers
+  - quinoa prices
+  - is quinoa ethical
+  - Peru
+  - Bolivia
+  - Andean farmers
+  - superfoods
+  - vegans make quinoa too expensive for locals
+  - vegan food harms poor countries
+aspects:
+  - other-causes
+  - farmers
+shortAnswer: Researchers checked, and found no real harm. As quinoa prices tripled, households in
+  areas that grew or ate more of it tended to be slightly better off. Most people who buy quinoa
+  aren't vegan either.
+truePart:
+  kind: evidence
+  text: Prices did triple between 2006 and 2013, and it was fair to worry about the people who had
+    always eaten it. At the widest scale that researchers looked at, living standards dipped by less
+    than 1%. Prices fell again from 2014, which became a worry for the farmers.
+  citations:
+    - source: bellemare-2018
+      for: In the largest regions, more quinoa growing or eating went with a fall in welfare of less than
+        1% of household consumption.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      checkedOn: 2027-01-01
+    - source: npr-quinoa-2016
+      for: The price of quinoa tripled from 2006 to 2013, then started to fall in 2014.
+      citedBy: added
+      result: confirmed
+      read: page
+      checkedOn: 2027-01-01
+rebuttals:
+  - headline: It didn't harm households
+    body: Economists followed 11 years of national surveys in Peru. In districts and provinces where
+      more people grew or ate quinoa, living standards rose slightly as the price went up. Quinoa is
+      under 1% of the average household budget among families who eat it, so a dearer bag didn't
+      ruin them. The authors say that fears about harm were "unwarranted".
+    kind: evidence
+    videos:
+      - id: jyka-Lj6MD0
+        start: 635
+      - id: jyka-Lj6MD0
+        start: 652
+    citations:
+      - source: bellemare-2018
+        for: In districts and provinces, more quinoa consumption or production went with a small,
+          significant rise in household welfare as prices rose.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        checkedOn: 2027-01-01
+  - headline: Families didn't eat worse
+    body: Another study looked at Puno, the region that grows most of Peru's quinoa. Across Peru, people
+      did eat less quinoa as it got dearer. Even so, the price rise had no significant effect on how
+      well households in Puno were nourished.
+    kind: evidence
+    videos:
+      - id: jyka-Lj6MD0
+        start: 667
+    citations:
+      - source: stevens-2017
+        for: Local tastes for quinoa had no statistically significant impact on nutrition when prices rose.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        checkedOn: 2027-01-01
+      - source: npr-quinoa-2016
+        for: Puno grows over 80% of Peru's quinoa. Across Peru, people ate 6.07 kg a year in 2004 and 4.09
+          kg in 2012.
+        citedBy: added
+        result: confirmed
+        read: page
+        checkedOn: 2027-01-01
+  - headline: It isn't only vegans who eat it
+    body: Quinoa became fashionable with people of every diet, and vegans are a small part of the
+      population. You don't need it to be vegan either. Lentils, beans, rice and oats do the same
+      job.
+    kind: reasoning
+    videos:
+      - id: jyka-Lj6MD0
+        start: 627
+      - id: jyka-Lj6MD0
+        start: 295
+    citations: []

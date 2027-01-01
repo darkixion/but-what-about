@@ -1,0 +1,102 @@
+claim: You can't call it milk if it's from a plant
+aka:
+  - you can't call it milk
+  - call it milk
+  - it's not real milk
+  - almonds don't have nipples
+  - you can't milk an almond
+  - nut juice
+  - plant milk isn't milk
+  - Oatly
+  - post milk generation
+  - oat drink
+  - vegan cheese isn't cheese
+  - vegan food labels
+  - misleading labels
+  - veggie burger ban
+  - EU veggie burger ban
+aspects:
+  - dairy
+  - meat-alternatives
+shortAnswer: On labels in the UK and EU, that's the law. But it's hard to see who needs protecting.
+  Nobody buys almond milk believing that it came from a cow, or looks for butter in peanut butter.
+truePart:
+  kind: evidence
+  text: The law does reserve the word. In February 2026, the UK Supreme Court ruled that Oatly can't
+    use "Post Milk Generation" as a trade mark for oat drinks. From August 2029, the EU will also
+    keep words such as "steak" and "bacon" for meat.
+  citations:
+    - source: uksc-oatly-2026
+      for: The Supreme Court unanimously held that the trade mark was invalid for oat-based food and
+        drink, because the word "milk" is reserved.
+      citedBy: added
+      result: confirmed
+      read: page
+      checkedOn: 2027-01-01
+    - source: eu-meat-names-2026
+      for: The regulation reserves "meat" and a list of other terms for products made from meat.
+      citedBy: added
+      result: confirmed
+      read: page
+      checkedOn: 2027-01-01
+    - source: fci-meat-names-2026
+      for: 31 terms are reserved as well as "meat", and the rule applies from 19 August 2029.
+      citedBy: added
+      result: confirmed
+      read: page
+      checkedOn: 2027-01-01
+rebuttals:
+  - headline: Nobody is being fooled
+    body: In 2013, a US judge threw out a claim that soya and almond milk mislead shoppers. He said that
+      it was "simply implausible" that a reasonable person would mistake them for milk from a cow,
+      because the first word on the carton tells you what's in it.
+    kind: evidence
+    videos:
+      - id: iUyJpHVNXAY
+        start: 488
+      - id: iUyJpHVNXAY
+        start: 580
+    citations:
+      - source: tushnet-whitewave-2013
+        for: The judge found it implausible that a reasonable consumer would mistake soymilk or almond milk
+          for dairy milk from a cow.
+        citedBy: video
+        result: confirmed
+        read: page
+        note: From a law professor's report of Ang v. Whitewave Foods, which quotes the ruling.
+        checkedOn: 2027-01-01
+  - headline: We use these words loosely all the time
+    body: There's no butter in peanut butter and no cow in coconut milk. Mic the Vegan points out that
+      the US legal definition of milk would even rule out breast milk. People have coped with this
+      for generations.
+    kind: reasoning
+    videos:
+      - id: iUyJpHVNXAY
+        start: 422
+      - id: iUyJpHVNXAY
+        start: 745
+    citations: []
+  - headline: It's about competition
+    body: The case against Oatly wasn't brought by confused shoppers. It was brought by Dairy UK, the
+      trade association for the dairy industry. The EU's new list leaves out "burger" and "sausage",
+      so even the new rules don't treat those words as misleading.
+    kind: evidence
+    videos:
+      - id: iUyJpHVNXAY
+        start: 37
+      - id: iUyJpHVNXAY
+        start: 311
+    citations:
+      - source: uksc-oatly-2026
+        for: Dairy UK, the trade association for the UK dairy industry, applied to have Oatly's trade mark
+          declared invalid.
+        citedBy: added
+        result: confirmed
+        read: page
+        checkedOn: 2027-01-01
+      - source: fci-meat-names-2026
+        for: The terms "burger", "hamburger" and "sausage" are not on the final list.
+        citedBy: added
+        result: confirmed
+        read: page
+        checkedOn: 2027-01-01

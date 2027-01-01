@@ -1,0 +1,85 @@
+claim: I only eat organic meat
+aka:
+  - organic meat
+  - organic chicken
+  - organic beef
+  - organic pork
+  - organic eggs
+  - organic milk
+  - organic dairy
+  - organic
+  - I buy organic
+  - organic is better for the planet
+  - organic is better for animals
+  - Soil Association
+  - pasture-raised
+aspects:
+  - humane-farming
+  - climate
+shortAnswer: Organic animals do have more space and fewer drugs. They're still bred to be killed,
+  though, and usually while they're young. In a German study, organic meat was about as bad for the
+  climate as ordinary meat.
+truePart:
+  kind: evidence
+  text: Organic rules are better for the animals. Under Soil Association standards, they have more
+    space and more time outdoors, and they can't be given antibiotics as a routine. Chickens raised
+    for meat live about twice as long as most intensively farmed ones.
+  citations:
+    - source: soil-association-animals
+      for: Organic standards require more space and outdoor access and ban the routine use of antibiotics.
+        Organic chickens live twice as long as most intensively farmed ones.
+      citedBy: added
+      result: confirmed
+      read: page
+      note: The Soil Association certifies organic food, so it has an interest in how this sounds.
+      checkedOn: 2027-01-01
+rebuttals:
+  - headline: The ending is the same
+    body: A better life is worth having, and that's a reason not to cut it short. Ed Winters says that
+      what matters isn't whether an animal was kept outdoors. It's that they can feel, and that our
+      reasons for killing them matter less than their lives do. An organic label doesn't change
+      that.
+    kind: reasoning
+    videos:
+      - id: BFnxhhXXt68
+        start: 511
+      - id: BFnxhhXXt68
+        start: 535
+    citations: []
+  - headline: It's no better for the climate
+    body: German researchers compared organic food with ordinary food. They had expected organic meat to
+      do better, but it made little difference. Organic animals use more land and take longer to
+      reach their weight, which cancels out the savings from not using artificial fertiliser.
+      Organic chicken and eggs came out worse, beef about the same and pork a little better.
+    kind: evidence
+    videos:
+      - id: LywsJvb99RY
+        start: 169
+      - id: LywsJvb99RY
+        start: 605
+    citations:
+      - source: pieper-2020
+        for: Climate costs were highest for animal products, both organic and conventional. Organic eggs and
+          chicken caused more emissions than conventional ones, beef about the same and pork less.
+        citedBy: video
+        result: confirmed
+        read: full-text
+        note: These figures are for Germany.
+        checkedOn: 2027-01-01
+  - headline: Organic works better for plants
+    body: In the same study, organic plant foods caused 57% of the emissions of ordinary ones. So if you
+      like what organic farming stands for, you'll get more from it by buying organic vegetables,
+      beans and grains than by buying organic meat.
+    kind: evidence
+    videos:
+      - id: LywsJvb99RY
+        start: 250
+      - id: LywsJvb99RY
+        start: 667
+    citations:
+      - source: pieper-2020
+        for: Organic plant-based products caused 57% of the emissions of conventional ones.
+        citedBy: video
+        result: confirmed
+        read: full-text
+        checkedOn: 2027-01-01

@@ -1,0 +1,97 @@
+claim: Vegans don't get CoQ10
+aka:
+  - CoQ10
+  - coenzyme Q10
+  - ubiquinol
+  - ubiquinone
+  - vegans are low in CoQ10
+  - vegans need CoQ10 supplements
+  - CoQ10 is only in meat
+  - antioxidants in meat
+  - 23% lower ubiquinol
+aspects:
+  - overall-health
+shortAnswer: Your body makes its own, and healthy people make enough. The claim that vegans have 23%
+  less comes from a company that sells CoQ10. We couldn't find its study in any journal.
+truePart:
+  kind: evidence
+  text: Meat is the main source of CoQ10 in food, so vegans probably eat less of it. In Denmark, 64%
+    of what people got came from meat and poultry. We didn't find any published study that measured
+    levels in vegans.
+  citations:
+    - source: weber-1997
+      for: The average Danish diet contained 3 to 5 mg of CoQ10 a day, and 64% of it came from meat and
+        poultry.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      checkedOn: 2027-01-01
+rebuttals:
+  - headline: You don't depend on food for it
+    body: CoQ10 isn't a vitamin, because our cells make it. Oregon State University says that nobody in
+      the general population has been found to be short of it, whether or not their diet is varied.
+      The known shortages come from rare genetic conditions.
+    kind: evidence
+    videos:
+      - id: lU2v4ByMhOo
+        start: 261
+      - id: lU2v4ByMhOo
+        start: 308
+    citations:
+      - source: lpi-coq10
+        for: Deficiency hasn't been described in the general population. Normal synthesis, with or without a
+          varied diet, is assumed to provide enough for healthy people.
+        citedBy: video
+        result: confirmed
+        read: page
+        checkedOn: 2027-01-01
+  - headline: The alarm was raised by a seller
+    body: The "23% lower" figure was announced in 2021 by Kaneka, which makes CoQ10 for supplements. In
+      the same announcement, it told vegans to take supplements. The study had put vegetarians and
+      vegans together in one group.
+    kind: evidence
+    videos:
+      - id: lU2v4ByMhOo
+        start: 41
+      - id: lU2v4ByMhOo
+        start: 142
+    citations:
+      - source: nutritional-outlook-ubiquinol-2021
+        for: Kaneka announced that vegetarians and vegans had 23% lower levels of ubiquinol than omnivores,
+          and its sales manager advised supplements.
+        citedBy: video
+        result: partly
+        read: page
+        note: This is a trade magazine's report. The study itself couldn't be checked.
+        checkedOn: 2027-01-01
+  - headline: Plants have some too
+    body: A tablespoon of soya oil has about as much CoQ10 as a serving of chicken, at 1.3 mg against
+      1.4 mg. Peanuts, sesame seeds, pistachios and broccoli contain some as well.
+    kind: evidence
+    videos:
+      - id: lU2v4ByMhOo
+        start: 308
+    citations:
+      - source: lpi-coq10
+        for: Soybean oil has 1.3 mg a tablespoon, fried chicken 1.4 mg and fried beef 2.6 mg per 3 ounces,
+          and peanuts 0.8 mg an ounce.
+        citedBy: added
+        result: confirmed
+        read: page
+        checkedOn: 2027-01-01
+  - headline: More of it didn't help healthy people
+    body: In a small trial, 15 people who exercised regularly took CoQ10 every day for four weeks. The
+      amount in their blood more than doubled, but they didn't perform any better. People with heart
+      failure are a different matter, and should ask their doctor.
+    kind: evidence
+    videos:
+      - id: lU2v4ByMhOo
+        start: 475
+    citations:
+      - source: bloomer-2012
+        for: 300 mg of ubiquinol a day raised blood levels by 138% but didn't improve exercise performance
+          or oxidative stress.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        checkedOn: 2027-01-01

@@ -1,0 +1,91 @@
+claim: Lettuce is worse for the climate than meat
+aka:
+  - lettuce
+  - salad
+  - salad is worse than bacon
+  - vegetables are worse for the climate
+  - vegetarian diets are bad for the environment
+  - vegetarian diets cause climate change
+  - healthy diets are bad for the planet
+  - cucumbers
+  - celery
+  - aubergines
+  - eggplant
+  - lettuce is worse than bacon
+aspects:
+  - climate
+shortAnswer: Calorie for calorie, it can be worse than bacon. But nobody gives up meat and gets
+  those calories from lettuce. They eat beans, bread or potatoes. Across whole diets, vegans cause
+  far less greenhouse gas than people who eat meat.
+truePart:
+  kind: evidence
+  text: The figure comes from real research. In 2015, US researchers worked out that lettuce causes
+    over three times as much greenhouse gas as bacon for each calorie. Lettuce is hard to grow, pick
+    and transport, and some other vegetables did badly too.
+  citations:
+    - source: cmu-lettuce-2015
+      for: The researchers said that eating lettuce is over three times worse in greenhouse gas emissions
+        than eating bacon.
+      citedBy: video
+      result: confirmed
+      read: page
+      checkedOn: 2027-01-01
+    - source: sciam-lettuce-2015
+      for: That was per calorie. Lettuce is difficult to grow, harvest and transport.
+      citedBy: added
+      result: confirmed
+      read: page
+      checkedOn: 2027-01-01
+rebuttals:
+  - headline: Nobody eats lettuce for the calories
+    body: Lettuce is nearly all water, so you'd need a mountain of it to match a few rashers of bacon. A
+      researcher at the University of Michigan who studies the footprint of food called the
+      comparison "ridiculous" for that reason. He prefers to compare whole diets.
+    kind: evidence
+    videos:
+      - id: jyka-Lj6MD0
+        start: 72
+      - id: jyka-Lj6MD0
+        start: 81
+    citations:
+      - source: sciam-lettuce-2015
+        for: Martin Heller said that we don't eat lettuce for its calories, and that he prefers to assess
+          full diets.
+        citedBy: added
+        result: confirmed
+        read: page
+        checkedOn: 2027-01-01
+  - headline: The study wasn't about vegetarians
+    body: It compared what Americans eat with what the US government advised at the time. The advice
+      meant more fruit and vegetables, but also more dairy and seafood, and emissions went up by 6%.
+      The university still announced that "eating a vegetarian diet could contribute to climate
+      change". The study hadn't tested one.
+    kind: evidence
+    videos:
+      - id: jyka-Lj6MD0
+        start: 56
+      - id: jyka-Lj6MD0
+        start: 72
+    citations:
+      - source: cmu-lettuce-2015
+        for: Eating the recommended mix of fruits, vegetables, dairy and seafood raised greenhouse gas
+          emissions by 6%.
+        citedBy: video
+        result: confirmed
+        read: page
+        checkedOn: 2027-01-01
+  - headline: Real vegan diets come out well ahead
+    body: When researchers looked at what 55,504 people in the UK really ate, vegans' food caused about
+      a quarter as much greenhouse gas as the food of people who ate a lot of meat. That includes
+      all the lettuce.
+    kind: evidence
+    videos:
+      - id: jyka-Lj6MD0
+        start: 95
+    citations:
+      - source: scarborough-2023
+        for: Vegans' emissions were 25.1% of those of high meat eaters.
+        citedBy: added
+        result: confirmed
+        read: full-text
+        checkedOn: 2027-01-01

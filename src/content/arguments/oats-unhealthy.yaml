@@ -1,0 +1,93 @@
+claim: Oats are bad for you
+aka:
+  - oats
+  - oatmeal
+  - porridge
+  - oats are unhealthy
+  - oatmeal is bad for you
+  - oats spike your blood sugar
+  - oats are full of sugar
+  - oats are for horses
+  - oats are peasant food
+  - oats and gluten
+  - avenin
+  - granola
+  - instant oats
+  - beta-glucan
+  - anti-nutrients in oats
+aspects:
+  - cholesterol
+  - diabetes-and-carbs
+shortAnswer: Trials show the opposite. In a review of 74 of them, oats lowered cholesterol and
+  slightly lowered blood sugar. Large flakes or steel-cut oats are a better choice than instant
+  ones.
+truePart:
+  kind: evidence
+  text: It matters which oats you buy. Instant and quick-cooking oats raise blood sugar more than
+    large flakes do. People with coeliac disease need oats that are labelled gluten-free, and a very
+    small number of them can't eat those either.
+  citations:
+    - source: tosh-2015
+      for: Instant oats had an average glycaemic index of 75 and quick-cooking oats 71, against 53 for
+        large flakes and 55 for steel-cut oats.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      checkedOn: 2027-01-01
+    - source: coeliac-uk-oats
+      for: Most people with coeliac disease can eat gluten-free oats, but a very small number are
+        sensitive to them.
+      citedBy: added
+      result: confirmed
+      read: page
+      checkedOn: 2027-01-01
+rebuttals:
+  - headline: They bring cholesterol down
+    body: Reviewers put together the results of 59 trials that compared people who were given oats with
+      people who weren't. LDL cholesterol, the kind that leads to heart disease, fell by 0.29 mmol/L
+      (11 mg/dL) more in the people who had oats. They lost a little more weight as well.
+    kind: evidence
+    videos:
+      - id: OvznO8iEQkA
+        start: 42
+      - id: OvznO8iEQkA
+        start: 780
+    citations:
+      - source: llanaj-2022
+        for: Oats lowered LDL cholesterol by 0.29 mmol/L, along with total cholesterol, blood glucose,
+          weight and waist size.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        note: Most of the people had high cholesterol or obesity. The reviewers had some concerns about the
+          quality of most of the trials.
+        checkedOn: 2027-01-01
+  - headline: They've been tested in people with diabetes
+    body: If oats sent blood sugar soaring, you'd expect to see it in people with type 2 diabetes. In a
+      review of 16 studies, their long-term blood sugar improved when they ate oats. Oatmeal also
+      caused a smaller rise straight after a meal than the food it was compared with.
+    kind: evidence
+    videos:
+      - id: OvznO8iEQkA
+        start: 241
+      - id: OvznO8iEQkA
+        start: 266
+    citations:
+      - source: hou-2015
+        for: Oats lowered HbA1c by 0.42 percentage points in people with type 2 diabetes, and reduced the
+          rise in glucose and insulin after a meal.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        checkedOn: 2027-01-01
+  - headline: Cheap isn't a fault
+    body: One critic calls oats "peasant food". They are cheap, which is good news for anyone who's been
+      told that vegan food costs too much. They also contain the protein and fibre that people are
+      often told they're missing.
+    kind: reasoning
+    videos:
+      - id: OvznO8iEQkA
+        start: 347
+      - id: OvznO8iEQkA
+        start: 410
+    citations: []
