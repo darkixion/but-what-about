@@ -1,0 +1,79 @@
+claim: Almonds and avocados aren't vegan, because bees die for them
+aka:
+  - Piers Morgan
+  - bees and almonds
+  - bees and avocados
+  - billions of bees
+  - avocados aren't vegan
+  - almonds aren't vegan
+  - pollination
+  - migratory beekeeping
+  - vegans kill bees
+aspects:
+  - almonds-avocados
+  - crop-deaths
+shortAnswer: Trucking bees around to pollinate crops does harm them. But it's done for apples,
+  berries and pumpkins too, and most people who eat those eat meat as well. It's a reason to farm
+  better, not to kill other animals.
+truePart:
+  kind: evidence
+  text: More than a million hives are moved to California each year for the almond trees alone. In one
+    experiment, bees that were moved around lived shorter lives than bees that stayed put. Vegans
+    who want to avoid adding to that can choose other nuts.
+  citations:
+    - source: simone-finstrom-2016
+      for: More than 1 million hives are transported to California each year to pollinate almonds.
+        Migratory adult bees had shorter lifespans than stationary ones.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      checkedOn: 2027-01-01
+rebuttals:
+  - headline: The bees aren't killed for the crop
+    body: US beekeepers lost about 56% of their colonies in the year to April 2025. The US government
+      suspects a parasitic mite called Varroa, and the viruses it spreads. Hives kept for honey get
+      it too. That's a serious problem, but nobody sets out to kill the bees, because the crop
+      depends on them.
+    kind: evidence
+    videos:
+      - id: RvG-u_1vMFk
+        start: 225
+      - id: RvG-u_1vMFk
+        start: 256
+    citations:
+      - source: us-beekeeping-survey-2025
+        for: An estimated 55.6% of managed colonies were lost between April 2024 and April 2025. The USDA
+          suspects Varroa mites and the viruses they carry.
+        citedBy: added
+        result: confirmed
+        read: page
+        checkedOn: 2027-01-01
+  - headline: The same goes for much of the fruit and veg aisle
+    body: Hired hives also pollinate apples, cherries, blueberries, melons, cucumbers and squash. In
+      other places, wild bees and wasps do the work, as they do for avocados in Central America. If
+      all of these are off limits, hardly any fruit is vegan. And people who eat meat eat all of
+      them as well.
+    kind: reasoning
+    videos:
+      - id: b6jLxDZJ3z0
+        start: 87
+      - id: b6jLxDZJ3z0
+        start: 136
+    citations: []
+  - headline: Most of the people eating them aren't vegan
+    body: Only about 1% of people in the United States say they're vegan, so nearly all the almonds and
+      avocados are eaten by someone else. People who raise this rarely give them up themselves.
+      Caring about bees is good. It doesn't explain why pigs and chickens should be killed.
+    kind: evidence
+    videos:
+      - id: b6jLxDZJ3z0
+        start: 428
+      - id: RvG-u_1vMFk
+        start: 344
+    citations:
+      - source: gallup-2023
+        for: 1% of Americans said they were vegan in 2023.
+        citedBy: added
+        result: confirmed
+        read: page
+        checkedOn: 2027-01-01

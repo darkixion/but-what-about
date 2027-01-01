@@ -151,19 +151,27 @@ test('the method page is open about its limits', async ({ page }) => {
   await expect(main).toContainText('not medical advice');
 });
 
-test('every internal link works, and every page has one h1 and its own title', async ({ page, request, isMobile }) => {
+test('every internal link works, and every page has one h1 and its own title', async ({ context, request, isMobile }) => {
   test.skip(isMobile, 'the same pages on both');
   const links = new Set<string>();
   const titles = new Map<string, string>();
-  for (const path of allPages) {
-    await page.goto(at(path));
-    await expect(page.locator('h1'), path).toHaveCount(1);
-    const title = await page.title();
-    expect(titles.get(title), `${path} shares its title`).toBeUndefined();
-    titles.set(title, path);
-    const found = await page.locator('a[href]').evaluateAll((all) => all.map((link) => (link as HTMLAnchorElement).href));
-    for (const link of found) if (new URL(link).origin === new URL(page.url()).origin) links.add(link.split('#')[0]!);
-  }
+  const waiting = [...allPages];
+  // Four tabs share the work, so the time doesn't grow as fast as the catalogue.
+  await Promise.all(
+    Array.from({ length: 4 }, async () => {
+      const page = await context.newPage();
+      for (let path = waiting.shift(); path !== undefined; path = waiting.shift()) {
+        await page.goto(at(path));
+        await expect(page.locator('h1'), path).toHaveCount(1);
+        const title = await page.title();
+        expect(titles.get(title), `${path} shares its title`).toBeUndefined();
+        titles.set(title, path);
+        const found = await page.locator('a[href]').evaluateAll((all) => all.map((link) => (link as HTMLAnchorElement).href));
+        for (const link of found) if (new URL(link).origin === new URL(page.url()).origin) links.add(link.split('#')[0]!);
+      }
+    }),
+  );
+  expect(titles.size).toBe(allPages.length);
   await Promise.all([...links].map(async (link) => expect((await request.get(link)).status(), link).toBe(200)));
 });
 

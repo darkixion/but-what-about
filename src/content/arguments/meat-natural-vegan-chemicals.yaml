@@ -1,0 +1,129 @@
+claim: Meat is natural, but vegan food is full of chemicals
+aka:
+  - meat has one ingredient
+  - antibiotics in meat
+  - hormones in meat
+  - hormones in beef
+  - steroids in meat
+  - superbugs
+  - food poisoning from chicken
+  - salmonella
+  - additives in vegan food
+  - clean eating
+  - E numbers
+  - vegans eat chemicals
+aspects:
+  - antibiotics-hormones-germs
+  - meat-alternatives
+shortAnswer: All food is made of chemicals, and natural doesn't mean safe. Meat is a major source of
+  food poisoning, and using antibiotics on farms helps drug-resistant germs to spread. Beans, grains
+  and vegetables are natural too.
+truePart:
+  kind: evidence
+  text: Some vegan food is highly processed. UK meat is also better controlled than many people think.
+    Growth hormones are banned in the UK and EU, though not in the US or Canada. UK farm antibiotic
+    sales have more than halved since 2014, and cooking kills the germs.
+  citations:
+    - source: ec-hormones-meat
+      for: The EU has banned hormones for growth promotion in farm animals since 1981, and the ban covers
+        imports.
+      citedBy: added
+      result: confirmed
+      read: page
+      checkedOn: 2027-01-01
+    - source: welsh-hormone-rules-2026
+      for: Substances with a hormonal action may not be kept on farms in Wales unless a vet has prescribed
+        them, and animals are sampled for residues.
+      citedBy: added
+      result: confirmed
+      read: page
+      note: This page covers Wales. Scotland publishes the same rule.
+      checkedOn: 2027-01-01
+    - source: health-canada-hormones
+      for: Hormonal growth promoters are approved for beef cattle in Canada and the US. Health Canada says
+        that research hasn't shown them to be a threat to health.
+      citedBy: added
+      result: confirmed
+      read: page
+      note: The EU's scientists said that no safe level could be set.
+      checkedOn: 2027-01-01
+    - source: uk-varss-2025
+      for: Sales of antibiotics for UK food-producing animals were 56% lower in 2025 than in 2014,
+        allowing for the number of animals.
+      citedBy: added
+      result: confirmed
+      read: page
+      checkedOn: 2027-01-01
+rebuttals:
+  - headline: One ingredient doesn't mean safe
+    body: Pure alcohol has one ingredient, and so does deadly nightshade. Any food can be written out as
+      a long list of chemicals, including a steak or an apple. What matters is what a food does to
+      you and how much of it you eat, not how short its label is.
+    kind: reasoning
+    videos:
+      - id: r6j9l3r-ICU
+        start: 8
+      - id: r6j9l3r-ICU
+        start: 24
+    citations: []
+  - headline: Poultry is a common cause of food poisoning
+    body: The Food Standards Agency estimates that food gives about 300,000 people in the UK a
+      Campylobacter infection each year. A study in Scotland found that chicken was the most
+      important source. In the US, researchers traced 68% of infections to poultry and 28% to
+      cattle. Raw fruit and vegetables can carry germs as well, so wash them.
+    kind: evidence
+    videos:
+      - id: VHS1QKEjo0Y
+        start: 62
+    citations:
+      - source: fsa-foodborne-2026
+        for: There are an estimated 300,000 cases of foodborne Campylobacter a year.
+        citedBy: added
+        result: confirmed
+        read: page
+        checkedOn: 2027-01-01
+      - source: fss-campylobacter
+        for: Chicken continues to be the most important source of human infection, probably through
+          undercooking or cross-contamination in the kitchen.
+        citedBy: added
+        result: confirmed
+        read: page
+        checkedOn: 2027-01-01
+      - source: pascoe-2024
+        for: Poultry was the source of an estimated 68% of US Campylobacter infections, and cattle of 28%.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        checkedOn: 2027-01-01
+  - headline: Antibiotics on farms help superbugs to spread
+    body: Each time a drug is used, the germs that survive it multiply. Worldwide, animals get about
+      three times as much of these drugs as people do. In UK tests on healthy pigs and poultry at
+      slaughter in 2024 and 2025, 29% of the E. coli could resist at least three types of
+      antibiotic. That's half the share of ten years earlier. Drug residues in the meat itself are
+      rare, and broke the limits in only 0.13% of EU samples.
+    kind: evidence
+    videos:
+      - id: bjoAFmYkd4k
+        start: 76
+      - id: _-GiunnmUIY
+        start: 1154
+    citations:
+      - source: van-boeckel-2019
+        for: Antimicrobial use in animals is three times that in humans.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        checkedOn: 2027-01-01
+      - source: uk-varss-2025
+        for: 29.0% of E. coli from healthy pigs and poultry were multi-drug resistant in 2024/2025, compared
+          with 57.7% in 2014/2015.
+        citedBy: added
+        result: confirmed
+        read: page
+        checkedOn: 2027-01-01
+      - source: efsa-residues-2026
+        for: 0.13% of samples were over the limits for veterinary medicine residues in 2024.
+        citedBy: added
+        result: confirmed
+        read: page
+        checkedOn: 2027-01-01

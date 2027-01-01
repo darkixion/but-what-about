@@ -1,0 +1,68 @@
+claim: Avocados are worse for the planet than meat
+aka:
+  - avocado food miles
+  - avocados are flown in
+  - avocado carbon footprint
+  - avocado water
+  - exotic fruit
+  - quinoa
+  - local meat is better
+  - eating local
+  - imported food
+  - vegans eat imported food
+aspects:
+  - almonds-avocados
+  - climate
+  - water
+shortAnswer: They aren't. A kilo of avocados causes about 2.5 kg of greenhouse gases. Chicken causes
+  about 10 kg, and beef nearly 100 kg. Avocados mostly come by sea, so the journey adds little. And
+  vegans don't have to eat them.
+truePart:
+  kind: evidence
+  text: Avocados need a lot of water. On the desert coast of Peru, they're watered from underground,
+    and researchers warned that supplies there could be used up without good management. If that
+    worries you, there are plenty of other things to put on toast.
+  citations:
+    - source: esteve-llorens-2022
+      for: Avocados on Peru's coast need large volumes of groundwater, which may lead to overuse without
+        proper management. Their carbon footprint is in line with other plant foods.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      checkedOn: 2027-01-01
+rebuttals:
+  - headline: The journey is a small part of it
+    body: Most avocados travel by ship. Taking a kilo from Mexico to the UK adds about 0.2 kg of
+      greenhouse gases, which is around 8% of the total. For most foods, transport makes up less
+      than a tenth. That's why local beef still comes out far worse than avocados from abroad.
+    kind: evidence
+    videos:
+      - id: -Pgh7Ja36d0
+        start: 0
+      - id: -Pgh7Ja36d0
+        start: 8
+    citations:
+      - source: owid-eat-local
+        for: Shipping a kilo of avocados from Mexico to the UK causes 0.21 kg of emissions, about 8% of a
+          total of around 2.5 kg.
+        citedBy: added
+        result: confirmed
+        read: page
+        checkedOn: 2027-01-01
+      - source: owid-food-footprints
+        for: Beef from beef herds causes 99.5 kg of emissions a kilo, and poultry 9.9 kg.
+        citedBy: added
+        result: confirmed
+        read: page
+        checkedOn: 2027-01-01
+  - headline: There's no good reason to pick on avocados
+    body: To argue against one crop, you'd have to show that it's much worse than the other things
+      people eat. Avocados and quinoa get singled out because people link them with vegans. Most are
+      eaten by people who eat meat as well, and plenty of vegans never touch them.
+    kind: reasoning
+    videos:
+      - id: Z0U9iuVeyuo
+        start: 938
+      - id: Z0U9iuVeyuo
+        start: 955
+    citations: []

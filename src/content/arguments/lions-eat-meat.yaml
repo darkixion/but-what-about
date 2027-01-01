@@ -4,15 +4,26 @@ aka:
   - lions tho
   - it's natural to eat meat
   - predators
+  - animals kill each other
+  - all animals eat each other
+  - that's how nature works
+  - nature is cruel
 aspects:
   - nature-and-evolution
 shortAnswer: Lions have no choice, and they can't weigh up right and wrong. Most of us can do both.
   We don't copy lions in anything else, such as killing rivals' cubs.
 truePart:
-  kind: reasoning
-  text: Eating animals is natural in the sense that many species do it. Lions and other true
-    carnivores can't live without meat, and nobody blames them for it.
-  citations: []
+  kind: evidence
+  text: Most kinds of animal do eat other animals, though not all. A study that sampled the whole animal
+    kingdom found that about 63% of species do, and about a third live on plants. Lions can't live
+    without meat, and nobody blames them for it.
+  citations:
+    - source: roman-palacios-2019
+      for: Across animals, about 63% are carnivores, 32% are herbivores and 3% are omnivores.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      checkedOn: 2027-01-01
 rebuttals:
   - headline: They have to and we don't
     body: A lion that stops hunting will starve. The largest body of dietitians in the US says that

@@ -116,6 +116,10 @@ test.each([
   ['horse racing', ['Horse riding and racing']],
   ['racism', ['Vegan stereotypes']],
   ['gout', ['Gout']],
+  ['antibiotics', ['Antibiotics, hormones and germs']],
+  ['factory farming', ['Humane farming']],
+  ['avocado', ['Almonds and avocados']],
+  ['almonds', ['Almonds and avocados']],
   ['sperm count', ['Fertility']],
   ['plant milk', ['Milk and dairy']],
   ['dementia', ['Mental health']],
@@ -160,6 +164,11 @@ test.each([
   ['child labor', "Vegans' B12 tablets use cobalt mined by children"],
   ["alzheimer's", 'Meat protects you from dementia'],
   ['oat milk', 'Swapping to plant milk leaves you short of nutrients'],
+  ['hormones in meat', 'Meat is natural, but vegan food is full of chemicals'],
+  ['animals kill each other', "Lions eat meat, so why shouldn't I?"],
+  ["it's just the food chain", "We're at the top of the food chain"],
+  ['piers morgan bees', "Almonds and avocados aren't vegan, because bees die for them"],
+  ['avocado food miles', 'Avocados are worse for the planet than meat'],
 ])('"%s" finds "%s" first', async (query, expected) => {
   const { content } = await loadContent(join(import.meta.dirname, '../../src/content'));
   const [first] = createSearch(buildDocs(content))(query).filter(({ kind }) => kind === 'argument');
