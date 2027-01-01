@@ -145,6 +145,12 @@ test.each([
   expect(createSearch(buildDocs(content))(query).find(({ kind }) => kind === 'aspect')?.title).toBe(expected);
 });
 
+test.each(['beef heart health', 'beef bloodwork', 'is beef good for your heart'])('"%s" finds the answer on beef first', async (query) => {
+  const { content } = await loadContent(join(import.meta.dirname, '../../src/content'));
+  const [first] = createSearch(buildDocs(content))(query).filter(({ kind }) => kind === 'argument');
+  expect(first?.title).toBe('Beef is good for your heart');
+});
+
 describe('US and British spelling', () => {
   // Each pair must find the other, whichever one the catalogue happens to use.
   test.each([

@@ -22,7 +22,7 @@ Every rebuttal on the site comes from one of these videos.
 | [Debunking CROP DEATHS THO (Vegans Kill Animals Too)](https://www.youtube.com/watch?v=m8wnIFDSJgE) | 2022-01-07 | crop-deaths |
 | [Carnivore PhD Says Vegans Are Missing 13 Nutrients (DEBUNKED)](https://www.youtube.com/watch?v=xhEstYpyhvc) | 2022-01-14 | creatine, lectins-and-phytates, sport, vitamin-a, vitamin-d, vitamin-k, zinc |
 | [Most Vegans Quit Being Vegan *DEBUNKED*](https://www.youtube.com/watch?v=nl89ShdLVPQ) | 2022-02-01 | ex-vegans |
-| [Are Healthy Vegan Diets Healthier Than Healthy Non-Vegan Diets? (Debunking Mike Israetel)](https://www.youtube.com/watch?v=Jt4SHX6i05I) | 2022-02-04 | overall-health |
+| [Are Healthy Vegan Diets Healthier Than Healthy Non-Vegan Diets? (Debunking Mike Israetel)](https://www.youtube.com/watch?v=Jt4SHX6i05I) | 2022-02-04 | cholesterol, overall-health, red-meat |
 | [TEDx REFUSES to Upload Mikhaila Peterson's Carnivore Ted Talk? (HERE’S WHY)](https://www.youtube.com/watch?v=P5764oy7ltk) | 2022-02-15 | carnivore-diet |
 | [EARTHLING ED RIPS INTO MEAT-EATER (HUMANELY)](https://www.youtube.com/watch?v=FNCtGNIhWrM) | 2022-04-19 | animal-rights |
 | [VEGAN DOCTOR NON-STOP ROASTING MEAT-EATER IN DEBATE](https://www.youtube.com/watch?v=6wVlA4QXKTQ) | 2022-05-27 | overall-health, red-meat |
@@ -38,7 +38,7 @@ Every rebuttal on the site comes from one of these videos.
 | [Leo Venus Sounds Like an Ex-Vegan… (My Full Response)](https://www.youtube.com/watch?v=0vuyoyMdbDo) | 2023-08-21 | animal-rights |
 | [Viral Anti-Vegan Says Lab-Grown Meat is Edible Cancer (DEBUNKED)](https://www.youtube.com/watch?v=YoIqbXXEfmU) | 2023-08-25 | meat-alternatives |
 | [ANTI-NUTRIENTS IN PLANTS ARE KILLING YOU! (FULLY DEBUNKED)](https://www.youtube.com/watch?v=eEovaSz1pjs) | 2023-09-08 | iodine, oxalates, soya, thyroid |
-| [VEGAN DOCTOR NON-STOP ROASTING CARNIVORE DOCTOR IN DEBATE!](https://www.youtube.com/watch?v=U6Ak7a13pSQ) | 2023-10-06 | carnivore-diet, vitamin-k |
+| [VEGAN DOCTOR NON-STOP ROASTING CARNIVORE DOCTOR IN DEBATE!](https://www.youtube.com/watch?v=U6Ak7a13pSQ) | 2023-10-06 | carnivore-diet, cholesterol, red-meat, vitamin-k |
 | [White Vegans Are The Worst? (Responding to Imani Barbarin)](https://www.youtube.com/watch?v=ML7gsRhjdPQ) | 2023-11-06 | animal-rights, farmers, other-causes, vegan-stereotypes |
 | [ANTI-VEGANS COPING OVER NEW VEGAN TWIN STUDY! (DEBUNKED)](https://www.youtube.com/watch?v=XSSx9ErITUI) | 2023-12-18 | overall-health, red-meat |
 | [VEGAN NON-STOP ROASTING RIGHT WING MEAT-EATER IN DEBATE!](https://www.youtube.com/watch?v=6-xrxrhXUuU) | 2023-12-22 | hunting |

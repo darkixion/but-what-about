@@ -1,0 +1,86 @@
+claim: Beef is good for your heart
+aka:
+  - beef is heart healthy
+  - beef improves your bloodwork
+  - blood tests
+  - lean beef lowers cholesterol
+  - second best food for heart health
+  - red meat doesn't cause heart disease
+  - steak is good for your cholesterol
+  - beef tallow
+aspects:
+  - red-meat
+  - cholesterol
+shortAnswer: Trials don't show any benefit. A review of 20 found that beef didn't improve blood
+  pressure or cholesterol, and LDL rose slightly. Beans, soya and nuts do better, and people who eat
+  more red meat get more heart disease.
+truePart:
+  kind: evidence
+  text: In short trials, beef comes out close to neutral. That review was paid for by the US beef
+    industry, and the small rise in LDL vanished when one trial was left out. In another review, red
+    meat did slightly better than fish on LDL.
+  citations:
+    - source: sanders-2024
+      for: Beef had no effect on blood pressure or most blood fats, and raised LDL cholesterol by about
+        2.7 mg/dL. The rise was lost when one study was removed.
+      citedBy: added
+      result: confirmed
+      read: full-text
+      note: The Beef Checkoff, a US industry fund, paid for this review.
+      checkedOn: 2027-01-01
+    - source: guasch-ferre-2019
+      for: Compared with fish, red meat led to a greater fall in LDL cholesterol.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      checkedOn: 2027-01-01
+rebuttals:
+  - headline: Plants do better
+    body: A review of 36 trials found that LDL cholesterol came down further when people ate beans, soya
+      or nuts instead of red meat. In a separate trial, LDL was higher on red meat than on plant
+      protein. Beef can look good when the whole diet gets healthier. In one trial, LDL fell on a
+      healthy diet with 113 g of lean beef a day, but it fell just as far with only 28 g. The beef
+      wasn't what helped.
+    kind: evidence
+    videos:
+      - id: Jt4SHX6i05I
+        start: 518
+      - id: U6Ak7a13pSQ
+        start: 769
+    citations:
+      - source: guasch-ferre-2019
+        for: Swapping red meat for beans, soya or nuts lowered LDL cholesterol by about 0.2 mmol/L more.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        checkedOn: 2027-01-01
+      - source: bergeron-2019
+        for: LDL cholesterol and apoB were higher with red and white meat than with non-meat protein,
+          whatever the saturated fat.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        checkedOn: 2027-01-01
+      - source: roussell-2012
+        for: LDL fell by 0.37 mmol/L with 28 g of beef a day, and by 0.35 with 113 g or 153 g.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        note: The US beef industry helped to pay for this trial.
+        checkedOn: 2027-01-01
+  - headline: More red meat goes with more heart disease
+    body: Blood results are only a guide. What matters is whether people fall ill. Across nearly 4.5
+      million people, each 100 g a day of unprocessed red meat went with an 11% higher risk of heart
+      and circulatory disease. Studies like this show a link and not a cause, but they point away
+      from a benefit.
+    kind: evidence
+    videos:
+      - id: dtpimmLiwro
+        start: 60
+    citations:
+      - source: shi-2023
+        for: Each 100 g a day of unprocessed red meat went with 11% more cardiovascular disease.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        checkedOn: 2027-01-01
