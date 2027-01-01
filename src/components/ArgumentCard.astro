@@ -2,10 +2,12 @@
 import { getCollection } from 'astro:content';
 import { formatTime } from '../../scripts/lib/captions.ts';
 import { href, videoMoment } from '../lib/links.ts';
+import { markNutrients, seenAtStart } from '../lib/nutrients.ts';
 import type { Argument } from '../lib/schema.ts';
 import Citations from './Citations.astro';
 import CopyButton from './CopyButton.astro';
 import Fold from './Fold.astro';
+import NutrientText from './NutrientText.astro';
 import SourceDetails from './SourceDetails.astro';
 
 interface Props {
@@ -21,6 +23,11 @@ const sources = new Map((await getCollection('sources')).map((entry) => [entry.i
 const videos = new Map((await getCollection('videos')).map((entry) => [entry.id, entry.data]));
 const used = [...new Set([truePart, ...rebuttals].flatMap(({ citations }) => citations.map(({ source }) => source)))];
 const count = (number: number, word: string) => `${number} ${word}${number === 1 ? '' : 's'}`;
+// Each nutrient is marked once per answer, so the texts are read in the order that they're shown.
+const seen = seenAtStart(argument);
+const [answerParts, trueParts, ...bodyParts] = [shortAnswer, truePart.text, ...rebuttals.map(({ body }) => body)].map(
+  (text) => markNutrients(text, seen),
+);
 const Heading = alone ? 'h2' : 'h3';
 const SubHeading = alone ? 'h3' : 'h4';
 ---
@@ -38,30 +45,30 @@ const SubHeading = alone ? 'h3' : 'h4';
     }
     <div class="answer">
       <Heading class="mb-0.5 text-sm font-bold">Short answer</Heading>
-      <p class="text-lg font-medium leading-snug sm:text-xl">{shortAnswer}</p>
+      <p class="text-lg font-medium leading-snug sm:text-xl"><NutrientText parts={answerParts!} /></p>
     </div>
   </div>
   <div class="mb-4 rounded-lg bg-soft px-4.5 py-3.5 lg:mt-1 lg:self-start">
     <Heading class="mb-0.5 text-sm font-bold">The true part</Heading>
-    <p>{truePart.text}</p>
+    <p><NutrientText parts={trueParts!} /></p>
   </div>
   <div class="lg:col-span-2">
     <Fold label={count(rebuttals.length, 'rebuttal')} open={alone}>
       <ol class="space-y-8">
         {
-          rebuttals.map(({ headline, body, kind, videos: moments, citations }) => (
+          rebuttals.map(({ headline, kind, videos: moments, citations }, index) => (
             <li class="max-w-[68ch] space-y-3">
               <SubHeading class="text-lg font-bold leading-snug">{headline}</SubHeading>
-              <p>{body}</p>
+              <p><NutrientText parts={bodyParts[index]!} /></p>
               {kind === 'reasoning' && (
                 <p class="text-sm text-quiet">This is an argument from reasoning, not from a study.</p>
               )}
               {citations.length > 0 && <Citations citations={citations} sources={sources} />}
               <p class="text-sm text-quiet">
                 From{' '}
-                {moments.map(({ id: video, start }, index) => (
+                {moments.map(({ id: video, start }, place) => (
                   <>
-                    {index > 0 && ', '}
+                    {place > 0 && ', '}
                     <a href={videoMoment(video, start)}>
                       {videos.get(video)!.channel} at {formatTime(start)}
                     </a>

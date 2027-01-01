@@ -1,6 +1,7 @@
 ---
 import CheckLabel from '../components/CheckLabel.astro';
 import Base from '../layouts/Base.astro';
+import { veganNutrients } from '../lib/links.ts';
 ---
 
 <Base
@@ -62,6 +63,19 @@ import Base from '../layouts/Base.astro';
       <li><CheckLabel result="partly" /> It supports something narrower. A note says what.</li>
       <li><CheckLabel result="not-confirmed" /> The study could not be found or read.</li>
     </ul>
+
+    <h2 class="claim">Where the food lists come from</h2>
+    <p>
+      A nutrient with a dotted line under it opens a list of everyday plant foods that contain it, with the most first.
+      The figures come from <a href={veganNutrients}>VeganNutrients</a>, which takes them mainly from the US Department of
+      Agriculture, so food sold elsewhere can differ. We chose the foods and the serving sizes. Each list shows three kinds
+      of beans or lentils at most, or there would be room for little else. What adults need comes from the
+      <a href="https://www.nhs.uk/conditions/vitamins-and-minerals/">NHS</a>.
+    </p>
+    <p>
+      Vitamin B12, vitamin D and iodine have no list, because hardly any plant food is a dependable source of them. Use
+      fortified foods or a supplement.
+    </p>
 
     <h2 class="claim">What this site is not</h2>
     <p>

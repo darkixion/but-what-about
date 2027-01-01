@@ -1,6 +1,7 @@
 ---
 import { getCollection, type CollectionEntry } from 'astro:content';
 import ArgumentCard from '../../components/ArgumentCard.astro';
+import NutrientLists from '../../components/NutrientLists.astro';
 import Base from '../../layouts/Base.astro';
 import { href } from '../../lib/links.ts';
 
@@ -34,4 +35,5 @@ const aspects = (await getCollection('aspects')).filter((aspect) => data.aspects
     </p>
   </Fragment>
   <ArgumentCard id={id} argument={data} alone />
+  <NutrientLists answers={[data]} />
 </Base>

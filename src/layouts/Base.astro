@@ -1,6 +1,6 @@
 ---
 import '../styles/global.css';
-import { href } from '../lib/links.ts';
+import { href, veganNutrients } from '../lib/links.ts';
 
 interface Props {
   title: string;
@@ -61,7 +61,7 @@ const isHere = (path: string) => here === (href(path).replace(/\/$/, '') || '/')
           ))
         }
         <a
-          href="https://darkixion.github.io/plant_based_info/"
+          href={veganNutrients}
           class="inline-flex min-h-11 min-w-11 items-center px-2 text-[0.9375rem] sm:px-3 text-white no-underline hover:underline"
         >
           Nutrients

@@ -57,7 +57,7 @@ test('buttons, summaries and stand-alone links are at least 44 pixels tall', asy
   for (const path of pageTypes) {
     await page.goto(at(path));
     await openAll(page);
-    const small = await page.locator('button, summary, input, nav a, [data-tap]').evaluateAll((all) =>
+    const small = await page.locator('button:not(.nutrient), summary, input, nav a, [data-tap]').evaluateAll((all) =>
       all
         .filter((element) => element.checkVisibility())
         .map((element) => ({ text: element.textContent?.trim().slice(0, 40), ...element.getBoundingClientRect().toJSON() }))
@@ -65,6 +65,9 @@ test('buttons, summaries and stand-alone links are at least 44 pixels tall', asy
         .map(({ text, width, height }) => `${text}: ${Math.round(width)} by ${Math.round(height)}`),
     );
     expect(small, path).toEqual([]);
+    // These are words in a sentence, like a link in a paragraph, so the lines around them set the limit.
+    const heights = await page.locator('button.nutrient').evaluateAll((all) => all.map((word) => word.getBoundingClientRect().height));
+    expect(Math.min(...heights, 44), path).toBeGreaterThanOrEqual(32);
   }
 });
 

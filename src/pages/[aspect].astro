@@ -1,6 +1,7 @@
 ---
 import { getCollection, type CollectionEntry } from 'astro:content';
 import ArgumentCard from '../components/ArgumentCard.astro';
+import NutrientLists from '../components/NutrientLists.astro';
 import Base from '../layouts/Base.astro';
 import { inSentence } from '../lib/links.ts';
 import { inOrder } from '../lib/order.ts';
@@ -31,6 +32,7 @@ const ordered = inOrder({ id: aspect.id, first: aspect.data.first }, claims);
   <div class="space-y-14">
     {ordered.map(({ id, data }) => <ArgumentCard id={id} argument={data} />)}
   </div>
+  <NutrientLists answers={ordered.map(({ data }) => data)} />
   <button
     id="open-all"
     type="button"

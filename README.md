@@ -82,6 +82,7 @@ SITE_URL=https://example.org BASE_PATH=/what-about npm run build
 | Path | What is there |
 |---|---|
 | `src/content/` | The topics, arguments, sources and videos |
+| `src/data/nutrient-foods.json` | The best plant sources of each nutrient, picked from [VeganNutrients](https://github.com/darkixion/plant_based_info) by `node scripts/nutrient-foods.ts`. Change the foods, servings or version there and run it again |
 | `src/lib/` | Rules, search, links and copied text, all covered by unit tests |
 | `src/components/`, `src/layouts/`, `src/pages/` | The site |
 | `scripts/` | Tools for fetching videos and checking sources and links |

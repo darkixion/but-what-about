@@ -1,0 +1,21 @@
+---
+import type { markNutrients } from '../lib/nutrients.ts';
+
+interface Props {
+  parts: ReturnType<typeof markNutrients>;
+}
+
+const { parts } = Astro.props;
+---
+
+{
+  parts.map((part) =>
+    typeof part === 'string' ? (
+      part
+    ) : (
+      <button type="button" class="nutrient" popovertarget={`foods-${part.id}`} aria-haspopup="dialog">
+        {part.text}
+      </button>
+    ),
+  )
+}

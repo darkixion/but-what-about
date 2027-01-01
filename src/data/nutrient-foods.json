@@ -1,0 +1,805 @@
+{
+  "version": "d1bc4fde8cfcc2bc1406f88fc10788130439d4a1",
+  "foods": {
+    "iron": [
+      {
+        "name": "Cannellini beans",
+        "serving": "half a tin",
+        "grams": 120,
+        "amount": 4.44
+      },
+      {
+        "name": "Lentils",
+        "serving": "half a tin",
+        "grams": 120,
+        "amount": 3.996
+      },
+      {
+        "name": "Kidney beans",
+        "serving": "half a tin",
+        "grams": 120,
+        "amount": 3.528
+      },
+      {
+        "name": "Tempeh",
+        "serving": "half a pack",
+        "grams": 100,
+        "amount": 2.7
+      },
+      {
+        "name": "Firm tofu",
+        "serving": "a third of a block",
+        "grams": 100,
+        "amount": 2.66
+      },
+      {
+        "name": "Soya mince, dried",
+        "serving": "a handful",
+        "grams": 25,
+        "amount": 2.3
+      },
+      {
+        "name": "Quinoa, cooked",
+        "serving": "a side portion",
+        "grams": 150,
+        "amount": 2.235
+      },
+      {
+        "name": "Spinach, raw",
+        "serving": "a cereal bowl",
+        "grams": 80,
+        "amount": 2.168
+      }
+    ],
+    "protein": [
+      {
+        "name": "Tempeh",
+        "serving": "half a pack",
+        "grams": 100,
+        "amount": 19
+      },
+      {
+        "name": "Firm tofu",
+        "serving": "a third of a block",
+        "grams": 100,
+        "amount": 17.3
+      },
+      {
+        "name": "Soya mince, dried",
+        "serving": "a handful",
+        "grams": 25,
+        "amount": 12.75
+      },
+      {
+        "name": "Cannellini beans",
+        "serving": "half a tin",
+        "grams": 120,
+        "amount": 11.68
+      },
+      {
+        "name": "Lentils",
+        "serving": "half a tin",
+        "grams": 120,
+        "amount": 10.82
+      },
+      {
+        "name": "Pinto beans",
+        "serving": "half a tin",
+        "grams": 120,
+        "amount": 10.81
+      },
+      {
+        "name": "Wholewheat pasta, cooked",
+        "serving": "a plateful",
+        "grams": 180,
+        "amount": 9.54
+      },
+      {
+        "name": "Edamame beans",
+        "serving": "3 tablespoons",
+        "grams": 80,
+        "amount": 9.528
+      }
+    ],
+    "calcium": [
+      {
+        "name": "Firm tofu",
+        "serving": "a third of a block",
+        "grams": 100,
+        "amount": 683
+      },
+      {
+        "name": "Kale, raw",
+        "serving": "2 handfuls",
+        "grams": 80,
+        "amount": 120
+      },
+      {
+        "name": "Tempeh",
+        "serving": "half a pack",
+        "grams": 100,
+        "amount": 111
+      },
+      {
+        "name": "Cannellini beans",
+        "serving": "half a tin",
+        "grams": 120,
+        "amount": 108
+      },
+      {
+        "name": "Sesame seeds",
+        "serving": "1 tablespoon",
+        "grams": 10,
+        "amount": 97.5
+      },
+      {
+        "name": "Watercress",
+        "serving": "a cereal bowl",
+        "grams": 80,
+        "amount": 96
+      },
+      {
+        "name": "Pak choi, raw",
+        "serving": "1 small head",
+        "grams": 80,
+        "amount": 84
+      },
+      {
+        "name": "Haricot beans",
+        "serving": "half a tin",
+        "grams": 120,
+        "amount": 82.8
+      }
+    ],
+    "zinc": [
+      {
+        "name": "Wholewheat pasta, cooked",
+        "serving": "a plateful",
+        "grams": 180,
+        "amount": 2.034
+      },
+      {
+        "name": "Hemp seeds",
+        "serving": "2 tablespoons",
+        "grams": 20,
+        "amount": 1.98
+      },
+      {
+        "name": "Chickpeas",
+        "serving": "half a tin",
+        "grams": 120,
+        "amount": 1.836
+      },
+      {
+        "name": "Cashews",
+        "serving": "a handful",
+        "grams": 30,
+        "amount": 1.734
+      },
+      {
+        "name": "Cannellini beans",
+        "serving": "half a tin",
+        "grams": 120,
+        "amount": 1.656
+      },
+      {
+        "name": "Quinoa, cooked",
+        "serving": "a side portion",
+        "grams": 150,
+        "amount": 1.635
+      },
+      {
+        "name": "Porridge oats",
+        "serving": "a small bowl",
+        "grams": 40,
+        "amount": 1.588
+      },
+      {
+        "name": "Firm tofu",
+        "serving": "a third of a block",
+        "grams": 100,
+        "amount": 1.57
+      }
+    ],
+    "selenium": [
+      {
+        "name": "Brazil nuts",
+        "serving": "2 nuts",
+        "grams": 10,
+        "amount": 191.7
+      },
+      {
+        "name": "Wholewheat pasta, cooked",
+        "serving": "a plateful",
+        "grams": 180,
+        "amount": 46.08
+      },
+      {
+        "name": "Couscous, cooked",
+        "serving": "a side portion",
+        "grams": 150,
+        "amount": 41.25
+      },
+      {
+        "name": "Rye bread",
+        "serving": "2 slices",
+        "grams": 64,
+        "amount": 19.78
+      },
+      {
+        "name": "Firm tofu",
+        "serving": "a third of a block",
+        "grams": 100,
+        "amount": 17.4
+      },
+      {
+        "name": "Pearl barley, cooked",
+        "serving": "a side portion",
+        "grams": 150,
+        "amount": 12.9
+      },
+      {
+        "name": "Porridge oats",
+        "serving": "a small bowl",
+        "grams": 40,
+        "amount": 11.56
+      },
+      {
+        "name": "Sunflower seeds",
+        "serving": "2 tablespoons",
+        "grams": 20,
+        "amount": 10.6
+      }
+    ],
+    "omega-3": [
+      {
+        "name": "Walnuts",
+        "serving": "a handful",
+        "grams": 30,
+        "amount": 2.724
+      },
+      {
+        "name": "Flaxseed oil",
+        "serving": "1 teaspoon",
+        "grams": 5,
+        "amount": 2.668
+      },
+      {
+        "name": "Ground flaxseed (linseed)",
+        "serving": "1 tablespoon",
+        "grams": 10,
+        "amount": 2.281
+      },
+      {
+        "name": "Chia seeds",
+        "serving": "1 tablespoon",
+        "grams": 12,
+        "amount": 2.14
+      },
+      {
+        "name": "Hemp seeds",
+        "serving": "2 tablespoons",
+        "grams": 20,
+        "amount": 1.737
+      },
+      {
+        "name": "Walnut oil",
+        "serving": "1 tablespoon",
+        "grams": 14,
+        "amount": 1.456
+      },
+      {
+        "name": "Rapeseed (vegetable) oil",
+        "serving": "1 tablespoon",
+        "grams": 14,
+        "amount": 1.279
+      },
+      {
+        "name": "Firm tofu",
+        "serving": "a third of a block",
+        "grams": 100,
+        "amount": 0.582
+      }
+    ],
+    "fibre": [
+      {
+        "name": "Haricot beans",
+        "serving": "half a tin",
+        "grams": 120,
+        "amount": 12.6
+      },
+      {
+        "name": "Pinto beans",
+        "serving": "half a tin",
+        "grams": 120,
+        "amount": 10.8
+      },
+      {
+        "name": "Black beans",
+        "serving": "half a tin",
+        "grams": 120,
+        "amount": 10.44
+      },
+      {
+        "name": "Wholewheat pasta, cooked",
+        "serving": "a plateful",
+        "grams": 180,
+        "amount": 7.02
+      },
+      {
+        "name": "Bulgur wheat, cooked",
+        "serving": "a side portion",
+        "grams": 150,
+        "amount": 6.75
+      },
+      {
+        "name": "Pearl barley, cooked",
+        "serving": "a side portion",
+        "grams": 150,
+        "amount": 5.7
+      },
+      {
+        "name": "Avocado",
+        "serving": "half",
+        "grams": 80,
+        "amount": 5.36
+      },
+      {
+        "name": "Raspberries",
+        "serving": "2 handfuls",
+        "grams": 80,
+        "amount": 5.2
+      }
+    ],
+    "magnesium": [
+      {
+        "name": "Hemp seeds",
+        "serving": "2 tablespoons",
+        "grams": 20,
+        "amount": 140
+      },
+      {
+        "name": "Pumpkin seeds",
+        "serving": "2 tablespoons",
+        "grams": 20,
+        "amount": 118.4
+      },
+      {
+        "name": "Quinoa, cooked",
+        "serving": "a side portion",
+        "grams": 150,
+        "amount": 96
+      },
+      {
+        "name": "Cashews",
+        "serving": "a handful",
+        "grams": 30,
+        "amount": 87.6
+      },
+      {
+        "name": "Black beans",
+        "serving": "half a tin",
+        "grams": 120,
+        "amount": 84
+      },
+      {
+        "name": "Tempeh",
+        "serving": "half a pack",
+        "grams": 100,
+        "amount": 81
+      },
+      {
+        "name": "Almonds",
+        "serving": "a handful",
+        "grams": 30,
+        "amount": 81
+      },
+      {
+        "name": "Buckwheat, cooked",
+        "serving": "a side portion",
+        "grams": 150,
+        "amount": 76.5
+      }
+    ],
+    "folate": [
+      {
+        "name": "Edamame beans",
+        "serving": "3 tablespoons",
+        "grams": 80,
+        "amount": 248.8
+      },
+      {
+        "name": "Lentils",
+        "serving": "half a tin",
+        "grams": 120,
+        "amount": 217.2
+      },
+      {
+        "name": "Chickpeas",
+        "serving": "half a tin",
+        "grams": 120,
+        "amount": 206.4
+      },
+      {
+        "name": "Pinto beans",
+        "serving": "half a tin",
+        "grams": 120,
+        "amount": 206.4
+      },
+      {
+        "name": "Spinach, raw",
+        "serving": "a cereal bowl",
+        "grams": 80,
+        "amount": 155.2
+      },
+      {
+        "name": "Asparagus",
+        "serving": "5 spears",
+        "grams": 80,
+        "amount": 119.2
+      },
+      {
+        "name": "Kale, raw",
+        "serving": "2 handfuls",
+        "grams": 80,
+        "amount": 112.8
+      },
+      {
+        "name": "Broccoli",
+        "serving": "2 florets",
+        "grams": 80,
+        "amount": 86.4
+      }
+    ],
+    "riboflavin": [
+      {
+        "name": "Tempeh",
+        "serving": "half a pack",
+        "grams": 100,
+        "amount": 0.358
+      },
+      {
+        "name": "Almonds",
+        "serving": "a handful",
+        "grams": 30,
+        "amount": 0.3414
+      },
+      {
+        "name": "Mushrooms",
+        "serving": "a handful",
+        "grams": 80,
+        "amount": 0.3216
+      },
+      {
+        "name": "Oyster mushrooms",
+        "serving": "a handful",
+        "grams": 80,
+        "amount": 0.2792
+      },
+      {
+        "name": "Rye bread",
+        "serving": "2 slices",
+        "grams": 64,
+        "amount": 0.2144
+      },
+      {
+        "name": "Shiitake mushrooms",
+        "serving": "a handful",
+        "grams": 80,
+        "amount": 0.1736
+      },
+      {
+        "name": "Quinoa, cooked",
+        "serving": "a side portion",
+        "grams": 150,
+        "amount": 0.165
+      },
+      {
+        "name": "Spinach, raw",
+        "serving": "a cereal bowl",
+        "grams": 80,
+        "amount": 0.1512
+      }
+    ],
+    "vitamin-a": [
+      {
+        "name": "Sweet potato, baked",
+        "serving": "1 medium",
+        "grams": 130,
+        "amount": 1249
+      },
+      {
+        "name": "Carrot, raw",
+        "serving": "1 medium",
+        "grams": 80,
+        "amount": 668
+      },
+      {
+        "name": "Butternut squash",
+        "serving": "3 tablespoons",
+        "grams": 80,
+        "amount": 446.4
+      },
+      {
+        "name": "Kale, raw",
+        "serving": "2 handfuls",
+        "grams": 80,
+        "amount": 400
+      },
+      {
+        "name": "Spinach, raw",
+        "serving": "a cereal bowl",
+        "grams": 80,
+        "amount": 375.2
+      },
+      {
+        "name": "Dried apricots",
+        "serving": "4 apricots",
+        "grams": 30,
+        "amount": 189.9
+      },
+      {
+        "name": "Pak choi, raw",
+        "serving": "1 small head",
+        "grams": 80,
+        "amount": 178.4
+      },
+      {
+        "name": "Cantaloupe melon",
+        "serving": "1 slice",
+        "grams": 80,
+        "amount": 135.2
+      }
+    ],
+    "vitamin-c": [
+      {
+        "name": "Kiwi fruit",
+        "serving": "2 fruits",
+        "grams": 140,
+        "amount": 129.8
+      },
+      {
+        "name": "Red pepper, raw",
+        "serving": "half",
+        "grams": 80,
+        "amount": 102.2
+      },
+      {
+        "name": "Kale, raw",
+        "serving": "2 handfuls",
+        "grams": 80,
+        "amount": 96
+      },
+      {
+        "name": "Orange",
+        "serving": "1 medium",
+        "grams": 140,
+        "amount": 74.48
+      },
+      {
+        "name": "Green pepper, raw",
+        "serving": "half",
+        "grams": 80,
+        "amount": 64.32
+      },
+      {
+        "name": "Broccoli",
+        "serving": "2 florets",
+        "grams": 80,
+        "amount": 51.92
+      },
+      {
+        "name": "Brussels sprouts",
+        "serving": "8 sprouts",
+        "grams": 80,
+        "amount": 49.6
+      },
+      {
+        "name": "Strawberries",
+        "serving": "7 berries",
+        "grams": 80,
+        "amount": 47.04
+      }
+    ],
+    "vitamin-k": [
+      {
+        "name": "Kale, raw",
+        "serving": "2 handfuls",
+        "grams": 80,
+        "amount": 563.8
+      },
+      {
+        "name": "Spinach, raw",
+        "serving": "a cereal bowl",
+        "grams": 80,
+        "amount": 386.3
+      },
+      {
+        "name": "Watercress",
+        "serving": "a cereal bowl",
+        "grams": 80,
+        "amount": 200
+      },
+      {
+        "name": "Broccoli",
+        "serving": "2 florets",
+        "grams": 80,
+        "amount": 112.9
+      },
+      {
+        "name": "Brussels sprouts",
+        "serving": "8 sprouts",
+        "grams": 80,
+        "amount": 112.2
+      },
+      {
+        "name": "Cabbage, raw",
+        "serving": "3 tablespoons",
+        "grams": 80,
+        "amount": 60.8
+      },
+      {
+        "name": "Kiwi fruit",
+        "serving": "2 fruits",
+        "grams": 140,
+        "amount": 56.42
+      },
+      {
+        "name": "Asparagus",
+        "serving": "5 spears",
+        "grams": 80,
+        "amount": 40.48
+      }
+    ],
+    "choline": [
+      {
+        "name": "Tempeh",
+        "serving": "half a pack",
+        "grams": 100,
+        "amount": 63.6
+      },
+      {
+        "name": "Haricot beans",
+        "serving": "half a tin",
+        "grams": 120,
+        "amount": 53.64
+      },
+      {
+        "name": "Chickpeas",
+        "serving": "half a tin",
+        "grams": 120,
+        "amount": 51.36
+      },
+      {
+        "name": "Pinto beans",
+        "serving": "half a tin",
+        "grams": 120,
+        "amount": 51.12
+      },
+      {
+        "name": "Soya mince, dried",
+        "serving": "a handful",
+        "grams": 25,
+        "amount": 47.5
+      },
+      {
+        "name": "Edamame beans",
+        "serving": "3 tablespoons",
+        "grams": 80,
+        "amount": 44.72
+      },
+      {
+        "name": "Oyster mushrooms",
+        "serving": "a handful",
+        "grams": 80,
+        "amount": 38.96
+      },
+      {
+        "name": "Quinoa, cooked",
+        "serving": "a side portion",
+        "grams": 150,
+        "amount": 34.5
+      }
+    ],
+    "leucine": [
+      {
+        "name": "Tempeh",
+        "serving": "half a pack",
+        "grams": 100,
+        "amount": 1.482
+      },
+      {
+        "name": "Firm tofu",
+        "serving": "a third of a block",
+        "grams": 100,
+        "amount": 1.349
+      },
+      {
+        "name": "Soya mince, dried",
+        "serving": "a handful",
+        "grams": 25,
+        "amount": 0.9945
+      },
+      {
+        "name": "Cannellini beans",
+        "serving": "half a tin",
+        "grams": 120,
+        "amount": 0.9312
+      },
+      {
+        "name": "Pinto beans",
+        "serving": "half a tin",
+        "grams": 120,
+        "amount": 0.8544
+      },
+      {
+        "name": "Black beans",
+        "serving": "half a tin",
+        "grams": 120,
+        "amount": 0.84
+      },
+      {
+        "name": "Edamame beans",
+        "serving": "3 tablespoons",
+        "grams": 80,
+        "amount": 0.7432
+      },
+      {
+        "name": "Wholewheat pasta, cooked",
+        "serving": "a plateful",
+        "grams": 180,
+        "amount": 0.648
+      }
+    ],
+    "lysine": [
+      {
+        "name": "Tempeh",
+        "serving": "half a pack",
+        "grams": 100,
+        "amount": 1.197
+      },
+      {
+        "name": "Firm tofu",
+        "serving": "a third of a block",
+        "grams": 100,
+        "amount": 1.09
+      },
+      {
+        "name": "Soya mince, dried",
+        "serving": "a handful",
+        "grams": 25,
+        "amount": 0.8033
+      },
+      {
+        "name": "Cannellini beans",
+        "serving": "half a tin",
+        "grams": 120,
+        "amount": 0.8016
+      },
+      {
+        "name": "Lentils",
+        "serving": "half a tin",
+        "grams": 120,
+        "amount": 0.7572
+      },
+      {
+        "name": "Pinto beans",
+        "serving": "half a tin",
+        "grams": 120,
+        "amount": 0.7356
+      },
+      {
+        "name": "Edamame beans",
+        "serving": "3 tablespoons",
+        "grams": 80,
+        "amount": 0.6
+      },
+      {
+        "name": "Broad beans",
+        "serving": "3 tablespoons",
+        "grams": 80,
+        "amount": 0.3888
+      }
+    ]
+  }
+}

@@ -137,6 +137,66 @@
     padding: 0.875rem 1.125rem 1rem;
   }
 
+  /* A nutrient's name in an answer. It opens the list of foods that contain it. */
+  .nutrient {
+    /* Easier to tap. The margin takes the padding back, so that the lines around it don't move. */
+    margin-block: -0.4rem;
+    padding-block: 0.4rem;
+    text-align: inherit;
+    text-decoration: underline dotted 2px;
+    text-underline-offset: 0.2em;
+  }
+
+  .nutrient:hover {
+    text-decoration-style: solid;
+  }
+
+  .answer .nutrient:focus-visible {
+    outline-color: var(--on-turmeric);
+  }
+
+  /* A sheet along the bottom on a phone, and beside the word where there is room. */
+  .foods {
+    background: var(--page);
+    border: 1px solid var(--line);
+    border-radius: 0.75rem 0.75rem 0 0;
+    box-shadow: 0 0.25rem 2rem rgb(0 0 0 / 0.3);
+    color: var(--ink);
+    inline-size: 100%;
+    inset: auto 0 0;
+    margin: 0;
+    max-block-size: 75dvh;
+    max-inline-size: none;
+    overflow: auto;
+    overscroll-behavior: contain;
+    padding: 1.125rem 1.25rem 1.25rem;
+    position: fixed;
+  }
+
+  @media (width >= 40rem) {
+    .foods {
+      border-radius: 0.75rem;
+      inline-size: 23rem;
+      inset: 0;
+      margin: auto;
+      block-size: fit-content;
+    }
+
+    @supports (position-area: block-end) {
+      .foods {
+        inset: auto;
+        margin: 0.5rem 0;
+        max-block-size: calc(100% - 1rem);
+        position-area: block-end span-inline-end;
+        position-try-order: most-height;
+        position-try-fallbacks:
+          flip-inline,
+          flip-block,
+          flip-block flip-inline;
+      }
+    }
+  }
+
   .prose {
     max-inline-size: 65ch;
   }

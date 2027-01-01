@@ -22,3 +22,6 @@ export function shortName({ authors, year }: Pick<Source, 'authors' | 'year'>): 
   if (people.length === 1) return `${first}, ${year}`;
   return people.length === 2 && second ? `${first} and ${second}, ${year}` : `${first} and others, ${year}`;
 }
+
+/** Full nutrient tables for plant foods, by the same author. */
+export const veganNutrients = 'https://darkixion.github.io/plant_based_info/';
