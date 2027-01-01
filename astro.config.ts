@@ -1,6 +1,7 @@
 import tailwindcss from '@tailwindcss/vite';
 import { AstroPWAIntegration as offline } from '@vite-pwa/astro';
 import { defineConfig } from 'astro/config';
+import { openPage } from './src/lib/page-handler.ts';
 
 const base = process.env['BASE_PATH'] ?? '/';
 const root = `${base.replace(/\/$/, '')}/`;
@@ -36,21 +37,19 @@ export default defineConfig({
       generateSW: {
         globPatterns: ['**/*.{html,css,js,svg,woff2}'],
         globIgnores: ['**/archivo-vietnamese-*'],
-        // Save the real files. The plugin's own address rewriting breaks the home page under a sub-path.
-        manifestTransforms: [],
+        // This replaces the plugin's own address rewriting, which breaks the home page under a sub-path. Pages are saved
+        // with "?saved" on the end, or the worker would use the saved page before the rule below could run.
+        manifestTransforms: [
+          (entries) => ({
+            manifest: entries.map((entry) => (entry.url.endsWith('.html') ? { ...entry, url: `${entry.url}?saved` } : entry)),
+          }),
+        ],
         ignoreURLParametersMatching: [/^q$/, /^utm_/, /^fbclid$/, /^gclid$/],
         skipWaiting: true,
         clientsClaim: true,
         cleanupOutdatedCaches: true,
         navigateFallback: null,
-        // Pages newer than the saved copy come from the network. Offline, they get the not-found page.
-        runtimeCaching: [
-          {
-            urlPattern: ({ request }) => request.mode === 'navigate',
-            handler: 'NetworkOnly',
-            options: { precacheFallback: { fallbackURL: `${root}404.html` } },
-          },
-        ],
+        runtimeCaching: [{ urlPattern: ({ request }) => request.mode === 'navigate', handler: openPage }],
       },
     }),
   ],

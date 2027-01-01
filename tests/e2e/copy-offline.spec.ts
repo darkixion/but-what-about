@@ -54,3 +54,22 @@ test.describe('without a connection', () => {
     await expect(page.getByRole('heading', { level: 1 })).toHaveText("That page isn't here");
   });
 });
+
+test('someone who has been before sees the newest page, and the saved one only without a connection', async ({ page, context }) => {
+  await page.goto(at('/'));
+  await page.evaluate(async () => {
+    await navigator.serviceWorker.ready;
+    // Stand in for a copy that was saved before the site was last updated.
+    for (const name of await caches.keys()) {
+      const cache = await caches.open(name);
+      const saved = (await cache.keys()).find(({ url }) => new URL(url).pathname.endsWith('/iron.html'));
+      const old = '<!doctype html><title>Old</title><h1>Old copy</h1>';
+      if (saved) await cache.put(saved, new Response(old, { headers: { 'content-type': 'text/html' } }));
+    }
+  });
+  await page.goto(at('/iron'));
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('But what about iron?');
+  await context.setOffline(true);
+  await page.goto(at('/iron'));
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Old copy');
+});
