@@ -34,6 +34,7 @@ test.each([
   ["SAC Consulting, Scotland's Rural College", 'SAC Consulting, 2010'],
   ['van der Berg J, Smith A', 'van der Berg and Smith, 2010'],
   ['Our World in Data', 'Our World in Data, 2010'],
+  ['Coeliac UK', 'Coeliac UK, 2010'],
 ])('%s is shortened to %s', (authors, expected) => {
   expect(shortName({ authors, year: 2010 })).toBe(expected);
 });

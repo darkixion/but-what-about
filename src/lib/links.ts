@@ -15,7 +15,8 @@ export function inSentence(name: string): string {
 /** "Hurrell and Egli, 2010" for people, or the organisation's name. */
 export function shortName({ authors, year }: Pick<Source, 'authors' | 'year'>): string {
   const names = authors.split(', ');
-  const people = names.map((name) => /^(.+?) \p{Lu}{1,4}(?: and \d+ others)?$/u.exec(name)?.[1]);
+  // Capitals at the end are someone's initials, except in the name of a charity such as Coeliac UK.
+  const people = names.map((name) => /^(.+?) (?!UK$)\p{Lu}{1,4}(?: and \d+ others)?$/u.exec(name)?.[1]);
   const [first, second] = people;
   if (!first) return `${names[0]}, ${year}`;
   if (people.length === 1) return `${first}, ${year}`;
