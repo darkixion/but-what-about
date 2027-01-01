@@ -2,12 +2,15 @@ import AxeBuilder from '@axe-core/playwright';
 import { expect, test, type Page } from '@playwright/test';
 import { at, pageTypes } from './site.ts';
 
+/** Opens every section, and says how many there were. */
 const openAll = (page: Page) =>
   page.evaluate(async () => {
-    for (const details of document.querySelectorAll('details')) details.open = true;
+    const all = document.querySelectorAll('details');
+    for (const details of all) details.open = true;
     // Check the page as it settles, not halfway through opening.
     await new Promise(requestAnimationFrame);
     await Promise.allSettled(document.getAnimations().map(({ finished }) => finished));
+    return all.length;
   });
 
 for (const colorScheme of ['light', 'dark'] as const) {
@@ -16,10 +19,14 @@ for (const colorScheme of ['light', 'dark'] as const) {
     for (const path of pageTypes) {
       test(`${path} has no accessibility violations`, async ({ page }) => {
         await page.goto(at(path));
-        const check = () => new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa', 'best-practice']).analyze();
-        expect((await check()).violations).toEqual([]);
-        await openAll(page);
-        expect((await check()).violations).toEqual([]);
+        const check = async () => {
+          // Listing everything that passed as well takes much longer on a page with hundreds of links.
+          const axe = new AxeBuilder({ page }).options({ resultTypes: ['violations'] });
+          return (await axe.withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa', 'best-practice']).analyze()).violations;
+        };
+        expect(await check()).toEqual([]);
+        // With nothing to open, this would be the same page again.
+        if (await openAll(page)) expect(await check()).toEqual([]);
       });
     }
     test('search results have no accessibility violations', async ({ page }) => {

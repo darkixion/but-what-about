@@ -1,4 +1,4 @@
-import { expect, test } from '@playwright/test';
+import { expect, test, type BrowserContext, type Page } from '@playwright/test';
 import { styleProblems } from '../../src/lib/house-style.ts';
 import { allPages, aspectPages, at, content, pageTypes } from './site.ts';
 
@@ -114,13 +114,29 @@ test.describe('topic page', () => {
   });
 });
 
-test('on a phone, the first answer of every topic is on the first screen', async ({ page, isMobile }) => {
+/** Four tabs share the work, so the time doesn't grow as fast as the catalogue. */
+const visitAll = async (context: BrowserContext, paths: readonly string[], look: (page: Page, path: string) => Promise<void>) => {
+  const waiting = [...paths];
+  let visited = 0;
+  await Promise.all(
+    Array.from({ length: 4 }, async () => {
+      const page = await context.newPage();
+      for (let path = waiting.shift(); path !== undefined; path = waiting.shift()) {
+        await page.goto(at(path));
+        await look(page, path);
+        visited++;
+      }
+    }),
+  );
+  expect(visited).toBe(paths.length);
+};
+
+test('on a phone, the first answer of every topic is on the first screen', async ({ context, isMobile }) => {
   test.skip(!isMobile, 'phone only');
-  for (const path of aspectPages) {
-    await page.goto(at(path));
+  await visitAll(context, aspectPages, async (page, path) => {
     const box = await page.locator('.answer').first().boundingBox();
     expect(box && box.y + box.height, path).toBeLessThanOrEqual(812);
-  }
+  });
 });
 
 test('the sources page lists every source with each use', async ({ page }) => {
@@ -155,22 +171,14 @@ test('every internal link works, and every page has one h1 and its own title', a
   test.skip(isMobile, 'the same pages on both');
   const links = new Set<string>();
   const titles = new Map<string, string>();
-  const waiting = [...allPages];
-  // Four tabs share the work, so the time doesn't grow as fast as the catalogue.
-  await Promise.all(
-    Array.from({ length: 4 }, async () => {
-      const page = await context.newPage();
-      for (let path = waiting.shift(); path !== undefined; path = waiting.shift()) {
-        await page.goto(at(path));
-        await expect(page.locator('h1'), path).toHaveCount(1);
-        const title = await page.title();
-        expect(titles.get(title), `${path} shares its title`).toBeUndefined();
-        titles.set(title, path);
-        const found = await page.locator('a[href]').evaluateAll((all) => all.map((link) => (link as HTMLAnchorElement).href));
-        for (const link of found) if (new URL(link).origin === new URL(page.url()).origin) links.add(link.split('#')[0]!);
-      }
-    }),
-  );
+  await visitAll(context, allPages, async (page, path) => {
+    await expect(page.locator('h1'), path).toHaveCount(1);
+    const title = await page.title();
+    expect(titles.get(title), `${path} shares its title`).toBeUndefined();
+    titles.set(title, path);
+    const found = await page.locator('a[href]').evaluateAll((all) => all.map((link) => (link as HTMLAnchorElement).href));
+    for (const link of found) if (new URL(link).origin === new URL(page.url()).origin) links.add(link.split('#')[0]!);
+  });
   expect(titles.size).toBe(allPages.length);
   await Promise.all([...links].map(async (link) => expect((await request.get(link)).status(), link).toBe(200)));
 });
