@@ -1,0 +1,113 @@
+claim: Veganism is a dying fad
+aka:
+  - veganism is dying
+  - is veganism dying
+  - veganism is a trend
+  - veganism is over
+  - just a phase
+  - nobody is vegan any more
+  - vegan restaurants are closing
+  - vegan restaurants closing down
+  - vegan food isn't selling
+  - plant-based meat sales are falling
+  - how many vegans are there
+  - number of vegans
+  - percentage of vegans
+  - vegan bubble
+aspects:
+  - vegan-stereotypes
+  - meat-alternatives
+shortAnswer: The hype has faded, but vegans haven't gone away. About 2% of adults in Great Britain
+  say they're vegan, and shops are selling more tofu and beans. The reasons for being vegan don't
+  depend on how popular it is.
+truePart:
+  kind: evidence
+  text: Interest has cooled since its peak. In the first half of 2026, UK shops sold 4.3% fewer meat
+    alternatives than a year earlier. Only 2% of adults in Great Britain said that they were vegan
+    in December 2026.
+  citations:
+    - source: green-queen-beans-2026
+      for: Unit sales of plant-based meat alternatives fell by 4.3% in the first half of 2026.
+      citedBy: added
+      result: confirmed
+      read: page
+      note: An article about NielsenIQ sales figures, analysed by Madre Brava, which campaigns for more
+        plant-based food.
+      checkedOn: 2027-01-01
+    - source: yougov-vegan-2026
+      for: 2% of adults in Great Britain said that they already followed a vegan diet.
+      citedBy: added
+      result: confirmed
+      read: page
+      note: The video gives 3%, from the same question a year earlier.
+      checkedOn: 2027-01-01
+rebuttals:
+  - headline: The number of vegans looks steady
+    body: In 2016, a survey found that just over 1% of adults in Great Britain never ate anything from
+      an animal. In 2024, another found that 1% were vegan and a further 2% ate a plant-based diet.
+      YouGov's figure for December 2026 is 2%. The surveys asked different questions, and they can't
+      pick up small changes in numbers this low. But none of them shows a collapse.
+    kind: evidence
+    videos:
+      - id: YAGaqmXcrTQ
+        start: 344
+      - id: YAGaqmXcrTQ
+        start: 436
+    citations:
+      - source: ipsos-vegans-2016
+        for: 1.05% of people aged 15 and over in Great Britain never ate meat or any other animal product.
+        citedBy: added
+        result: confirmed
+        read: page
+        checkedOn: 2027-01-01
+      - source: ipsos-vegans-2024
+        for: 1% of adults in Great Britain were vegan, and 2% followed a plant-based diet.
+        citedBy: video
+        result: partly
+        read: page
+        note: The video counts both groups together as about 2 million vegans.
+        checkedOn: 2027-01-01
+      - source: yougov-vegan-2026
+        for: 2% already followed a vegan diet, and another 3% planned to try it in January 2027.
+        citedBy: added
+        result: confirmed
+        read: page
+        checkedOn: 2027-01-01
+  - headline: Shoppers are buying more tofu and beans
+    body: Plant protein as a whole isn't shrinking. In the first half of 2026, UK shops sold 7.3% more
+      beans, pulses, tofu and tempeh than a year earlier. Tesco says that its sales of tofu and
+      tempeh rose by more than 10% over the previous year. Shoppers seem to be swapping imitation
+      meat for simpler foods, not giving up on plants.
+    kind: evidence
+    videos:
+      - id: YAGaqmXcrTQ
+        start: 297
+      - id: YAGaqmXcrTQ
+        start: 320
+    citations:
+      - source: green-queen-beans-2026
+        for: Unit sales of beans, pulses, tofu and tempeh rose by 7.3% in the first half of 2026.
+        citedBy: added
+        result: confirmed
+        read: page
+        checkedOn: 2027-01-01
+      - source: new-food-tesco-2026
+        for: Tesco's sales of tofu and tempeh rose by more than 10% in a year, and chilled plant-based food
+          is growing again in UK supermarkets.
+        citedBy: video
+        result: confirmed
+        read: page
+        note: The growth across all supermarkets was small, at just under 1% for the year.
+        checkedOn: 2027-01-01
+  - headline: Pubs are closing too
+    body: When a pub shuts, people blame rent, energy bills and tax. Nobody decides that people have
+      gone off pubs. When a vegan restaurant shuts, it's taken as proof that veganism is finished,
+      even though it had the same bills to pay. A closed restaurant tells you how hard it is to run
+      a restaurant.
+    kind: reasoning
+    videos:
+      - id: YAGaqmXcrTQ
+        start: 35
+      - id: YAGaqmXcrTQ
+        start: 67
+    citations: []

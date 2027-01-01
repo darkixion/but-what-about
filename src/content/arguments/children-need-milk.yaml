@@ -1,0 +1,129 @@
+claim: Children need cow's milk to grow
+aka:
+  - children need milk
+  - kids need milk
+  - kids need milk to grow
+  - children need dairy
+  - children need calcium from milk
+  - milk makes you grow
+  - milk makes you taller
+  - milk makes you tall
+  - milk for toddlers
+  - cow's milk for toddlers
+  - plant milk for toddlers
+  - plant milk for children
+  - plant milk stunts growth
+  - oat milk for toddlers
+  - oat milk for kids
+  - can toddlers drink oat milk
+  - vegan kids are shorter
+  - school milk
+aspects:
+  - children-and-pregnancy
+  - dairy
+shortAnswer: Children need protein, calcium and other nutrients, but they don't have to come from a
+  cow. The NHS says that unsweetened, calcium-fortified soya, oat or almond drinks are fine from age
+  1, as part of a healthy balanced diet.
+truePart:
+  kind: evidence
+  text: Milk does seem to help children grow taller. Most studies find a link. In a US study, girls
+    who drank more than three glasses a day ended up nearly an inch (2.5 cm) taller as adults than
+    girls who drank less than one.
+  citations:
+    - source: saintila-2026
+      for: Most of the 12 studies linked drinking cow's milk with better growth in height, including
+        trials in which children were given milk.
+      citedBy: added
+      result: confirmed
+      read: full-text
+      checkedOn: 2027-01-01
+    - source: berkey-2009
+      for: Girls who drank more than three servings of milk a day from the age of 10 were nearly an inch
+        taller as adults than girls who drank less than one.
+      citedBy: added
+      result: confirmed
+      read: full-text
+      checkedOn: 2027-01-01
+rebuttals:
+  - headline: The difference in height is small
+    body: In a Canadian study of 5,034 young children, each daily cup of milk that didn't come from a
+      cow went with being 0.4 cm shorter. A later study of 7,195 children compared three cups of
+      plant milk a day with three cups of cow's milk. At the age of five, the gap was 0.8 cm. On
+      average, children who drank plant milk were still a normal height and weight.
+    kind: evidence
+    videos:
+      - id: eVrCT__8e2Q
+        start: 40
+    citations:
+      - source: morency-2017
+        for: Children were 0.4 cm shorter for each daily cup of non-cow's milk.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        note: At the age of three, the gap for three cups a day was 1.5 cm.
+        checkedOn: 2027-01-01
+      - source: soczynska-2024
+        for: A five-year-old who drank three cups of plant milk a day was 0.8 cm shorter and 0.5 kg lighter
+          than one who drank three cups of dairy milk. Both were within the normal range on average.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        note: This is a link, not a trial. The results were similar for soya milk and other plant milks.
+        checkedOn: 2027-01-01
+  - headline: Fortified plant milk is fine from age 1
+    body: The NHS says that children can have unsweetened soya, oat or almond drinks with added calcium
+      from the age of 1, as part of a healthy balanced diet. Before that, babies need breast milk or
+      infant formula, and cow's milk isn't suitable as their main drink either. Look for one with
+      iodine, B2 and B12 added as well. Don't give rice drinks to children under 5, because they can
+      contain too much arsenic.
+    kind: evidence
+    videos:
+      - id: eVrCT__8e2Q
+        start: 367
+    citations:
+      - source: nhs-young-children-drinks
+        for: Children can have unsweetened, calcium-fortified soya, oat or almond drinks from the age of 1.
+          Under-fives shouldn't have rice drinks.
+        citedBy: added
+        result: confirmed
+        read: page
+        checkedOn: 2027-01-01
+  - headline: Vegan toddlers can grow normally
+    body: Researchers in Germany compared 430 vegetarian, vegan and meat-eating children aged 1 to 3.
+      They found no significant difference in height or weight. A few of the vegan and vegetarian
+      children were unusually short for their age, and two of them had been eating far too little. A
+      2026 review that included older children found that vegans were shorter on average, so it's
+      worth having a child's growth checked.
+    kind: evidence
+    videos:
+      - id: 1cneWIU10Eg
+        start: 340
+      - id: 1cneWIU10Eg
+        start: 371
+    citations:
+      - source: weder-2019
+        for: There were no significant differences in height or weight between vegetarian, vegan and
+          omnivorous children.
+        citedBy: video
+        result: confirmed
+        read: full-text
+        note: 3.6% of vegan children and 2.4% of vegetarian children were unusually short, against none of
+          the others. Parents reported the heights and weights.
+        checkedOn: 2027-01-01
+      - source: lotti-2026
+        for: Across studies of children under 18, vegans were shorter and had a lower BMI than children who
+          ate everything.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        note: B12 deficiency was also more common in vegan children, so they need a supplement.
+        checkedOn: 2027-01-01
+  - headline: Cow's milk is food for calves
+    body: A cow makes milk for the same reason as any other mammal, which is to feed her baby. Calves
+      grow on it, so it's no surprise that children do too. That doesn't make it ours to take, or
+      the only way to feed a child well.
+    kind: reasoning
+    videos:
+      - id: 2-R1yJeFtHE
+        start: 213
+    citations: []

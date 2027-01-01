@@ -1,0 +1,80 @@
+claim: Vegans hate farmers
+aka:
+  - vegans are against farmers
+  - vegans attack farmers
+  - vegans blame farmers
+  - vegans think farmers are evil
+  - vegans are anti-farming
+  - no farmers no food
+  - support our farmers
+  - farmers care about their animals
+  - farmers and vegans
+aspects:
+  - farmers
+  - vegan-stereotypes
+shortAnswer: Most of the anger is about what happens to animals, not about the people who do the
+  work. Vegans need farmers as much as anyone else does. And many farmers find it hard to send
+  animals to slaughter.
+truePart:
+  kind: reasoning
+  text: Some vegans do say cruel things about farmers. Ed Winters says that he used to think farmers
+    were bad people. Farms are often passed down through a family, so it's easy to see why farmers
+    take it personally.
+  citations: []
+rebuttals:
+  - headline: The target is the industry
+    body: Ed Winters no longer thinks that farmers are bad people. He points out that many are born into
+      it, with years of family history and pressure to carry on. He compares leaving to walking away
+      from the royal family. His anger is with the industry bodies that defend animal farming, not
+      with the person running the farm.
+    kind: reasoning
+    videos:
+      - id: MX6fiUiQFTo
+        start: 76
+      - id: MX6fiUiQFTo
+        start: 228
+      - id: MX6fiUiQFTo
+        start: 242
+    citations: []
+  - headline: Many farmers find it hard too
+    body: Ed Winters thinks that most farmers want to do the right thing. In a 2025 study, researchers
+      asked 115 people in the UK who farm livestock, or used to, about sending animals to slaughter.
+      68% agreed that it's hard, and about a third said that they had to fight with their
+      conscience. Almost half would think about giving up animals altogether if they could earn as
+      much another way.
+    kind: evidence
+    videos:
+      - id: MX6fiUiQFTo
+        start: 276
+    citations:
+      - source: flores-2025
+        for: 68% of 115 current or former livestock farmers agreed that sending animals to slaughter is
+          hard, 34% said they had to fight with their conscience, and 49% would consider stopping if
+          other options paid as well or better.
+        citedBy: added
+        result: confirmed
+        read: full-text
+        note: Most people were recruited online and paid £2 for taking part, so they may not be typical of
+          all farmers. A charity that helps farmers to give up livestock worked on the study.
+        checkedOn: 2027-01-01
+  - headline: Vegans and farmers can work together
+    body: Vegans eat what farmers grow, so nobody is asking for a world without farmers. Ed Winters says
+      that he has had good conversations with farmers, that he understands why they get annoyed, and
+      that he wants everyone to make the change together. In the UK, a charity called Stockfree
+      Farming gives free advice to farmers who are thinking about giving up livestock.
+    kind: evidence
+    videos:
+      - id: rT8Co2lDGrQ
+        start: 400
+      - id: rT8Co2lDGrQ
+        start: 432
+      - id: rT8Co2lDGrQ
+        start: 455
+    citations:
+      - source: stockfree-farming
+        for: The charity gives farmers free, confidential advice on what their land could do without
+          livestock.
+        citedBy: added
+        result: confirmed
+        read: page
+        checkedOn: 2027-01-01

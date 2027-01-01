@@ -1,0 +1,110 @@
+claim: Fish eaters are healthier than vegans
+aka:
+  - pescatarian
+  - pescetarian
+  - pescatarian diet
+  - pescatarians are healthier than vegans
+  - pescatarians live longer
+  - fish eaters live longer
+  - is fish healthier than vegan
+  - is pescatarian healthier than vegan
+  - fish is good for you
+  - fish is healthy
+  - just eat fish
+  - oily fish
+aspects:
+  - fish
+  - overall-health
+shortAnswer: Nobody has shown that. In a UK study of 60,000 people, fish eaters had a similar death
+  rate to vegetarians and vegans. If you can be healthy on either diet, the difference that's left
+  is what happens to the fish.
+truePart:
+  kind: evidence
+  text: Fish eaters do well. In a UK study, they were 18% less likely than regular meat eaters to die
+    of cancer. In a US study of Adventists, they were 19% less likely than meat eaters to die during
+    the study. For vegans it was 15%, which could be chance.
+  citations:
+    - source: appleby-2016
+      for: Deaths from cancer were 18% lower in fish eaters than in regular meat eaters.
+      citedBy: added
+      result: confirmed
+      read: full-text
+      checkedOn: 2027-01-01
+    - source: orlich-2013
+      for: Compared with meat eaters, the risk of death was 19% lower in people who ate fish but no other
+        meat, and 15% lower in vegans.
+      citedBy: added
+      result: confirmed
+      read: full-text
+      checkedOn: 2027-01-01
+rebuttals:
+  - headline: The same study has bad news for fish eaters
+    body: The UK study is often quoted in favour of fish. But in that study, fish eaters were 22% more
+      likely than regular meat eaters to die of heart and circulatory disease. Vegetarians and
+      vegans had no clear difference either way. When deaths from every cause were counted, no group
+      was clearly better or worse off than the others.
+    kind: evidence
+    videos:
+      - id: KnESGjDBYSQ
+        start: 14
+      - id: KnESGjDBYSQ
+        start: 56
+    citations:
+      - source: appleby-2016
+        for: Deaths from circulatory disease were 22% higher in fish eaters than in regular meat eaters. In
+          vegetarians and vegans the difference wasn't significant. Overall death rates were
+          similar.
+        citedBy: video
+        result: confirmed
+        read: full-text
+        checkedOn: 2027-01-01
+  - headline: Without people who switched diets, it's a tie
+    body: The researchers also looked at people who hadn't changed diet during the study, and at deaths
+      before the age of 75. Vegetarians and vegans were 14% less likely to die than regular meat
+      eaters. Fish eaters were 13% less likely to, though that could be chance.
+    kind: evidence
+    videos:
+      - id: KnESGjDBYSQ
+        start: 31
+    citations:
+      - source: appleby-2016
+        for: Before the age of 75, the risk of death was 14% lower in vegetarians and vegans (range 3 to
+          23%) and 13% lower in fish eaters (from 26% lower to 2% higher).
+        citedBy: video
+        result: confirmed
+        read: full-text
+        note: Leaving some people out after the study makes a result less certain.
+        checkedOn: 2027-01-01
+  - headline: The studies don't compare fish eaters with vegans
+    body: Both studies compared each group with people who ate meat. Neither tested fish eaters against
+      vegans, and the results overlap, so a small gap between them could easily be chance. There's
+      another problem too. Only 2,228 of the 60,310 people in the UK study were vegan, so most of
+      what it says about vegans is really about vegetarians.
+    kind: evidence
+    videos:
+      - id: KnESGjDBYSQ
+        start: 63
+      - id: FCmwzZVMSL4
+        start: 62
+    citations:
+      - source: orlich-2013
+        for: Each group was compared with people who ate meat, not with the other groups.
+        citedBy: video
+        result: confirmed
+        read: full-text
+        checkedOn: 2027-01-01
+      - source: appleby-2016
+        for: The study included 8,516 fish eaters and 20,324 vegetarians, of whom 2,228 were vegan.
+        citedBy: added
+        result: confirmed
+        read: full-text
+        checkedOn: 2027-01-01
+  - headline: Fish can suffer too
+    body: People who give up meat but not fish have often done it because they don't want animals to
+      suffer. Ed Winters points out that fish can feel pain as well. If that's a good reason not to
+      eat a pig, it's a good reason not to eat a salmon.
+    kind: reasoning
+    videos:
+      - id: N81I2wLwwVY
+        start: 777
+    citations: []

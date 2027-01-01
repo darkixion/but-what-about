@@ -1,0 +1,115 @@
+claim: Cavemen ate mostly meat
+aka:
+  - cavemen
+  - caveman diet
+  - cave men
+  - paleo
+  - paleo diet
+  - palaeo diet
+  - ancestral diet
+  - ancestral eating
+  - hunter-gatherers
+  - hunter-gatherer diet
+  - hunter-gatherers ate meat
+  - Neanderthals
+  - stone age diet
+  - prehistoric diet
+  - early humans ate meat
+  - we evolved to eat meat
+  - our ancestors ate meat
+  - humans have always eaten meat
+aspects:
+  - nature-and-evolution
+shortAnswer: Some did and some didn't. For most of the people buried in one cave in Morocco, plants
+  were the main source of protein. Our ancestors ate whatever kept them alive. Most of us have a
+  choice.
+truePart:
+  kind: evidence
+  text: Many did eat a lot of meat, and even the people in Morocco weren't vegan. One analysis found
+    that 73% of recorded hunter-gatherer societies got more than half of their food from animals.
+    For 14%, more than half came from plants.
+  citations:
+    - source: cordain-2000
+      for: 73% of hunter-gatherer societies got more than half of their subsistence from animal foods, and
+        14% got more than half from gathered plants.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      note: An estimate based on written accounts of hunter-gatherers in recent times, not on ancient
+        remains.
+      checkedOn: 2027-01-01
+    - source: el-moubtahij-2024
+      for: The people at Taforalt were not strictly plant eaters. They also ate animal protein, including
+        wild sheep.
+      citedBy: video
+      result: confirmed
+      read: full-text
+      checkedOn: 2027-01-01
+rebuttals:
+  - headline: It depended on where they lived
+    body: Researchers tested the remains of people who lived in Morocco 13,000 to 15,000 years ago. For
+      most of them, plants were the main source of protein, such as acorns, pine nuts and pulses.
+      High in the Andes, between 9,000 and 6,500 years ago, plants made up 70 to 95% of people's
+      food. Even Neanderthals varied. Plaque on teeth from Belgium held traces of woolly rhinoceros
+      and wild sheep. Plaque from a cave in Spain held mushrooms, pine nuts and moss, and no sign of
+      meat.
+    kind: evidence
+    videos:
+      - id: wc8XTLpqxLw
+        start: 39
+      - id: wc8XTLpqxLw
+        start: 422
+    citations:
+      - source: el-moubtahij-2024
+        for: For the majority of individuals, plants were the main source of dietary protein.
+        citedBy: video
+        result: confirmed
+        read: full-text
+        checkedOn: 2027-01-01
+      - source: chen-andes-2024
+        for: Plants made up 70 to 95% of the average diet at two sites in the Andes.
+        citedBy: added
+        result: confirmed
+        read: full-text
+        note: Based on the remains of 24 people.
+        checkedOn: 2027-01-01
+      - source: weyrich-2017
+        for: Neanderthals at a cave in Belgium ate mostly meat. No meat was detected at a cave in Spain.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        note: Based on five Neanderthals. Finding no meat in plaque doesn't prove that they never ate it.
+        checkedOn: 2027-01-01
+  - headline: The past isn't a guide to right and wrong
+    body: There's evidence that some ancient people ate each other. Nobody thinks that makes it all
+      right today. People in the past also stole, fought and kept slaves. We don't copy them in any
+      of that, so what they had for dinner isn't a reason to kill an animal now.
+    kind: reasoning
+    videos:
+      - id: wc8XTLpqxLw
+        start: 464
+      - id: N81I2wLwwVY
+        start: 18
+      - id: YJtSoZPgaz0
+        start: 0
+    citations: []
+  - headline: The healthy ones were the survivors
+    body: People on a paleo diet often point to how fit hunter-gatherers look. But in the
+      hunter-gatherer groups that researchers have studied, about 27% of babies died in their first
+      year, and about 49% of children died before they were 15. The adults were the ones who had
+      survived all that. Their good health doesn't tell us that their food would be the best thing
+      for us.
+    kind: evidence
+    videos:
+      - id: kCnL2hKNHxo
+        start: 1008
+      - id: kCnL2hKNHxo
+        start: 1130
+    citations:
+      - source: volk-atkinson-2013
+        for: On average, 26.8% of infants and 48.8% of children died in hunter-gatherer societies.
+        citedBy: video
+        result: confirmed
+        read: page
+        note: Checked against the summary kept by Yale University, not the full paper.
+        checkedOn: 2027-01-01

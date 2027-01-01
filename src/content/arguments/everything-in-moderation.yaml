@@ -1,0 +1,59 @@
+claim: Everything in moderation
+aka:
+  - moderation
+  - moderation is key
+  - all things in moderation
+  - meat in moderation
+  - I eat meat in moderation
+  - a bit of everything
+  - a little of everything
+  - a little bit of what you fancy
+  - a balanced view
+aspects:
+  - choice-and-morality
+  - making-a-difference
+shortAnswer: That's good advice about cake. It doesn't work when someone else gets hurt. The animal
+  on your plate has lost its whole life, however often you eat meat.
+truePart:
+  kind: evidence
+  text: For your own health, this is mostly right. In a UK study, people who ate meat less than five
+    times a week had a similar death rate to vegetarians and vegans. Eating meat less often also
+    means that fewer animals are killed.
+  citations:
+    - source: appleby-2016
+      for: People who ate meat less than five times a week, and vegetarians and vegans, had similar death
+        rates to regular meat eaters.
+      citedBy: added
+      result: confirmed
+      read: full-text
+      checkedOn: 2027-01-01
+rebuttals:
+  - headline: We don't say it about harming others
+    body: Nobody recommends being racist in moderation. The saying is about things that mostly affect
+      you, such as how much sugar or wine you have. Eating an animal affects the animal as well.
+      Doing it less often doesn't change the fact that there's a victim each time.
+    kind: reasoning
+    videos:
+      - id: Z-S21l0Xa_s
+        start: 52
+      - id: Z-S21l0Xa_s
+        start: 66
+    citations: []
+  - headline: It means nothing to that animal
+    body: A chicken killed for someone who eats meat once a week goes through the same slaughterhouse as
+      a chicken killed for someone who eats it every day. Each of them had one life. It's no comfort
+      to either that the person who ate them had pasta the night before.
+    kind: reasoning
+    videos:
+      - id: Z-S21l0Xa_s
+        start: 94
+    citations: []
+  - headline: Nobody can say how much that is
+    body: For one person, moderation means a roast on Sundays. For another, it means having meat only
+      once a day. Most of us think that whatever we eat already counts as moderate. So the saying
+      feels like a limit, but it doesn't ask anyone to change anything.
+    kind: reasoning
+    videos:
+      - id: Z-S21l0Xa_s
+        start: 99
+    citations: []

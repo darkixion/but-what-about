@@ -1,0 +1,55 @@
+claim: Meat is a luxury, like music
+aka:
+  - meat is a luxury
+  - meat is a treat
+  - most good things in life are unnecessary
+  - lots of things are unnecessary
+  - unnecessary
+  - we don't need music either
+  - you don't need alcohol either
+  - you don't need chocolate either
+  - life would be boring without meat
+  - life's little pleasures
+  - not everything has to be necessary
+aspects:
+  - choice-and-morality
+shortAnswer: Vegans have nothing against luxuries. The trouble with this one is that an animal has
+  to die for it. Nobody is killed so that you can listen to a song.
+truePart:
+  kind: reasoning
+  text: Most of what makes life enjoyable isn't strictly necessary. Nobody needs music, holidays or
+    chocolate, and life would be bleak without any of them. The pleasure people get from food is
+    real as well.
+  citations: []
+rebuttals:
+  - headline: Music doesn't have a victim
+    body: This was put to Ed Winters in a television interview. He answered that music doesn't have a
+      victim. You can enjoy a song, a film or a good meal without an animal being killed for it. So
+      whether you need something isn't the only question. It also matters who pays for it.
+    kind: reasoning
+    videos:
+      - id: Sl5GpxLXnuI
+        start: 426
+      - id: Sl5GpxLXnuI
+        start: 458
+    citations: []
+  - headline: A luxury is something we can do without
+    body: Most people agree that it's wrong to make an animal suffer without a good reason. Calling meat
+      a luxury admits that we don't need it. That makes the killing harder to defend, not easier.
+    kind: reasoning
+    videos:
+      - id: xG4CHQdrSpc
+        start: 30
+      - id: Hq23d8aI5LE
+        start: 91
+    citations: []
+  - headline: Animals don't have to be our equals
+    body: You don't have to think that a pig matters as much as a person. You only have to compare what
+      each side stands to lose. For us, it's the taste of one meal. For the pig, it's everything.
+    kind: reasoning
+    videos:
+      - id: Sl5GpxLXnuI
+        start: 304
+      - id: Sl5GpxLXnuI
+        start: 321
+    citations: []
