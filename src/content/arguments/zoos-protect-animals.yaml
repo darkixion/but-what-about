@@ -13,19 +13,12 @@ shortAnswer: Some zoos have helped to save species. But most of the kinds of ani
   can be protected where they live.
 truePart:
   kind: evidence
-  text: The Arabian oryx died out in the wild and was brought back using animals bred in zoos and
-    private collections. Zoos have also improved. Elephants in them live longer than they did in the
-    past.
+  text: Captive breeding has saved some animals. The Arabian oryx died out in the wild, and was
+    brought back using animals bred in zoos and private collections.
   citations:
     - source: al-rawahi-2022
       for: The Arabian oryx was rescued from extinction in the wild by captive breeding in zoos and
         private collections.
-      citedBy: added
-      result: confirmed
-      read: abstract
-      checkedOn: 2026-12-31
-    - source: scherer-2023
-      for: Adult elephants in zoos in Europe and North America survive for longer than they used to.
       citedBy: added
       result: confirmed
       read: abstract
@@ -53,8 +46,8 @@ rebuttals:
   - headline: Captivity can be hard on animals
     body: A 2008 study of more than 4,500 elephants found that those in European zoos lived about half
       as long as those in protected areas in Africa and Asia. The researchers pointed to stress and
-      obesity as likely causes. A later study found that zoos have improved. Their elephants now
-      live longer than some other groups, though not all.
+      obesity as likely causes. Zoo elephants live longer than they used to. They outlive some
+      groups outside zoos, but not others.
     kind: evidence
     videos:
       - id: p3l87NywToQ

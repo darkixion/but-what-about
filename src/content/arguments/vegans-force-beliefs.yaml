@@ -1,0 +1,69 @@
+claim: Vegans force their beliefs on everyone
+aka:
+  - vegans are preachy
+  - preachy vegans
+  - pushy vegans
+  - don't force your beliefs on me
+  - forcing your opinions on people
+  - stop pushing veganism
+  - shoving it down our throats
+  - militant vegans
+  - annoying vegans
+  - live and let live
+  - respect my opinion
+  - mind your own business
+  - stop telling me what to eat
+  - vegan activists
+  - vegans impose their views
+aspects:
+  - vegan-stereotypes
+  - choice-and-morality
+shortAnswer: Talking isn't forcing. You can listen, disagree or walk away, and nobody can make you
+  go vegan. The animals don't get that choice. If force is what bothers you, look at what happens in
+  a slaughterhouse.
+truePart:
+  kind: evidence
+  text: Some vegans do lecture people, or bring it up at the wrong moment. Researchers describe a
+    "vegan paradox", where people can admire vegan campaigners for their morals and still find them
+    arrogant. Having a good point is no excuse for being rude.
+  citations:
+    - source: de-groeve-2022
+      for: Vegan advocates may be admired for their morality and commitment, and also seen as arrogant.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      checkedOn: 2027-01-01
+rebuttals:
+  - headline: Being asked to think about something isn't force
+    body: People campaign about pollution, child labour and cruelty to dogs, and adverts tell us to buy
+      meat every day. We don't usually say that any of them are forcing their beliefs on us. Vegans
+      are asking people to think about the animals, which is no different.
+    kind: reasoning
+    videos:
+      - id: HoE6dFcV5vI
+        start: 95
+      - id: HoE6dFcV5vI
+        start: 279
+    citations: []
+  - headline: The animals are the ones being forced
+    body: Farm animals are bred, kept and killed without any say in it. It's odd to object to hearing an
+      opinion and not to that. "Live and let live" is a good rule. Vegans would just like it to
+      include the animals.
+    kind: reasoning
+    videos:
+      - id: CbS-L43x4Cc
+        start: 337
+      - id: Wek7Lc7x0h4
+        start: 675
+    citations: []
+  - headline: We don't stay quiet when someone else is being hurt
+    body: If a neighbour beat their dog, most of us would say something, even if they told us that it
+      was their choice. Nobody would call that preachy. Whether an opinion is worth hearing depends
+      on whether it's right, not on whether it's welcome.
+    kind: reasoning
+    videos:
+      - id: LseSfTA1BMw
+        start: 0
+      - id: Wek7Lc7x0h4
+        start: 644
+    citations: []

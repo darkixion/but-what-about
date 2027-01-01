@@ -18,17 +18,9 @@ shortAnswer: Natural doesn't mean harmless. Farmed mink and foxes live in small 
   cocoons. There are alternatives to all of them.
 truePart:
   kind: evidence
-  text: Most down comes from ducks and geese that are killed for meat. Ripe feathers can be taken from
-    live geese without pain, if it's done carefully at the right time. Nobody knows for certain
-    whether silkworms can suffer.
+  text: These materials are natural, and some of the alternatives are made from plastic. Nobody knows
+    for certain whether silkworms can suffer.
   citations:
-    - source: efsa-goose-down-2010
-      for: Feathers that are ripe because of moulting can be gathered from live geese without causing
-        pain.
-      citedBy: added
-      result: confirmed
-      read: abstract
-      checkedOn: 2027-01-01
     - source: klobucar-2023
       for: Evidence is mounting that insects may feel something like pain, but many questions remain.
       citedBy: added
@@ -56,9 +48,10 @@ rebuttals:
         read: abstract
         checkedOn: 2027-01-01
   - headline: Taking feathers from live birds can hurt them
-    body: The same authority looked at down taken from live geese. It drew a line between gathering
-      feathers that are already loose and plucking, which pulls them out by force and leaves the
-      skin bleeding. On real farms, it said, at least some pain and injury can't be avoided.
+    body: Most down comes from birds killed for meat, but some is taken from live geese. The same
+      authority looked at that. It drew a line between gathering feathers that are already loose and
+      plucking, which pulls them out by force and leaves the skin bleeding. On real farms, it said,
+      at least some pain and injury can't be avoided.
     kind: evidence
     videos:
       - id: RE2mhaoUNaE

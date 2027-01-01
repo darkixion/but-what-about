@@ -19,9 +19,8 @@ shortAnswer: Good food and expert care don't cancel out the risk. Racing's own f
   they don't get a say.
 truePart:
   kind: evidence
-  text: Most racehorses checked in British yards were in good physical health. In Britain about one
-    run in 450 ends in death, and in North America the rate has nearly halved since 2009. In two
-    Australian studies, most retired racehorses found new homes.
+  text: A lot of money is spent on feeding and looking after racehorses. When 737 of them were checked
+    in British training yards, most were in good physical health.
   citations:
     - source: annan-2026
       for: 737 racehorses in British training yards were generally in good physical health.
@@ -30,38 +29,11 @@ truePart:
       read: abstract
       note: The checks were done by assessors from the racing industry.
       checkedOn: 2027-01-01
-    - source: bha-equine-safety-2025
-      for: There were 191 deaths from 86,281 runs in 2025.
-      citedBy: added
-      result: confirmed
-      read: full-text
-      note: These are the report's figures for each type of race, added together.
-      checkedOn: 2027-01-01
-    - source: equine-injury-database-2025
-      for: The North American rate fell to 1.07 deaths per 1,000 starts in 2025, 47% lower than in 2009.
-      citedBy: added
-      result: confirmed
-      read: page
-      checkedOn: 2027-01-01
-    - source: crawford-2021
-      for: 98% of 110 horses retired from racing in Queensland were given a new use.
-      citedBy: added
-      result: confirmed
-      read: abstract
-      checkedOn: 2027-01-01
-    - source: shrestha-2021
-      for: Of 1,750 inactive Australian racehorses, 45% had been retired or rehomed and 5% had died,
-        including three sent to an abattoir.
-      citedBy: added
-      result: confirmed
-      read: full-text
-      note: This relies on what trainers said.
-      checkedOn: 2027-01-01
 rebuttals:
   - headline: More than three horses die every week
-    body: The sport's own report counts 191 deaths in Britain in 2025. Racing over jumps is the most
-      dangerous, and about one run in 210 ended in death that year. Those figures only cover race
-      days and the two days after, so they leave out horses that died in training.
+    body: The sport's own report counts 191 deaths in Britain in 2025, which is about one for every 450
+      runs. Racing over jumps is the most dangerous, at about one for every 210. Those figures only
+      cover race days and the two days after, so they leave out horses that died in training.
     kind: evidence
     videos:
       - id: MrT0h6NXjcA

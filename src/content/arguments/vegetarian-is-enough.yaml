@@ -17,25 +17,11 @@ shortAnswer: It spares many animals, but milk and eggs kill animals too. Most ma
   soon after they hatch, and many male calves die young. The cows and hens themselves are
   slaughtered when they stop making enough money.
 truePart:
-  kind: evidence
-  text: Going vegetarian is a real step, and many vegans started there. Some things are getting better
-    as well. Germany has banned the routine killing of male chicks. In Britain, the number of male
-    calves killed before two months old fell from about 79,000 in 2022 to 70,000 in 2024.
-  citations:
-    - source: fwi-chick-culling
-      for: Germany banned routine male chick killing.
-      citedBy: added
-      result: confirmed
-      read: page
-      checkedOn: 2027-01-01
-    - source: rpa-male-calves-2025
-      for: 79,492 male calves were killed under two months old in 2022, and 69,556 in 2024.
-      citedBy: added
-      result: confirmed
-      read: full-text
-      note: Our sum of the farm and slaughterhouse figures. They cover all male calves, not only those
-        from dairy herds.
-      checkedOn: 2027-01-01
+  kind: reasoning
+  text: Going vegetarian is a real step. It spares the animals that would have been killed for meat,
+    and many vegans started there. Milk and eggs are in so many foods that they can be harder to
+    leave out than meat.
+  citations: []
 rebuttals:
   - headline: The males are killed because they can't make milk or eggs
     body: About 6.5 billion male chicks are killed around the world each year. They can't lay, and they

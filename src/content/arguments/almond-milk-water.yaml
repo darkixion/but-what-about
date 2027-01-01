@@ -12,8 +12,8 @@ shortAnswer: Litre for litre, almond milk needs more water than soya milk, but d
   plant milks.
 truePart:
   kind: evidence
-  text: Almonds are thirsty. Almond milk also has far less protein, at 0.5 g in 100 ml against 3.4 g
-    in cow's milk. If water or protein matters to you, choose soya milk.
+  text: Almonds are thirsty. Almond milk also has very little protein, at 0.5 g in 100 ml. If water or
+    protein matters to you, choose soya milk.
   citations:
     - source: owid-milks
       for: Almond milk needs more water than soya milk, and has 0.5 g of protein per 100 ml against 3.4 g

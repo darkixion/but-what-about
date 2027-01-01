@@ -12,9 +12,8 @@ shortAnswer: A cow makes milk only after having a calf, so she is made pregnant 
   would die naturally.
 truePart:
   kind: evidence
-  text: A modern dairy cow with a full udder does need milking. Taking a calf away within a day causes
-    both of them less distress at the time than a later separation does. Some farms keep calves with
-    their mothers for longer and treat their animals well.
+  text: A modern dairy cow with a full udder does need milking. Taking a calf away within a day also
+    causes both of them less distress at the time than separating them later does.
   citations:
     - source: meagher-2019
       for: Separating cows and calves within 24 hours reduced their distress at the time.

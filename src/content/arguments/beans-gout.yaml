@@ -16,12 +16,11 @@ shortAnswer: Beans do contain purines, which turn into uric acid. But vegetarian
 truePart:
   kind: evidence
   text: Not every plant-based diet helps. In a US study, people who filled up on sugary drinks and
-    other unhealthy plant foods had 17% more gout. People who ate more dairy had less. If you
-    already have gout or kidney disease, there's less evidence, so ask a doctor.
+    other unhealthy plant foods had 17% more gout. If you already have gout or kidney disease,
+    there's less evidence, so ask a doctor.
   citations:
     - source: rai-2024
-      for: The least healthy plant-based diets went with a 17% higher risk of gout, and each daily serving
-        of dairy with a 14% lower risk.
+      for: The least healthy plant-based diets went with a 17% higher risk of gout.
       citedBy: video
       result: confirmed
       read: abstract

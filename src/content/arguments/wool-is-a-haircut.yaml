@@ -13,18 +13,10 @@ shortAnswer: Sheep need shearing only because people bred them to grow too much 
   often cut in painful ways first, and sheep kept for wool are usually killed when they stop paying
   their way.
 truePart:
-  kind: evidence
-  text: A wool sheep does have to be shorn, and would suffer if it weren't. Some breeds still shed
-    their coats. Many farmers do try to limit pain. In Australia, 94% of those who cut skin from
-    Merino lambs to prevent flystrike say they use pain relief.
-  citations:
-    - source: awi-merino-2023
-      for: 94% of Merino producers who mules their lambs use pain management.
-      citedBy: added
-      result: confirmed
-      read: full-text
-      note: This comes from a survey by the wool industry.
-      checkedOn: 2027-01-01
+  kind: reasoning
+  text: A wool sheep does have to be shorn, and would suffer if it weren't. Only some breeds still
+    shed their coats.
+  citations: []
 rebuttals:
   - headline: We bred the problem into them
     body: Wild sheep grow a coat and shed it every year. People chose sheep with thicker fleeces that
@@ -47,8 +39,8 @@ rebuttals:
   - headline: Lambs are cut to protect the wool business
     body: The folds of skin on Merino sheep attract flies that eat into the flesh. To prevent that, 58%
       of Australia's Merino farmers sliced skin from around their female lambs' tails in 2023. This
-      is called mulesing. In one trial, lambs still showed signs of pain five hours later. Pain
-      relief made no clear difference there, though it helped in another trial.
+      is called mulesing. Most of these farmers say they use pain relief. In one trial, lambs still
+      showed signs of pain five hours later with or without it, though it did help in another.
     kind: evidence
     videos:
       - id: RE2mhaoUNaE
@@ -61,6 +53,13 @@ rebuttals:
         citedBy: added
         result: confirmed
         read: full-text
+        checkedOn: 2027-01-01
+      - source: awi-merino-2023
+        for: 94% of Merino producers who mules their lambs use pain management.
+        citedBy: added
+        result: confirmed
+        read: full-text
+        note: This comes from a survey by the wool industry.
         checkedOn: 2027-01-01
       - source: hancock-2021
         for: Lambs showed signs of pain one and five hours after mulesing, with or without pain relief.

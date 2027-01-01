@@ -14,8 +14,8 @@ shortAnswer: It's much riskier. In the United States, only about 3% of people dr
 truePart:
   kind: evidence
   text: In a study of rural areas of Europe, children who drank raw farm milk had less asthma and hay
-    fever, and boiled milk didn't show the same link. Outbreaks are also rare. In the US they caused
-    about 760 illnesses a year.
+    fever, and boiled milk didn't show the same link. That's a real finding, but it doesn't make raw
+    milk safe.
   citations:
     - source: loss-2011
       for: Children who drank raw farm milk had lower odds of asthma and hay fever. Boiled farm milk
@@ -26,17 +26,12 @@ truePart:
       note: This shows a link. The authors were looking for the part of milk responsible, not recommending
         raw milk.
       checkedOn: 2026-12-31
-    - source: costard-2017
-      for: Outbreaks linked to dairy caused an average of 760 illnesses a year in the US.
-      citedBy: added
-      result: confirmed
-      read: abstract
-      checkedOn: 2026-12-31
 rebuttals:
   - headline: The risk from each glass is far higher
     body: US researchers looked at outbreaks from 1993 to 2006. For the same amount consumed, raw dairy
       caused about 150 times as many outbreaks as pasteurised dairy. A later study put raw dairy at
-      840 times as many illnesses. Under-20s were hit especially hard.
+      840 times as many illnesses. The total is still small, at about 760 illnesses a year in the
+      US, but under-20s are hit especially hard.
     kind: evidence
     videos:
       - id: GGfnGYJp4fg
@@ -53,7 +48,7 @@ rebuttals:
         checkedOn: 2026-12-31
       - source: costard-2017
         for: Raw milk and cheese caused 96% of illnesses from contaminated dairy, and 840 times more illness
-          than pasteurised products.
+          than pasteurised products. Outbreaks linked to dairy caused about 760 illnesses a year.
         citedBy: added
         result: confirmed
         read: abstract

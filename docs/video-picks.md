@@ -9,7 +9,7 @@ Every rebuttal on the site comes from one of these videos.
 | [Horse Racing Exposed: From Cradle to Grave](https://www.youtube.com/watch?v=MrT0h6NXjcA) | 2014-11-26 | horses |
 | [Is Horse Riding Cruel? Vegan? (Rethinking the Debate That Just Won't Die)](https://www.youtube.com/watch?v=eZrPkuR6AhA) | 2023-05-17 | horses |
 
-## Danny Ishay (39)
+## Danny Ishay (41)
 
 | Video | Date | Topics |
 |---|---|---|
@@ -19,6 +19,7 @@ Every rebuttal on the site comes from one of these videos.
 | [White Veganism FULLY DEBUNKED (Completely Obliterated)](https://www.youtube.com/watch?v=p94sNhD0_MU) | 2021-07-30 | animal-rights, farmers, other-causes, vegan-stereotypes |
 | [Is Abortion Vegan? Can Vegans be Pro-Choice?](https://www.youtube.com/watch?v=6JJjSrzGkjk) | 2021-08-20 | animal-rights, choice-and-morality |
 | [Are Vegans Morally Superior to Meat-Eaters? (Yes)](https://www.youtube.com/watch?v=B-RcjuHjDF4) | 2021-09-03 | vegan-stereotypes |
+| [JiDion COOKS REAL MEAT in Vegan Restaurant! (And Gets Kicked Out)](https://www.youtube.com/watch?v=HoE6dFcV5vI) | 2021-10-06 | choice-and-morality, vegan-stereotypes |
 | [The ONE Argument Vegans Can’t Respond to!](https://www.youtube.com/watch?v=qNcfX0fF0Co) | 2022-01-04 | animal-rights, farm-animal-lives |
 | [Debunking CROP DEATHS THO (Vegans Kill Animals Too)](https://www.youtube.com/watch?v=m8wnIFDSJgE) | 2022-01-07 | crop-deaths |
 | [Carnivore PhD Says Vegans Are Missing 13 Nutrients (DEBUNKED)](https://www.youtube.com/watch?v=xhEstYpyhvc) | 2022-01-14 | creatine, lectins-and-phytates, sport, vitamin-a, vitamin-d, vitamin-k, zinc |
@@ -37,6 +38,7 @@ Every rebuttal on the site comes from one of these videos.
 | [IS RED MEAT THE MOST NUTRIENT DENSE FOOD? (Nope!)](https://www.youtube.com/watch?v=kFK_DF3JX-c) | 2023-06-19 | carnivore-diet, red-meat |
 | [JOEY CARBSTONG HUMANELY SLAUGHTERS PIERS MORGAN!](https://www.youtube.com/watch?v=RvG-u_1vMFk) | 2023-07-10 | almonds-avocados, crop-deaths |
 | [The New Argument Against Veganism I Can’t Debunk (not clickbait)](https://www.youtube.com/watch?v=K-BOOWiyZrE) | 2023-07-14 | lectins-and-phytates |
+| [ANTI-VEGANS DEBUNKING THEMSELVES COMPILATION! #3](https://www.youtube.com/watch?v=CbS-L43x4Cc) | 2023-07-28 | choice-and-morality, vegan-stereotypes |
 | [Leo Venus Sounds Like an Ex-Vegan… (My Full Response)](https://www.youtube.com/watch?v=0vuyoyMdbDo) | 2023-08-21 | animal-rights |
 | [Viral Anti-Vegan Says Lab-Grown Meat is Edible Cancer (DEBUNKED)](https://www.youtube.com/watch?v=YoIqbXXEfmU) | 2023-08-25 | meat-alternatives |
 | [ANTI-NUTRIENTS IN PLANTS ARE KILLING YOU! (FULLY DEBUNKED)](https://www.youtube.com/watch?v=eEovaSz1pjs) | 2023-09-08 | iodine, oxalates, soya, thyroid |
@@ -89,11 +91,11 @@ Every rebuttal on the site comes from one of these videos.
 | [Vegans Are Protein Deficient!" (RESPONSE)](https://www.youtube.com/watch?v=f-nbOlUliFI) | 2024-10-09 | protein, sport |
 | [20 Meat Eaters vs. 1 Vegan: What They Got WRONG!](https://www.youtube.com/watch?v=cNc0Xkt7z60) | 2026-04-23 | animal-testing |
 
-## Earthling Ed (42)
+## Earthling Ed (43)
 
 | Video | Date | Topics |
 |---|---|---|
-| [It's My Personal Choice To Eat Animals!](https://www.youtube.com/watch?v=LseSfTA1BMw) | 2018-01-03 | choice-and-morality |
+| [It's My Personal Choice To Eat Animals!](https://www.youtube.com/watch?v=LseSfTA1BMw) | 2018-01-03 | choice-and-morality, vegan-stereotypes |
 | [Animals Eat Other Animals](https://www.youtube.com/watch?v=lyQyI280YEo) | 2018-01-05 | choice-and-morality, dairy, nature-and-evolution |
 | [Veganism Is Unhealthy](https://www.youtube.com/watch?v=XOI6FbEE5Jc) | 2018-01-06 | overall-health |
 | [It's Cultural and Traditional to Eat Animals](https://www.youtube.com/watch?v=0tItNLwMT_g) | 2018-01-07 | culture-and-religion |
@@ -114,6 +116,7 @@ Every rebuttal on the site comes from one of these videos.
 | [Going Vegan is Expensive and Restrictive](https://www.youtube.com/watch?v=Vs_nXVmyP1E) | 2018-01-27 | cost |
 | [We're Omnivores/We Have Canine Teeth](https://www.youtube.com/watch?v=Hq23d8aI5LE) | 2018-01-28 | nature-and-evolution |
 | [God Says That I Can Eat Animals](https://www.youtube.com/watch?v=2-R1yJeFtHE) | 2018-01-30 | culture-and-religion |
+| [Vegan Speech at Google New York Headquarters - What About Free Range Eggs & Local Meat?](https://www.youtube.com/watch?v=Wek7Lc7x0h4) | 2019-08-12 | choice-and-morality, vegan-stereotypes |
 | [This is the truth about the UK dairy industry.](https://www.youtube.com/watch?v=x9sSDTbJ8WI) | 2019-11-19 | dairy |
 | [Why don't vegans eat honey?](https://www.youtube.com/watch?v=clMNw_VO1xo) | 2020-07-19 | eggs-and-honey |
 | [Is there actually an ethical reason to not eat fish?](https://www.youtube.com/watch?v=y8Nj1-YZDlc) | 2020-08-24 | fish |

@@ -18,9 +18,8 @@ shortAnswer: A horse may enjoy getting out, but it didn't choose a rider, and ri
   were mildly lame.
 truePart:
   kind: evidence
-  text: Many riders love their horses and look after them well, and horses do need exercise. Most of
-    these studies are small, and the lameness in this one was mild. Experts don't agree on how much
-    harm careful riding does.
+  text: Horses do need exercise, and some seem eager to go out. Most of these studies are small, and
+    the lameness in this one was mild. Experts don't agree on how much harm careful riding does.
   citations:
     - source: dyson-pollard-2020
       for: 73% of 60 horses were lame in at least one leg, with a grade of 2 out of 8 or less.

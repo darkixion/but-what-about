@@ -17,8 +17,7 @@ shortAnswer: Trials don't show any benefit. A review of 20 found that beef didn'
 truePart:
   kind: evidence
   text: In short trials, beef comes out close to neutral. That review was paid for by the US beef
-    industry, and the small rise in LDL vanished when one trial was left out. In another review, red
-    meat did slightly better than fish on LDL.
+    industry, and the small rise in LDL vanished when one trial was left out.
   citations:
     - source: sanders-2024
       for: Beef had no effect on blood pressure or most blood fats, and raised LDL cholesterol by about
@@ -27,12 +26,6 @@ truePart:
       result: confirmed
       read: full-text
       note: The Beef Checkoff, a US industry fund, paid for this review.
-      checkedOn: 2027-01-01
-    - source: guasch-ferre-2019
-      for: Compared with fish, red meat led to a greater fall in LDL cholesterol.
-      citedBy: added
-      result: confirmed
-      read: abstract
       checkedOn: 2027-01-01
 rebuttals:
   - headline: Plants do better
