@@ -1,0 +1,59 @@
+claim: I just don't care
+aka:
+  - I don't care
+  - I don't care about animals
+  - don't care
+  - I don't feel bad about it
+  - it doesn't bother me
+  - I don't want to be vegan
+  - I could but I don't want to
+  - not my problem
+  - I don't think about it
+  - I've got other priorities
+  - indifference
+  - apathy
+aspects:
+  - choice-and-morality
+shortAnswer: Nobody can make you care. But most people would mind if it happened in front of them,
+  or to a dog. You don't have to feel upset about it to decide that you won't pay for it.
+truePart:
+  kind: reasoning
+  text: You can't force a feeling, and nobody has room to worry about everything that's wrong with the
+    world. Not getting upset about farm animals doesn't make you a bad person. Most of us were
+    brought up not to think about it.
+  citations: []
+rebuttals:
+  - headline: Not wanting to isn't a reason to hurt someone
+    body: A student told Ed Winters that he could go vegan, but that he didn't want to. Ed's reply was
+      that wanting something doesn't make it all right when somebody else gets hurt. We'd say the
+      same about almost anything else that had a victim.
+    kind: reasoning
+    videos:
+      - id: 7sEH1LNeasQ
+        start: 1622
+      - id: 7sEH1LNeasQ
+        start: 1646
+    citations: []
+  - headline: You may care more than you think
+    body: Ask yourself whether it's bad to kill an animal when you don't have to. Most people say that
+      it is. So did one of two students who were arguing with Ed Winters for eating meat. If that's
+      your answer as well, it's what you do that's out of step, and that's easier to change than how
+      you feel.
+    kind: reasoning
+    videos:
+      - id: q7t53XAiHPg
+        start: 757
+      - id: q7t53XAiHPg
+        start: 875
+    citations: []
+  - headline: It doesn't need much thought
+    body: One of those students said that his priority was his studies, not how his chicken had died. Ed
+      Winters told him that he could put his studies first and still not order the chicken. You have
+      to eat something, and it takes no more time to choose a different meal.
+    kind: reasoning
+    videos:
+      - id: q7t53XAiHPg
+        start: 988
+      - id: 7sEH1LNeasQ
+        start: 1589
+    citations: []

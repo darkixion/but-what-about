@@ -49,6 +49,31 @@ rebuttals:
         result: confirmed
         read: abstract
         checkedOn: 2026-12-29
+  - headline: The reviews are mostly about vegetarians
+    body: "People often quote reviews of vegetarians as if they were about vegans. In the 2018 review,
+      one study had 48 vegetarians and two vegans. Another had 31 and five. The two groups eat
+      differently, and vegans get more iron: about 21 mg a day, against 15 mg for vegetarians. The
+      review did include one study of 75 vegan women, and many of the younger ones had low stores."
+    kind: evidence
+    videos:
+      - id: UGrhaIqlmLA
+        start: 7
+      - id: u640WKiB0zs
+        start: 2729
+    citations:
+      - source: pawlak-2018
+        for: Several of the studies of vegetarians had only a few vegans in them. In the study of vegan
+          women, half of the younger ones had ferritin of 14 µg/L or less.
+        citedBy: added
+        result: confirmed
+        read: full-text
+        checkedOn: 2027-01-01
+      - source: neufingerl-2021
+        for: Average iron intake was 21.0 mg a day in vegans and 15.3 mg in vegetarians.
+        citedBy: added
+        result: confirmed
+        read: full-text
+        checkedOn: 2027-01-01
   - headline: Lower stores are not always worse
     body: A review found no proven harm from lower iron absorption on varied vegetarian diets in richer
       countries. Very high iron stores carry risks of their own, such as type 2 diabetes. It is

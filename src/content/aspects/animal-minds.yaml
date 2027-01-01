@@ -1,4 +1,4 @@
-name: Animal intelligence
+name: Animal intelligence and pain
 group: ethics
 aka:
   - humans are superior
@@ -8,4 +8,10 @@ aka:
   - consciousness
   - animal lovers
   - love animals
-summary: Whether being cleverer gives us the right to eat other animals.
+  - do animals feel pain
+  - animal feelings
+  - suffering
+summary: Whether animals can feel, and whether being cleverer gives us the right to eat them.
+first:
+  - animals-feel-pain
+  - more-intelligent

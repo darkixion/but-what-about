@@ -142,7 +142,7 @@ test.each([
   ['family', ['Friends and family']],
   ['pale', ['Overall health']],
   ['skinny', ['Overall health']],
-  ['i love animals', ['Animal intelligence']],
+  ['i love animals', ['Animal intelligence and pain']],
   ['antibiotics', ['Antibiotics, hormones and germs']],
   ['factory farming', ['Humane farming']],
   ['avocado', ['Almonds and avocados']],
@@ -159,9 +159,52 @@ test.each([
   ['coq10', ['Overall health']],
   ['countryside', ['Grass-fed and regenerative farming']],
   ['gums', ['Overall health']],
+  ['selenium', ['Selenium']],
+  ["i don't care", []],
+  ['facing', []],
+  ['libido', ['Fertility']],
+  ['heartburn', ['Gut health']],
+  ['legal', ['Personal choice and morality']],
+  ['allergies', ['Other causes and extreme cases']],
+  ['do animals feel pain', ['Animal intelligence and pain']],
 ])('on the full catalogue, "%s" suggests only topics that fit', (query, expected) => {
   const topics = searchAll(query).filter(({ kind }) => kind === 'aspect');
   expect(topics.map(({ title }) => title)).toEqual(expected);
+});
+
+test.each([
+  ["there isn't much iron in vegan food", "There isn't much iron in vegan food"],
+  ['is there enough iron in plants', "There isn't much iron in vegan food"],
+  ['haem iron', 'You need haem (heme) iron from meat'],
+  ["iron from plants isn't absorbed", 'Plant iron is barely absorbed'],
+  ['low ferritin', 'Vegans end up anaemic'],
+  ["I don't want to take supplements", "Supplements aren't as good as real food"],
+  ["you don't need fiber", "You don't need fibre"],
+  ['blood type o', "I'm blood type O, so I need meat"],
+  ['acid reflux', 'A vegan diet gives you acid reflux'],
+  ['is oat milk full of sugar', 'Plant milk is full of sugar and additives'],
+  ['erectile dysfunction', 'A vegan diet kills your sex drive'],
+  ['body odor', 'Vegans smell'],
+  ['forward facing eyes', "Our eyes face forward because we're predators"],
+  ["animals don't feel pain", "Farm animals don't feel pain like we do"],
+  ["fish don't feel pain", "Fish don't feel pain"],
+  ['plants feel pain', 'Plants feel pain too'],
+  ['not everyone can be vegan', 'Not everyone can be vegan'],
+  ['soy allergy', 'Not everyone can be vegan'],
+  ['eating meat is legal', 'Eating meat is legal, and everyone does it'],
+  ['people will always eat meat', 'Eating meat is legal, and everyone does it'],
+  ["I just don't care", "I just don't care"],
+  ['smart people eat meat', 'Plenty of clever people eat meat'],
+  ['veganism is a cult', 'Vegans attack anyone who quits, like a cult'],
+  ['ex vegan', "Most vegans quit, so the diet doesn't work"],
+  ['ethical omnivore', 'I only buy high-welfare meat'],
+  ['humane meat', 'I only buy high-welfare meat'],
+  ['animals would eat me', "Lions eat meat, so why shouldn't I?"],
+  ['bigger problems in the world', 'Human problems should come first'],
+  ['oil', 'Vegan food is full of toxic seed oils'],
+])('on the full catalogue, "%s" puts the right answer first', (query, expected) => {
+  const answers = searchAll(query).filter(({ kind }) => kind === 'argument');
+  expect(answers[0]?.title).toBe(expected);
 });
 
 test('one word puts the whole topic above a single answer', () => {
@@ -230,7 +273,7 @@ test.each([
   ['veganism is extreme', 'Veganism is extreme'],
   ['make meat illegal', 'Vegans want to ban meat'],
   ['bill gates', 'Veganism is a plot by the elites'],
-  ['is veganism a cult', 'Veganism is a plot by the elites'],
+  ['is veganism a cult', 'Vegans attack anyone who quits, like a cult'],
   ['eat bugs', 'We should eat insects instead'],
   ['halal', 'Halal and kosher slaughter is painless'],
   ['humane slaughter', 'I only buy high-welfare meat'],

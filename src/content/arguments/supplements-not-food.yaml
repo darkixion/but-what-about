@@ -1,0 +1,88 @@
+claim: Supplements aren't as good as real food
+aka:
+  - supplements are unnatural
+  - I don't want to take supplements
+  - I don't want to take pills
+  - I don't like taking tablets
+  - food is better than supplements
+  - a healthy diet shouldn't need supplements
+  - vegans live on supplements
+  - vegans need loads of supplements
+  - supplements don't work
+  - are supplements reliable
+  - synthetic vitamins
+  - vitamin pills
+  - multivitamin
+  - multivitamins
+aspects:
+  - overall-health
+  - vitamin-b12
+shortAnswer: Food should do most of the work on any diet. But vegans who take B12 can have the same
+  levels as people who eat meat, and no animal dies for a tablet. What counts is what reaches your
+  body.
+truePart:
+  kind: evidence
+  text: Pills can't make up for a poor diet. A review of 84 studies found that vitamins and minerals
+    did little or nothing to prevent heart disease, cancer or death in healthy people who weren't
+    short of anything. Beta carotene pills even raised the risk of lung cancer.
+  citations:
+    - source: oconnor-2022
+      for: Vitamin and mineral supplements were associated with little or no benefit in preventing cancer,
+        cardiovascular disease and death. Beta carotene was associated with more lung cancer.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      note: There was a small drop in cancer with multivitamins. The extra lung cancer was in people
+        already at high risk of it.
+      checkedOn: 2027-01-01
+rebuttals:
+  - headline: They do the job that vegans need them for
+    body: In a trial, 40 vegans and vegetarians who were running low on B12 took it under the tongue for
+      12 weeks. Their levels went back to normal, on a small weekly dose as well as a large one. In
+      a German study, 36 vegans had about as much B12 as 36 people who ate meat, and the authors put
+      that down to supplements.
+    kind: evidence
+    videos:
+      - id: 99qzcFPGqVo
+        start: 198
+      - id: 0viag2bFqdM
+        start: 8
+    citations:
+      - source: del-bo-2019
+        for: Both doses of B12 restored adequate blood levels in people with a marginal deficiency.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        checkedOn: 2027-01-01
+      - source: weikert-2020
+        for: B12 status was similarly good in vegans and non-vegans, probably because of supplements.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        checkedOn: 2027-01-01
+  - headline: People who eat meat are told to take them too
+    body: The UK government says that everyone should think about taking vitamin D in autumn and winter.
+      That advice has nothing to do with being vegan. There isn't enough sun then, and it's hard to
+      get enough from food, whatever you eat.
+    kind: evidence
+    videos:
+      - id: 7sEH1LNeasQ
+        start: 1226
+    citations:
+      - source: nhs-vitamin-d
+        for: Everyone should consider taking a daily vitamin D supplement during the autumn and winter.
+        citedBy: added
+        result: confirmed
+        read: page
+        checkedOn: 2027-01-01
+  - headline: Ask what you'd really refuse
+    body: Some people don't say that supplements fail. They just don't like the idea. Danny Ishay asks
+      them to imagine a world where the only meat was human. Almost everyone would take the tablet
+      then. So it can't be the tablet that bothers them so much.
+    kind: reasoning
+    videos:
+      - id: 99qzcFPGqVo
+        start: 231
+      - id: 99qzcFPGqVo
+        start: 359
+    citations: []

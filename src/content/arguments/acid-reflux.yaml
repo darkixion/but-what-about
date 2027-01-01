@@ -1,0 +1,66 @@
+claim: A vegan diet gives you acid reflux
+aka:
+  - acid reflux
+  - heartburn
+  - GERD
+  - GORD
+  - reflux
+  - indigestion
+  - grains cause acid reflux
+  - stomach acid
+  - burning in my chest
+aspects:
+  - gut-health
+shortAnswer: The studies so far point the other way. In an Italian survey, vegans were about half as
+  likely to have reflux disease. In people who get heartburn, plant protein caused less reflux than
+  chicken or cod did.
+truePart:
+  kind: evidence
+  text: Some plant foods can set it off. The NHS lists coffee, tomatoes, chocolate, alcohol and fatty
+    or spicy food, and you can eat all of those on a vegan diet. If you get heartburn on most days,
+    see a GP.
+  citations:
+    - source: nhs-heartburn
+      for: Heartburn can be caused or made worse by coffee, tomatoes, alcohol, chocolate and fatty or
+        spicy foods. See a GP if you have it most days.
+      citedBy: added
+      result: confirmed
+      read: page
+      checkedOn: 2027-01-01
+rebuttals:
+  - headline: Vegans reported less of it
+    body: In the Italian survey, 402 of the 1,077 people were vegan. After allowing for things such as
+      weight and smoking, the vegans had 53% lower odds of reflux disease. A survey like this can't
+      show that the food was the reason.
+    kind: evidence
+    videos:
+      - id: dh3gGUhdzg8
+        start: 163
+      - id: dh3gGUhdzg8
+        start: 260
+    citations:
+      - source: rizzo-2023
+        for: People on a vegan diet had significantly lower odds of reflux disease (odds ratio 0.47).
+        citedBy: video
+        result: confirmed
+        read: full-text
+        note: People joined online and reported their own symptoms. An Italian society for vegetarian
+          nutrition hosted the survey, and one of the authors belongs to it.
+        checkedOn: 2027-01-01
+  - headline: It shows up when you measure the acid
+    body: Doctors fitted 165 people who get heartburn with a probe for 24 hours. Each of them had one
+      meal based on seitan and another based on chicken and cod, with the same number of calories.
+      In the hour after the animal meal, acid came up more often, and people had more symptoms.
+    kind: evidence
+    videos:
+      - id: dh3gGUhdzg8
+        start: 276
+    citations:
+      - source: martinucci-2018
+        for: There were more refluxes, more acid and more symptoms in the first hour after the animal
+          protein meal than after the vegetable protein meal.
+        citedBy: video
+        result: confirmed
+        read: full-text
+        note: The authors call it a pilot study.
+        checkedOn: 2027-01-01

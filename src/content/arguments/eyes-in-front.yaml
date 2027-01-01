@@ -1,0 +1,85 @@
+claim: Our eyes face forward because we're predators
+aka:
+  - forward-facing eyes
+  - forward facing eyes
+  - eyes in front
+  - eyes at the front
+  - predator eyes
+  - binocular vision
+  - eyes in front, born to hunt
+  - depth perception
+  - humans are predators
+aspects:
+  - nature-and-evolution
+shortAnswer: Our distant ancestors may have got them by hunting, but for insects in trees, tens of
+  millions of years ago. Koalas and sloths have forward-facing eyes as well, and they live on
+  leaves.
+truePart:
+  kind: evidence
+  text: There's something in it. A study of 321 kinds of mammal found that those that eat other
+    animals tend to have more forward-facing eyes. Its author thinks that the first primates used
+    them to hunt at night. Other scientists disagree, and say that fruit and flowers mattered more.
+  citations:
+    - source: heesy-2008
+      for: Mammals that eat animals had more convergent eye sockets on average. The author says that this
+        fits with early primates hunting by sight at night.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      checkedOn: 2027-01-01
+    - source: sussman-2013
+      for: Early primates were more likely to have been feeding on fruit and flowers, along with the
+        insects that these attract.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      checkedOn: 2027-01-01
+rebuttals:
+  - headline: The prey would have been insects
+    body: The idea that primates' eyes come from hunting dates from 1974. It was about tiny animals that
+      caught insects on thin branches in the dark. It doesn't say anything about lions, or about
+      people eating beef.
+    kind: evidence
+    videos:
+      - id: Upw1st-wqOg
+        start: 42
+    citations:
+      - source: sussman-2013
+        for: In 1974, Cartmill suggested that the earliest primates were visual predators on slender
+          branches.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        checkedOn: 2027-01-01
+  - headline: They help you to see past leaves
+    body: With two eyes facing forward, you can see through clutter that's narrower than the gap between
+      your eyes. Try looking past a finger held up in front of your face. Researchers found that
+      this fitted well with which mammals have forward-facing eyes. Large animals that live among
+      leaves tend to have them.
+    kind: evidence
+    videos:
+      - id: Upw1st-wqOg
+        start: 456
+      - id: Upw1st-wqOg
+        start: 509
+    citations:
+      - source: changizi-2008
+        for: Mammals in cluttered places see best when their eyes face forward, and the evidence across
+          mammals fits this.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        note: Another scientist has questioned the way this was measured. The study of 321 mammals found no
+          link with living in trees.
+        checkedOn: 2027-01-01
+  - headline: The rule has plenty of exceptions
+    body: Koalas, sloths and tree kangaroos all have eyes at the front and live mostly on leaves.
+      Dolphins and sharks have theirs at the sides and hunt very well. You can't tell what an animal
+      should eat by looking at its face.
+    kind: reasoning
+    videos:
+      - id: Upw1st-wqOg
+        start: 534
+      - id: Upw1st-wqOg
+        start: 574
+    citations: []

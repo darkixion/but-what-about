@@ -1,0 +1,105 @@
+claim: Farm animals don't feel pain like we do
+aka:
+  - animals don't feel pain
+  - do animals feel pain
+  - animals can't feel pain
+  - cows don't feel pain
+  - pigs don't feel pain
+  - chickens don't feel pain
+  - animals don't suffer
+  - animals can't suffer
+  - you can't prove that animals suffer
+  - you can't measure suffering
+  - animals aren't conscious
+  - animals aren't sentient
+  - animals aren't aware
+  - animals don't have feelings
+  - animal emotions
+  - it's just instinct
+aspects:
+  - animal-minds
+shortAnswer: They do feel it. Leading scientists say that there's strong evidence of conscious
+  experience in mammals and birds. Lame chickens will even choose food with a painkiller in it.
+  Whether their pain is exactly like ours doesn't change much.
+truePart:
+  kind: evidence
+  text: Nobody can know just what pain is like for a pig, and science can't offer proof. For fish and
+    insects, the scientists are more careful. They say that it's a realistic possibility that those
+    animals have experiences too.
+  citations:
+    - source: ny-declaration-background
+      for: There are many lines of evidence pointing the same way for mammals and birds, but it would be
+        inappropriate to talk about proof.
+      citedBy: added
+      result: confirmed
+      read: page
+      checkedOn: 2027-01-01
+    - source: ny-declaration-2024
+      for: There is at least a realistic possibility of conscious experience in all vertebrates, including
+        fishes, and in insects and many other invertebrates.
+      citedBy: added
+      result: confirmed
+      read: page
+      checkedOn: 2027-01-01
+rebuttals:
+  - headline: They act as we do when we're hurt
+    body: Ed Winters points out that other animals have brain areas for pain much like ours. When
+      they're hurt, they cry out, cower, breathe faster and stop eating. In one experiment, lame and
+      healthy chickens were taught to tell two feeds apart, one of them with a painkiller in it.
+      Lame birds ate more of the drugged feed. The lamer they were, the more of it they chose, and
+      they walked better.
+    kind: evidence
+    videos:
+      - id: nIP5Yrqdugc
+        start: 52
+      - id: nIP5Yrqdugc
+        start: 64
+    citations:
+      - source: danbury-2000
+        for: Lame chickens chose significantly more of the feed with a painkiller than sound birds did, and
+          more as their lameness got worse.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        checkedOn: 2027-01-01
+  - headline: The law accepts it already
+    body: There are rules on how farm animals are kept and killed because people agree that they can
+      suffer. A UK law from 2022 recognises that all animals with backbones can feel, and so can
+      crabs and octopuses.
+    kind: evidence
+    videos:
+      - id: nIP5Yrqdugc
+        start: 28
+      - id: nIP5Yrqdugc
+        start: 45
+    citations:
+      - source: sentience-act-2022
+        for: The Act covers vertebrates other than humans, cephalopods such as octopuses, and decapods such
+          as crabs.
+        citedBy: added
+        result: confirmed
+        read: page
+        note: The Act makes ministers consider animals' welfare in policy. It doesn't give animals rights.
+        checkedOn: 2027-01-01
+  - headline: You can't measure a person's pain either
+    body: If a friend breaks an arm, you can't feel it or put a number on it. You believe that it hurts
+      because of how they look and sound. Ed Winters says that we can judge an animal's pain in the
+      same way.
+    kind: reasoning
+    videos:
+      - id: O200gCIoNvE
+        start: 582
+      - id: O200gCIoNvE
+        start: 597
+    citations: []
+  - headline: It could even be worse for them
+    body: You know that a broken leg will heal and that help is on its way. A frightened animal doesn't
+      know that the pain will ever stop. Theirs might be less than ours, the same or more. Whichever
+      it is, that's a good reason not to cause it.
+    kind: reasoning
+    videos:
+      - id: nIP5Yrqdugc
+        start: 118
+      - id: nIP5Yrqdugc
+        start: 148
+    citations: []

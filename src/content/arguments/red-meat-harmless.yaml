@@ -7,6 +7,9 @@ aka:
   - only processed meat is bad
   - carnivore diet
   - nutrient dense
+  - red meat and cancer
+  - diet surveys are unreliable
+  - food surveys
 aspects:
   - red-meat
   - cholesterol
@@ -74,3 +77,24 @@ rebuttals:
         result: confirmed
         read: page
         checkedOn: 2026-12-29
+  - headline: Better measurements made the risk look bigger
+    body: People forget what they've eaten, so it's fair to ask whether food surveys can be trusted. A
+      study of 478,000 Europeans checked. Each extra 100 g a day of red and processed meat went with
+      a 25% higher risk of bowel cancer. When the researchers corrected for mistakes in the surveys,
+      using a closer look at 37,000 of the people, it went up to 55%.
+    kind: evidence
+    videos:
+      - id: oI-eQfC_TGM
+        start: 132
+      - id: oI-eQfC_TGM
+        start: 158
+    citations:
+      - source: norat-2005
+        for: The risk per 100 g rose from 25% to 55% after correcting for measurement error.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        note: This is for red and processed meat together. For a 50-year-old, the chance of getting bowel
+          cancer within 10 years was 1.71% in the group that ate the most and 1.28% in the group
+          that ate the least.
+        checkedOn: 2027-01-01

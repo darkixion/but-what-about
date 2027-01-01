@@ -1,0 +1,83 @@
+claim: You don't need fibre
+aka:
+  - fibre isn't essential
+  - you don't need fiber
+  - fiber is not essential
+  - fibre is useless
+  - fibre is bad for you
+  - fibre causes inflammation
+  - no fibre on the carnivore diet
+  - fibre and constipation
+  - roughage
+  - whole grains
+  - wholegrains
+  - how much fibre
+  - fibre
+aspects:
+  - gut-health
+  - carnivore-diet
+shortAnswer: You can survive without it. But across 64 studies, people who ate the most fibre were
+  23% less likely to die while the studies ran than people who ate the least. Meat, eggs and milk
+  have none.
+truePart:
+  kind: evidence
+  text: Nobody gets a deficiency disease from going without fibre, as they would without vitamin C.
+    Most of the evidence comes from following what people eat for years, which can't prove cause. A
+    large review rated that evidence as moderate.
+  citations:
+    - source: reynolds-2019
+      for: The certainty of the evidence linking dietary fibre with critical outcomes was graded as
+        moderate.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      checkedOn: 2027-01-01
+rebuttals:
+  - headline: More fibre goes with a longer life
+    body: The 64 studies covered 3.5 million people. Those who ate the most fibre were also 26% less
+      likely to die of heart and circulatory disease, and 22% less likely to die of cancer. It isn't
+      only a matter of healthy people eating better. In trials, people given more fibre ended up
+      with lower weight, blood pressure and cholesterol.
+    kind: evidence
+    videos:
+      - id: tOzVJ652jvg
+        start: 0
+      - id: tOzVJ652jvg
+        start: 8
+    citations:
+      - source: ramezani-2024
+        for: Higher fibre intake went with a 23% lower risk of death from any cause, 26% from cardiovascular
+          disease and 22% from cancer, in 64 studies of 3,512,828 people.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        checkedOn: 2027-01-01
+      - source: reynolds-2019
+        for: Trials showed lower body weight, blood pressure and cholesterol with higher fibre intakes.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        checkedOn: 2027-01-01
+  - headline: It comes from plants, and most people are short of it
+    body: Dr Matthew Nagra points out that eating a lot of fibre mostly means eating a lot of whole
+      plant foods. The NHS says to aim for 30 g a day, and most adults in the UK get about 20 g. In
+      a German study, vegans ate about 37 g a day, and people who ate meat had 24 g.
+    kind: evidence
+    videos:
+      - id: tOzVJ652jvg
+        start: 22
+      - id: tOzVJ652jvg
+        start: 37
+    citations:
+      - source: nhs-fibre
+        for: Adults are advised to eat 30 g of fibre a day, and most eat about 20 g.
+        citedBy: added
+        result: confirmed
+        read: page
+        checkedOn: 2027-01-01
+      - source: klein-2023
+        for: Median fibre intake was 36.8 g a day in vegans and 24.4 g in omnivores.
+        citedBy: added
+        result: confirmed
+        read: full-text
+        checkedOn: 2027-01-01

@@ -1,0 +1,76 @@
+claim: I'm blood type O, so I need meat
+aka:
+  - blood type diet
+  - blood type
+  - blood type O
+  - type O needs meat
+  - blood group diet
+  - blood group O
+  - eat right for your type
+  - type A should be vegetarian
+aspects:
+  - overall-health
+shortAnswer: Your blood type doesn't tell you what to eat. When researchers checked the idea with
+  nearly 1,500 people, it made no difference whether their diet matched their blood type. A review
+  that looked for evidence found none.
+truePart:
+  kind: evidence
+  text: The diets themselves may do some good. In that study, the meaty type O diet went with lower
+    levels of one blood fat. The type A diet, which is mostly plants, went with lower weight, blood
+    pressure and cholesterol. That was true whatever people's blood type was.
+  citations:
+    - source: wang-2014
+      for: People who ate a type A diet had lower BMI, blood pressure, cholesterol and insulin, regardless
+        of their blood group. The type O diet went with lower triglycerides.
+      citedBy: added
+      result: confirmed
+      read: full-text
+      checkedOn: 2027-01-01
+rebuttals:
+  - headline: Matching made no difference
+    body: The University of Toronto study tested 1,455 people's genes to find out their blood type. It
+      then scored how closely their food fitted each of the four blood type diets. People with type
+      O blood got nothing extra from eating like a "type O".
+    kind: evidence
+    videos:
+      - id: DWgVBN5FuAw
+        start: 388
+    citations:
+      - source: wang-2014
+        for: Matching the blood type diets with the corresponding blood group did not change the size of any
+          association.
+        citedBy: video
+        result: confirmed
+        read: full-text
+        note: One author owns shares in a genetic testing company.
+        checkedOn: 2027-01-01
+  - headline: Nobody has found evidence for it
+    body: In 2013, reviewers went through more than 1,400 papers looking for any that showed a health
+      benefit from eating for your blood type. They didn't find one.
+    kind: evidence
+    videos:
+      - id: DWgVBN5FuAw
+        start: 367
+    citations:
+      - source: cusack-2013
+        for: No studies that showed the health effects of ABO blood type diets were identified.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        checkedOn: 2027-01-01
+  - headline: The story behind it doesn't fit
+    body: The diet says that type O is the "caveman" blood type, left over from when people hunted. But
+      we share the A and B blood groups with gibbons and monkeys, and they go back tens of millions
+      of years. They were there long before anybody hunted or farmed.
+    kind: evidence
+    videos:
+      - id: DWgVBN5FuAw
+        start: 141
+    citations:
+      - source: segurel-2012
+        for: The A and B blood groups are shared among distantly related primates and have been maintained
+          for tens of millions of years.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        checkedOn: 2027-01-01

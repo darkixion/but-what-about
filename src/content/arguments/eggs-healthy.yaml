@@ -10,6 +10,9 @@ aka:
   - egg whites
   - FDA says eggs are healthy
   - eggs are the perfect protein
+  - eating cholesterol doesn't raise cholesterol
+  - dietary cholesterol doesn't matter
+  - eggs don't raise cholesterol
 aspects:
   - eggs-and-honey
   - cholesterol
@@ -55,6 +58,27 @@ rebuttals:
         result: confirmed
         read: full-text
         note: The trials were in healthy people, and the number of eggs varied.
+        checkedOn: 2027-01-01
+  - headline: It depends on how much you already eat
+    body: You may have read that eating cholesterol doesn't change the level in your blood. A review of
+      27 closely controlled studies found that the starting point matters. Add some to a diet with
+      none, and blood cholesterol goes up about three times as much as when you add it to a diet
+      with 300 mg a day (about one and a half large eggs). So studies of people who eat a lot of
+      eggs already can miss it.
+    kind: evidence
+    videos:
+      - id: vBtfzd43t8o
+        start: 235
+      - id: vBtfzd43t8o
+        start: 246
+    citations:
+      - source: hopkins-1992
+        for: The change in blood cholesterol depends on both the amount added and the amount in the diet to
+          begin with.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        note: We worked out "three times" from the review's formula. It's for total cholesterol.
         checkedOn: 2027-01-01
   - headline: Some studies do find more heart disease
     body: Researchers followed nearly 30,000 US adults for about 17 years. For each extra half an egg a

@@ -1,0 +1,60 @@
+claim: Vegans smell
+aka:
+  - vegans stink
+  - vegans smell bad
+  - smelly vegans
+  - body odour
+  - body odor
+  - sweat
+  - smell
+  - bad breath
+aspects:
+  - vegan-stereotypes
+shortAnswer: In the one experiment we found, it was the other way round. Women sniffed men's sweat
+  after two weeks with red meat and two weeks without. They rated the meat-free sweat as more
+  pleasant and more attractive.
+truePart:
+  kind: evidence
+  text: It was a small experiment with 17 men, and it tested a diet without red meat, not a vegan one.
+    We haven't found a study of how vegans smell. Beans can also give people more wind, though most
+    get used to them within a couple of months.
+  citations:
+    - source: havlicek-2006
+      for: Seventeen men took part, and each was on a meat or non-meat diet for two weeks at a time.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      checkedOn: 2027-01-01
+    - source: winham-2011
+      for: Reports of more wind fell from about half of people in the first week to about 1 in 15 by week
+        eight.
+      citedBy: added
+      result: confirmed
+      read: full-text
+      note: The two trials were small, with 17 and 29 people.
+      checkedOn: 2027-01-01
+rebuttals:
+  - headline: The sweat test went against meat
+    body: Thirty women smelled pads that the men had worn under their arms. When the men had gone
+      without red meat, their sweat was rated as more attractive, more pleasant and less strong.
+      Even garlic turned out not to be a problem. In later experiments by one of the same
+      researchers, eating plenty of it made men's sweat smell better.
+    kind: evidence
+    videos:
+      - id: 2K0NKx9s-ZA
+        start: 31
+    citations:
+      - source: havlicek-2006
+        for: The odour of men on the non-meat diet was judged significantly more attractive, more pleasant
+          and less intense.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        checkedOn: 2027-01-01
+      - source: fialova-2016
+        for: With more garlic, men's odour was rated as more attractive and less intense.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        note: A smaller amount of garlic made no difference.
+        checkedOn: 2027-01-01

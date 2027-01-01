@@ -1,0 +1,75 @@
+claim: Not everyone can be vegan
+aka:
+  - not everyone can go vegan
+  - some people can't be vegan
+  - I can't be vegan
+  - poor people can't be vegan
+  - developing countries
+  - people in poor countries
+  - food deserts
+  - allergies
+  - food allergies
+  - nut allergy
+  - soya allergy
+  - gluten intolerance
+  - coeliac disease
+  - medical conditions
+  - first world luxury
+  - veganism is a first world problem
+aspects:
+  - other-causes
+shortAnswer: That's true, and nobody should be blamed for it. Veganism is defined as doing what's
+  "possible and practicable". If you have shops nearby and a choice of what to buy, other people's
+  limits aren't yours.
+truePart:
+  kind: evidence
+  text: Some people live where few crops will grow, and some have to eat whatever they're given.
+    Others have several allergies or an illness that rules out a lot of plant foods. For them, being
+    vegan may be very hard or not possible at all.
+  citations:
+    - source: vegan-society-definition
+      for: Veganism seeks to exclude exploitation of and cruelty to animals "as far as is possible and
+        practicable".
+      citedBy: added
+      result: confirmed
+      read: page
+      checkedOn: 2027-01-01
+rebuttals:
+  - headline: It's a question for those of us who can
+    body: Ed Winters says that he wouldn't have this conversation with people who need animals to
+      survive. He has it with students who live near a supermarket. If you can choose, somebody
+      else's lack of choice doesn't make the choice for you.
+    kind: reasoning
+    videos:
+      - id: X6xcH4u_1oU
+        start: 745
+      - id: -k9VTxiYLW4
+        start: 1230
+    citations: []
+  - headline: Poorer countries eat less meat
+    body: It can sound as if meat is what poor people depend on. Across the world, it's closer to the
+      reverse. The richer a country is, the more meat its people tend to eat. Many of the world's
+      cheapest meals are already rice, beans, lentils or maize.
+    kind: evidence
+    videos:
+      - id: q7t53XAiHPg
+        start: 293
+      - id: q7t53XAiHPg
+        start: 420
+    citations:
+      - source: owid-meat-production
+        for: The richer a country is, the more meat the average person typically eats.
+        citedBy: added
+        result: confirmed
+        read: page
+        checkedOn: 2027-01-01
+  - headline: An allergy makes it harder
+    body: Danny Ishay knows vegans who can't eat soya and vegans who can't eat gluten. He admits that
+      every allergy adds to the difficulty. There are still peas, beans, lentils, seeds and plenty
+      of grains. If you have more than one allergy or have ever had a bad reaction, talk to a
+      dietitian first.
+    kind: reasoning
+    videos:
+      - id: cOhpUmxf5WU
+        start: 12
+    citations: []

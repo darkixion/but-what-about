@@ -12,8 +12,9 @@ aka:
   - anemia
   - iron deficiency
   - spinach
-summary: Haem (heme) iron from meat, the iron in plants, and how well the body uses each.
+summary: How much iron is in plants, haem (heme) iron from meat, and how well the body uses each.
 first:
+  - iron-amount
   - need-haem-iron
   - plant-iron-absorption
   - vegans-iron-deficient

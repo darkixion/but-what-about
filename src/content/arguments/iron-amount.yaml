@@ -1,0 +1,102 @@
+claim: There isn't much iron in vegan food
+aka:
+  - vegan food is low in iron
+  - plants don't have enough iron
+  - not enough iron
+  - plants have no iron
+  - where do vegans get iron
+  - iron-rich foods
+  - iron in lentils
+  - iron in spinach
+  - iron in tofu
+  - spinach has no iron
+  - iron intake
+  - vegans need iron tablets
+aspects:
+  - iron
+shortAnswer: Vegans usually eat more iron than meat eaters do. Lentils, beans, nuts, dried fruit and
+  fortified cereals all contain it. The catch is that the body takes in less of it, so vegans need
+  to eat more.
+truePart:
+  kind: evidence
+  text: Eating more iron doesn't always mean having more in store. In a large review, vegans' iron
+    stores were a bit over half those of meat eaters. US guidance says that vegetarians need about
+    1.8 times as much iron, because it's harder to absorb from plants.
+  citations:
+    - source: neufingerl-2021
+      for: Average ferritin was 31.3 µg/L in vegans and 55.5 µg/L in meat eaters. The dietary requirement
+        for iron is put at 1.8 times higher for vegetarians and vegans.
+      citedBy: added
+      result: confirmed
+      read: full-text
+      checkedOn: 2027-01-01
+rebuttals:
+  - headline: Vegans eat more of it
+    body: A review brought together 38 studies that had measured how much iron people eat. Vegans
+      averaged 21 mg a day, vegetarians 15 mg and meat eaters 14 mg. It made no difference whether
+      supplements were counted.
+    kind: evidence
+    videos:
+      - id: cGn-kVSdToU
+        start: 612
+      - id: cGn-kVSdToU
+        start: 638
+    citations:
+      - source: neufingerl-2021
+        for: Average iron intake was 21.0 mg a day in vegans, 15.3 in vegetarians and 13.9 in meat eaters.
+        citedBy: added
+        result: confirmed
+        read: full-text
+        note: Both authors worked for Unilever, which sells fortified and plant-based foods.
+        checkedOn: 2027-01-01
+  - headline: It's in everyday food
+    body: The NHS list of good sources includes kidney beans, chickpeas, edamame beans, nuts, dried
+      apricots and fortified breakfast cereals. Calorie for calorie, cooked lentils have more than
+      twice as much iron as sirloin steak.
+    kind: evidence
+    videos:
+      - id: RRNAmVaZrFc
+        start: 453
+      - id: S3gjhMCukVM
+        start: 22
+    citations:
+      - source: nhs-iron
+        for: Good sources of iron include beans such as kidney beans, edamame and chickpeas, nuts, dried
+          fruit and fortified breakfast cereals, as well as liver and red meat.
+        citedBy: added
+        result: confirmed
+        read: page
+        checkedOn: 2027-01-01
+      - source: vrg-iron
+        for: Cooked lentils have 2.9 mg of iron per 100 calories, against 1.1 mg in sirloin steak.
+        citedBy: added
+        result: confirmed
+        read: page
+        note: The figures come from the US Department of Agriculture's food tables. The group that published
+          them promotes vegetarian food.
+        checkedOn: 2027-01-01
+  - headline: You can get more out of it
+    body: If your iron is low, eat more of the foods that contain it, just as anyone would. Have
+      something with vitamin C at the same meal, such as peppers or orange juice, and leave tea and
+      coffee until later. If you have heavy periods, ask your GP whether you need a supplement.
+    kind: evidence
+    videos:
+      - id: RRNAmVaZrFc
+        start: 437
+      - id: RRNAmVaZrFc
+        start: 460
+    citations:
+      - source: bda-iron
+        for: Vegans and vegetarians should eat vitamin C with meals and avoid tea or coffee during them, to
+          help iron absorption.
+        citedBy: added
+        result: confirmed
+        read: page
+        checkedOn: 2027-01-01
+      - source: nhs-iron
+        for: Women with heavy periods are at higher risk of iron deficiency anaemia and may need
+          supplements.
+        citedBy: added
+        result: confirmed
+        read: page
+        checkedOn: 2027-01-01

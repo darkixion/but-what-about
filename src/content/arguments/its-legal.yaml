@@ -1,0 +1,65 @@
+claim: Eating meat is legal, and everyone does it
+aka:
+  - eating meat is legal
+  - it's legal to eat meat
+  - it's not illegal
+  - legal
+  - most people eat meat
+  - everyone eats meat
+  - everybody does it
+  - the majority eat meat
+  - people will always eat meat
+  - there will always be people who eat meat
+  - eating meat is normal
+  - it's normal
+  - libertarian
+  - majority rule
+aspects:
+  - choice-and-morality
+shortAnswer: The law tells you what's allowed, and habit tells you what's common. Neither tells you
+  what's right, and both change. Farmers across Europe could keep hens in bare wire cages until
+  2012.
+truePart:
+  kind: reasoning
+  text: It is legal, and most people see nothing wrong with it. You aren't a criminal for buying a
+    burger. Some people will probably go on eating meat whatever anybody says.
+  citations: []
+rebuttals:
+  - headline: It was wrong before it was illegal
+    body: Kicking a dog isn't wrong because there's a law against it. There's a law against it because
+      it's wrong. Ed Winters says that the dog was hurt just as much before the law was passed. An
+      animal in a slaughterhouse is in the same position now.
+    kind: reasoning
+    videos:
+      - id: O200gCIoNvE
+        start: 429
+      - id: O200gCIoNvE
+        start: 444
+    citations: []
+  - headline: The law on animals keeps changing
+    body: Battery cages gave each hen less space than a sheet of A4 paper. They were legal across Europe
+      until 2012, and then they were banned. Hens can still be kept in larger cages, and that may
+      change too. The hens were suffering all along.
+    kind: evidence
+    videos:
+      - id: 7sEH1LNeasQ
+        start: 451
+    citations:
+      - source: rspca-hens
+        for: Battery cages gave each hen less space than an A4 sheet and were banned throughout Europe in
+          2012. Larger "enriched" cages replaced them.
+        citedBy: added
+        result: confirmed
+        read: page
+        checkedOn: 2027-01-01
+  - headline: Counting heads doesn't settle it
+    body: Most people have been wrong before, about all sorts of things. There will always be people who
+      drop litter as well, and that's no reason for you to do it. What other people do is up to
+      them, and what you buy is up to you.
+    kind: reasoning
+    videos:
+      - id: X6xcH4u_1oU
+        start: 508
+      - id: X6xcH4u_1oU
+        start: 534
+    citations: []

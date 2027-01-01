@@ -1,0 +1,53 @@
+claim: Plenty of clever people eat meat
+aka:
+  - smart people eat meat
+  - intelligent people eat meat
+  - scientists eat meat
+  - philosophers eat meat
+  - experts eat meat
+  - famous people eat meat
+  - clever people would be vegan
+  - if it was wrong clever people would be vegan
+  - philosophers
+aspects:
+  - choice-and-morality
+shortAnswer: They do, and they like their dinner as much as anyone. People who think about right and
+  wrong for a living are split. In a 2020 survey, at least 40% of philosophers leaned towards saying
+  that eating animals is wrong.
+truePart:
+  kind: evidence
+  text: Thoughtful people do disagree about this. In the same survey, 48% of philosophers leaned
+    towards saying that it's fine to eat both animals and things such as eggs and milk. That's more
+    than chose any other answer.
+  citations:
+    - source: philpapers-2020
+      for: 48% of philosophers accepted or leaned towards eating animals and animal products being
+        permissible. Counting only people who gave a single answer, 24% chose vegetarianism and
+        16.5% chose veganism.
+      citedBy: added
+      result: confirmed
+      read: page
+      note: 1,764 philosophers answered. They could choose more than one answer.
+      checkedOn: 2027-01-01
+rebuttals:
+  - headline: Being clever doesn't cancel out a habit
+    body: Danny Ishay remembers making silly excuses himself, because he felt guilty. He says that
+      clever people get attached to certain foods like everyone else, and that this can cloud their
+      thinking. Someone can be brilliant at physics and still not have looked hard at their lunch.
+    kind: reasoning
+    videos:
+      - id: BTP36z7Cot4
+        start: 414
+      - id: BTP36z7Cot4
+        start: 555
+    citations: []
+  - headline: This is a hard argument to lose
+    body: Imagine two debates. If you lose the first, you change your mind and carry on as before. If
+      you lose the second, you have to change what you eat, what you wear and where you go for
+      dinner. Danny Ishay thinks that this is why people who argue well about everything else can
+      argue badly about meat.
+    kind: reasoning
+    videos:
+      - id: BTP36z7Cot4
+        start: 627
+    citations: []

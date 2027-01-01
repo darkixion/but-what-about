@@ -7,6 +7,11 @@ aka:
   - lab meat is a tumour
   - lab-grown meat is unsafe
   - franken-meat
+  - lab-grown meat isn't natural
+  - lab-grown meat is unnatural
+  - lab-grown meat is disgusting
+  - meat shouldn't be grown in a lab
+  - lab meat
 aspects:
   - meat-alternatives
 shortAnswer: Some of it comes from cells that can keep dividing, but that alone doesn't make them
@@ -60,3 +65,15 @@ rebuttals:
         note: It also noted that ordinary meat can contain tiny tumours, with no reported case of harm like
           this.
         checkedOn: 2026-12-30
+  - headline: Farmed meat isn't natural either
+    body: Some people say that they want meat that comes from the earth, not from a laboratory. Danny
+      Ishay points out that many farmed animals come from artificial insemination and from
+      generations of breeding for size. If being natural is the test, a supermarket chicken doesn't
+      pass it.
+    kind: reasoning
+    videos:
+      - id: UAavkmng830
+        start: 168
+      - id: UAavkmng830
+        start: 175
+    citations: []

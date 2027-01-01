@@ -9,6 +9,10 @@ aka:
   - that's how nature works
   - nature is cruel
   - eating meat is natural
+  - animals would eat me
+  - they'd eat me if they could
+  - a lion would eat me
+  - animals would eat us
 aspects:
   - nature-and-evolution
 shortAnswer: Lions have no choice, and they can't weigh up right and wrong. Most of us can do both.
@@ -65,4 +69,14 @@ rebuttals:
         start: 320
       - id: xOpg4cT8yZM
         start: 158
+    citations: []
+  - headline: The animals on your plate weren't hunting you
+    body: Some people say that an animal would eat them if it had the chance. Cows, sheep and chickens
+      wouldn't. Even if they would, Danny Ishay asks why that would make it right to breed them and
+      have them killed miles away from you. Nobody suggests that we should farm tigers because
+      tigers eat people.
+    kind: reasoning
+    videos:
+      - id: X6xcH4u_1oU
+        start: 766
     citations: []

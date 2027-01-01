@@ -1,0 +1,63 @@
+claim: Vegans don't get enough selenium
+aka:
+  - selenium deficiency
+  - low selenium
+  - selenium in soil
+  - where do vegans get selenium
+  - meat has selenium
+  - selenium supplements
+aspects:
+  - selenium
+shortAnswer: Some don't. In a German study, 40% of the vegans had low levels. It's easy to put right
+  with a supplement that includes selenium, and a couple of Brazil nuts a day may be enough.
+truePart:
+  kind: evidence
+  text: This one deserves attention. In that study, a third of the vegetarians were low as well, but
+    hardly any of the meat eaters were. Plants get selenium from the soil, and UK and European soil
+    has little. The NHS lists it as harder to get on a vegan diet.
+  citations:
+    - source: klein-2023
+      for: Selenium was below the reference range in 40% of vegans, 33% of vegetarians and 2.5% of
+        omnivores.
+      citedBy: added
+      result: confirmed
+      read: full-text
+      note: The study had 172 people in it. "Low" means under 50 µg/L in the blood.
+      checkedOn: 2027-01-01
+    - source: vegan-society-selenium
+      for: Soil selenium tends to be low in the UK and Europe.
+      citedBy: added
+      result: confirmed
+      read: page
+      checkedOn: 2027-01-01
+    - source: nhs-vegan-diet
+      for: Selenium is listed among the nutrients that are more difficult to get on a vegan diet.
+      citedBy: added
+      result: confirmed
+      read: page
+      checkedOn: 2027-01-01
+rebuttals:
+  - headline: A couple of Brazil nuts can cover it
+    body: Danny Ishay's answer is one Brazil nut. The Vegan Society says that two or three a day may be
+      enough for an adult. Nuts vary a lot and eating too many can be harmful, so it thinks that a
+      supplement is the more reliable choice. The NHS says not to take more than 350 micrograms a
+      day from supplements. Too much can make your hair and nails fall out.
+    kind: evidence
+    videos:
+      - id: S3gjhMCukVM
+        start: 40
+    citations:
+      - source: vegan-society-selenium
+        for: Two or three Brazil nuts a day may be enough for adults, but a supplement is arguably the
+          safest and most reliable option.
+        citedBy: added
+        result: confirmed
+        read: page
+        checkedOn: 2027-01-01
+      - source: nhs-other-minerals
+        for: Adults need 60 to 75 micrograms of selenium a day. 350 micrograms or less a day from
+          supplements is unlikely to cause harm, and too much can lead to loss of hair and nails.
+        citedBy: added
+        result: confirmed
+        read: page
+        checkedOn: 2027-01-01

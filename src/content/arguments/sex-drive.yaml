@@ -1,0 +1,63 @@
+claim: A vegan diet kills your sex drive
+aka:
+  - libido
+  - low libido
+  - sex drive
+  - sex
+  - erectile dysfunction
+  - impotence
+  - erections
+  - erection problems
+  - vegans are bad in bed
+  - soya kills your sex drive
+aspects:
+  - fertility
+shortAnswer: We found no study that shows it. In one that followed nearly 22,000 men, those in their
+  sixties who ate the most healthy plant food and the least animal food were 18% less likely to get
+  erectile dysfunction.
+truePart:
+  kind: evidence
+  text: That study scored how much plant food men ate. It wasn't about vegans, and it covered
+    erections and not desire. Men under 60 who ate little animal food but plenty of sweets, sugary
+    drinks and white bread were 27% more likely to have problems.
+  citations:
+    - source: yang-2022
+      for: An unhealthy plant-based diet went with 27% more erectile dysfunction in men under 60.
+      citedBy: video
+      result: confirmed
+      read: full-text
+      checkedOn: 2027-01-01
+rebuttals:
+  - headline: Healthy plant food went with fewer problems
+    body: The men answered questions about their food and their health for about 12 years. Men who ate
+      more meat were more likely to get erectile dysfunction, and men who ate more fruit and beans
+      were less likely to. The link was clearest in men in their sixties.
+    kind: evidence
+    videos:
+      - id: PWwev0Yw3T0
+        start: 0
+      - id: PWwev0Yw3T0
+        start: 38
+    citations:
+      - source: yang-2022
+        for: Men aged 60 to 70 who scored highest for a healthy plant-based diet had an 18% lower risk.
+          Fruit and legumes went with a lower risk and meat with a higher one.
+        citedBy: video
+        result: confirmed
+        read: full-text
+        note: Links like these can't prove cause. The men reported their own diets and symptoms.
+        checkedOn: 2027-01-01
+  - headline: Vegan men don't have less testosterone
+    body: Researchers measured the hormones of 233 vegan men and 226 men who ate meat. The vegans had
+      more testosterone in total, and the amount that's free for the body to use was the same.
+    kind: evidence
+    videos:
+      - id: 5_UdM0RedwI
+        start: 314
+    citations:
+      - source: allen-2000
+        for: Vegan men had higher total testosterone and no difference in free testosterone.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        checkedOn: 2027-01-01

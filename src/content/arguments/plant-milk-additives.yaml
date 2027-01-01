@@ -1,0 +1,98 @@
+claim: Plant milk is full of sugar and additives
+aka:
+  - plant milk is full of oil
+  - plant milk is ultra-processed
+  - oat milk is full of sugar
+  - sugar in oat milk
+  - sugar in plant milk
+  - oat milk seed oil
+  - rapeseed oil in oat milk
+  - oil in oat milk
+  - additives in plant milk
+  - gums
+  - emulsifiers
+  - carrageenan
+  - gellan gum
+  - oat milk spikes blood sugar
+  - barista oat milk
+  - is plant milk healthy
+aspects:
+  - dairy
+shortAnswer: Most of it has less sugar than cow's milk. In UK supermarkets, typical almond and soya
+  milks had about a tenth as much. The oil is a small amount of mostly unsaturated fat, and the
+  added calcium is useful.
+truePart:
+  kind: evidence
+  text: Plant milks do vary. Some are sweetened, and typical oat milk had nearly as much sugar as
+    cow's milk. The sugar that's naturally in cow's milk isn't a kind that the NHS says to cut down
+    on. Apart from soya, most plant milks have little protein.
+  citations:
+    - source: glover-2024
+      for: Typical oat milk had 4 g of sugars per 100 ml and dairy milk had 4.8 g. Protein was
+        significantly lower in all the plant milks except soya.
+      citedBy: added
+      result: confirmed
+      read: full-text
+      checkedOn: 2027-01-01
+    - source: nhs-sugar
+      for: Sugar found naturally in milk does not count as free sugars, and there is no need to cut down
+        on it.
+      citedBy: added
+      result: confirmed
+      read: page
+      checkedOn: 2027-01-01
+rebuttals:
+  - headline: Compare the labels
+    body: Researchers checked 64 milks in UK supermarkets in 2021. Cow's milk had 4.8 g of sugar in 100
+      ml. Typical almond and soya milks had 0.5 g, and coconut 1.9 g. If sugar worries you, choose
+      one that says "unsweetened".
+    kind: evidence
+    videos:
+      - id: VPUvtPISyb4
+        start: 8
+      - id: VPUvtPISyb4
+        start: 71
+    citations:
+      - source: glover-2024
+        for: Median sugars per 100 ml were 4.8 g in dairy milk, 0.5 g in almond and soya, 1.9 g in coconut
+          and 4 g in oat.
+        citedBy: added
+        result: confirmed
+        read: full-text
+        checkedOn: 2027-01-01
+  - headline: The oil is there for the texture
+    body: Some plant milks have a little rapeseed or sunflower oil in them, which makes them creamier.
+      That doesn't make them fatty. Typical oat milk had less fat than typical cow's milk, and only
+      a fifth as much saturated fat. Dr Matthew Nagra says that there's too little oil to affect
+      your health much either way.
+    kind: evidence
+    videos:
+      - id: VPUvtPISyb4
+        start: 24
+      - id: VPUvtPISyb4
+        start: 31
+    citations:
+      - source: glover-2024
+        for: Median fat per 100 ml was 1.5 g in oat milk and 1.7 g in dairy milk. Saturated fat was 0.2 g
+          and 1 g.
+        citedBy: added
+        result: confirmed
+        read: full-text
+        checkedOn: 2027-01-01
+  - headline: The additions are the useful part
+    body: Some people read the vitamins on the label as a list of chemicals. Without them, you'd miss
+      out on the calcium, B12 and iodine that people get from dairy. The NHS says to choose plant
+      milk that's unsweetened and has calcium added.
+    kind: evidence
+    videos:
+      - id: VPUvtPISyb4
+        start: 39
+      - id: VPUvtPISyb4
+        start: 79
+    citations:
+      - source: nhs-dairy-alternatives
+        for: Unsweetened calcium-fortified dairy alternatives can make good alternatives to dairy products.
+        citedBy: added
+        result: confirmed
+        read: page
+        checkedOn: 2027-01-01

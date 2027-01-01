@@ -8,6 +8,14 @@ aka:
   - they had a good life
   - killing animals
   - slaughter
+  - ethical omnivore
+  - ethical meat
+  - conscientious omnivore
+  - I know where my meat comes from
+  - factory farming is the problem
+  - reform the meat industry
+  - better welfare laws
+  - humane meat
 aspects:
   - humane-farming
 shortAnswer: Better welfare is worth having. But the animal is still killed young when it doesn't
@@ -56,4 +64,27 @@ rebuttals:
         start: 0
       - id: VZtqs2hjFs0
         start: 338
+    citations: []
+  - headline: You'd have to ask about every cake
+    body: You may know the farm that your bacon comes from. But what about the eggs in a friend's cake,
+      the milk in an ice cream or the chicken in a takeaway? Mic the Vegan points out that if you
+      kept to your own rule, you'd have to turn down every animal product that you couldn't trace.
+    kind: reasoning
+    videos:
+      - id: RRNAmVaZrFc
+        start: 126
+      - id: RRNAmVaZrFc
+        start: 169
+    citations: []
+  - headline: Ending factory farms would leave the main problem
+    body: Some people say that meat farming needs fixing, not ending, and that you don't cut down a tree
+      because of one bad branch. Danny Ishay's answer is that the killing is the problem, and that
+      happens on the best farms as well. Nobody would accept it for dogs, however well they'd been
+      kept.
+    kind: reasoning
+    videos:
+      - id: AcZ7Krrej-U
+        start: 492
+      - id: AcZ7Krrej-U
+        start: 512
     citations: []
