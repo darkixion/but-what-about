@@ -1,0 +1,63 @@
+claim: Vegans shouldn't have pets
+aka:
+  - can vegans have pets
+  - is it wrong to own pets
+  - is owning a pet vegan
+  - vegans want to ban pets
+  - vegans want to take away pets
+  - pet ownership
+  - owning animals
+  - pets are slaves
+  - keeping pets is exploitation
+  - vegans with dogs
+  - vegans with cats
+aspects:
+  - pets
+shortAnswer: Vegans object to breeding and selling animals, not to looking after one that needs a
+  home. Shelters are full of cats and dogs. Taking one in helps that animal, and it doesn't pay for
+  more to be bred.
+truePart:
+  kind: reasoning
+  text: Vegans don't all agree about this. A pet depends on us for everything, and some vegans think
+    that we should stop breeding them, so that one day there would be none. Ed Winters says that he
+    isn't sure.
+  citations: []
+rebuttals:
+  - headline: The problem is breeding, not caring
+    body: When someone breeds an animal to sell, they put a price on it. Vegans object to that for the
+      same reason that they object to farming. Adopting is different, because the animal already
+      exists and needs somebody.
+    kind: reasoning
+    videos:
+      - id: hrwG1BHdHIk
+        start: 0
+      - id: hrwG1BHdHIk
+        start: 14
+    citations: []
+  - headline: Millions of them need a home
+    body: About 5.8 million cats and dogs went into US shelters and rescues in 2025, and about 597,000
+      were put down. Giving one of them a home does that animal nothing but good.
+    kind: evidence
+    videos:
+      - id: hrwG1BHdHIk
+        start: 20
+    citations:
+      - source: aspca-shelters-2025
+        for: 5.8 million cats and dogs entered US shelters and rescues in 2025, and about 597,000 were
+          euthanised.
+        citedBy: added
+        result: confirmed
+        read: page
+        checkedOn: 2027-01-01
+  - headline: Nobody wants to take your dog away
+    body: Even if all breeding stopped tomorrow, the cats and dogs alive today would need looking after
+      for the rest of their lives. Ed Winters says that a world without pets wouldn't happen in our
+      lifetime, and that the idea makes him sad too. For now, the question is how to treat the
+      animals who are already here.
+    kind: reasoning
+    videos:
+      - id: hrwG1BHdHIk
+        start: 239
+      - id: hrwG1BHdHIk
+        start: 252
+    citations: []

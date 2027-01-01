@@ -1,0 +1,57 @@
+claim: Farm animals get a good deal from us
+aka:
+  - we have a contract with farm animals
+  - contract with animals
+  - mutual benefit
+  - mutually beneficial
+  - symbiosis
+  - symbiotic relationship
+  - symbiotic relationship with animals
+  - we look after them and they feed us
+  - domestication was a partnership
+  - animals are safer on a farm
+  - they're fed and sheltered
+aspects:
+  - farm-animal-lives
+  - humane-farming
+shortAnswer: A deal needs both sides to agree to it, and no animal ever did. They get food and
+  shelter for a while, and then they're killed. Most of us wouldn't sign up for that.
+truePart:
+  kind: reasoning
+  text: Farmed animals don't have to find their own food or watch out for predators. Many farmers do
+    feel that they owe their animals good care in return.
+  citations: []
+rebuttals:
+  - headline: Only one side agreed
+    body: A contract is something that both sides understand and accept. Animals were never asked, and
+      they can't walk away. We decided what we'd give them, what we'd take, and when it would end.
+    kind: reasoning
+    videos:
+      - id: BFnxhhXXt68
+        start: 67
+      - id: BFnxhhXXt68
+        start: 75
+    citations: []
+  - headline: Compare it with rescuing a dog
+    body: If you take in a dog from a shelter, you both do well out of it. The dog gets a home, and you
+      get a friend. Now imagine breeding dogs, sending them to a slaughterhouse at six months old
+      and selling their meat. Ed Winters points out that nobody would say the dogs had benefited
+      from that.
+    kind: reasoning
+    videos:
+      - id: BFnxhhXXt68
+        start: 99
+      - id: BFnxhhXXt68
+        start: 123
+    citations: []
+  - headline: The care lasts as long as the animal is useful
+    body: On a farm, an animal is valued for what it produces. When a hen lays fewer eggs or a cow gives
+      less milk, keeping her costs more than she brings in, so she's killed. That's how the business
+      works, even when the farmer is kind. It isn't how you treat a partner.
+    kind: reasoning
+    videos:
+      - id: BFnxhhXXt68
+        start: 139
+      - id: UMLZevCwXC4
+        start: 633
+    citations: []

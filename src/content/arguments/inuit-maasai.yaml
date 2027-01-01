@@ -1,0 +1,100 @@
+claim: The Inuit and Maasai live on meat and they're healthy
+aka:
+  - Inuit
+  - Inuit diet
+  - Inuit paradox
+  - Eskimo diet
+  - Eskimos eat meat
+  - Maasai
+  - Masai
+  - Maasai diet
+  - tribes that only eat meat
+  - traditional people live on meat
+  - Arctic people eat meat
+aspects:
+  - carnivore-diet
+  - culture-and-religion
+shortAnswer: They eat what their land provides, and it isn't our place to judge them for it. But the
+  evidence doesn't show that meat kept them healthy, and most of us have a shop nearby.
+truePart:
+  kind: evidence
+  text: Studies in the 1960s and 1970s found that Maasai men had low cholesterol and seldom had heart
+    attacks, even though their milk and meat were full of saturated fat. Their genes may help, and
+    they were also very active and often short of food.
+  citations:
+    - source: maasai-review-2025
+      for: Maasai men had an average total cholesterol of 135 mg/dL and historically little heart disease.
+        The review points to genes, activity, food shortages and infections.
+      citedBy: video
+      result: confirmed
+      read: full-text
+      note: Two people in the video are authors of this review. One of them is Dr Nagra.
+      checkedOn: 2027-01-01
+rebuttals:
+  - headline: The Inuit didn't have healthier hearts
+    body: The idea that the Inuit rarely got heart disease spread in the 1970s. In 2003, researchers
+      went through the records from Greenland, Canada and Alaska, and called the evidence for it
+      weak. Deaths from heart disease and strokes together were no lower than in the white
+      populations they were compared with. Deaths from strokes were higher.
+    kind: evidence
+    videos:
+      - id: 6N7Sk1ZRohU
+        start: 95
+      - id: 6N7Sk1ZRohU
+        start: 151
+      - id: 6N7Sk1ZRohU
+        start: 184
+    citations:
+      - source: bjerregaard-2003
+        for: Deaths from all cardiovascular diseases combined were not lower among the Inuit, and deaths
+          from stroke were higher.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        checkedOn: 2027-01-01
+  - headline: The Maasai did have clogged arteries
+    body: In 1972, doctors published the results of examining the bodies of 50 Maasai men. Many had
+      badly clogged arteries, much like older men in the US. It rarely caused a heart attack, but
+      more than half of the men had been killed by fighting or infections. Heart disease usually
+      takes longer than that to show itself.
+    kind: evidence
+    videos:
+      - id: YaPD0U46-LQ
+        start: 128
+      - id: YaPD0U46-LQ
+        start: 139
+    citations:
+      - source: maasai-review-2025
+        for: Autopsies of 50 Maasai men found extensive atherosclerosis. 15 had died in combat and 13 of
+          infections.
+        citedBy: video
+        result: confirmed
+        read: full-text
+        checkedOn: 2027-01-01
+  - headline: Maasai women and children rarely ate meat
+    body: Their main food was milk. A report from 1989 found that women and children ate meat only two
+      to five times a month, and had maize when milk was scarce. That's a long way from living on
+      steak.
+    kind: evidence
+    videos:
+      - id: YaPD0U46-LQ
+        start: 176
+    citations:
+      - source: maasai-review-2025
+        for: Milk was the main food. Women and children typically ate meat two to five times a month, and
+          maize when milk was scarce.
+        citedBy: video
+        result: confirmed
+        read: full-text
+        checkedOn: 2027-01-01
+  - headline: They had fewer choices than we do
+    body: Crops don't grow on Arctic ice, and people who hunt there do it to live. Ed Winters says that
+      this is why veganism comes down to the options each of us has. Someone else's need doesn't
+      give a reason to a person who can buy beans, bread and vegetables down the road.
+    kind: reasoning
+    videos:
+      - id: UWp9qBTz1a8
+        start: 31
+      - id: UWp9qBTz1a8
+        start: 61
+    citations: []

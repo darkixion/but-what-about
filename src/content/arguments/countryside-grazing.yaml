@@ -1,0 +1,97 @@
+claim: The countryside needs grazing animals
+aka:
+  - countryside
+  - the countryside needs grazing
+  - hill farming
+  - hill farms
+  - sheep on the hills
+  - sheep farming
+  - grazing maintains the landscape
+  - what would happen to the countryside
+  - fields would become overgrown
+  - green fields
+  - conservation grazing
+  - moorland
+  - uplands
+  - the Lake District
+  - rewilding
+aspects:
+  - grazing
+  - land-use
+shortAnswer: We're used to bare green hills, but much of that land was once woodland. Sheep help to
+  keep it bare. In a Scottish experiment, land with no farm animals ended up with more kinds of
+  nesting bird.
+truePart:
+  kind: evidence
+  text: Light grazing can help some wildlife. At one site in the Yorkshire Dales, plants and
+    butterflies did better once the sheep had been swapped for a few hardy cattle. Some birds, such
+    as skylarks, prefer grazed land.
+  citations:
+    - source: leeds-cattle-2026
+      for: Plant diversity rose by 41% after 18 years of cattle grazing, and there were almost five times
+        as many butterflies as on land grazed by sheep.
+      citedBy: added
+      result: confirmed
+      read: page
+      checkedOn: 2027-01-01
+    - source: malm-birds-2020
+      for: Skylarks and snipe were only found in the grazed areas. Woodland used to cover most of the
+        British uplands below the tree line.
+      citedBy: added
+      result: confirmed
+      read: page
+      checkedOn: 2027-01-01
+rebuttals:
+  - headline: Birds came back when grazing stopped
+    body: At Glen Finglas in Scotland, researchers left some land ungrazed and compared it with land
+      that had sheep and cattle on it. After about 12 years, the ungrazed land had clearly more
+      kinds of nesting bird, and black grouse were nesting there. Young trees and shrubs had started
+      to grow as well.
+    kind: evidence
+    videos:
+      - id: BFnxhhXXt68
+        start: 766
+      - id: BFnxhhXXt68
+        start: 906
+    citations:
+      - source: malm-birds-2020
+        for: After more than a decade, there were more bird species in the ungrazed areas than in the grazed
+          plots, and shrubs and some young trees had appeared.
+        citedBy: added
+        result: confirmed
+        read: page
+        note: Written by one of the researchers. There was more plant variety in the heavily grazed areas.
+        checkedOn: 2027-01-01
+  - headline: Too many sheep wear the hills out
+    body: The number of sheep in Great Britain rose from nearly 18 million in 1950 to 41 million in
+      1990, and it's still higher than it used to be. On a reserve in the North Pennines, scientists
+      found that some plants grew only, or mostly, where sheep were kept out. It can take up to 60
+      years for those plants to recover.
+    kind: evidence
+    videos:
+      - id: BFnxhhXXt68
+        start: 766
+      - id: OSAz-A7S8ow
+        start: 274
+    citations:
+      - source: leeds-cattle-2026
+        for: Sheep numbers in Great Britain rose from nearly 18 million in 1950 to 41 million in 1990.
+        citedBy: added
+        result: confirmed
+        read: page
+        checkedOn: 2027-01-01
+      - source: liverpool-sheep-2020
+        for: Sheep grazing reduced the variety of upland plants, and recovery could take up to 60 years.
+        citedBy: added
+        result: confirmed
+        read: page
+        checkedOn: 2027-01-01
+  - headline: Nature can do the grazing
+    body: Wild cattle and other animals grazed Britain long before there were farms. Where some grazing
+      helps, wild animals can do it, or a few cattle that nobody sends to slaughter. That's not a
+      reason to breed millions of sheep for their meat.
+    kind: reasoning
+    videos:
+      - id: OSAz-A7S8ow
+        start: 274
+    citations: []

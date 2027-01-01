@@ -1,0 +1,79 @@
+claim: Eat beef instead of chicken, and fewer animals die
+aka:
+  - eat beef not chicken
+  - beef vs chicken
+  - switch from chicken to beef
+  - swap chicken for beef
+  - swap beef for chicken
+  - switch to chicken
+  - chicken is better for the planet
+  - chicken is better for the climate
+  - one cow feeds more people
+  - one cow feeds a lot of people
+  - only eat big animals
+aspects:
+  - making-a-difference
+  - climate
+shortAnswer: If those were the only two choices, it would be a real dilemma. Beef does far more harm
+  to the climate, and chicken kills far more animals. But you don't have to pick one. Beans avoid
+  both problems.
+truePart:
+  kind: evidence
+  text: Chickens do come off worst. About 200 of them have to be killed to get as much meat as there
+    is on one cow, and nearly all of the world's chickens live on factory farms.
+  citations:
+    - source: owid-welfare-tradeoffs
+      for: You need to kill about 200 times as many chickens as cows for the same amount of meat. Nearly
+        all of the world's chickens are factory-farmed.
+      citedBy: added
+      result: confirmed
+      read: page
+      checkedOn: 2027-01-01
+rebuttals:
+  - headline: Whichever one you swap, someone loses
+    body: Some campaigners say to swap chicken for beef, to save animals. Others say to swap beef for
+      chicken, to help the climate, because it cuts the footprint of a meal by about 80%. Each one
+      fixes one problem and makes another worse, so Mic the Vegan says to eat neither. Producing a
+      kilo of beef causes about 60 kg of greenhouse gases. For chicken it's 6 kg, and for peas it's
+      1 kg.
+    kind: evidence
+    videos:
+      - id: KgxIVHye_OU
+        start: 401
+      - id: KgxIVHye_OU
+        start: 447
+    citations:
+      - source: owid-welfare-tradeoffs
+        for: Swapping a beef burger for a chicken one cuts the carbon footprint of the meal by around 80%,
+          but kills more animals.
+        citedBy: added
+        result: confirmed
+        read: page
+        checkedOn: 2027-01-01
+      - source: owid-eat-local
+        for: A kilo of beef causes 60 kg of greenhouse gases, a kilo of poultry 6 kg and a kilo of peas 1
+          kg.
+        citedBy: added
+        result: confirmed
+        read: page
+        checkedOn: 2027-01-01
+  - headline: It can talk people out of going further
+    body: Someone who feels bad about eating animals may be ready to stop. If you tell them that beef is
+      the kind option, they may feel that they've done enough. Mic the Vegan points out that this
+      sort of advice is popular because it lets people carry on much as before.
+    kind: reasoning
+    videos:
+      - id: KgxIVHye_OU
+        start: 76
+      - id: KgxIVHye_OU
+        start: 125
+    citations: []
+  - headline: A cow counts too
+    body: Fewer deaths is better than more. But the cow who is killed doesn't lose any less because
+      chickens were spared. When you could eat something that nobody had to die for, choosing the
+      smaller number still means choosing a death.
+    kind: reasoning
+    videos:
+      - id: KgxIVHye_OU
+        start: 401
+    citations: []

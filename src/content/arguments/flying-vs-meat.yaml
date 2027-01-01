@@ -1,0 +1,84 @@
+claim: Flying and having children are worse for the planet than meat
+aka:
+  - flying is worse than meat
+  - flying
+  - flights
+  - planes
+  - vegans who fly
+  - vegans still fly
+  - cars are worse than cows
+  - driving is worse than meat
+  - having children is worse for the planet
+  - having kids
+  - having a baby
+  - overpopulation
+  - population is the real problem
+aspects:
+  - climate
+  - making-a-difference
+shortAnswer: Some things do save more carbon than giving up meat. But you can do more than one of
+  them. Veganism is about animals anyway, so it doesn't depend on winning that comparison.
+truePart:
+  kind: evidence
+  text: In a 2017 comparison, giving up meat saved 0.8 tonnes of greenhouse gases a year. Skipping one
+    return flight across the Atlantic saved 1.6 tonnes, and living without a car 2.4 tonnes a year.
+    Having one child fewer came out far ahead, at 58.6 tonnes.
+  citations:
+    - source: wynes-2017
+      for: Having one fewer child saved 58.6 tonnes of CO2 equivalent a year, living car-free 2.4,
+        avoiding a transatlantic return flight 1.6 and eating a plant-based diet 0.8.
+      citedBy: video
+      result: confirmed
+      read: page
+      note: The figure for a child includes a share of the emissions of that child's own children,
+        grandchildren and so on.
+      checkedOn: 2027-01-01
+rebuttals:
+  - headline: The same researchers recommend it
+    body: The study didn't set these things against each other. It named a plant-based diet as one of
+      four actions that really make a difference, and said that schoolbooks and governments hardly
+      mention any of them. If you fly less and eat plants as well, you save both amounts.
+    kind: evidence
+    videos:
+      - id: W2X8ikpBZkM
+        start: 35
+      - id: W2X8ikpBZkM
+        start: 543
+    citations:
+      - source: wynes-2017
+        for: The study recommended four high-impact actions, including eating a plant-based diet. Government
+          guides and school textbooks mostly focused on smaller ones.
+        citedBy: video
+        result: confirmed
+        read: page
+        checkedOn: 2027-01-01
+  - headline: That figure was for cutting out meat only
+    body: In the study, "plant-based" meant avoiding meat. People could still have milk, cheese and
+      eggs. Going further saves more. Among 55,504 people in the UK, vegans' food caused about 40%
+      less greenhouse gas than vegetarians' food did.
+    kind: evidence
+    videos:
+      - id: W2X8ikpBZkM
+        start: 201
+    citations:
+      - source: wynes-2017
+        for: A plant-based diet was framed as avoiding all meat.
+        citedBy: video
+        result: confirmed
+        read: page
+        checkedOn: 2027-01-01
+      - source: scarborough-2023
+        for: Vegans' diets caused 2.47 kg of CO2 equivalent a day, and vegetarians' diets 4.16 kg.
+        citedBy: added
+        result: confirmed
+        read: full-text
+        checkedOn: 2027-01-01
+  - headline: Veganism is about the animals
+    body: Ed Winters describes veganism as a moral view about how we treat animals. If flying is worse
+      for the climate, that's a good reason to fly less. It doesn't make any difference to a pig on
+      the way to a slaughterhouse.
+    kind: reasoning
+    videos:
+      - id: Sl5GpxLXnuI
+        start: 63
+    citations: []

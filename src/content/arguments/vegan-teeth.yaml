@@ -1,0 +1,94 @@
+claim: A vegan diet ruins your teeth
+aka:
+  - teeth
+  - bad teeth
+  - vegans have bad teeth
+  - rotten teeth
+  - cavities
+  - tooth decay
+  - tooth erosion
+  - enamel
+  - gum disease
+  - bleeding gums
+  - dentist
+  - dental health
+  - fruit is bad for your teeth
+  - fluoride
+aspects:
+  - overall-health
+shortAnswer: It doesn't have to. In a review of 22 studies, vegans and vegetarians had healthier
+  gums than people who eat meat, but more worn enamel. Going easy on acidic food and using a
+  fluoride toothpaste will help.
+truePart:
+  kind: evidence
+  text: Vegans and vegetarians do have more tooth erosion, which is when acid wears the enamel away.
+    Among people over 60, vegetarians were also more likely to have lost all of their teeth.
+  citations:
+    - source: azzola-2023
+      for: Vegans and vegetarians had more dental erosion. In adults over 60, having no natural teeth was
+        more common in vegetarians.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      checkedOn: 2027-01-01
+rebuttals:
+  - headline: Their gums were healthier
+    body: The same review found that vegans and vegetarians had healthier gums, with less bleeding.
+      Fibre may be part of the reason. In a US survey of 6,052 adults, people who ate the least
+      fibre were more likely to have gum disease than people who ate the most. Among the over-60s,
+      tooth decay was more common in people who ate meat.
+    kind: evidence
+    videos:
+      - id: ieSaIGqFPVQ
+        start: 432
+      - id: ieSaIGqFPVQ
+        start: 568
+    citations:
+      - source: azzola-2023
+        for: Gums bled more in people who ate meat, and overall gum health was better in vegans and
+          vegetarians. Decay was more common in meat eaters over 60.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        checkedOn: 2027-01-01
+      - source: nielsen-fibre-gums-2016
+        for: The quarter of adults who ate the least fibre had 30% higher odds of moderate or severe gum
+          disease than the quarter who ate the most.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        note: The range runs from no difference to 69% higher.
+        checkedOn: 2027-01-01
+  - headline: Acid does the damage, and you can limit it
+    body: Erosion comes from things like fruit juice, smoothies, fizzy drinks and vinegar, whoever is
+      having them. The Oral Health Foundation suggests keeping acidic food and drink to mealtimes,
+      and waiting at least an hour before you brush. Mic the Vegan also suggests drinking smoothies
+      through a straw and rinsing with water afterwards.
+    kind: evidence
+    videos:
+      - id: ieSaIGqFPVQ
+        start: 662
+    citations:
+      - source: ohf-dental-erosion
+        for: Erosion is caused by acid. Keep acidic food and drink to mealtimes, and wait at least an hour
+          before brushing.
+        citedBy: added
+        result: confirmed
+        read: page
+        checkedOn: 2027-01-01
+  - headline: Don't skip the fluoride
+    body: Some vegans choose a toothpaste without fluoride, and Mic the Vegan warns against it. A review
+      of 96 studies found good evidence that fluoride toothpaste prevents tooth decay. Plenty of
+      vegan toothpastes contain it, so check the label.
+    kind: evidence
+    videos:
+      - id: ieSaIGqFPVQ
+        start: 688
+    citations:
+      - source: walsh-2019
+        for: Fluoride toothpaste prevents more tooth decay than toothpaste without fluoride.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        note: The strongest evidence is in children and teenagers.
+        checkedOn: 2027-01-01

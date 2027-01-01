@@ -153,6 +153,9 @@ test.each([
   ['cutting down', ['Making a difference']],
   ['racist', ['Vegan stereotypes']],
   ['makeup', ['Animal testing and medicines']],
+  ['planet', ['Climate']],
+  ['countryside', ['Grass-fed and regenerative farming']],
+  ['gums', ['Overall health']],
 ])('on the full catalogue, "%s" suggests only topics that fit', (query, expected) => {
   const topics = searchAll(query).filter(({ kind }) => kind === 'aspect');
   expect(topics.map(({ title }) => title)).toEqual(expected);
@@ -160,6 +163,19 @@ test.each([
 
 test('one word puts the whole topic above a single answer', () => {
   expect(searchAll('religion')[0]).toMatchObject({ kind: 'aspect', title: 'Culture and religion' });
+});
+
+test.each([
+  ['cars', 'carbs'],
+  ['carbon', 'carbs'],
+  ['plane', 'plants'],
+  ['planes', 'plants'],
+  ['planet', 'plants'],
+  ['flight', 'rights'],
+  ['flights', 'rights'],
+])('on the full catalogue, "%s" is not taken for a misspelling of %s', (query, other) => {
+  const titles = searchAll(query).map(({ title }) => title.toLowerCase());
+  expect(titles.filter((title) => title.includes(other.slice(0, -1)) && !title.includes(query))).toEqual([]);
 });
 
 test.each(['racism', 'racist'])('on the full catalogue, "%s" is not taken for a misspelling of racing', (query) => {
@@ -263,6 +279,33 @@ test.each([
   ['meat in moderation', 'Everything in moderation'],
   ['meat is a luxury', 'Meat is a luxury, like music'],
   ['unnecessary', 'Meat is a luxury, like music'],
+  ['inuit', "The Inuit and Maasai live on meat and they're healthy"],
+  ['maasai diet', "The Inuit and Maasai live on meat and they're healthy"],
+  ['masai', "The Inuit and Maasai live on meat and they're healthy"],
+  ['eskimos eat meat', "The Inuit and Maasai live on meat and they're healthy"],
+  ['indigenous people', 'Veganism ignores indigenous people'],
+  ['teeth', 'A vegan diet ruins your teeth'],
+  ['cavities', 'A vegan diet ruins your teeth'],
+  ['gum disease', 'A vegan diet ruins your teeth'],
+  ['canine teeth', "We have canine teeth, so we're meant to eat meat"],
+  ['feed the world', "There wouldn't be enough food if everyone went vegan"],
+  ['what if everyone went vegan', "There wouldn't be enough food if everyone went vegan"],
+  ['world hunger', "There wouldn't be enough food if everyone went vegan"],
+  ['eat beef not chicken', 'Eat beef instead of chicken, and fewer animals die'],
+  ['beef vs chicken', 'Eat beef instead of chicken, and fewer animals die'],
+  ['vegans shouldnt have pets', "Vegans shouldn't have pets"],
+  ['can vegans have pets', "Vegans shouldn't have pets"],
+  ['buying a puppy', "There's nothing wrong with buying from a good breeder"],
+  ['symbiotic relationship with animals', 'Farm animals get a good deal from us'],
+  ['mutual benefit', 'Farm animals get a good deal from us'],
+  ['veganism is a religion', 'Veganism is a religion'],
+  ['is veganism a religion', 'Veganism is a religion'],
+  ['flying is worse than meat', 'Flying and having children are worse for the planet than meat'],
+  ['having kids', 'Flying and having children are worse for the planet than meat'],
+  ['flights', 'Flying and having children are worse for the planet than meat'],
+  ['countryside needs grazing', 'The countryside needs grazing animals'],
+  ['hill farming', 'The countryside needs grazing animals'],
+  ['sheep on the hills', 'The countryside needs grazing animals'],
 ])('"%s" finds "%s" first', (query, expected) => {
   const [first] = searchAll(query).filter(({ kind }) => kind === 'argument');
   expect(first?.title).toBe(expected);

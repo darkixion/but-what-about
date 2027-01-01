@@ -1,0 +1,85 @@
+claim: There wouldn't be enough food if everyone went vegan
+aka:
+  - feed the world
+  - a vegan diet can't feed the world
+  - what if everyone went vegan
+  - if everyone went vegan
+  - the world can't go vegan
+  - world hunger
+  - starvation
+  - food shortages
+  - food security
+  - not enough land for everyone to be vegan
+  - if the US went vegan
+  - a vegan world would be malnourished
+aspects:
+  - land-use
+shortAnswer: There would be. Researchers tested 500 ways of feeding the world in 2050 without
+  cutting down any more forest. Every vegan one worked. Only 15% of the ones with a rich Western
+  diet did.
+truePart:
+  kind: evidence
+  text: It would take big changes. Countries would have to grow different crops and add nutrients such
+    as B12 to food. A US study also found that some diets with a little meat could feed more people,
+    because they use land that can't grow crops.
+  citations:
+    - source: white-2017
+      for: Without animals or supplements, US farms as they are now wouldn't supply enough of some
+        nutrients, including B12 and calcium.
+      citedBy: video
+      result: confirmed
+      read: full-text
+      checkedOn: 2027-01-01
+    - source: peters-2016
+      for: Some diets with a little meat or dairy could feed more people from US farmland than a vegan
+        diet.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      checkedOn: 2027-01-01
+rebuttals:
+  - headline: Every vegan version worked
+    body: The researchers tried out different diets, harvests and amounts of farmland. All of the vegan
+      combinations produced enough food, and so did 94% of the vegetarian ones. If the whole world
+      ate the way North Americans did in 2000, only 15% did. Growing crops for people takes far less
+      land than growing them for animals first.
+    kind: evidence
+    videos:
+      - id: BBLlBIGvRM8
+        start: 68
+      - id: BBLlBIGvRM8
+        start: 93
+      - id: TcTVklSZHA4
+        start: 371
+    citations:
+      - source: erb-2016
+        for: All of the vegan scenarios and 94% of the vegetarian ones were feasible, against 15% of those
+          with a rich diet.
+        citedBy: video
+        result: confirmed
+        read: full-text
+        checkedOn: 2027-01-01
+  - headline: The study about shortages kept growing cattle feed
+    body: A 2017 study took the animals out of US farming and found that people would run short of some
+      nutrients. But it kept the land growing the same crops in the same proportions. Most of the
+      extra food was maize, and the share of grain in the diets was ten times what it is now. Even
+      so, farms produced 23% more food. In real life, farmers would switch to growing what people
+      wanted to eat.
+    kind: evidence
+    videos:
+      - id: yFgGFDahdv0
+        start: 89
+      - id: yFgGFDahdv0
+        start: 453
+      - id: yFgGFDahdv0
+        start: 638
+    citations:
+      - source: white-2017
+        for: The model kept the current proportions of crops. Food production rose by 23%, and the share of
+          grain in the diets increased tenfold.
+        citedBy: video
+        result: confirmed
+        read: full-text
+        note: Three groups of researchers wrote to the journal to object to the method. The authors replied,
+          and stood by it.
+        checkedOn: 2027-01-01

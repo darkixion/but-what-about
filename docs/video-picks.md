@@ -63,7 +63,7 @@ Every rebuttal on the site comes from one of these videos.
 | [Feminist Addresses Veganism (it's bad)](https://www.youtube.com/watch?v=wLrW7KbmHUs) | 2025-07-11 | making-a-difference, other-causes |
 | [These Influencers Are WEIRD With Animals](https://www.youtube.com/watch?v=PqXQoSeKYAo) | 2026-11-22 | animal-minds, choice-and-morality |
 
-## Dr. Matthew Nagra, ND (35)
+## Dr. Matthew Nagra, ND (36)
 
 | Video | Date | Topics |
 |---|---|---|
@@ -101,9 +101,10 @@ Every rebuttal on the site comes from one of these videos.
 | [The TRUTH About Raw Milk!](https://www.youtube.com/watch?v=GGfnGYJp4fg) | 2024-10-04 | dairy |
 | [Is Vegetarianism to Blame for India's Diabetes Epidemic?!](https://www.youtube.com/watch?v=jiqqdzuY07Y) | 2024-10-07 | diabetes-and-carbs |
 | [Vegans Are Protein Deficient!" (RESPONSE)](https://www.youtube.com/watch?v=f-nbOlUliFI) | 2024-10-09 | protein, sport |
+| [Is the Maasai Diet Healthy?](https://www.youtube.com/watch?v=YaPD0U46-LQ) | 2026-02-09 | carnivore-diet, culture-and-religion |
 | [20 Meat Eaters vs. 1 Vegan: What They Got WRONG!](https://www.youtube.com/watch?v=cNc0Xkt7z60) | 2026-04-23 | animal-testing, overall-health, vegan-stereotypes |
 
-## Earthling Ed (57)
+## Earthling Ed (59)
 
 | Video | Date | Topics |
 |---|---|---|
@@ -131,9 +132,11 @@ Every rebuttal on the site comes from one of these videos.
 | [Going Vegan is Expensive and Restrictive](https://www.youtube.com/watch?v=Vs_nXVmyP1E) | 2018-01-27 | cost, meat-alternatives |
 | [We're Omnivores/We Have Canine Teeth](https://www.youtube.com/watch?v=Hq23d8aI5LE) | 2018-01-28 | choice-and-morality, nature-and-evolution |
 | [God Says That I Can Eat Animals](https://www.youtube.com/watch?v=2-R1yJeFtHE) | 2018-01-30 | children-and-pregnancy, culture-and-religion, dairy |
-| [Are Backyard Eggs Ethical? + Staying Calm & My Non-Vegan Family (The Disclosure Podcast - Ep 4)](https://www.youtube.com/watch?v=UMLZevCwXC4) | 2019-03-02 | friends-and-family |
+| [Are Backyard Eggs Ethical? + Staying Calm & My Non-Vegan Family (The Disclosure Podcast - Ep 4)](https://www.youtube.com/watch?v=UMLZevCwXC4) | 2019-03-02 | farm-animal-lives, friends-and-family, humane-farming |
+| [Have You Ever Thought About This? The Ethics of Pet Ownership / Cornell University](https://www.youtube.com/watch?v=hrwG1BHdHIk) | 2019-05-25 | pets |
 | [Vegan Speech at Google New York Headquarters - What About Free Range Eggs & Local Meat?](https://www.youtube.com/watch?v=Wek7Lc7x0h4) | 2019-08-12 | choice-and-morality, vegan-stereotypes |
 | [This is the truth about the UK dairy industry.](https://www.youtube.com/watch?v=x9sSDTbJ8WI) | 2019-11-19 | dairy |
+| [8 reasons why going vegan could be the wrong choice](https://www.youtube.com/watch?v=BFnxhhXXt68) | 2020-06-25 | farm-animal-lives, grazing, humane-farming, land-use |
 | [Why don't vegans eat honey?](https://www.youtube.com/watch?v=clMNw_VO1xo) | 2020-07-19 | eggs-and-honey |
 | [Goat Milk - The Ethical Alternative? / St Helen's 'Superfood' Goat Milk](https://www.youtube.com/watch?v=GUXGTaOZfzg) | 2020-07-27 | dairy |
 | [Why a cheeseburger can cost less than fruit](https://www.youtube.com/watch?v=bvX14U3gopU) | 2020-08-09 | cost |
@@ -141,7 +144,7 @@ Every rebuttal on the site comes from one of these videos.
 | [What eating fish does to the planet, explained](https://www.youtube.com/watch?v=UfZ4vCx3pF4) | 2020-08-30 | climate, fish |
 | [Why don't vegans eat backyard eggs?](https://www.youtube.com/watch?v=7YFz99OT18k) | 2020-09-12 | eggs-and-honey |
 | [Why aren't vegans just vegetarian?](https://www.youtube.com/watch?v=pUsqS1k8Bu0) | 2020-09-20 | animal-rights, dairy, eggs-and-honey |
-| [Is grazing animals good for the environment? Regenerative animal agriculture, explained](https://www.youtube.com/watch?v=OSAz-A7S8ow) | 2020-10-24 | climate, grazing |
+| [Is grazing animals good for the environment? Regenerative animal agriculture, explained](https://www.youtube.com/watch?v=OSAz-A7S8ow) | 2020-10-24 | climate, grazing, land-use |
 | [Why don't vegans buy pets?](https://www.youtube.com/watch?v=g8Thb4E8_HY) | 2020-11-08 | pets |
 | [Vegan men: fragile, weak and feminised](https://www.youtube.com/watch?v=xcUNse0nhZ0) | 2020-12-01 | vegan-stereotypes |
 | [Animals in fashion: everything you need to know in 12 minutes](https://www.youtube.com/watch?v=RE2mhaoUNaE) | 2021-03-26 | clothing |
@@ -151,9 +154,9 @@ Every rebuttal on the site comes from one of these videos.
 | [Greenwashing? It's time to talk about humane washing](https://www.youtube.com/watch?v=VZtqs2hjFs0) | 2021-09-20 | humane-farming |
 | [Why SHOULDN'T we support zoos and their conservation work?](https://www.youtube.com/watch?v=p3l87NywToQ) | 2021-10-14 | zoos |
 | [Natural Vitamin B12: The Nail in the Malnourished Vegan Coffin](https://www.youtube.com/watch?v=UUyiiNwDNLU) | 2022-01-24 | vitamin-b12 |
-| [Student confronts vegan about indigenous culture / HEATED DEBATE](https://www.youtube.com/watch?v=UWp9qBTz1a8) | 2022-02-03 | animal-rights, culture-and-religion, hunting |
+| [Student confronts vegan about indigenous culture / HEATED DEBATE](https://www.youtube.com/watch?v=UWp9qBTz1a8) | 2022-02-03 | animal-rights, carnivore-diet, culture-and-religion, hunting |
 | [My HONEST thoughts on farmers.](https://www.youtube.com/watch?v=MX6fiUiQFTo) | 2022-03-07 | farmers, vegan-stereotypes |
-| [Farmed animals have a better death than humans!](https://www.youtube.com/watch?v=Sl5GpxLXnuI) | 2022-03-16 | choice-and-morality |
+| [Farmed animals have a better death than humans!](https://www.youtube.com/watch?v=Sl5GpxLXnuI) | 2022-03-16 | choice-and-morality, climate, making-a-difference |
 | [Exploring the Argument for Reducetarianism (Instead of Going Vegan)](https://www.youtube.com/watch?v=uk23pkqJUmk) | 2022-04-27 | animal-rights, making-a-difference |
 | [Vegan questioned about HALAL](https://www.youtube.com/watch?v=elLPtQjqddQ) | 2022-08-07 | animal-rights, culture-and-religion, humane-farming |
 | [Criticising the monarchy and horse use on live TV](https://www.youtube.com/watch?v=AvnTJ5Uc6NY) | 2023-04-13 | horses |
@@ -165,20 +168,26 @@ Every rebuttal on the site comes from one of these videos.
 | [Why your family takes your veganism personally](https://www.youtube.com/watch?v=985POhVqSyw) | 2025-12-23 | animal-minds, choice-and-morality, friends-and-family |
 | [What the Hell Happened to Veganism?](https://www.youtube.com/watch?v=YAGaqmXcrTQ) | 2026-09-21 | meat-alternatives, vegan-stereotypes |
 
-## Mic the Vegan (59)
+## Mic the Vegan (66)
 
 | Video | Date | Topics |
 |---|---|---|
 | [Antibiotics Will Fail - Thanks to Meat](https://www.youtube.com/watch?v=bjoAFmYkd4k) | 2015-09-02 | antibiotics-hormones-germs, meat-alternatives |
+| [Eskimo Meat Argument Settled, I-nu-it Was Wrong](https://www.youtube.com/watch?v=6N7Sk1ZRohU) | 2015-09-25 | carnivore-diet, culture-and-religion |
 | [Should Vegans Take B12 Supplements?](https://www.youtube.com/watch?v=t3j80WpjM0M) | 2016-01-31 | vitamin-b12 |
 | [Soy and Manboobs: A Busty Myth?](https://www.youtube.com/watch?v=5_UdM0RedwI) | 2016-04-05 | soya, sport |
+| [NEW STUDY: Best Diet To Feed The World Is...](https://www.youtube.com/watch?v=BBLlBIGvRM8) | 2016-04-27 | land-use |
 | [Plants Feel Pain Debunked](https://www.youtube.com/watch?v=bRfX4X0V54A) | 2016-06-01 | plant-pain |
 | [Why Vegan Diet Failed In Land Use Study](https://www.youtube.com/watch?v=TcTVklSZHA4) | 2016-08-17 | land-use |
 | [Antinutrients: The Dark Side of Plants?](https://www.youtube.com/watch?v=7HbsyF-xBkc) | 2017-02-08 | iron, lectins-and-phytates, oxalates, zinc |
+| [Want to Save Animals? Eat Beef Not Chicken / Response](https://www.youtube.com/watch?v=KgxIVHye_OU) | 2017-05-30 | climate, making-a-difference |
 | [Dairy's Tall Tale: Plant Milks Make Kids Shorter](https://www.youtube.com/watch?v=eVrCT__8e2Q) | 2017-06-20 | children-and-pregnancy, dairy |
 | [Is Vegan Pregnancy Dangerous?](https://www.youtube.com/watch?v=1il0E6h3giA) | 2017-07-02 | children-and-pregnancy |
+| [No Baby, No Car, or No Meat? Environmental Study Results](https://www.youtube.com/watch?v=W2X8ikpBZkM) | 2017-07-17 | climate, making-a-difference |
 | [Healthline: "Detrimental" Vitamin A Deficiency for Vegans](https://www.youtube.com/watch?v=Ud2UfUHZm4w) | 2017-08-09 | iodine, thyroid, vitamin-a |
+| [If the US Went Vegan, A Public Health Disaster / REBUTTAL](https://www.youtube.com/watch?v=yFgGFDahdv0) | 2017-11-23 | land-use |
 | [Can Diet Cure Hypothyroidism?](https://www.youtube.com/watch?v=F6KqvhObITE) | 2018-01-25 | iodine, thyroid |
+| ['Veganism is a Religion' / Response to Joe Rogan](https://www.youtube.com/watch?v=0YWAXk53ndI) | 2018-04-12 | culture-and-religion, vegan-stereotypes |
 | [Avocados Aren't Vegan Now?](https://www.youtube.com/watch?v=b6jLxDZJ3z0) | 2018-11-02 | almonds-avocados, crop-deaths |
 | [Are Vegan Cholesterol Levels Too Low?](https://www.youtube.com/watch?v=5ouIx2NQwWI) | 2019-02-01 | cholesterol |
 | [Do Vegans Get More Eating Disorders?](https://www.youtube.com/watch?v=Ee0DhaTW2W0) | 2019-02-13 | mental-health |
@@ -224,6 +233,7 @@ Every rebuttal on the site comes from one of these videos.
 | [High Fat Dairy Lowers Dementia Risk? Not So Fats](https://www.youtube.com/watch?v=uXYMvNj7Twc) | 2025-12-27 | cholesterol, dairy, mental-health |
 | [Headlines: Vegans Have HIGHER Cancer Now? Let’s Check the Science](https://www.youtube.com/watch?v=kNVUwiwahZQ) | 2026-03-07 | cancer |
 | [New Vegan Studies: Lower Cancer, Food Cost, Aging Epigenetics, and More](https://www.youtube.com/watch?v=0AflQr7vj3o) | 2026-04-03 | cancer, cost, land-use, soil |
+| [New Vegan vs Omnivore Oral Health Study Results](https://www.youtube.com/watch?v=ieSaIGqFPVQ) | 2026-06-23 | overall-health |
 | [New Heavy Metal Analysis Results on Vegans vs Omnivores](https://www.youtube.com/watch?v=3vntGhFNqvM) | 2026-07-31 | heavy-metals |
 | [Creatine Study Finds Unique Fat Loss in Vegans](https://www.youtube.com/watch?v=nIgUkxgEPlc) | 2026-09-04 | creatine, sport |
 | [Cholesterol is barely relevant to heart disease" Dr Fung Debunked](https://www.youtube.com/watch?v=nRCvB04E7uI) | 2026-10-09 | cholesterol |

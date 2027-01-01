@@ -1,0 +1,92 @@
+claim: Veganism is a religion
+aka:
+  - is veganism a religion
+  - veganism is like a religion
+  - vegans are like religious people
+  - veganism is a faith
+  - veganism is a belief system
+  - vegans try to convert people
+  - vegan converts
+  - vegan gospel
+  - vegan missionaries
+aspects:
+  - vegan-stereotypes
+  - culture-and-religion
+shortAnswer: It has no god, no holy book and nobody to worship. It's an idea about how to treat
+  animals, and much of it can be checked. People of any religion can be vegan, and so can people
+  with none.
+truePart:
+  kind: evidence
+  text: Some vegans hold their beliefs as strongly as any religious person does. Some religions also
+    teach people not to harm animals. A UK judge traced the idea behind veganism back to ahimsa, or
+    non-injury, which is central to Jainism.
+  citations:
+    - source: casamitjana-2020
+      for: The judge said that veganism is rooted in the ancient concept of ahimsa, one of the main
+        principles of Jainism.
+      citedBy: added
+      result: confirmed
+      read: full-text
+      checkedOn: 2027-01-01
+rebuttals:
+  - headline: It rests on things you can check
+    body: Religion usually involves faith, or something supernatural. Veganism asks you to accept that
+      animals can suffer, and that we shouldn't hurt them when we don't need to. Scientists can
+      study the first part. The second is an everyday moral view that most people already hold about
+      cats and dogs.
+    kind: reasoning
+    videos:
+      - id: 0YWAXk53ndI
+        start: 135
+      - id: 0YWAXk53ndI
+        start: 190
+    citations: []
+  - headline: Trying to change minds doesn't make it a religion
+    body: Missionaries try to persuade people, but so do charities, political parties and climate
+      campaigners. The civil rights movement had to change minds as well. Sharing one habit with
+      religion isn't the same as being one, or going to the gym religiously would count too.
+    kind: reasoning
+    videos:
+      - id: 0YWAXk53ndI
+        start: 199
+      - id: 0YWAXk53ndI
+        start: 222
+      - id: 0YWAXk53ndI
+        start: 300
+    citations: []
+  - headline: The law calls it a philosophical belief
+    body: In 2020, an employment tribunal in England decided that ethical veganism can be a
+      philosophical belief, so the law protects people from being treated unfairly at work because
+      of it. The same law protects religious beliefs, but that isn't what the judge called it.
+    kind: evidence
+    videos:
+      - id: 0YWAXk53ndI
+        start: 135
+    citations:
+      - source: casamitjana-2020
+        for: The judge found overwhelming evidence that ethical veganism is capable of being a philosophical
+          belief, and so a protected characteristic under the Equality Act 2010.
+        citedBy: added
+        result: confirmed
+        read: full-text
+        note: One tribunal's decision doesn't bind other courts.
+        checkedOn: 2027-01-01
+  - headline: It didn't start in a church
+    body: A guest on a popular podcast said that veganism began with the Seventh-day Adventists. In
+      fact, the word comes from England. In November 1944, Donald Watson and five other vegetarians
+      who had given up dairy met to start a group of their own, and made up a name for it.
+    kind: evidence
+    videos:
+      - id: 0YWAXk53ndI
+        start: 30
+      - id: 0YWAXk53ndI
+        start: 64
+    citations:
+      - source: vegan-society-history
+        for: Donald Watson and five other non-dairy vegetarians met in November 1944, chose a new word and
+          founded The Vegan Society.
+        citedBy: added
+        result: confirmed
+        read: page
+        note: People avoided animal products long before then, some of them for religious reasons.
+        checkedOn: 2027-01-01
