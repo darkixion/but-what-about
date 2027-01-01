@@ -6,6 +6,10 @@ aka:
   - B12 only comes from animals
   - B12 acne
   - B12 spots
+  - B12 in plants
+  - seaweed B12
+  - spirulina
+  - nori
 aspects:
   - vitamin-b12
 shortAnswer: Vegans do need B12 from a supplement or fortified food. But bacteria make it, not
@@ -13,8 +17,8 @@ shortAnswer: Vegans do need B12 from a supplement or fortified food. But bacteri
 truePart:
   kind: evidence
   text: Vegans need a reliable source. A review of 18 studies found that vegetarians of every age can
-    run low on B12, and that vegans do so more often. In one small study, one person in ten
-    came out in spots a week after a B12 injection.
+    run low on B12, and that vegans do so more often. In one small study, one person in ten came out
+    in spots a week after a B12 injection.
   citations:
     - source: pawlak-2013
       for: Low B12 was found across all ages of vegetarian, with higher rates in vegans.
@@ -32,12 +36,16 @@ rebuttals:
   - headline: Supplements do the job
     body: A German study of 36 vegans and 36 meat eaters found similar B12 levels in both groups, even
       though the vegans ate very little B12 in their food. The authors put that down to supplements.
+      Take a tablet or eat fortified food, and don't count on seaweed or spirulina. The Vegan
+      Society says that studies of vegans have shown them to be inadequate.
     kind: evidence
     videos:
       - id: 5Q8PtgBa9k8
         start: 213
       - id: t3j80WpjM0M
         start: 0
+      - id: Wc5xIvKbgxk
+        start: 1175
     citations:
       - source: weikert-2020
         for: B12 status was similarly good in vegans and non-vegans, probably because of supplements.
@@ -46,6 +54,13 @@ rebuttals:
         read: abstract
         checkedOn: 2026-12-29
         note: The same study found that a third of the vegans were very low in iodine.
+      - source: vegan-society-b12
+        for: Direct studies of vegans have shown spirulina, dried nori and most other seaweeds to be
+          inadequate sources of B12.
+        citedBy: added
+        result: confirmed
+        read: page
+        checkedOn: 2027-01-01
   - headline: Farm animals are given supplements too
     body: Sheep and cattle make B12 in their gut, but only if they get enough cobalt. Where they are
       short of it, farmers give them cobalt in tablets, drenches or slow-release boluses. So the B12

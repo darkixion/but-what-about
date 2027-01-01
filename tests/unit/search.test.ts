@@ -236,7 +236,7 @@ test.each([
   ['vegans are overweight', 'A vegan diet makes you fat'],
   ['magnesium', "Vegans don't get enough magnesium"],
   ['does creatine cause hair loss', 'Creatine makes your hair fall out'],
-  ['spirulina', 'You can get B12 from seaweed, spirulina or tempeh'],
+  ['spirulina', "If veganism were healthy, you wouldn't need a B12 supplement"],
   ['chicken is healthy', "Chicken is healthy, it's only red meat that's bad"],
   ['coconut oil', 'Coconut oil is as bad as butter'],
   ['vegans look old', 'Vegans age faster'],
