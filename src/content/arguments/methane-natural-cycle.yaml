@@ -1,0 +1,66 @@
+claim: Cow methane is just part of a natural cycle
+aka:
+  - biogenic methane
+  - methane from cows is natural
+  - cow burps are natural
+  - cow farts
+  - methane breaks down
+  - methane only lasts ten years
+  - cows are carbon neutral
+  - the carbon cycle
+  - wild bison made methane too
+aspects:
+  - climate
+  - grazing
+shortAnswer: Methane does break down in about ten years. But it traps a lot of heat in that time,
+  and every new cow adds more. Being natural doesn't stop it from warming the planet.
+truePart:
+  kind: evidence
+  text: Methane lasts about a decade, while carbon dioxide lasts for centuries or longer. The carbon
+    in a cow's burp also came from plants, which took it out of the air. Burning oil is different,
+    because it adds carbon that had been underground.
+  citations:
+    - source: epa-gwp
+      for: Methane emitted today lasts about a decade on average, which is much less time than carbon
+        dioxide.
+      citedBy: added
+      result: confirmed
+      read: page
+      checkedOn: 2027-01-02
+rebuttals:
+  - headline: Ten years is long enough to do harm
+    body: While it's in the air, methane absorbs far more heat than carbon dioxide does. Over 20 years,
+      a tonne of it warms the planet about 80 times as much as a tonne of carbon dioxide. Even over
+      100 years, when most of it is long gone, it's nearly 30 times as much.
+    kind: evidence
+    videos:
+      - id: 3-ADPFFu8_w
+        start: 831
+      - id: 3-ADPFFu8_w
+        start: 842
+    citations:
+      - source: epa-gwp
+        for: Methane has a global warming potential of 27 to 30 over 100 years and 81 to 83 over 20 years.
+        citedBy: added
+        result: confirmed
+        read: page
+        checkedOn: 2027-01-02
+  - headline: Fewer animals would cool things quickly
+    body: As one burp breaks down, the herd has already replaced it, so the methane stays topped up for
+      as long as the herd is there. Farm animals cause about 32% of the methane that comes from
+      people's activities. Because methane doesn't last, the UN's environment body says that cutting
+      it is one of the quickest ways to slow warming.
+    kind: evidence
+    videos:
+      - id: 3-ADPFFu8_w
+        start: 824
+      - id: 3-ADPFFu8_w
+        start: 857
+    citations:
+      - source: unep-methane-2021
+        for: Livestock account for roughly 32% of human-caused methane. Cutting methane now would have an
+          impact in the near term.
+        citedBy: added
+        result: confirmed
+        read: page
+        checkedOn: 2027-01-02

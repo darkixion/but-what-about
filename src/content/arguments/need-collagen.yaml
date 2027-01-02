@@ -7,6 +7,9 @@ aka:
   - vegan skin
   - wrinkles
   - vegan collagen
+  - bone broth
+  - glycine
+  - vegans lack glycine
 aspects:
   - collagen
   - sport
@@ -61,7 +64,29 @@ rebuttals:
     videos:
       - id: UvcMHbl10sw
         start: 214
+      - id: WlK4eZQDxjg
+        start: 428
     citations: []
+  - headline: Vegans aren't short of the main ingredient
+    kind: evidence
+    body: About a third of collagen is an amino acid called glycine. The body can make it, and vegans
+      eat less of it than meat eaters do. You might expect them to have less in their blood, but a
+      study of British men found the opposite. Vegans had the most, and meat eaters had the least.
+      That doesn't prove that vegans make more collagen, but it's no sign of a shortage.
+    videos:
+      - id: uv0zU5KePUc
+        start: 160
+      - id: uv0zU5KePUc
+        start: 214
+      - id: uv0zU5KePUc
+        start: 247
+    citations:
+      - source: schmidt-2016
+        for: For glycine, vegans had the highest concentration and meat eaters the lowest.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        checkedOn: 2027-01-02
 related:
   - vegans-age-faster
   - plant-protein-incomplete

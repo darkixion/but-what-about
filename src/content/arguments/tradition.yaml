@@ -10,6 +10,12 @@ aka:
   - Christmas dinner without turkey
   - Thanksgiving turkey
   - barbecues bring people together
+  - my grandmother's recipes
+  - my mum's cooking
+  - family recipes
+  - family dishes
+  - comfort food
+  - grandma cooking
 aspects:
   - culture-and-religion
 shortAnswer: Traditions matter to people, but age doesn't make a custom right. Every culture has
@@ -52,4 +58,16 @@ rebuttals:
         start: 424
       - id: tN7_xnyghx8
         start: 441
+    citations: []
+  - headline: You can keep the recipe and change one thing
+    body: The dishes that remind you of home don't have to go. Ed Winters suggests keeping them and
+      swapping the parts that came from an animal. The spices, the method and the people round the
+      table stay the same. It may not taste identical, but recipes have always changed as families
+      moved and ingredients did.
+    kind: reasoning
+    videos:
+      - id: dy55smEWHD0
+        start: 221
+      - id: dy55smEWHD0
+        start: 231
     citations: []

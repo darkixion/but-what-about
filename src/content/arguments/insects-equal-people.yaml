@@ -1,0 +1,45 @@
+claim: Vegans think an insect matters as much as a person
+aka:
+  - vegans think animals are equal to humans
+  - all animals are equal
+  - vegans value animals more than people
+  - is a cow worth the same as a human
+  - a human life is worth more than an animal's
+  - would you save a dog or a child
+  - burning building
+  - vegans think a fly is equal to a human
+aspects:
+  - animal-rights
+  - vegan-stereotypes
+shortAnswer: Very few do. You can think that a person's life matters more than a pig's, and still
+  think that the pig's life matters more than a bacon sandwich.
+truePart:
+  kind: reasoning
+  text: Some vegans do say that all animals are equal, and slogans can make it sound that way. Vegans
+    also disagree with each other about how much insects can feel.
+  citations: []
+rebuttals:
+  - headline: Equal isn't the claim
+    body: Ed Winters says that he doesn't think all animals are equal, and that putting a cricket on a
+      level with a person would be irrational. We need to grow food, and some insects die when we
+      do. Accepting that doesn't make it fine to breed and kill cows, pigs and chickens when we
+      don't need to.
+    kind: reasoning
+    videos:
+      - id: NXEIsrSMcwg
+        start: 835
+      - id: NXEIsrSMcwg
+        start: 894
+    citations: []
+  - headline: The fairer comparison is a dog and a pig
+    body: You're rarely asked to choose between a person and a pig. You choose what to have for dinner.
+      The better question is why dogs get love and protection while pigs get a slaughterhouse. Both
+      can feel pain and fear, and both want to live. Nothing about the pig explains the difference
+      in how we treat them.
+    kind: reasoning
+    videos:
+      - id: NXEIsrSMcwg
+        start: 946
+      - id: NXEIsrSMcwg
+        start: 965
+    citations: []

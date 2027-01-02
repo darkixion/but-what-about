@@ -1,0 +1,59 @@
+claim: Beef only uses rainwater
+aka:
+  - green water
+  - beef uses green water
+  - beef water use
+  - cows drink rainwater
+  - most of the water for beef is rain
+  - beef water footprint is a myth
+  - how much water does beef use
+aspects:
+  - water
+  - grazing
+shortAnswer: Most of the water counted for beef is rain. But beef still takes more water from rivers
+  and underground than beans do, and the rain falls on land that could be used for something else.
+truePart:
+  kind: evidence
+  text: Of all the water that goes into animal farming, about 87% is rain that fell on pasture and
+    crops. For cattle that only graze, it's higher still. That does less harm than draining rivers,
+    so the biggest numbers you see for beef can mislead.
+  citations:
+    - source: mekonnen-2012
+      for: The water footprint of global animal production was 87.2% green (rain), 6.2% blue and 6.6%
+        grey.
+      citedBy: added
+      result: confirmed
+      read: full-text
+      note: The figures are for 1996 to 2005.
+      checkedOn: 2027-01-02
+rebuttals:
+  - headline: Leave out the rain, and beef still uses more
+    body: The same study counted water from rivers, lakes and the ground separately. On average, a kilo
+      of beef took about 550 litres of it, and a kilo of dried beans or lentils took about 140.
+      Beans also have more protein per kilo. Nuts do need a lot, at about 1,370 litres, but few
+      people eat those by the kilo.
+    kind: evidence
+    videos:
+      - id: 3-ADPFFu8_w
+        start: 925
+      - id: 3-ADPFFu8_w
+        start: 961
+    citations:
+      - source: mekonnen-2012
+        for: Blue water was 550 m³ per tonne for beef, 141 for pulses and 1,367 for nuts.
+        citedBy: added
+        result: confirmed
+        read: full-text
+        checkedOn: 2027-01-02
+  - headline: Rain that grows grass can't grow anything else
+    body: Rain isn't free just because it falls from the sky. It falls on land, and that land could grow
+      food for people, or go back to woodland and wildlife. Beef needs far more land and rain than
+      plants do for the same amount of food. And water is only a side issue. Vegans avoid beef
+      because a cow is killed for it.
+    kind: reasoning
+    videos:
+      - id: 3-ADPFFu8_w
+        start: 932
+      - id: 3-ADPFFu8_w
+        start: 952
+    citations: []

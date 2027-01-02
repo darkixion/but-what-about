@@ -1,0 +1,75 @@
+claim: Plant foods cause inflammation
+aka:
+  - vegan diets cause inflammation
+  - inflammation
+  - inflammatory foods
+  - anti-inflammatory diet
+  - chronic inflammation
+  - C-reactive protein
+  - CRP
+  - grains cause inflammation
+  - beans cause inflammation
+  - meat reduces inflammation
+aspects:
+  - overall-health
+  - gut-health
+shortAnswer: Blood tests suggest the opposite. Across 21 studies, a common marker of inflammation
+  was lower in vegans than in meat eaters. Trials haven't shown a clear effect either way.
+truePart:
+  kind: evidence
+  text: A vegan diet hasn't been proved to lower inflammation. A review of 22 trials of different
+    diets found that a Mediterranean diet helped most, and that vegetarian and vegan diets made no
+    clear difference.
+  citations:
+    - source: koelman-2022
+      for: The Mediterranean diet showed the most prominent reductions. No substantial effects were
+        observed for vegetarian or vegan diets.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      checkedOn: 2027-01-02
+rebuttals:
+  - headline: Vegans tend to have less of it
+    body: C-reactive protein goes up in the blood when there's inflammation in the body. Pooling 21
+      studies, researchers found lower levels in vegans than in meat eaters. In a 2025 study of 198
+      people in Poland, vegans had the lowest levels too. These studies compare people at one
+      moment, so something other than food could be behind it.
+    kind: evidence
+    videos:
+      - id: QloUqDnJmXo
+        start: 77
+      - id: QloUqDnJmXo
+        start: 93
+    citations:
+      - source: menzel-2020-inflammation
+        for: A vegan diet was associated with C-reactive protein 0.54 mg/l lower than in omnivores.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        note: No substantial differences were found in other markers.
+        checkedOn: 2027-01-02
+      - source: mrozik-2025
+        for: Vegans had substantially lower C-reactive protein than vegetarians and omnivores.
+        citedBy: video
+        result: confirmed
+        read: full-text
+        checkedOn: 2027-01-02
+  - headline: Which plants you eat matters
+    body: The Polish researchers also said that leaving out animal products doesn't guarantee good
+      health by itself. They found that people who ate more plant foods, whatever their diet, tended
+      to have less inflammation. Beans, wholegrains, vegetables, fruit and nuts are a better bet
+      than a diet of chips and sweets.
+    kind: evidence
+    videos:
+      - id: QloUqDnJmXo
+        start: 254
+      - id: QloUqDnJmXo
+        start: 262
+    citations:
+      - source: mrozik-2025
+        for: Higher intake of plant-based foods was associated with lower C-reactive protein and other
+          markers. Eliminating animal products alone does not guarantee health benefits.
+        citedBy: video
+        result: confirmed
+        read: full-text
+        checkedOn: 2027-01-02

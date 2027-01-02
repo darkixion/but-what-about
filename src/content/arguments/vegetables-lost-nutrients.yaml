@@ -1,0 +1,62 @@
+claim: Vegetables have lost their nutrients, so you need meat
+aka:
+  - vegetables are less nutritious than they used to be
+  - vegetables have half the nutrients
+  - soil is depleted
+  - depleted soil
+  - soil depletion
+  - modern vegetables have no nutrients
+  - nutrients in the soil
+  - empty vegetables
+aspects:
+  - overall-health
+  - soil
+shortAnswer: Some minerals have fallen in some vegetables. But the food tables that people use today
+  were measured after most of that drop. If a vegetable holds a bit less iron, the sensible answer
+  is more vegetables.
+truePart:
+  kind: evidence
+  text: There does seem to have been a drop. Comparing UK food tables from 1940 and 2019, fruit and
+    vegetables had about half the iron and copper, and 10% less magnesium. Breeding for bigger crops
+    and changes in farming may both play a part.
+  citations:
+    - source: mayer-2022
+      for: Iron fell by 50%, copper by 49% and magnesium by 10% between 1940 and 2019.
+      citedBy: video
+      result: confirmed
+      read: abstract
+      note: The tables were made at different times with different methods, which can exaggerate a change.
+      checkedOn: 2027-01-02
+rebuttals:
+  - headline: The size of the drop is uncertain
+    body: A review of Australian studies going back to the 1930s found that most vegetables had about as
+      much iron as before. Some had lost 30 to 50%, and others, such as mushrooms, had gained. Older
+      methods were also worse at telling iron in the plant from iron in dirt on it. The reviewers
+      said that the data was too patchy to be sure.
+    kind: evidence
+    videos:
+      - id: jf6lsK18B9k
+        start: 304
+      - id: jf6lsK18B9k
+        start: 552
+    citations:
+      - source: eberl-2021
+        for: Most vegetables had similar iron content between two or more time points. No definitive
+          conclusions could be established.
+        citedBy: video
+        result: confirmed
+        read: full-text
+        note: Dried beans and lentils showed bigger falls, but the older figures varied a lot.
+        checkedOn: 2027-01-02
+  - headline: Today's figures already include it
+    body: When an app or a packet says how much iron is in kale, it's going by modern measurements. So
+      the drop is already counted, and vegans who eat enough by those figures aren't secretly
+      missing half of it. Farm animals eat plants too, so poorer plants wouldn't be a reason to
+      switch to meat.
+    kind: reasoning
+    videos:
+      - id: jf6lsK18B9k
+        start: 231
+      - id: jf6lsK18B9k
+        start: 878
+    citations: []

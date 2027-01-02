@@ -248,6 +248,14 @@ test.each([
   ['octopus', "We're more intelligent than animals"],
   ['balance of nature', "Lions eat meat, so why shouldn't I?"],
   ['cramps', "Vegans don't get enough magnesium"],
+  ['soil is depleted', 'Vegetables have lost their nutrients, so you need meat'],
+  ['cow farts', 'Cow methane is just part of a natural cycle'],
+  ['mummies', 'Grain made the ancient Egyptians fat and ill'],
+  ['low energy', 'I tried being vegan and felt awful'],
+  ['unrealistic', 'The world will never go vegan'],
+  ['cycle of life', 'I just eat what feels right to me'],
+  ['the animal is already dead', "I don't kill the animals myself"],
+  ['hadza', 'Cavemen ate mostly meat'],
 ])('on the full catalogue, "%s" puts the right answer first', (query, expected) => {
   const answers = searchAll(query).filter(({ kind }) => kind === 'argument');
   expect(answers[0]?.title).toBe(expected);

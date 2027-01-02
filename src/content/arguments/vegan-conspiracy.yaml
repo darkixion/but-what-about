@@ -12,6 +12,10 @@ aka:
   - vegan propaganda
   - big vegan
   - new world order
+  - the government is pushing veganism
+  - the government wants us to eat plants
+  - plant-based agenda
+  - meat subsidies
 aspects:
   - vegan-stereotypes
 shortAnswer: Most vegans are ordinary people who don't want animals killed for them. If you want to
@@ -52,6 +56,27 @@ rebuttals:
         result: confirmed
         read: page
         checkedOn: 2027-01-01
+  - headline: Public money goes to meat and milk
+    kind: evidence
+    body: If governments were trying to make everyone vegan, they would be going about it strangely. A
+      study looked at public funding between 2014 and 2020. In the US, farming animals got about 800
+      times as much as the alternatives, such as plant-based and lab-grown meat. In the EU, it was
+      about 1,200 times. In the US, animal farming also spent about 190 times as much on lobbying.
+    videos:
+      - id: H7ozFU6geNc
+        start: 15
+      - id: H7ozFU6geNc
+        start: 31
+      - id: H7ozFU6geNc
+        start: 70
+    citations:
+      - source: vallone-2023
+        for: Public funding for the alternatives was smaller by factors of 1,200 in the EU and 800 in the
+          US, and lobbying by factors of 3 and 190.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        checkedOn: 2027-01-02
   - headline: The beef industry does this openly
     body: US farmers pay $1 into a fund for each animal they sell, under a law from 1985, and some of it
       goes on promoting beef. The fund pays for a free course that trains people to speak up for

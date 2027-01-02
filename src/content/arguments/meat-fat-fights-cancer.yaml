@@ -1,0 +1,70 @@
+claim: A fat in meat and dairy fights cancer
+aka:
+  - trans-vaccenic acid
+  - vaccenic acid
+  - TVA
+  - beef fights cancer
+  - meat fights cancer
+  - milk fights cancer
+  - dairy fights cancer
+  - CLA
+  - conjugated linoleic acid
+aspects:
+  - cancer
+  - red-meat
+  - dairy
+shortAnswer: That comes from a study of mice and cells. Its authors pointed out that eating a lot of
+  red meat is linked with more cancer, and they suggested a supplement, not steak.
+truePart:
+  kind: evidence
+  text: The finding is real. Mice fed extra trans-vaccenic acid, a fat found in beef, lamb and dairy,
+    had slower-growing tumours, because it helped their immune cells. In ten people treated for
+    lymphoma, those who did well had more of it in their blood.
+  citations:
+    - source: fan-2023-tva
+      for: Trans-vaccenic acid boosted immune cells and slowed tumour growth in mice. Blood levels were
+        higher in lymphoma patients who responded to treatment.
+      citedBy: video
+      result: confirmed
+      read: full-text
+      note: Ten patients is far too few to show cause.
+      checkedOn: 2027-01-02
+rebuttals:
+  - headline: The authors didn't say to eat meat
+    body: The paper says that red meat may provide this fat, but that eating a lot of red meat has been
+      linked with breast and bowel cancer among others. So the authors backed a supplement as a
+      better way to get it. One useful part doesn't make a whole food healthy. Tobacco leaves
+      contain antioxidants, and nobody smokes for those.
+    kind: evidence
+    videos:
+      - id: L2K0akWjVuk
+        start: 340
+      - id: L2K0akWjVuk
+        start: 857
+      - id: L2K0akWjVuk
+        start: 996
+    citations:
+      - source: fan-2023-tva
+        for: High intake of red meat has been positively associated with risk of many cancers. The studies
+          support supplements as a more targeted way than dietary changes.
+        citedBy: video
+        result: confirmed
+        read: full-text
+        checkedOn: 2027-01-02
+  - headline: Studies of people don't show protection
+    body: A review looked for links between breast cancer and this fat, along with a similar one that
+      the body makes from it. Three small sets of results on the fat itself were inconclusive. Four
+      studies of the similar fat, with more than 67,000 people, found no link either way.
+    kind: evidence
+    videos:
+      - id: L2K0akWjVuk
+        start: 471
+    citations:
+      - source: kolahdouz-2017
+        for: No association was found between CLA intake and breast cancer risk. Studies of vaccenic acid
+          were inconclusive.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        note: The number of studies was small.
+        checkedOn: 2027-01-02

@@ -84,13 +84,19 @@ rebuttals:
     body: Researchers followed nearly 30,000 US adults for about 17 years. For each extra half an egg a
       day, people were 6% more likely to get heart disease or have a stroke, and 8% more likely to
       die. The link faded once the cholesterol in people's food was taken into account, which
-      suggests that it was the cholesterol in the eggs that mattered.
+      suggests that it was the cholesterol in the eggs that mattered. In China, a study of about
+      34,000 people found 5% more coronary heart disease for every three extra eggs a week, and 10%
+      more in people whose genes put them at high risk.
     kind: evidence
     videos:
       - id: IS_DwCxgOqU
         start: 935
       - id: kOu8LsopH9c
         start: 56
+      - id: hFjjcZ3CYrA
+        start: 0
+      - id: hFjjcZ3CYrA
+        start: 70
     citations:
       - source: zhong-2019
         for: Each extra half an egg a day went with a 6% higher risk of cardiovascular disease and an 8%
@@ -100,6 +106,14 @@ rebuttals:
         read: full-text
         note: This is a link, and people reported their own diets. The links were no longer significant
           after adjusting for dietary cholesterol.
+        checkedOn: 2027-01-02
+      - source: xia-2023-eggs
+        for: Each three extra eggs a week went with a 5% higher risk of coronary artery disease at low to
+          intermediate genetic risk, and 10% at high genetic risk.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        note: This is a link, not a trial, and it didn't look at what people ate instead of eggs.
         checkedOn: 2027-01-02
   - headline: Better than bacon isn't the same as good
     body: Eggs can look fine in studies because people often eat them instead of something worse. In the

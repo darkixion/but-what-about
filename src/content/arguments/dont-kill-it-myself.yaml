@@ -1,0 +1,51 @@
+claim: I don't kill the animals myself
+aka:
+  - I don't kill animals
+  - I didn't kill it
+  - I don't do the killing
+  - someone else kills it
+  - the animal is already dead
+  - the meat is already there
+  - it's already on the shelf
+  - already dead
+  - I just buy it at the supermarket
+  - I couldn't kill an animal myself
+aspects:
+  - making-a-difference
+  - choice-and-morality
+shortAnswer: No, but you pay someone who does. Meat is on the shelf because people buy it, and each
+  sale tells the shop to order more.
+truePart:
+  kind: reasoning
+  text: Buying a burger isn't the same as holding the knife. Most people have never seen an animal
+    killed, and the industry doesn't go out of its way to show them. That animal is also past
+    saving.
+  citations: []
+rebuttals:
+  - headline: The next one isn't dead yet
+    body: You can't help the animal on the shelf. But shops restock what sells, and farms breed to meet
+      the orders. So when you buy meat, you're paying for the next animal to take its place. That
+      works the other way too. When fewer people buy it, fewer are bred.
+    kind: reasoning
+    videos:
+      - id: hi6Qns-b10c
+        start: 99
+      - id: hi6Qns-b10c
+        start: 123
+    citations: []
+  - headline: Paying for it is part of doing it
+    body: If you paid someone to hurt your neighbour, "I didn't touch them" wouldn't get you far.
+      Slaughterhouse workers kill animals because customers pay for it. Many people who eat meat say
+      that they couldn't do that job. If you couldn't bear to do it yourself, it's fair to ask why
+      it's all right to pay someone else.
+    kind: reasoning
+    videos:
+      - id: OlYPEpR6E0o
+        start: 1677
+      - id: OlYPEpR6E0o
+        start: 1694
+      - id: aGxcBy2twaY
+        start: 1612
+      - id: aGxcBy2twaY
+        start: 1628
+    citations: []

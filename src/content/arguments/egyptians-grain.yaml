@@ -1,0 +1,68 @@
+claim: Grain made the ancient Egyptians fat and ill
+aka:
+  - ancient egyptians
+  - mummies
+  - mummies had heart disease
+  - egyptian mummies
+  - wheat made the egyptians ill
+  - bread caused heart disease
+  - pharaohs
+  - agriculture ruined our health
+aspects:
+  - diabetes-and-carbs
+  - nature-and-evolution
+  - cholesterol
+shortAnswer: The mummies with clogged arteries were mostly wealthy people, whose food included
+  plenty of beef, goose and rich cakes. Most Egyptians ate a mainly vegetarian diet, and we have few
+  of their bodies to check.
+truePart:
+  kind: evidence
+  text: Clogged arteries aren't only a modern problem. Scans of 76 Egyptian mummies found signs of
+    them in 38%. They turned up in mummies from Peru and North America as well.
+  citations:
+    - source: thompson-2013
+      for: Probable or definite atherosclerosis was found in 29 (38%) of 76 ancient Egyptians.
+      citedBy: added
+      result: confirmed
+      read: abstract
+      checkedOn: 2027-01-02
+rebuttals:
+  - headline: The rich ate the temple's meat
+    body: Mummification was mostly for the elite. Researchers read temple walls that list the food
+      offered to the gods, which the priests and their families then ate. It was mainly beef,
+      wildfowl, bread, fruit, vegetables, cake, wine and beer, with more than half of its energy
+      from fat. The researchers contrast that with the mainly vegetarian diet of most Egyptians.
+    kind: evidence
+    videos:
+      - id: 9-UiiUzpvyw
+        start: 160
+      - id: 9-UiiUzpvyw
+        start: 551
+      - id: 9-UiiUzpvyw
+        start: 591
+    citations:
+      - source: david-2010
+        for: There was a marked difference between the mainly vegetarian diet most Egyptians ate and that of
+          royalty, priests and their families.
+        citedBy: video
+        result: confirmed
+        read: full-text
+        note: It's an estimate from inscriptions, and the authors say that exact amounts are hard to work
+          out.
+        checkedOn: 2027-01-02
+  - headline: Hunter-gatherers had it too
+    body: The same scans covered five people from the Aleutian Islands, near Alaska, who hunted for a
+      living and grew no grain. Three of the five had signs of clogged arteries. That's too few
+      people to prove much, but it doesn't fit the idea that grain is to blame.
+    kind: evidence
+    videos:
+      - id: 9-UiiUzpvyw
+        start: 144
+    citations:
+      - source: thompson-2013
+        for: Atherosclerosis was found in three (60%) of five Unangan hunter-gatherers.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        note: The differences between the four groups were not statistically significant.
+        checkedOn: 2027-01-02

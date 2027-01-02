@@ -1,0 +1,60 @@
+claim: I tried being vegan and felt awful
+aka:
+  - I tried being vegan
+  - I tried veganism
+  - I felt tired as a vegan
+  - vegan diet made me tired
+  - no energy on a vegan diet
+  - low energy
+  - fatigue
+  - I felt weak without meat
+  - veganism made me ill
+  - vegan diet made me sick
+  - my body needs meat
+  - I didn't feel right
+aspects:
+  - ex-vegans
+  - overall-health
+shortAnswer: That can happen, and it's worth finding out why. Running short of something, or just
+  not eating enough, can usually be put right without going back to meat. A blood test is the place
+  to start.
+truePart:
+  kind: evidence
+  text: Feeling terrible is a real sign that something's wrong. A lack of vitamin B12 can cause
+    extreme tiredness, weakness and low mood, and the NHS says that it can happen on a vegan diet
+    without supplements or fortified foods.
+  citations:
+    - source: nhs-b12-anaemia
+      for: Vitamin B12 deficiency can cause extreme tiredness, a lack of energy and muscle weakness, and
+        can happen on a vegan diet without supplements or fortified foods.
+      citedBy: added
+      result: confirmed
+      read: page
+      checkedOn: 2027-01-02
+rebuttals:
+  - headline: Find the cause before blaming the diet
+    body: Ed Winters says that people who stop being vegan because they felt tired often never had a
+      blood test. If one showed low iron, B12 or vitamin D, you could treat that and stay vegan,
+      just as a meat eater would treat it and carry on. Tiredness has plenty of other causes too, so
+      see a GP if it lasts.
+    kind: reasoning
+    videos:
+      - id: RWGr6CGYqg0
+        start: 708
+      - id: RWGr6CGYqg0
+        start: 755
+      - id: RWGr6CGYqg0
+        start: 787
+    citations: []
+  - headline: How you did it matters
+    body: If you swap a chicken dinner for a salad, you'll be hungry and worn out. Plants are often less
+      filling in calories, so the portions need to be bigger. Eat proper meals with beans, tofu,
+      grains and nuts, take B12, and get some vitamin D in winter. Plenty of people feel fine on
+      that, athletes included.
+    kind: reasoning
+    videos:
+      - id: RWGr6CGYqg0
+        start: 740
+      - id: RWGr6CGYqg0
+        start: 779
+    citations: []

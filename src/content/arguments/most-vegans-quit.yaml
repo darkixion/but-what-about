@@ -6,6 +6,8 @@ aka:
   - vegans always go back to meat
   - ex vegan
   - former vegans
+  - people give up veganism
+  - veganism is hard to stick to
 aspects:
   - ex-vegans
 shortAnswer: Most people give up most diets. In the survey behind that figure, the commonest reason
@@ -85,6 +87,18 @@ rebuttals:
         read: full-text
         note: People who had stopped may have played down the reasons they once had, as the report says.
         checkedOn: 2026-12-31
+  - headline: Any big change is hard to keep up
+    body: People give up gyms, budgets and low-carb diets all the time. Ed Winters points out that most
+      diets have a high drop-out rate, because old habits pull people back. That tells you that
+      change is hard. It doesn't tell you that the change was a bad idea, and it says nothing about
+      whether it's fair to kill animals for food.
+    kind: reasoning
+    videos:
+      - id: NXEIsrSMcwg
+        start: 1945
+      - id: NXEIsrSMcwg
+        start: 1960
+    citations: []
 related:
   - vegans-attack-ex-vegans
   - veganism-fad
