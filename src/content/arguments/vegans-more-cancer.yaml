@@ -4,6 +4,9 @@ aka:
   - vegans 40% higher colorectal cancer
   - vegetarian cancer study
   - Daily Mail vegan cancer
+  - stomach cancer
+  - gut cancer
+  - digestive cancers
 aspects:
   - cancer
 shortAnswer: Overall, they seem to get less. A 2026 review found 23% less cancer of all kinds in
@@ -68,6 +71,27 @@ rebuttals:
         read: full-text
         checkedOn: 2027-01-02
         note: Most of these links were weaker when the researchers left out smokers or the first four years.
+  - headline: Vegetarians had less stomach cancer
+    body: A 2023 review combined eight studies of about 687,000 people. Vegetarians were 23% less likely
+      to get cancers of the digestive system. The biggest difference was in stomach cancer, at 59%.
+      For bowel cancer it was 15%. The link was clear in North America and Asia, but not in Europe,
+      and it was clearer in men than in women. Most of the studies didn't look at vegans separately.
+    kind: evidence
+    videos:
+      - id: i9Nd91JNcH0
+        start: 0
+      - id: i9Nd91JNcH0
+        start: 30
+      - id: i9Nd91JNcH0
+        start: 61
+    citations:
+      - source: bai-2023
+        for: Vegetarian diets went with a 23% lower risk of digestive system cancers, 59% for stomach cancer
+          and 15% for bowel cancer.
+        citedBy: video
+        result: confirmed
+        read: full-text
+        checkedOn: 2027-01-02
 related:
   - soya-cancer
   - red-meat-harmless

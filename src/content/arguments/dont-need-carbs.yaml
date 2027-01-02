@@ -1,0 +1,90 @@
+claim: I don't need carbs, and my blood tests are great on meat
+aka:
+  - there are no essential carbohydrates
+  - the body doesn't need carbs
+  - humans don't need carbohydrates
+  - my bloodwork is better on carnivore
+  - my blood tests are perfect
+  - my triglycerides are low
+  - I ate butter and my blood tests were fine
+  - keto is healthier than vegan
+  - ketosis
+  - low-carb diet
+  - zero carb
+aspects:
+  - carnivore-diet
+  - diabetes-and-carbs
+  - cholesterol
+shortAnswer: You can live without carbs, but that doesn't make it good for you. In one trial, a
+  high-fat diet with almost no carbs raised LDL cholesterol in every woman who finished it. Check
+  which results people leave out.
+truePart:
+  kind: reasoning
+  text: Your body can make the glucose that it needs, so nobody will die from skipping bread. Low-carb
+    diets often help people to lose weight, and they can lower a blood fat called triglycerides.
+  citations: []
+rebuttals:
+  - headline: Look for the LDL result
+    body: Mic the Vegan looked at a doctor who ate about 100 tablespoons of butter in ten days and said
+      that his blood was fine. He never said what his LDL was. In a proper trial, young women ate
+      almost no carbs and a lot of fat for four weeks. LDL cholesterol went up in all 17 who
+      finished, by 1.82 mmol/L (70 mg/dL) on average. That's a big jump, and LDL leads to heart
+      disease.
+    kind: evidence
+    videos:
+      - id: OfbTdivzDXg
+        start: 367
+      - id: OfbTdivzDXg
+        start: 399
+      - id: oDMb-Rv-VkE
+        start: 183
+    citations:
+      - source: buren-2021
+        for: LDL cholesterol rose in every participant on a ketogenic diet, with an average effect of 1.82
+          mmol/L.
+        citedBy: added
+        result: confirmed
+        read: full-text
+        note: The women were a healthy weight. About a third of their calories came from saturated fat.
+        checkedOn: 2027-01-02
+  - headline: What you eat instead makes the difference
+    body: US researchers followed 371,159 people for over 23 years. Those on the most unhealthy low-carb
+      diets, with more animal protein and fat, were 12 to 18% more likely to die than those at the
+      other end of the scale. Low-carb diets built on plants did slightly better than average. The
+      best result was for low-fat diets full of wholegrains and other healthy plant foods.
+    kind: evidence
+    videos:
+      - id: flbgJBP7sko
+        start: 247
+      - id: flbgJBP7sko
+        start: 339
+      - id: y2j2AO6DMUk
+        start: 0
+    citations:
+      - source: zhao-2023-carbs
+        for: Overall and unhealthy low-carb diets went with a higher risk of death (12 to 18%). Healthy
+          low-carb diets had 5% lower risk, and healthy low-fat diets 18% lower.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        note: This shows a link, not a cause.
+        checkedOn: 2027-01-02
+  - headline: People ate less on the plant-based diet
+    body: Some people say that carbs make you hungry. In a US government trial, 20 people lived in a
+      clinic and ate as much as they liked. They had two weeks on a low-fat, plant-based diet, and
+      two weeks on a meat-heavy diet with very few carbs. On the plant-based one, they ate nearly
+      700 fewer calories a day.
+    kind: evidence
+    videos:
+      - id: flbgJBP7sko
+        start: 586
+    citations:
+      - source: hall-2021
+        for: Energy intake was 689 kcal a day lower on the plant-based, low-fat diet than on the
+          animal-based, ketogenic diet.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        note: People lost weight on both diets. One person dropped out after low blood sugar on the low-carb
+          one.
+        checkedOn: 2027-01-02

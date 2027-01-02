@@ -13,6 +13,10 @@ aka:
   - eating cholesterol doesn't raise cholesterol
   - dietary cholesterol doesn't matter
   - eggs don't raise cholesterol
+  - 720 eggs
+  - a man ate 720 eggs and his cholesterol went down
+  - egg experiment
+  - eating lots of eggs lowered his cholesterol
 aspects:
   - eggs-and-honey
   - cholesterol
@@ -80,6 +84,21 @@ rebuttals:
         read: abstract
         note: We worked out "three times" from the review's formula. It's for total cholesterol.
         checkedOn: 2027-01-01
+  - headline: One man and 720 eggs
+    body: A medical student made headlines by eating 720 eggs in a month while his LDL cholesterol fell.
+      Mic the Vegan explains what most of the reports left out. The student had been on a keto diet,
+      which can push LDL extremely high, and he started eating carbs again during the experiment.
+      He'd already shown that carbs alone bring his LDL down. So it tells you very little about what
+      eggs would do to anyone else.
+    kind: reasoning
+    videos:
+      - id: PXlcM89PilY
+        start: 129
+      - id: PXlcM89PilY
+        start: 249
+      - id: PXlcM89PilY
+        start: 309
+    citations: []
   - headline: Some studies do find more heart disease
     body: Researchers followed nearly 30,000 US adults for about 17 years. For each extra half an egg a
       day, people were 6% more likely to get heart disease or have a stroke, and 8% more likely to

@@ -1,0 +1,90 @@
+claim: Vegans have weak immune systems
+aka:
+  - vegans are always ill
+  - vegans get sick more often
+  - vegans catch more colds
+  - immunity
+  - immune system
+  - vegans and Covid
+  - Covid-19
+  - coronavirus
+  - you need meat for your immune system
+  - vegans get more infections
+  - pneumonia
+aspects:
+  - overall-health
+shortAnswer: There's no good sign of it. In studies of Covid, people who ate mostly or only plants did at least as well as meat eaters. In a UK study, people who ate more red and processed meat got more pneumonia.
+truePart:
+  kind: reasoning
+  text: Your immune system does need enough protein, zinc, vitamin B12 and vitamin D. Vegans who run
+    short of those could well get ill more easily. Few of the studies looked at vegans on their own.
+  citations: []
+rebuttals:
+  - headline: Plant-based eaters didn't catch more Covid
+    body: In a Brazilian study of 702 people, vegetarians and vegans were 39% less likely to say that
+      they'd had Covid. That was after allowing for weight, exercise, vaccination and how much they
+      kept away from others. A study of doctors and nurses in six countries found no difference in
+      who caught it. But the ones who ate a plant-based diet were less likely to become seriously
+      ill.
+    kind: evidence
+    videos:
+      - id: 047C-mMQpSE
+        start: 120
+      - id: 047C-mMQpSE
+        start: 180
+      - id: 047C-mMQpSE
+        start: 424
+    citations:
+      - source: acosta-navarro-2024
+        for: Vegetarians, including vegans, had 39% lower odds of Covid than people who ate meat. Severity
+          did not differ.
+        citedBy: video
+        result: confirmed
+        read: full-text
+        note: People reported their own diets and infections, and 191 of them were vegetarian or vegan.
+        checkedOn: 2027-01-02
+      - source: kim-2021-covid
+        for: Plant-based diets went with lower odds of moderate to severe Covid. No link was found with
+          infection.
+        citedBy: video
+        result: confirmed
+        read: full-text
+        note: Few people in the study ate this way, so the figure for severity is uncertain.
+        checkedOn: 2027-01-02
+  - headline: A much larger study points the same way
+    body: Nearly 600,000 people in the UK and US told an app what they ate and whether they caught
+      Covid. Those who ate the most healthy plant foods were 9% less likely to catch it, and 41%
+      less likely to have it badly. Most of them weren't vegan. So this says more about beans, fruit
+      and vegetables than about leaving out meat.
+    kind: evidence
+    videos:
+      - id: 047C-mMQpSE
+        start: 515
+      - id: 047C-mMQpSE
+        start: 545
+    citations:
+      - source: merino-2021
+        for: The highest diet scores went with a 9% lower risk of Covid and a 41% lower risk of severe
+          Covid.
+        citedBy: video
+        result: confirmed
+        read: full-text
+        note: This shows a link, not a cause.
+        checkedOn: 2027-01-02
+  - headline: Meat went with more pneumonia
+    body: Another study followed about 475,000 people in the UK. For each extra 70 g a day of red and
+      processed meat, they were 31% more likely to go to hospital with pneumonia or die of it. It
+      doesn't prove that meat was to blame. But if meat kept infections away, you wouldn't expect to
+      see that.
+    kind: evidence
+    videos:
+      - id: 047C-mMQpSE
+        start: 882
+    citations:
+      - source: papier-2021-conditions
+        for: Each extra 70 g a day of unprocessed red and processed meat went with a 31% higher risk of
+          pneumonia.
+        citedBy: video
+        result: confirmed
+        read: full-text
+        checkedOn: 2027-01-02

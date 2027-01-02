@@ -271,6 +271,11 @@ test.each([
   ['gestational diabetes', 'A vegan pregnancy harms the baby'],
   ['twin study', 'Vegan studies are paid for by fake meat companies'],
   ['depression', 'Giving up meat makes you depressed'],
+  ['bird flu', 'Farming has nothing to do with pandemics'],
+  ['immune system', 'Vegans have weak immune systems'],
+  ['cancer feeds on sugar', 'Sugar feeds cancer, so you should cut out carbs'],
+  ['ketosis', "I don't need carbs, and my blood tests are great on meat"],
+  ['720 eggs', 'Eggs are good for you'],
 ])('on the full catalogue, "%s" puts the right answer first', (query, expected) => {
   const answers = searchAll(query).filter(({ kind }) => kind === 'argument');
   expect(answers[0]?.title).toBe(expected);

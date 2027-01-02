@@ -1,0 +1,98 @@
+claim: Farming has nothing to do with pandemics
+aka:
+  - pandemics
+  - next pandemic
+  - bird flu
+  - avian flu
+  - H5N1
+  - swine flu
+  - H1N1
+  - zoonotic disease
+  - zoonoses
+  - diseases from animals
+  - factory farms keep disease out
+  - biosecurity
+  - indoor farms are safer
+  - wet markets
+  - Covid came from a market
+aspects:
+  - antibiotics-hormones-germs
+  - humane-farming
+shortAnswer: The 2009 swine flu pandemic came from a virus that evolved in farmed pigs. The UN lists
+  rising demand for meat and intensive farming among the main reasons why more diseases are passing
+  from animals to people.
+truePart:
+  kind: evidence
+  text: Farming isn't the only cause. Hunting, the wildlife trade and clearing forests matter too. A
+    2022 review said that nobody can yet tell whether intensive or less intensive farms carry more
+    risk, because free-range farming needs more animals and more land.
+  citations:
+    - source: bartlett-2022
+      for: Gaps in knowledge mean we cannot currently determine whether lower or higher yielding systems
+        would better limit the risk of future pandemics.
+      citedBy: added
+      result: confirmed
+      read: full-text
+      checkedOn: 2027-01-02
+rebuttals:
+  - headline: The last flu pandemic began in pigs
+    body: Researchers studied the genes of flu viruses from pigs in Mexico. They showed that the virus
+      behind the 2009 pandemic had evolved there, in pigs. Live pigs had been shipped across the
+      world for years, bringing strains together that would never otherwise have met. Bird flu
+      spreads through farmed birds in much the same way, and it has killed people who caught it from
+      them.
+    kind: evidence
+    videos:
+      - id: C6vMNNYnGkY
+        start: 126
+      - id: w2G6c5Vx1jU
+        start: 491
+      - id: swUeWZema78
+        start: 307
+    citations:
+      - source: mena-2016
+        for: The swine virus responsible for the 2009 pandemic evolved in central Mexico, as a result of
+          long-distance trade in live pigs.
+        citedBy: added
+        result: confirmed
+        read: full-text
+        checkedOn: 2027-01-02
+  - headline: Indoor farms don't keep disease out
+    body: The head of a US farming group says that modern farms prevent outbreaks, because the animals
+      never meet wild ones. Ed Winters points to a test of that idea. During an outbreak of bird flu
+      in Thailand in 2004, large commercial poultry farms were more likely to be hit than backyard
+      flocks. The researchers said that disease was getting in and out of the big farms, and
+      reaching the people who work there.
+    kind: evidence
+    videos:
+      - id: w2G6c5Vx1jU
+        start: 705
+      - id: w2G6c5Vx1jU
+        start: 766
+    citations:
+      - source: graham-2008
+        for: The odds of H5N1 outbreaks were significantly higher in large commercial poultry operations
+          than in backyard flocks.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        checkedOn: 2027-01-02
+  - headline: Eating fewer animals would lower the risk
+    body: The UN's environment body names seven trends behind the rise in diseases that jump from
+      animals. Two of them are more demand for animal protein and more intensive farming. Ed Winters
+      asks why we blame people on the other side of the world for eating bats, when pigs and
+      chickens can pass on viruses as well. Beans can't catch flu.
+    kind: evidence
+    videos:
+      - id: aIoBAS6bLy8
+        start: 94
+      - id: aIoBAS6bLy8
+        start: 225
+    citations:
+      - source: unep-pandemic-2020
+        for: Seven trends are driving the emergence of zoonotic diseases, including increased demand for
+          animal protein and a rise in intense and unsustainable farming.
+        citedBy: video
+        result: confirmed
+        read: page
+        checkedOn: 2027-01-02

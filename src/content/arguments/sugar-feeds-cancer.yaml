@@ -1,0 +1,99 @@
+claim: Sugar feeds cancer, so you should cut out carbs
+aka:
+  - cancer feeds on sugar
+  - carbs feed cancer
+  - carbs cause cancer
+  - keto starves cancer
+  - carnivore diet for cancer
+  - starve cancer
+  - Warburg effect
+  - tumours eat sugar
+  - glucose and cancer
+  - fruit feeds cancer
+aspects:
+  - cancer
+  - diabetes-and-carbs
+shortAnswer: Cancer cells use sugar, but so does every other cell in your body. Cutting out carbs
+  doesn't starve them. Cancer Research UK says there's no evidence that it prevents or treats
+  cancer.
+truePart:
+  kind: evidence
+  text: Going easy on added sugar is still a good idea. Too much can lead to weight gain, which raises
+    the risk of many cancers. In a French study of about 101,000 people, those who ate the most
+    sugar were 51% more likely to get breast cancer.
+  citations:
+    - source: debras-2020
+      for: People with the highest total sugar intake had a 51% higher risk of breast cancer, even after
+        allowing for weight gain.
+      citedBy: video
+      result: confirmed
+      read: abstract
+      note: A review of earlier studies found that most showed no link between sugar and cancer.
+      checkedOn: 2027-01-02
+rebuttals:
+  - headline: You can't starve it that way
+    body: If you stop eating carbs, your body makes its own glucose from protein and fat, because your
+      cells need it. So there's always some in your blood for a tumour to use. Cancer cells can also
+      live on fats and protein. Cancer Research UK warns that very strict diets can be dangerous for
+      people having treatment, who often lose weight already. Anyone with cancer should talk to
+      their own team first.
+    kind: evidence
+    videos:
+      - id: G_2iPKoTjkY
+        start: 275
+      - id: G_2iPKoTjkY
+        start: 305
+    citations:
+      - source: cruk-sugar-2023
+        for: There is no evidence that a diet very low in carbohydrate lowers the risk of cancer or helps to
+          treat it, and strict diets could hamper recovery.
+        citedBy: added
+        result: confirmed
+        read: page
+        checkedOn: 2027-01-02
+  - headline: The tumour wasn't the hungriest for sugar
+    body: Doctors can find tumours with scans that show where sugar is being used. That's partly why
+      people think that cancer lives on it. In 2021, researchers looked at which cells inside
+      tumours were taking it up, mostly in mice. Immune cells took up the most. The cancer cells
+      took up more of something else, called glutamine, which comes from protein.
+    kind: evidence
+    videos:
+      - id: G_2iPKoTjkY
+        start: 215
+      - id: G_2iPKoTjkY
+        start: 245
+    citations:
+      - source: reinfeld-2021
+        for: Immune cells called myeloid cells had the greatest capacity to take up glucose inside tumours.
+          Cancer cells took up the most glutamine.
+        citedBy: video
+        result: confirmed
+        read: full-text
+        checkedOn: 2027-01-02
+  - headline: Carbs come in very different foods
+    body: Lentils, oats and apples contain carbohydrate, and so do sweets. Across 37 long-term studies,
+      most found no link between sugar and cancer, though sugary drinks did look worse in some. None
+      of that is a reason to swap beans for bacon. The World Health Organization lists processed
+      meat as a cause of cancer.
+    kind: evidence
+    videos:
+      - id: G_2iPKoTjkY
+        start: 62
+      - id: G_2iPKoTjkY
+        start: 122
+      - id: G_2iPKoTjkY
+        start: 458
+    citations:
+      - source: who-red-meat
+        for: Processed meat is classified as causing cancer in people.
+        citedBy: video
+        result: confirmed
+        read: page
+        checkedOn: 2027-01-02
+      - source: makarem-2018
+        for: Most of the studies found no association between sugars and cancer, but there were signs of
+          harm for added sugars and sugary drinks.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        checkedOn: 2027-01-02

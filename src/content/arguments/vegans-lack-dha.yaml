@@ -11,6 +11,8 @@ aka:
   - is flaxseed enough for omega-3
   - walnuts omega-3
   - converting ALA to DHA
+  - do vegans need omega-3 supplements
+  - omega-3 supplements
 aspects:
   - omega-3
 shortAnswer: Fish get their omega-3 from algae, and you can too. In a two-week trial, algae oil
@@ -98,6 +100,18 @@ rebuttals:
         note: 402 people entered the trial. The company that makes the DHA supplied it, and two of the
           authors worked there.
         checkedOn: 2027-01-02
+  - headline: Going without hasn't been shown to cause harm
+    body: You might expect vegans who don't take omega-3 to do badly. Dr Nagra doesn't think that
+      they're at higher risk, and he points out that vegans tend to have lower blood pressure and
+      LDL cholesterol. He isn't sure whether taking extra EPA and DHA brings any benefit on top. So
+      algae oil is there if you want it, and the lack of fish in your diet isn't a reason to panic.
+    kind: reasoning
+    videos:
+      - id: tS7Az0PdxqQ
+        start: 4935
+      - id: tS7Az0PdxqQ
+        start: 4966
+    citations: []
 related:
   - fish-eaters-healthier
   - fish-is-sustainable

@@ -8,6 +8,9 @@ aka:
   - memory loss
   - red meat is good for your brain
   - brain health
+  - vegan diet and dementia
+  - vegan diet for Alzheimer's
+  - reversing Alzheimer's
 aspects:
   - mental-health
   - red-meat
@@ -99,3 +102,33 @@ rebuttals:
         read: full-text
         note: They also tried leaving out the first three years.
         checkedOn: 2027-01-01
+  - headline: A vegan diet was part of a promising small trial
+    body: A US trial took on 51 people with early Alzheimer's. Half of them spent 20 weeks eating a vegan diet made from
+      whole foods. They did better on most tests of memory and thinking than people who had their
+      usual care. That doesn't show that the diet did it. They also had exercise, meditation, a
+      support group and supplements, including fish oil. Other scientists have asked for a more
+      careful trial. But it's hard to square with the idea that going without meat harms your brain.
+    kind: evidence
+    videos:
+      - id: HA_O5esIvU0
+        start: 151
+      - id: HA_O5esIvU0
+        start: 273
+      - id: HA_O5esIvU0
+        start: 610
+    citations:
+      - source: ornish-2024
+        for: After 20 weeks of a vegan diet and other lifestyle changes, three of four tests were
+          significantly better than in the usual-care group.
+        citedBy: video
+        result: confirmed
+        read: full-text
+        note: The trial was small, and companies donated the supplements, including a fish oil maker.
+        checkedOn: 2027-01-02
+      - source: grill-2025
+        for: Lifestyle trials should be as rigorous as drug trials, and this one could have been improved in
+          its design, analysis and reporting.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        checkedOn: 2027-01-02
