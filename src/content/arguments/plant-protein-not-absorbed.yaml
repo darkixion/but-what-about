@@ -16,23 +16,23 @@ shortAnswer: There is a gap, and its size depends on the food. Soya, pea and whe
 truePart:
   kind: evidence
   text: In tests on people, 63 to 75% of the amino acids in mung beans, yellow peas and chickpeas were
-    absorbed, against 89% for egg and 92% for meat. In older adults, a beef meal
-    built muscle about 47% faster over six hours than a vegan meal with equal protein.
+    absorbed, against 89% for egg and 92% for meat. In older adults, a beef meal built muscle about
+    47% faster over six hours than a vegan meal with equal protein.
   citations:
     - source: kashyap-2019
       for: Digestibility was 74.6% for chickpeas, 71.6% for yellow peas and 63.2% for mung beans.
       citedBy: added
       result: confirmed
-      read: abstract
+      read: full-text
       note: Removing the skins raised the mung bean figure to 70.9%. These are small studies from one
         research group.
-      checkedOn: 2026-12-29
+      checkedOn: 2027-01-02
     - source: kashyap-2018
       for: Digestibility was 89.4% for boiled egg and 92.0% for cooked meat.
       citedBy: added
       result: confirmed
-      read: abstract
-      checkedOn: 2026-12-29
+      read: full-text
+      checkedOn: 2027-01-02
     - source: pinckaers-2024
       for: Muscle protein was built about 47% faster in the six hours after a beef meal than after a vegan
         meal with the same protein.

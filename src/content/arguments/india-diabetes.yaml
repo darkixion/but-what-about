@@ -27,8 +27,8 @@ truePart:
       for: Unhealthy plant-based diets went with a higher risk of disease, including type 2 diabetes.
       citedBy: added
       result: confirmed
-      read: abstract
-      checkedOn: 2027-01-01
+      read: full-text
+      checkedOn: 2027-01-02
 rebuttals:
   - headline: You can't blame it on vegetarians
     body: Only 39% of adults in India told a large survey that they were vegetarian. Diabetes has many
@@ -62,8 +62,8 @@ rebuttals:
           South Asian people.
         citedBy: added
         result: confirmed
-        read: abstract
-        checkedOn: 2027-01-01
+        read: full-text
+        checkedOn: 2027-01-02
   - headline: Plant-based diets help people who have it
     body: A review of trials in people with type 2 diabetes found that vegetarian and vegan diets
       lowered HbA1c, a measure of blood sugar over a few months, by 0.4 points. They also lost

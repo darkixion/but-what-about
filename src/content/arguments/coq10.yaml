@@ -93,8 +93,9 @@ rebuttals:
           or oxidative stress.
         citedBy: video
         result: confirmed
-        read: abstract
-        checkedOn: 2027-01-01
+        read: full-text
+        checkedOn: 2027-01-02
+        note: A company that makes CoQ10 paid for it.
 related:
   - meat-only-nutrients
   - beef-heart-healthy

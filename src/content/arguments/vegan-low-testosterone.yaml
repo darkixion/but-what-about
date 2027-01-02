@@ -19,9 +19,9 @@ truePart:
       for: IGF-1 was 9% lower in vegan men.
       citedBy: added
       result: confirmed
-      read: abstract
+      read: full-text
       note: The point about weight and eating too little is general advice, not from this study.
-      checkedOn: 2026-12-29
+      checkedOn: 2027-01-02
 rebuttals:
   - headline: Hormones were measured, and they were normal
     body: Researchers compared 233 vegan men with 226 meat eaters and 237 vegetarians. The vegans had
@@ -36,5 +36,5 @@ rebuttals:
         for: Vegan men had higher total testosterone and no difference in free testosterone.
         citedBy: added
         result: confirmed
-        read: abstract
-        checkedOn: 2026-12-29
+        read: full-text
+        checkedOn: 2027-01-02

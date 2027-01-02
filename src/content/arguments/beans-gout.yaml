@@ -23,15 +23,16 @@ truePart:
       for: The least healthy plant-based diets went with a 17% higher risk of gout.
       citedBy: video
       result: confirmed
-      read: abstract
-      checkedOn: 2027-01-01
+      read: full-text
+      checkedOn: 2027-01-02
     - source: jakse-2019
       for: More data is needed for people with high uric acid, especially those with chronic kidney
         disease.
       citedBy: video
       result: confirmed
-      read: abstract
-      checkedOn: 2027-01-01
+      read: full-text
+      checkedOn: 2027-01-02
+      note: One author earns royalties from Herbalife, which sells plant protein shakes.
 rebuttals:
   - headline: Purines from plants don't seem to do the same harm
     body: A 2019 review looked at plant foods that are high in purines, such as some soya foods, seaweed
@@ -49,8 +50,8 @@ rebuttals:
           exclusively plant-based diets.
         citedBy: video
         result: confirmed
-        read: abstract
-        checkedOn: 2027-01-01
+        read: full-text
+        checkedOn: 2027-01-02
   - headline: Vegetarians got less gout in larger studies too
     body: Another study in Taiwan followed 76,972 people for 19 years on average, and vegetarians were
       13% less likely to get gout. In a US study of 122,679 people, those who scored highest for a
@@ -80,8 +81,8 @@ rebuttals:
           with the lowest.
         citedBy: video
         result: confirmed
-        read: abstract
-        checkedOn: 2027-01-01
+        read: full-text
+        checkedOn: 2027-01-02
 related:
   - vegan-gut-problems
   - beans-toxic-lectins

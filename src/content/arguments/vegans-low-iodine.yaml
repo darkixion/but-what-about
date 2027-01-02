@@ -8,8 +8,8 @@ aka:
 aspects:
   - iodine
   - children-and-pregnancy
-shortAnswer: That is often true. In countries such as the UK, most iodine comes from animal foods, so
-  vegans usually need a supplement that contains it. Seaweed is a poor substitute, because it can
+shortAnswer: That is often true. In countries such as the UK, most iodine comes from animal foods,
+  so vegans usually need a supplement that contains it. Seaweed is a poor substitute, because it can
   supply far too much.
 truePart:
   kind: evidence
@@ -33,8 +33,9 @@ truePart:
       for: Enough iodine is especially important before and during pregnancy.
       citedBy: added
       result: confirmed
-      read: abstract
-      checkedOn: 2026-12-29
+      read: full-text
+      checkedOn: 2027-01-02
+      note: One author has had fees from Oatly and Dairy UK.
 rebuttals:
   - headline: A supplement closes the gap
     kind: evidence
@@ -51,5 +52,5 @@ rebuttals:
           recommendation is 150 micrograms a day.
         citedBy: added
         result: confirmed
-        read: abstract
-        checkedOn: 2026-12-29
+        read: full-text
+        checkedOn: 2027-01-02

@@ -12,17 +12,17 @@ shortAnswer: In the largest UK study, vegans had 43% more fractures and more tha
   fractures. Getting enough calcium did not remove the gap. This is a real risk, so plan for it.
 truePart:
   kind: evidence
-  text: This one is largely true. The extra risk remained after allowing for body weight. Even among people
-    who got the 700 mg of calcium a day that the UK recommends, vegans had 50% more fractures than
-    meat eaters. An earlier review also found lower bone density.
+  text: This one is largely true. The extra risk remained after allowing for body weight. Even among
+    people who got the 700 mg of calcium a day that the UK recommends, vegans had 50% more fractures
+    than meat eaters. An earlier review also found lower bone density.
   citations:
     - source: tong-2020
       for: After allowing for BMI, vegans had 1.43 times the fractures and 2.31 times the hip fractures of
         meat eaters.
       citedBy: video
       result: confirmed
-      read: abstract
-      checkedOn: 2026-12-29
+      read: full-text
+      checkedOn: 2027-01-02
     - source: tong-2020
       for: Among people getting at least 700 mg of calcium a day, vegans still had 1.50 times the
         fractures and 2.39 times the hip fractures.

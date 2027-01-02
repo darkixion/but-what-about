@@ -21,16 +21,16 @@ shortAnswer: All food is made of chemicals, and natural doesn't mean safe. Meat 
 truePart:
   kind: evidence
   text: Some vegan food is highly processed, with a long list of ingredients. In a large UK study,
-    ultra-processed foods made from plants went with a 5% higher risk of heart disease for each
-    extra tenth of the diet. Less processed plant foods went with a lower risk.
+    ultra-processed foods made from plants went with a 5% higher risk of heart and artery disease
+    for each extra tenth of the diet. Less processed plant foods went with a lower risk.
   citations:
     - source: rauber-2024
       for: Each extra 10% of the diet from plant-based ultra-processed food went with a 5% higher risk of
         cardiovascular disease. Less processed plant foods went with a lower risk.
       citedBy: added
       result: confirmed
-      read: abstract
-      checkedOn: 2027-01-01
+      read: full-text
+      checkedOn: 2027-01-02
 rebuttals:
   - headline: One ingredient doesn't mean safe
     body: Pure alcohol has one ingredient, and so does deadly nightshade. Any food can be written out as
@@ -71,8 +71,8 @@ rebuttals:
         for: Poultry was the source of an estimated 68% of US Campylobacter infections, and cattle of 28%.
         citedBy: added
         result: confirmed
-        read: abstract
-        checkedOn: 2027-01-01
+        read: full-text
+        checkedOn: 2027-01-02
   - headline: Farm animals are given drugs
     body: In the US and Canada, beef cattle can be given hormones to make them grow faster. Antibiotics
       are used on farms around the world, and animals get about three times as much of them as

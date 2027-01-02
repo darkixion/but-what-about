@@ -11,17 +11,19 @@ shortAnswer: Overall, they seem to get less. A 2026 review found 23% less cancer
   Getting enough calcium is a sensible precaution.
 truePart:
   kind: evidence
-  text: The headline came from a serious study of 1.8 million people, which found 40% more bowel
-    cancer in vegans. Only 8,849 of them were vegan. The authors suggest that low calcium may be
-    why. Vegans averaged about 590 mg a day, below the UK target of 700 mg.
+  text: The headline came from a serious study of 1.8 million people. It found 40% more bowel cancer
+    in vegans, and low calcium may be why. But only 93 of the vegans had it, and the link was no
+    longer clear once the first four years were left out.
   citations:
     - source: dunneram-2026
-      for: Vegans had a 40% higher risk of colorectal cancer than meat eaters.
+      for: Vegans had a 40% higher risk of colorectal cancer than meat eaters, based on 93 cases. It was
+        no longer statistically significant after leaving out the first four years of follow-up.
       citedBy: video
       result: confirmed
-      read: abstract
-      note: The authors urge caution in applying the results more widely.
-      checkedOn: 2026-12-29
+      read: full-text
+      note: It stayed significant among people who had never smoked. The authors urge caution because
+        there were so few cases.
+      checkedOn: 2027-01-02
     - source: dunneram-2026
       for: The higher risk might be due to low calcium. Vegans had a median intake of 590 mg a day,
         against a UK recommendation of 700 mg.
@@ -63,8 +65,9 @@ rebuttals:
           cancer.
         citedBy: video
         result: confirmed
-        read: abstract
-        checkedOn: 2026-12-29
+        read: full-text
+        checkedOn: 2027-01-02
+        note: Most of these links were weaker when the researchers left out smokers or the first four years.
 related:
   - soya-cancer
   - red-meat-harmless

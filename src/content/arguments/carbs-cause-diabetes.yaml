@@ -24,8 +24,8 @@ truePart:
       for: Unhealthy plant-based diets went with a higher risk of disease, including type 2 diabetes.
       citedBy: added
       result: confirmed
-      read: abstract
-      checkedOn: 2026-12-29
+      read: full-text
+      checkedOn: 2027-01-02
 rebuttals:
   - headline: Vegans developed it least
     body: Over two years, 0.54% of the vegans developed diabetes, against 2.12% of the people who ate
@@ -41,16 +41,17 @@ rebuttals:
         for: Vegans had 62% lower odds of developing diabetes after adjustment.
         citedBy: added
         result: confirmed
-        read: abstract
-        checkedOn: 2026-12-29
-        note: People reported their own diabetes, over two years.
+        read: full-text
+        checkedOn: 2027-01-02
+        note: People reported their own diabetes, over two years. Very few vegans developed diabetes, so the
+          authors say to treat the figure with care.
       - source: papier-2019
         for: Vegetarians, including vegans, had 37% less diabetes, falling to 11% and no longer significant
           after allowing for BMI.
         citedBy: added
         result: confirmed
-        read: abstract
-        checkedOn: 2026-12-29
+        read: full-text
+        checkedOn: 2027-01-02
   - headline: A trial found lower insulin on a vegan diet
     body: In the Stanford twin trial, fasting insulin fell more in the twins who ate a healthy vegan
       diet for eight weeks. Lower fasting insulin often means that the body is handling sugar
@@ -64,9 +65,9 @@ rebuttals:
         for: Fasting insulin fell more on the vegan diet.
         citedBy: video
         result: confirmed
-        read: abstract
+        read: full-text
         note: The study lasted eight weeks.
-        checkedOn: 2026-12-29
+        checkedOn: 2027-01-02
 related:
   - vegans-overweight
   - india-diabetes

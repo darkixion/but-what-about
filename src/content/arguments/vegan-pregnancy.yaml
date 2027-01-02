@@ -26,8 +26,9 @@ truePart:
       for: Vegans rely on iodine supplements, and iodine matters most before and during pregnancy.
       citedBy: added
       result: confirmed
-      read: abstract
-      checkedOn: 2026-12-29
+      read: full-text
+      checkedOn: 2027-01-02
+      note: One author has had fees from Oatly and Dairy UK.
 rebuttals:
   - headline: No rise in serious harm was found
     body: The reviewers found 22 suitable studies. None reported more severe problems for mother or

@@ -27,9 +27,9 @@ truePart:
       for: 0.8 g per kilogram a day was not enough to keep vegan men in balance.
       citedBy: video
       result: confirmed
-      read: abstract
+      read: full-text
       note: The study lasted five days and measured nitrogen, not muscle.
-      checkedOn: 2026-12-29
+      checkedOn: 2027-01-02
 rebuttals:
   - headline: No amino acid is missing
     body: A 2019 review calls the idea that plants are missing amino acids demonstrably false. All plant

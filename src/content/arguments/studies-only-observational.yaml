@@ -81,15 +81,15 @@ rebuttals:
           more than diets with meat.
         citedBy: added
         result: confirmed
-        read: abstract
-        checkedOn: 2026-12-30
+        read: full-text
+        checkedOn: 2027-01-02
       - source: landry-2023
         for: The vegan twins had a larger drop in LDL cholesterol after eight weeks.
         citedBy: video
         result: confirmed
-        read: abstract
+        read: full-text
         note: The study lasted eight weeks and involved 22 pairs of twins.
-        checkedOn: 2026-12-30
+        checkedOn: 2027-01-02
   - headline: There is no 50-year trial of smoking either
     body: You can't pick thousands of people and make them smoke, or eat a set diet, for 50 years.
       Nobody doubts that smoking causes cancer, and much of that evidence comes from following

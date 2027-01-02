@@ -58,10 +58,11 @@ rebuttals:
           weight and waist size.
         citedBy: video
         result: confirmed
-        read: abstract
+        read: full-text
         note: Most of the people had high cholesterol or obesity. The reviewers had some concerns about the
-          quality of most of the trials.
-        checkedOn: 2027-01-01
+          quality of most of the trials. A food supplement company paid for it, and two of the
+          authors worked there.
+        checkedOn: 2027-01-02
   - headline: They've been tested in people with diabetes
     body: If oats sent blood sugar soaring, you'd expect to see it in people with type 2 diabetes. In a
       review of 16 studies, their long-term blood sugar improved when they ate oats. Oatmeal also
@@ -78,8 +79,8 @@ rebuttals:
           rise in glucose and insulin after a meal.
         citedBy: video
         result: confirmed
-        read: abstract
-        checkedOn: 2027-01-01
+        read: full-text
+        checkedOn: 2027-01-02
   - headline: Cheap isn't a fault
     body: One critic calls oats "peasant food". They are cheap, which is good news for anyone who's been
       told that vegan food costs too much. They also contain the protein and fibre that people are

@@ -20,8 +20,8 @@ truePart:
       for: The certainty of the evidence on puberty was rated low.
       citedBy: added
       result: confirmed
-      read: abstract
-      checkedOn: 2026-12-29
+      read: full-text
+      checkedOn: 2027-01-02
     - source: otun-2019
       for: Soya raised TSH very modestly and did not change thyroid hormones.
       citedBy: added
@@ -50,7 +50,7 @@ rebuttals:
         for: No significant difference in early puberty or age at first period.
         citedBy: video
         result: confirmed
-        read: abstract
+        read: full-text
         note: The certainty was rated low, and the result for early puberty could hide a real difference in
           either direction.
-        checkedOn: 2026-12-29
+        checkedOn: 2027-01-02

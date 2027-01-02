@@ -28,8 +28,8 @@ truePart:
       for: Death rates were similar in UK vegetarians and comparable meat eaters.
       citedBy: added
       result: confirmed
-      read: abstract
-      checkedOn: 2026-12-30
+      read: full-text
+      checkedOn: 2027-01-02
 rebuttals:
   - headline: The vegan twins did better, though both diets were healthy
     body: Stanford researchers gave 22 pairs of identical twins healthy diets for eight weeks, one twin
@@ -48,9 +48,9 @@ rebuttals:
           weight.
         citedBy: video
         result: confirmed
-        read: abstract
+        read: full-text
         note: The study lasted eight weeks, and the vegan twins also ate fewer calories.
-        checkedOn: 2026-12-30
+        checkedOn: 2027-01-02
   - headline: Cholesterol was higher on chicken as well as beef
     body: In a trial, 113 people ate diets based on red meat, white meat or non-meat protein for four
       weeks each. LDL cholesterol was higher on both kinds of meat than on the non-meat diet. That

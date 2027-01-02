@@ -16,8 +16,8 @@ truePart:
       for: 35 of the 52 studies were case-control studies, and more cohort studies are needed.
       citedBy: video
       result: confirmed
-      read: abstract
-      checkedOn: 2026-12-29
+      read: full-text
+      checkedOn: 2027-01-02
 rebuttals:
   - headline: More soya went with less cancer
     body: A 2024 analysis combined 52 studies. The highest soya intakes went with a 31% lower risk of
@@ -35,8 +35,8 @@ rebuttals:
           milk (0.75).
         citedBy: video
         result: confirmed
-        read: abstract
-        checkedOn: 2026-12-29
+        read: full-text
+        checkedOn: 2027-01-02
 related:
   - soya-feminises-men
   - tofu-memory

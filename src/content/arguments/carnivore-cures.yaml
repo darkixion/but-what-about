@@ -48,6 +48,7 @@ rebuttals:
         result: confirmed
         read: full-text
         checkedOn: 2026-12-30
+        note: One author sells books that recommend cutting carbohydrates.
       - source: lietz-2026
         for: Nine human studies were found, with small samples, short durations and no control groups.
         citedBy: added
@@ -89,15 +90,15 @@ rebuttals:
         for: LDL cholesterol was markedly raised, at 172 mg/dL, in people who reported current results.
         citedBy: added
         result: confirmed
-        read: abstract
-        checkedOn: 2026-12-30
+        read: full-text
+        checkedOn: 2027-01-02
       - source: goedeke-2024
         for: Four carnivore meal plans fell short of thiamin, magnesium, calcium and vitamin C, with very
           little fibre.
         citedBy: added
         result: confirmed
-        read: abstract
-        checkedOn: 2026-12-30
+        read: full-text
+        checkedOn: 2027-01-02
 related:
   - red-meat-harmless
   - fibre-not-needed

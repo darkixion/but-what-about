@@ -21,14 +21,14 @@ truePart:
       for: Vegans had a 43% higher risk of fractures than meat eaters.
       citedBy: added
       result: confirmed
-      read: abstract
-      checkedOn: 2026-12-29
+      read: full-text
+      checkedOn: 2027-01-02
     - source: appleby-2016
       for: Death rates were similar in UK vegetarians and comparable meat eaters.
       citedBy: added
       result: confirmed
-      read: abstract
-      checkedOn: 2026-12-29
+      read: full-text
+      checkedOn: 2027-01-02
 rebuttals:
   - headline: Dietitians say it can be done well
     body: The Academy of Nutrition and Dietetics reviewed the evidence in 2025. It says that
@@ -66,10 +66,10 @@ rebuttals:
           weeks.
         citedBy: video
         result: confirmed
-        read: abstract
+        read: full-text
         note: The study lasted eight weeks, and the vegan twins also ate fewer calories. One author has had
           funding from Beyond Meat for other work.
-        checkedOn: 2026-12-29
+        checkedOn: 2027-01-02
   - headline: Long-term studies point the same way
     body: Among 88,400 Seventh-day Adventists, vegetarians were 11% less likely to die at around age 65
       than people who ate meat, and vegans also had a lower risk. By 85 the overall difference had

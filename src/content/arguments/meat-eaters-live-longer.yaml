@@ -21,14 +21,14 @@ truePart:
         other factors.
       citedBy: video
       result: confirmed
-      read: abstract
-      checkedOn: 2026-12-29
+      read: full-text
+      checkedOn: 2027-01-02
     - source: appleby-2016
       for: Death rates were similar in UK vegetarians and comparable meat eaters.
       citedBy: added
       result: confirmed
-      read: abstract
-      checkedOn: 2026-12-29
+      read: full-text
+      checkedOn: 2027-01-02
 rebuttals:
   - headline: Country averages can mislead
     body: Countries where people smoke more also tend to live longer, because richer people can afford
@@ -54,6 +54,6 @@ rebuttals:
         for: The most plant-based diets went with a 16% lower risk of death from any cause.
         citedBy: added
         result: confirmed
-        read: abstract
+        read: full-text
         note: These diets were mostly plants. Most of the people were not vegan.
-        checkedOn: 2026-12-29
+        checkedOn: 2027-01-02

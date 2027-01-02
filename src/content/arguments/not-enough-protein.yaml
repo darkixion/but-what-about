@@ -31,9 +31,9 @@ truePart:
         digestibility.
       citedBy: added
       result: confirmed
-      read: abstract
+      read: full-text
       note: More beans, lentils and other pulses would raise lysine.
-      checkedOn: 2026-12-29
+      checkedOn: 2027-01-02
 rebuttals:
   - headline: Reviewers looked for deficiency and didn't find it
     body: A 2019 review of vegetarian and vegan diets found no evidence of protein deficiency in
@@ -67,8 +67,10 @@ rebuttals:
         for: Muscle gains levelled off at about 1.6 g of protein per kilogram a day.
         citedBy: added
         result: confirmed
-        read: abstract
-        checkedOn: 2026-12-29
+        read: full-text
+        checkedOn: 2027-01-02
+        note: The estimate is rough, anywhere from 1.0 to 2.2 g. One author has had grants and fees from the
+          US National Dairy Council, which paid for some of the trials.
       - source: nunes-2026
         for: Older adults built more muscle protein at 1.2 g than at 0.8 g per kilogram a day.
         citedBy: added

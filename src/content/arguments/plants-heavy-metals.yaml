@@ -23,16 +23,16 @@ truePart:
       for: Vegans had 42% higher cadmium, but levels were similar after adjusting for creatinine.
       citedBy: video
       result: confirmed
-      read: abstract
-      checkedOn: 2027-01-01
+      read: full-text
+      checkedOn: 2027-01-02
     - source: bandara-2020
       for: One study found raised levels of heavy metals in 40% of 133 protein powders. This analysis
         found that typical amounts would not harm health.
       citedBy: added
       result: confirmed
-      read: abstract
+      read: full-text
       note: This covers every kind of protein powder. Whey came out lowest.
-      checkedOn: 2027-01-01
+      checkedOn: 2027-01-02
 rebuttals:
   - headline: Vegans had less arsenic
     body: The study compared 38 vegans, 37 vegetarians and 40 people who ate meat. Arsenic was 54% lower
@@ -50,10 +50,10 @@ rebuttals:
           creatinine.
         citedBy: video
         result: confirmed
-        read: abstract
+        read: full-text
         note: Much of the arsenic in fish is in a form thought to be harmless, which may explain part of the
           gap.
-        checkedOn: 2027-01-01
+        checkedOn: 2027-01-02
   - headline: Lead was about the same, and mercury was no higher
     body: There was no real difference in lead. Mercury, which people get mainly from fish, was 48%
       lower in vegans on the first measure, but that gap disappeared on the second. Neither way of
@@ -70,8 +70,8 @@ rebuttals:
           for creatinine.
         citedBy: video
         result: confirmed
-        read: abstract
-        checkedOn: 2027-01-01
+        read: full-text
+        checkedOn: 2027-01-02
 related:
   - plants-toxic
   - beans-toxic-lectins

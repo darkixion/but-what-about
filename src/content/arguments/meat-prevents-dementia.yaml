@@ -24,15 +24,15 @@ truePart:
       for: Each extra 50 g a day of unprocessed red meat went with a 19% lower risk of dementia.
       citedBy: video
       result: confirmed
-      read: abstract
-      checkedOn: 2027-01-01
+      read: full-text
+      checkedOn: 2027-01-02
     - source: barnes-2023
       for: The MIND diet didn't slow cognitive decline more than a control diet over three years.
       citedBy: added
       result: confirmed
-      read: abstract
+      read: full-text
       note: People on both diets ate a little less.
-      checkedOn: 2027-01-01
+      checkedOn: 2027-01-02
 rebuttals:
   - headline: The same study found the opposite for bacon
     body: Each extra 25 g a day of processed meat, which is about a rasher of bacon, went with 44% more
@@ -50,8 +50,8 @@ rebuttals:
           total meat was not significant.
         citedBy: video
         result: confirmed
-        read: abstract
-        checkedOn: 2027-01-01
+        read: full-text
+        checkedOn: 2027-01-02
   - headline: Studies elsewhere don't back it up
     body: A US study followed 133,771 people, some for more than 40 years. Processed red meat went with
       13% more dementia, and people who ate the most unprocessed red meat were 16% more likely to
@@ -73,9 +73,9 @@ rebuttals:
         for: Vegetarians had a 33% lower risk of dementia.
         citedBy: video
         result: confirmed
-        read: abstract
+        read: full-text
         note: The video says 40%.
-        checkedOn: 2027-01-01
+        checkedOn: 2027-01-02
       - source: abris-2024
         for: Vegetarians had 13% more deaths from dementia, estimated at age 85.
         citedBy: added

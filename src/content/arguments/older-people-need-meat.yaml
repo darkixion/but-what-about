@@ -23,8 +23,9 @@ truePart:
         with weight training.
       citedBy: added
       result: confirmed
-      read: abstract
-      checkedOn: 2026-12-29
+      read: full-text
+      checkedOn: 2027-01-02
+      note: One author has had research money from companies that sell dairy, meat and plant protein.
     - source: nunes-2026
       for: Muscle building was higher at 1.2 g than at 0.8 g of protein per kilogram, and higher when
         dairy replaced some plant protein.
@@ -88,8 +89,8 @@ rebuttals:
           not lower the risk.
         citedBy: video
         result: confirmed
-        read: abstract
-        checkedOn: 2026-12-29
+        read: full-text
+        checkedOn: 2027-01-02
   - headline: What to do about it
     body: Aim for at least 1.2 g of protein per kilogram a day, which is about 84 g for someone who
       weighs 70 kg. Have a good source at every meal, such as tofu, beans, lentils, soya milk or a

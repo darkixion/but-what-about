@@ -37,8 +37,9 @@ rebuttals:
           heart disease.
         citedBy: added
         result: confirmed
-        read: abstract
-        checkedOn: 2026-12-29
+        read: full-text
+        checkedOn: 2027-01-02
+        note: Many of the authors have had money from companies that make cholesterol drugs.
   - headline: It matters in healthy people too
     body: Researchers scanned people who did not smoke and had normal blood pressure, blood sugar and
       cholesterol. Half of them already had some plaque in their arteries, and the higher their LDL,
@@ -70,8 +71,8 @@ rebuttals:
         for: Vegetarian and vegan diets lowered LDL cholesterol by 0.30 mmol/L on average across 30 trials.
         citedBy: added
         result: confirmed
-        read: abstract
-        checkedOn: 2026-12-29
+        read: full-text
+        checkedOn: 2027-01-02
   - headline: High-fat, low-carb diets went with more heart attacks
     body: A UK study compared 305 people on a low-carb, high-fat diet with 1,220 people eating normally.
       More of the low-carb group had very high LDL cholesterol. Over about 12 years, they were

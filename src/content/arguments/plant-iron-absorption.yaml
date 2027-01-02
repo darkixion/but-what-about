@@ -8,8 +8,8 @@ aka:
 aspects:
   - iron
   - lectins-and-phytates
-shortAnswer: Plant iron is absorbed less well than the haem (heme) iron in meat, but it still counts. The body
-  takes in more when its stores are low, and vitamin C in the same meal helps.
+shortAnswer: Plant iron is absorbed less well than the haem (heme) iron in meat, but it still
+  counts. The body takes in more when its stores are low, and vitamin C in the same meal helps.
 truePart:
   kind: evidence
   text: Absorption is lower. One estimate is 5 to 12% of the iron in vegetarian diets, against 14 to
@@ -51,9 +51,9 @@ rebuttals:
         for: Blood iron rose more in vegans than in meat eaters after the same meal.
         citedBy: video
         result: confirmed
-        read: abstract
+        read: full-text
         note: Only 27 people and a single meal. The authors ask for larger studies.
-        checkedOn: 2026-12-29
+        checkedOn: 2027-01-02
   - headline: Vitamin C in the same meal helps
     body: Phytates in grains and beans cut iron absorption, and vitamin C counteracts them. That was
       shown with single meals of bread rolls. Over a whole day's food the boost is much smaller, so

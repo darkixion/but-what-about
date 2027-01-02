@@ -26,9 +26,9 @@ truePart:
       for: Pica was associated with 2.35 times greater odds of anaemia across 43 studies.
       citedBy: added
       result: confirmed
-      read: abstract
+      read: full-text
       note: The studies can't show whether the shortage causes the craving or the other way round.
-      checkedOn: 2027-01-01
+      checkedOn: 2027-01-02
 rebuttals:
   - headline: A shortage rarely explains a craving
     body: A 2020 review found little evidence that cravings come from missing nutrients. In one study,

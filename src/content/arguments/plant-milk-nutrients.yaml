@@ -31,6 +31,7 @@ truePart:
       result: confirmed
       read: full-text
       checkedOn: 2027-01-01
+      note: One author has had fees from Oatly and Dairy UK, and another from a dairy council.
 rebuttals:
   - headline: Nobody's health was tested
     body: The study was a calculation. It took what people in the UK eat now, swapped the dairy for
@@ -65,8 +66,8 @@ rebuttals:
         for: Mandatory fortification prevented the falls in iodine, calcium, riboflavin and B12.
         citedBy: video
         result: confirmed
-        read: abstract
-        checkedOn: 2027-01-01
+        read: full-text
+        checkedOn: 2027-01-02
   - headline: Cow's milk gets its iodine from additives too
     body: Dairy is rich in iodine largely because farmers add it to the cows' feed. Putting it straight
       into plant milk does the same job without the cow.
@@ -81,5 +82,5 @@ rebuttals:
         for: Iodine is often given to cattle in their feed, which makes dairy a rich source.
         citedBy: video
         result: confirmed
-        read: abstract
-        checkedOn: 2027-01-01
+        read: full-text
+        checkedOn: 2027-01-02

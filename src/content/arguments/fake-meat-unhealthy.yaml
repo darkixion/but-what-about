@@ -17,17 +17,17 @@ shortAnswer: Compare it with what it replaces. In two trials, people who swapped
 truePart:
   kind: evidence
   text: Processing does matter. In a large UK study, ultra-processed foods from plants went with a 5%
-    higher risk of heart disease for each extra tenth of the diet. Less processed plant foods went
-    with a lower risk.
+    higher risk of heart and artery disease for each extra tenth of the diet. Less processed plant
+    foods went with a lower risk.
   citations:
     - source: rauber-2024
       for: Each 10-point rise in plant-sourced ultra-processed food went with a 5% higher cardiovascular
         risk.
       citedBy: video
       result: confirmed
-      read: abstract
+      read: full-text
       note: This category covers all plant-based ultra-processed food, not only meat alternatives.
-      checkedOn: 2026-12-29
+      checkedOn: 2027-01-02
 rebuttals:
   - headline: Swapping meat for plant versions improved heart risk factors
     body: In a Stanford trial, 36 people ate about two and a half servings a day of plant-based meat,

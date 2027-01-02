@@ -17,9 +17,10 @@ truePart:
       for: Vegetarians had 20% higher rates of total stroke, mostly due to haemorrhagic stroke.
       citedBy: video
       result: confirmed
-      read: abstract
-      note: The vegetarian group included vegans.
-      checkedOn: 2026-12-29
+      read: full-text
+      note: The vegetarian group included vegans. For vegans alone the figure was 35% higher, but with too
+        few cases to be sure.
+      checkedOn: 2027-01-02
 rebuttals:
   - headline: The same study found less heart disease
     body: Vegetarians had a 22% lower rate of ischaemic heart disease. Out of 1,000 people over ten
@@ -37,8 +38,8 @@ rebuttals:
           people over ten years.
         citedBy: video
         result: confirmed
-        read: abstract
-        checkedOn: 2026-12-29
+        read: full-text
+        checkedOn: 2027-01-02
   - headline: Other research doesn't show more strokes
     body: An analysis of seven long-term studies, with nearly 200,000 people, found no significant
       difference in stroke deaths. In Taiwan, vegetarians in the larger of two groups had about half
