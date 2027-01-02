@@ -50,9 +50,10 @@ rebuttals:
         checkedOn: 2027-01-01
   - headline: More careful studies saw no clear harm
     body: A 1999 review warned that vegetarians with period problems may be keener to join studies about
-      them. One more careful study followed healthy women whose weight was steady, and the vegetarians had fewer hidden problems with their cycles. In a 2024 trial, ten women ate a vegan diet for eight
-      weeks. The researchers saw no clear effect on their cycles, though one reported a missed bleed
-      at the end.
+      them. One more careful study followed healthy women whose weight was steady, and the
+      vegetarians had fewer hidden problems with their cycles. In a 2024 trial, ten women ate a
+      vegan diet for eight weeks. The researchers saw no clear effect on their cycles, though one
+      reported a missed bleed at the end.
     kind: evidence
     videos:
       - id: LgxRfared54
@@ -73,3 +74,7 @@ rebuttals:
         read: full-text
         note: Only ten women, and eight weeks is short. They all ate enough calories and fat.
         checkedOn: 2027-01-01
+related:
+  - vegan-sperm-count
+  - vegan-pregnancy
+  - vegans-iron-deficient

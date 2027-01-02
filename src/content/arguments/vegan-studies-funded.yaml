@@ -13,8 +13,8 @@ aka:
 aspects:
   - overall-health
   - meat-alternatives
-shortAnswer: Some are, and it's right to check. But the well-known Stanford twin study was
-  paid for by a charitable foundation and public grants, and the funders had no say in the results.
+shortAnswer: Some are, and it's right to check. But the well-known Stanford twin study was paid for
+  by a charitable foundation and public grants, and the funders had no say in the results.
 truePart:
   kind: evidence
   text: Beyond Meat helped to pay for a Stanford trial of its own products, which we cite on this
@@ -64,3 +64,7 @@ rebuttals:
       - id: 0CrRH8LdMl8
         start: 63
     citations: []
+related:
+  - studies-only-observational
+  - fake-meat-unhealthy
+  - vegan-conspiracy

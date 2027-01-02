@@ -57,6 +57,8 @@ export const argumentSchema = z.strictObject({
   shortAnswer: text,
   truePart: truePartSchema,
   rebuttals: z.array(rebuttalSchema),
+  /** Claims to suggest next. Only needed when the ones picked automatically don't fit. */
+  related: z.array(text).optional(),
 });
 
 export const sourceSchema = z.strictObject({

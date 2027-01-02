@@ -22,6 +22,7 @@ npm run dev
 |---|---|
 | `npm run dev` | Starts the site at http://localhost:4321 |
 | `npm run build` | Checks the content and builds the site into `dist/` |
+| `node scripts/link-pictures.ts` | After a build, draws the picture shown with each shared link. Publishing does this for you |
 | `npm run preview` | Serves the built site, including offline support |
 | `npm run check:content` | Checks every entry for missing parts, broken links between files, length and house style |
 | `npm test` | Runs the unit tests |
@@ -57,6 +58,7 @@ Entries live in `src/content/`, one file each. The file name is the address: `ar
   - `confirmed`: what was read supports the claim as worded.
   - `partly`: it supports something narrower. Add a note that says what.
   - `not-confirmed`: it could not be found or read.
+- **Related claims:** up to three are picked automatically from shared topics and words. If they don't fit, list better ones under `related`.
 - Take names, numbers and titles from the study, never from captions. Automatic captions get them wrong.
 - If a point doesn't hold up, leave it out and add it to `docs/left-out.md`.
 - British spelling, no em dashes. The content check catches common slips.

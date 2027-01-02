@@ -1,0 +1,35 @@
+---
+import type { CollectionEntry } from 'astro:content';
+
+interface Props {
+  claims: CollectionEntry<'arguments'>[];
+}
+
+const { claims } = Astro.props;
+---
+
+<nav aria-label="Claims on this page" class="-mt-3 mb-4 sm:-mt-5">
+  <details class="group" data-claims>
+    <summary class="inline-flex min-h-11 items-center gap-2.5 font-semibold text-link hover:underline">
+      <svg
+        aria-hidden="true"
+        viewBox="0 0 12 12"
+        class="size-3 shrink-0 transition-transform duration-150 group-open:rotate-90"
+      >
+        <path d="M3 0.500 10 6 3 11.500Z" fill="currentColor"></path>
+      </svg>
+      Jump to one of {claims.length} claims
+    </summary>
+    <ul class="gap-x-10 pb-4 sm:columns-2">
+      {
+        claims.map(({ id, data }) => (
+          <li class="break-inside-avoid">
+            <a href={`#${id}`} class="inline-flex min-h-11 items-center py-1.5 leading-snug" data-tap>
+              {data.claim}
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+  </details>
+</nav>

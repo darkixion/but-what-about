@@ -111,6 +111,11 @@ export function checkContent(content: Content, options: { allowUnused?: boolean 
     for (const message of [...checkArgument(argument, content), ...styleProblems(textOf(argument))]) {
       problems.push({ file: `arguments/${id}.yaml`, message });
     }
+    for (const next of argument.related ?? []) {
+      if (next === id || !Object.hasOwn(content.arguments, next)) {
+        problems.push({ file: `arguments/${id}.yaml`, message: `suggests "${next}" next, which is not another argument` });
+      }
+    }
   }
 
   if (!options.allowUnused) {

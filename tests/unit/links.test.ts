@@ -1,5 +1,5 @@
 import { expect, test } from 'vitest';
-import { href, inSentence, shortName, videoMoment } from '../../src/lib/links.ts';
+import { reportLink, href, inSentence, shortName, videoMoment } from '../../src/lib/links.ts';
 
 test.each([
   ['/iron', '/', '/iron'],
@@ -37,4 +37,11 @@ test.each([
   ['Coeliac UK', 'Coeliac UK, 2010'],
 ])('%s is shortened to %s', (authors, expected) => {
   expect(shortName({ authors, year: 2010 })).toBe(expected);
+});
+
+test('a report names the claim and its page', () => {
+  const link = new URL(reportLink('Plant iron & “absorption”', 'https://example.org/arguments/x'));
+  expect(link.origin + link.pathname).toBe('https://github.com/darkixion/but-what-about/issues/new');
+  expect(link.searchParams.get('title')).toBe('Problem with: Plant iron & “absorption”');
+  expect(link.searchParams.get('body')).toContain('Page: https://example.org/arguments/x');
 });

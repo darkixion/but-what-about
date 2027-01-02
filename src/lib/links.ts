@@ -25,3 +25,11 @@ export function shortName({ authors, year }: Pick<Source, 'authors' | 'year'>): 
 
 /** Full nutrient tables for plant foods, by the same author. */
 export const veganNutrients = 'https://darkixion.github.io/plant_based_info/';
+
+const repository = 'https://github.com/darkixion/but-what-about';
+
+/** Opens a new issue on GitHub that already says which page it's about. */
+export function reportLink(about: string, address: string): string {
+  const body = `Page: ${address}\n\nWhat is wrong or missing?\n\n\nIf you have a source, add a link to it here:\n`;
+  return `${repository}/issues/new?${new URLSearchParams({ title: `Problem with: ${about}`, body })}`;
+}

@@ -43,9 +43,11 @@ rebuttals:
         checkedOn: 2026-12-29
   - headline: Flaxseed helps a bit if you have enough
     kind: evidence
-    body: A newer German study is more hopeful about flaxseed. People took just over a teaspoon of the oil every day, with 3 g of ALA, the omega-3 found in plants. After nine months their DHA had gone up by 13 to 26%, whether they were vegan or not. But among 70 vegans and vegetarians who were just
-      asked what they ate, those who ate more flax and walnuts didn't have more DHA. Algae oil is
-      the surer way.
+    body: A newer German study is more hopeful about flaxseed. People took just over a teaspoon of the
+      oil every day, with 3 g of ALA, the omega-3 found in plants. After nine months their DHA had
+      gone up by 13 to 26%, whether they were vegan or not. But among 70 vegans and vegetarians who
+      were just asked what they ate, those who ate more flax and walnuts didn't have more DHA. Algae
+      oil is the surer way.
     videos:
       - id: kiqSAKIN5oU
         start: 414
@@ -94,3 +96,7 @@ rebuttals:
         read: abstract
         note: 402 people entered the trial.
         checkedOn: 2026-12-29
+related:
+  - fish-eaters-healthier
+  - fish-is-sustainable
+  - vegans-smaller-brains

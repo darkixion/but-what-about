@@ -1,6 +1,7 @@
 ---
 import { getCollection, type CollectionEntry } from 'astro:content';
 import ArgumentCard from '../components/ArgumentCard.astro';
+import ClaimList from '../components/ClaimList.astro';
 import NutrientLists from '../components/NutrientLists.astro';
 import Base from '../layouts/Base.astro';
 import { inSentence } from '../lib/links.ts';
@@ -29,6 +30,7 @@ const ordered = inOrder({ id: aspect.id, first: aspect.data.first }, claims);
     <h1 class="sentence">But what about {inSentence(name)}?</h1>
     <p class="mt-2 max-w-[60ch] text-white/85">{summary}</p>
   </Fragment>
+  {ordered.length > 5 && <ClaimList claims={ordered} />}
   <div class="space-y-14">
     {ordered.map(({ id, data }) => <ArgumentCard id={id} argument={data} />)}
   </div>
@@ -41,7 +43,7 @@ const ordered = inOrder({ id: aspect.id, first: aspect.data.first }, claims);
   >
   <script>
     const button = document.querySelector<HTMLButtonElement>('#open-all')!;
-    const folds = [...document.querySelectorAll<HTMLDetailsElement>('main details')];
+    const folds = [...document.querySelectorAll<HTMLDetailsElement>('main article details')];
     const allOpen = () => folds.every(({ open }) => open);
     const label = () => (button.textContent = allOpen() ? 'Close all' : 'Open all');
     button.addEventListener('click', () => {

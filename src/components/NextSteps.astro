@@ -1,0 +1,32 @@
+---
+import { href, reportLink } from '../lib/links.ts';
+
+interface Props {
+  id: string;
+  claim: string;
+  related: { id: string; claim: string }[];
+}
+
+const { id, claim, related } = Astro.props;
+const report = reportLink(claim, new URL(href(`/arguments/${id}`), Astro.site).href);
+---
+
+{
+  related.length > 0 && (
+    <nav aria-label="Related claims" class="mt-12">
+      <h2 class="text-lg font-bold">People also say</h2>
+      <ul class="mt-1">
+        {related.map((next) => (
+          <li>
+            <a href={href(`/arguments/${next.id}`)} class="inline-flex min-h-11 items-center py-1.5 leading-snug" data-tap>
+              “{next.claim}”
+            </a>
+          </li>
+        ))}
+      </ul>
+    </nav>
+  )
+}
+<p class="mt-8 max-w-[68ch] text-sm text-quiet">
+  Is something wrong or missing? <a href={report}>Report a mistake on GitHub</a>. You need a free account.
+</p>

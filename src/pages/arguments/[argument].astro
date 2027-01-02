@@ -1,23 +1,32 @@
 ---
 import { getCollection, type CollectionEntry } from 'astro:content';
 import ArgumentCard from '../../components/ArgumentCard.astro';
+import NextSteps from '../../components/NextSteps.astro';
 import NutrientLists from '../../components/NutrientLists.astro';
 import Base from '../../layouts/Base.astro';
 import { href } from '../../lib/links.ts';
+import { findRelated } from '../../lib/related.ts';
 
 export async function getStaticPaths() {
-  return (await getCollection('arguments')).map((entry) => ({ params: { argument: entry.id }, props: { entry } }));
+  const entries = await getCollection('arguments');
+  const all = Object.fromEntries(entries.map(({ id, data }) => [id, data]));
+  const related = findRelated(all);
+  return entries.map((entry) => ({
+    params: { argument: entry.id },
+    props: { entry, related: related[entry.id]!.map((id) => ({ id, claim: all[id]!.claim })) },
+  }));
 }
 
 interface Props {
   entry: CollectionEntry<'arguments'>;
+  related: { id: string; claim: string }[];
 }
 
 const { id, data } = Astro.props.entry;
 const aspects = (await getCollection('aspects')).filter((aspect) => data.aspects.includes(aspect.id));
 ---
 
-<Base title={`“${data.claim}”: short answer and sources`} description={data.shortAnswer}>
+<Base title={`“${data.claim}”: short answer and sources`} description={data.shortAnswer} picture={id}>
   <Fragment slot="band">
     <h1 class="sentence">“{data.claim}”</h1>
     <p class="mt-2 text-white/85">
@@ -35,5 +44,6 @@ const aspects = (await getCollection('aspects')).filter((aspect) => data.aspects
     </p>
   </Fragment>
   <ArgumentCard id={id} argument={data} alone />
+  <NextSteps id={id} claim={data.claim} related={Astro.props.related} />
   <NutrientLists answers={[data]} />
 </Base>
