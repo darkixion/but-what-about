@@ -33,8 +33,8 @@ truePart:
       for: Across animals, about 63% are carnivores, 32% are herbivores and 3% are omnivores.
       citedBy: added
       result: confirmed
-      read: abstract
-      checkedOn: 2027-01-01
+      read: full-text
+      checkedOn: 2027-01-02
 rebuttals:
   - headline: They have to and we don't
     body: A lion that stops hunting will starve. The largest body of dietitians in the US says that

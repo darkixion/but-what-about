@@ -23,9 +23,9 @@ truePart:
       for: Healthy, sustainable diets cost less in richer countries and more in poorer ones.
       citedBy: added
       result: confirmed
-      read: abstract
+      read: full-text
       note: These included several healthy patterns, not only vegan diets.
-      checkedOn: 2026-12-29
+      checkedOn: 2027-01-02
 rebuttals:
   - headline: A vegan menu cost less in a trial
     body: Researchers in Spain priced the meals of 14 men who ate a traditional Mediterranean diet and
@@ -39,9 +39,10 @@ rebuttals:
         for: The vegan Mediterranean diet cost 16.3% less than the traditional one.
         citedBy: video
         result: confirmed
-        read: abstract
-        note: Only 14 people, all of them physically active men.
-        checkedOn: 2026-12-29
+        read: full-text
+        note: Only 14 people, all of them physically active men. One author has had funding from Danone and
+          a plant-based meat company for other work.
+        checkedOn: 2027-01-02
   - headline: The basics are the cheapest food in the shop
     body: Rice, pasta, potatoes, lentils, beans and seasonal vegetables usually cost less than meat,
       fish and cheese. Comparing vegan nuggets with ordinary nuggets misses most of what people cook

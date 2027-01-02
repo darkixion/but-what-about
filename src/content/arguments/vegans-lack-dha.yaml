@@ -24,8 +24,8 @@ truePart:
       for: Flaxseed oil did not raise the omega-3 index, and algae oil raised it in every study.
       citedBy: added
       result: confirmed
-      read: abstract
-      checkedOn: 2026-12-29
+      read: full-text
+      checkedOn: 2027-01-02
 rebuttals:
   - headline: Algae oil matches salmon
     body: Thirty-two adults got 600 mg of DHA a day from algae oil capsules or from cooked salmon. After
@@ -69,8 +69,9 @@ rebuttals:
         for: How much ALA-rich food people said they ate was not linked with their DHA.
         citedBy: video
         result: confirmed
-        read: abstract
-        checkedOn: 2027-01-01
+        read: full-text
+        checkedOn: 2027-01-02
+        note: One author advises companies that sell plant oils.
   - headline: The brain claims are not settled
     body: One trial of fish oil in healthy older adults found better thinking and signs of benefit in
       brain scans. A larger trial of DHA in people with Alzheimer's disease found no benefit at all.

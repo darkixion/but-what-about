@@ -11,23 +11,26 @@ shortAnswer: Some studies, including some of the better ones, do find more depre
   no differently from anyone else's.
 truePart:
   kind: evidence
-  text: A review of 18 studies found that 11 linked avoiding meat with poorer mental health. The
-    higher quality studies were more likely to find a link. Evidence on which came first was mixed.
+  text: A review of 18 studies, part-funded by the US beef industry, found that 11 linked avoiding
+    meat with poorer mental health. The higher quality studies were more likely to find a link.
+    Evidence on which came first was mixed.
   citations:
     - source: dobersek-2021
       for: Most studies, and especially the higher quality ones, linked avoiding meat with more depression
         or anxiety.
       citedBy: video
       result: confirmed
-      read: abstract
-      note: The reviewers rated confidence in the results as low.
-      checkedOn: 2026-12-29
+      read: full-text
+      note: The reviewers rated confidence in the results as low. The US beef industry paid for part of
+        this review.
+      checkedOn: 2027-01-02
 rebuttals:
   - headline: Distress may lead to the diet
-    body: A British study has followed people born in 1970. Those who were more distressed at 26 were
-      more likely to be vegetarian at 30. From then until their late forties, vegetarians' mental
-      health changed no differently from anyone else's. The study did not record when people gave up
-      meat, so the question is still open.
+    body: A review of 18 studies found no evidence that giving up meat causes poor mental health. A
+      British study has followed people born in 1970. Those who were more distressed at 26 were more
+      likely to be vegetarian at 30. From then until their late forties, vegetarians' mental health
+      changed no differently from anyone else's. The study did not record when people gave up meat,
+      so the question is still open.
     kind: evidence
     videos:
       - id: _WGIO0Qzdmk
@@ -43,6 +46,12 @@ rebuttals:
         read: abstract
         note: The authors say more research is needed to untangle which comes first.
         checkedOn: 2026-12-29
+      - source: dobersek-2021
+        for: The review found no evidence that eating or avoiding meat causes any change in mental health.
+        citedBy: added
+        result: confirmed
+        read: full-text
+        checkedOn: 2027-01-02
 related:
   - vegan-eating-disorder
   - vegans-look-ill

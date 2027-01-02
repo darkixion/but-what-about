@@ -55,8 +55,9 @@ rebuttals:
         for: Fifteen healthy dogs stayed healthy on a commercial plant-based food for twelve months.
         citedBy: added
         result: confirmed
-        read: abstract
-        checkedOn: 2027-01-01
+        read: full-text
+        checkedOn: 2027-01-02
+        note: A plant-based dog food initiative helped to pay for it.
   - headline: Studies so far haven't shown clear harm
     body: A review of 16 studies of cats and dogs found no overwhelming evidence that these diets are
       harmful. In a survey of the owners of 1,369 cats, 127 of them on vegan food, illness was about
@@ -73,17 +74,17 @@ rebuttals:
         for: There was no overwhelming evidence of harm from vegan diets, and some evidence of benefits.
         citedBy: video
         result: confirmed
-        read: abstract
+        read: full-text
         note: The authors advise caution, and commercial foods made for the species.
-        checkedOn: 2027-01-01
+        checkedOn: 2027-01-02
       - source: knight-2023
         for: No general measure of illness differed significantly between cats on vegan and meat-based
           diets.
         citedBy: added
         result: confirmed
-        read: abstract
-        note: Based on what owners reported.
-        checkedOn: 2027-01-01
+        read: full-text
+        note: Based on what owners reported. It was paid for by ProVeg, a group that promotes vegan food.
+        checkedOn: 2027-01-02
   - headline: It isn't a contradiction to feed a cat meat
     body: Veganism means avoiding harm to animals as far as is practical, and a cat in your home is one
       of them. If it can't be healthy without meat, feeding it meat is part of looking after it. The

@@ -23,10 +23,10 @@ truePart:
       for: The review pooled four studies of endurance and six of strength or power.
       citedBy: video
       result: confirmed
-      read: abstract
+      read: full-text
       note: The number of vegetarian trials is from the video. The point about eating enough is our
         reasoning.
-      checkedOn: 2026-12-29
+      checkedOn: 2027-01-02
 rebuttals:
   - headline: Endurance was a little better
     body: Across the trials, plant-based diets had a moderate benefit for aerobic performance and no
@@ -44,8 +44,8 @@ rebuttals:
           strength or power.
         citedBy: video
         result: confirmed
-        read: abstract
-        checkedOn: 2026-12-29
+        read: full-text
+        checkedOn: 2027-01-02
   - headline: Fit vegan women matched meat eaters for strength
     body: One study compared active young vegan women with similar women who ate meat. Strength, lean
       mass and body fat were alike. The vegans had a higher estimated VO2 max and lasted longer in a

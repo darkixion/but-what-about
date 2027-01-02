@@ -21,8 +21,8 @@ truePart:
       for: Men were less willing than women to reduce how much meat they eat.
       citedBy: added
       result: confirmed
-      read: abstract
-      checkedOn: 2026-12-31
+      read: full-text
+      checkedOn: 2027-01-02
 rebuttals:
   - headline: It's about feeling secure, not needing meat
     body: In two experiments, researchers made some men feel that their masculinity was in doubt. Those
@@ -39,10 +39,10 @@ rebuttals:
         for: Threatening men's sense of masculinity made them more attached to meat in two experiments.
         citedBy: video
         result: confirmed
-        read: abstract
+        read: full-text
         note: The video says that the men ate more meat. The summary of the study talks about attachment and
           preference.
-        checkedOn: 2026-12-31
+        checkedOn: 2027-01-02
   - headline: Vegan men's hormones are normal
     body: A UK study measured the blood of nearly 700 men. Vegans had slightly more testosterone overall
       than meat eaters, and the same amount that was free for the body to use.

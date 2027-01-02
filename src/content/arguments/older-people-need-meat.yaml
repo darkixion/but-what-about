@@ -15,8 +15,8 @@ shortAnswer: "They need enough protein, and plants can supply it. Trials that ma
 truePart:
   kind: evidence
   text: In a 12-week trial, over-65s who chose their own vegan diet ate less protein and lost over a
-    kilogram of lean mass. Weight training roughly halved the loss. In another trial, a beef meal
-    built muscle about 47% faster over six hours than a vegan meal with equal protein.
+    kilogram of lean mass. Weight training roughly halved that. In a trial part-funded by the beef
+    industry, a beef meal built muscle 47% faster over six hours than an equal-protein vegan meal.
   citations:
     - source: domic-2026
       for: A self-chosen vegan diet cut protein intake and reduced lean mass by 1.15 kg, against 0.62 kg
@@ -31,22 +31,25 @@ truePart:
         dairy replaced some plant protein.
       citedBy: added
       result: confirmed
-      read: abstract
-      checkedOn: 2026-12-29
+      read: full-text
+      checkedOn: 2027-01-02
+      note: Dairy groups in the US and Canada paid for this trial.
     - source: pinckaers-2024
       for: Muscle protein was built about 47% faster in the six hours after a beef meal than after a vegan
         meal with the same protein.
       citedBy: added
       result: confirmed
-      read: abstract
-      note: Sixteen people aged 65 to 85, one meal of each kind.
-      checkedOn: 2026-12-29
+      read: full-text
+      note: Sixteen people aged 65 to 85, one meal of each kind. The US beef industry and a Dutch meat
+        company paid for part of it.
+      checkedOn: 2027-01-02
 rebuttals:
   - headline: With the same protein, two trials found no difference
-    body: In one trial, active older adults ate a varied vegan diet and then a mixed one with the same
-      protein. Daily muscle building did not differ, and LDL cholesterol was lower on the vegan
-      diet. A second trial, at the recommended minimum of protein, agreed. A third found slightly
-      more muscle building when dairy replaced about a third of the plant protein.
+    body: In one trial, active older adults ate a varied vegan diet and a mixed one, ten days each, with
+      the same protein. Daily muscle building did not differ, and LDL cholesterol was lower on the
+      vegan diet. A second trial, at the recommended minimum of protein, agreed. A third, paid for
+      by dairy groups, found slightly more muscle building when dairy replaced about a third of the
+      plant protein.
     kind: evidence
     videos:
       - id: uRGxyuTtzBY
@@ -59,21 +62,21 @@ rebuttals:
           adults.
         citedBy: video
         result: confirmed
-        read: abstract
-        checkedOn: 2026-12-29
+        read: full-text
+        checkedOn: 2027-01-02
       - source: wall-2026
         for: Muscle building rates did not differ between vegan and omnivorous diets that met the
           recommended protein intake.
         citedBy: added
         result: confirmed
-        read: abstract
-        checkedOn: 2026-12-29
+        read: full-text
+        checkedOn: 2027-01-02
       - source: nunes-2026
         for: Muscle building was higher when dairy replaced about 30% of the plant protein.
         citedBy: added
         result: confirmed
-        read: abstract
-        checkedOn: 2026-12-29
+        read: full-text
+        checkedOn: 2027-01-02
   - headline: Women who ate more plant protein became frail less often
     body: Researchers followed older women in the Nurses' Health Study. Those who ate the most plant
       protein were 14% less likely to become frail than those who ate the least. Eating more animal

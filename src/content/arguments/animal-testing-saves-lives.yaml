@@ -26,8 +26,8 @@ truePart:
         more successful than previously reported.
       citedBy: added
       result: confirmed
-      read: abstract
-      checkedOn: 2027-01-01
+      read: full-text
+      checkedOn: 2027-01-02
     - source: uk-replacing-animals-2025
       for: The use of animals in science has contributed to life-saving drugs, and replacing some tests
         remains complex.
@@ -50,10 +50,10 @@ rebuttals:
         for: 50% of treatments went from animal studies to human studies, and 5% were approved.
         citedBy: added
         result: confirmed
-        read: abstract
+        read: full-text
         note: In the video, one person quotes the 86% figure and another quotes about 5%. This review found
           both.
-        checkedOn: 2027-01-01
+        checkedOn: 2027-01-02
   - headline: Animal tests are being replaced
     body: The UK banned testing cosmetics on animals in 1998. In 2025 it set out a plan to end animal
       use in science in all but exceptional cases. A year later, its regulators no longer asked for

@@ -33,8 +33,8 @@ truePart:
       for: Muscle creatine fell after three months on a vegetarian diet.
       citedBy: video
       result: confirmed
-      read: abstract
-      checkedOn: 2026-12-29
+      read: full-text
+      checkedOn: 2027-01-02
 rebuttals:
   - headline: A supplement helped vegans in a small trial
     body: In a trial of 20 active vegans, half took creatine for four weeks and half took a placebo. The

@@ -25,14 +25,16 @@ truePart:
         make up for it.
       citedBy: added
       result: confirmed
-      read: abstract
-      checkedOn: 2026-12-29
+      read: full-text
+      checkedOn: 2027-01-02
     - source: messina-2018
       for: Whey stimulates muscle building more than soya does after a serving.
       citedBy: added
       result: confirmed
-      read: abstract
-      checkedOn: 2026-12-29
+      read: full-text
+      checkedOn: 2027-01-02
+      note: One author runs the Soy Nutrition Institute, which gets some of its money from the soya
+        industry.
     - source: lim-2021
       for: Adults under 50 gained 0.41 kg more lean mass with animal protein, with no difference in
         strength.
@@ -46,7 +48,8 @@ rebuttals:
   - headline: Over weeks of training, the gains were the same
     body: An analysis of nine studies with 266 people compared soya with whey, beef, milk or dairy
       protein during weight training. Gains in strength and lean mass did not differ. The
-      short-lived advantage of whey after a serving did not turn into extra muscle.
+      short-lived advantage of whey after a serving did not turn into extra muscle. One of the
+      authors runs an institute that gets some of its money from the soya industry.
     kind: evidence
     videos:
       - id: fPENyz3ltqQ
@@ -58,8 +61,8 @@ rebuttals:
         for: Strength and lean mass gains did not differ between soya and animal protein.
         citedBy: added
         result: confirmed
-        read: abstract
-        checkedOn: 2026-12-29
+        read: full-text
+        checkedOn: 2027-01-02
       - source: zare-2023
         for: Some trials in active people found identical gains in lean mass with soya and whey.
         citedBy: video

@@ -22,8 +22,8 @@ truePart:
       for: Neuroscience cannot definitively rule out fetal pain before 24 weeks.
       citedBy: video
       result: confirmed
-      read: abstract
-      checkedOn: 2026-12-31
+      read: full-text
+      checkedOn: 2027-01-02
 rebuttals:
   - headline: Being able to feel is a reasonable place to draw a line
     body: Many vegans care about animals because animals can suffer. A 2005 review of the evidence found
@@ -47,8 +47,8 @@ rebuttals:
         for: In 2022, 92.8% of abortions reported in the US were at 13 weeks or earlier.
         citedBy: added
         result: confirmed
-        read: abstract
-        checkedOn: 2026-12-31
+        read: full-text
+        checkedOn: 2027-01-02
   - headline: Pregnancy is a different situation
     body: A pregnancy happens inside someone's body, and ending it is a decision about that body.
       Leaving a farm animal alone asks nothing like that of anyone. So a person can think that the

@@ -52,8 +52,9 @@ rebuttals:
         for: Both doses of B12 restored adequate blood levels in people with a marginal deficiency.
         citedBy: added
         result: confirmed
-        read: abstract
-        checkedOn: 2027-01-01
+        read: full-text
+        checkedOn: 2027-01-02
+        note: A company called Phoenix helped to pay for it.
       - source: weikert-2020
         for: B12 status was similarly good in vegans and non-vegans, probably because of supplements.
         citedBy: added

@@ -22,10 +22,10 @@ truePart:
         showed no such effect.
       citedBy: added
       result: confirmed
-      read: abstract
+      read: full-text
       note: This shows a link. The authors were looking for the part of milk responsible, not recommending
         raw milk.
-      checkedOn: 2026-12-31
+      checkedOn: 2027-01-02
 rebuttals:
   - headline: The risk from each glass is far higher
     body: US researchers looked at outbreaks from 1993 to 2006. For the same amount consumed, raw dairy
@@ -51,8 +51,8 @@ rebuttals:
           than pasteurised products. Outbreaks linked to dairy caused about 760 illnesses a year.
         citedBy: added
         result: confirmed
-        read: abstract
-        checkedOn: 2026-12-31
+        read: full-text
+        checkedOn: 2027-01-02
   - headline: Salad can carry germs too, but they often start with animals
     body: People point out that leafy greens cause outbreaks as well. That's true, and washing them
       matters. But the bacteria involved usually live in the guts of animals. A review of the

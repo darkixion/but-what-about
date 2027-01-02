@@ -20,8 +20,9 @@ truePart:
         winter.
       citedBy: added
       result: confirmed
-      read: abstract
-      checkedOn: 2026-12-29
+      read: full-text
+      checkedOn: 2027-01-02
+      note: One of the authors is a member of the Vegan Society.
 rebuttals:
   - headline: A supplement can close the gap
     body: A German study found similar vitamin D levels in 36 vegans and 36 people on a mixed diet.

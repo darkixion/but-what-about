@@ -67,9 +67,10 @@ rebuttals:
         for: Vegetarians had 67% less gout in one group of 4,903 people and 39% less in another of 9,032.
         citedBy: video
         result: confirmed
-        read: abstract
-        note: The study put vegans and vegetarians together.
-        checkedOn: 2027-01-01
+        read: full-text
+        note: The study put vegans and vegetarians together. A Buddhist charity that encourages vegetarian
+          eating helped to pay for it.
+        checkedOn: 2027-01-02
       - source: yen-2023
         for: Vegetarians were 13% less likely to develop gout.
         citedBy: added

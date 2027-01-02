@@ -28,8 +28,8 @@ truePart:
       for: Low meat eaters had at least 30% less impact than high meat eaters on most measures.
       citedBy: added
       result: confirmed
-      read: abstract
-      checkedOn: 2027-01-01
+      read: full-text
+      checkedOn: 2027-01-02
 rebuttals:
   - headline: It doesn't help the ones who are left
     body: Imagine that the number of farmed animals fell by half. That would be very good news, but it

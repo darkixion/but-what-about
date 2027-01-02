@@ -30,10 +30,10 @@ truePart:
       for: Collagen gave small to moderate pain relief in osteoarthritis across 35 trials.
       citedBy: added
       result: confirmed
-      read: abstract
+      read: full-text
       note: The control was usually a placebo, so this does not show that people without arthritis need
         collagen.
-      checkedOn: 2026-12-29
+      checkedOn: 2027-01-02
 rebuttals:
   - headline: The benefit vanished without industry money
     body: A 2025 analysis of 23 trials split them by who paid. Trials funded by drug companies found

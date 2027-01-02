@@ -45,8 +45,8 @@ rebuttals:
           current cage system.
         citedBy: added
         result: confirmed
-        read: abstract
-        checkedOn: 2027-01-01
+        read: full-text
+        checkedOn: 2027-01-02
   - headline: Taking feathers from live birds can hurt them
     body: Most down comes from birds killed for meat, but some is taken from live geese. The same
       authority looked at that. It drew a line between gathering feathers that are already loose and
@@ -63,9 +63,9 @@ rebuttals:
         for: At least minor suffering from pain and injuries seems unavoidable under commercial conditions.
         citedBy: added
         result: confirmed
-        read: abstract
+        read: full-text
         note: This was written in 2010, so practice may have changed since.
-        checkedOn: 2027-01-01
+        checkedOn: 2027-01-02
   - headline: Making silk usually kills the silkworm
     body: A silkworm spins its cocoon so that it can turn into a moth. If the moth gets out, it breaks
       the thread, so most are boiled or steamed inside first. It takes thousands of them to make a

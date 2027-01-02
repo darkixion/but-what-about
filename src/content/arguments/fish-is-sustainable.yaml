@@ -25,8 +25,8 @@ truePart:
         fish that are given feed.
       citedBy: added
       result: confirmed
-      read: abstract
-      checkedOn: 2026-12-31
+      read: full-text
+      checkedOn: 2027-01-02
     - source: fao-fisheries-2024
       for: An estimated 76.9% of landings from monitored stocks came from sustainably fished stocks.
       citedBy: added

@@ -24,9 +24,9 @@ truePart:
         production.
       citedBy: video
       result: confirmed
-      read: abstract
-      note: The video says the study was funded by a company that buys the farm's beef.
-      checkedOn: 2026-12-29
+      read: full-text
+      note: General Mills, a food company, paid for the whole study, and one of the authors worked there.
+      checkedOn: 2027-01-02
 rebuttals:
   - headline: It doesn't cancel out the emissions
     body: The Food Climate Research Network spent two years reviewing the evidence. It found that better
@@ -61,8 +61,8 @@ rebuttals:
         for: The net footprint was 66% lower than conventional production, and not negative.
         citedBy: video
         result: confirmed
-        read: abstract
-        checkedOn: 2027-01-01
+        read: full-text
+        checkedOn: 2027-01-02
   - headline: The soil fills up
     body: Soil stores extra carbon only until it reaches a balance. After that, nothing more is stored,
       but the animals go on producing methane every year.
@@ -92,8 +92,8 @@ rebuttals:
         for: The pasture system needed 2.5 times more land than conventional production.
         citedBy: video
         result: confirmed
-        read: abstract
-        checkedOn: 2026-12-29
+        read: full-text
+        checkedOn: 2027-01-02
   - headline: A greener farm still kills the animals
     body: Imagine that grass-fed beef had no footprint at all. The cattle would still be killed young,
       for food that most of us don't need. That is the vegan objection to it, and better grazing

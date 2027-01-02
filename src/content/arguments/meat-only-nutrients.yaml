@@ -20,8 +20,8 @@ truePart:
       for: Creatine in blood and muscle fell after three months on a vegetarian diet.
       citedBy: video
       result: confirmed
-      read: abstract
-      checkedOn: 2026-12-29
+      read: full-text
+      checkedOn: 2027-01-02
     - source: laidlaw-1988
       for: Vegan men had lower taurine in their blood than men who ate meat.
       citedBy: added
@@ -55,21 +55,21 @@ rebuttals:
         note: The reviewers rated the studies as having a moderate to high risk of bias.
         checkedOn: 2027-01-02
   - headline: Carnosine held steady for six months
-    body: In the same trial of women who gave up meat for six months, carnosine and carnitine did not
-      change. People who have been vegetarian for longer may have less, so this does not settle the
-      question.
+    body: In the same trial of women who gave up meat for six months, carnosine did not change. Nor had
+      carnitine in their muscles when it was checked at three months. People who have been
+      vegetarian for longer may have less, so this does not settle the question.
     kind: evidence
     videos:
       - id: xhEstYpyhvc
         start: 464
     citations:
       - source: blancquaert-2018
-        for: A vegetarian diet did not appear to affect carnosine or carnitine.
+        for: Carnosine in muscle had not changed after six months, or carnitine after three.
         citedBy: video
         result: confirmed
-        read: abstract
+        read: full-text
         note: This tested a vegetarian diet, not a vegan one.
-        checkedOn: 2026-12-29
+        checkedOn: 2027-01-02
 related:
   - vegans-need-creatine
   - coq10

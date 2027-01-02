@@ -24,10 +24,10 @@ truePart:
         which suggests error and fraud.
       citedBy: video
       result: confirmed
-      read: abstract
+      read: full-text
       note: This is a preprint, which means it had not been checked by other scientists when it was
         posted.
-      checkedOn: 2026-12-31
+      checkedOn: 2027-01-02
 rebuttals:
   - headline: Okinawa's records held up
     body: In 2010 the Japanese government went looking for people over 100 who were on the books but

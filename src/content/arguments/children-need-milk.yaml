@@ -59,17 +59,18 @@ rebuttals:
         for: Children were 0.4 cm shorter for each daily cup of non-cow's milk.
         citedBy: video
         result: confirmed
-        read: abstract
+        read: full-text
         note: At the age of three, the gap for three cups a day was 1.5 cm.
-        checkedOn: 2027-01-01
+        checkedOn: 2027-01-02
       - source: soczynska-2024
         for: A five-year-old who drank three cups of plant milk a day was 0.8 cm shorter and 0.5 kg lighter
           than one who drank three cups of dairy milk. Both were within the normal range on average.
         citedBy: added
         result: confirmed
-        read: abstract
-        note: This is a link, not a trial. The results were similar for soya milk and other plant milks.
-        checkedOn: 2027-01-01
+        read: full-text
+        note: This is a link, not a trial. The results were similar for soya milk and other plant milks. One
+          author once had a research grant from Canada's dairy farmers.
+        checkedOn: 2027-01-02
   - headline: Fortified plant milk is fine from age 1
     body: The NHS says that children can have unsweetened soya, oat or almond drinks with added calcium
       from the age of 1, as part of a healthy balanced diet. Before that, babies need breast milk or
@@ -92,8 +93,8 @@ rebuttals:
     body: Researchers in Germany compared 430 vegetarian, vegan and meat-eating children aged 1 to 3.
       They found no significant difference in height or weight. A few of the vegan and vegetarian
       children were unusually short for their age, and two of them had been eating far too little. A
-      2026 review that included older children found that vegans were shorter on average, so it's
-      worth having a child's growth checked.
+      2026 review that included older children found that vegans were shorter on average, though
+      most were within the normal range. It's worth having a child's growth checked.
     kind: evidence
     videos:
       - id: 1cneWIU10Eg
@@ -115,9 +116,9 @@ rebuttals:
           ate everything.
         citedBy: added
         result: confirmed
-        read: abstract
+        read: full-text
         note: B12 deficiency was also more common in vegan children, so they need a supplement.
-        checkedOn: 2027-01-01
+        checkedOn: 2027-01-02
   - headline: Cow's milk is food for calves
     body: A cow makes milk for the same reason as any other mammal, which is to feed her baby. Calves
       grow on it, so it's no surprise that children do too. That doesn't make it ours to take, or

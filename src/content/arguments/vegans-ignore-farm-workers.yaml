@@ -61,9 +61,9 @@ rebuttals:
           anxiety.
         citedBy: added
         result: confirmed
-        read: abstract
+        read: full-text
         note: The authors call for more rigorous research.
-        checkedOn: 2026-12-30
+        checkedOn: 2027-01-02
   - headline: Cashew workers deserve better, whoever buys the nuts
     body: Cashew shells contain a caustic oil that can burn people's hands. In a study of 350 women who
       work with cashews in Kerala, India, nearly all reported a health problem in the past year,
@@ -81,9 +81,9 @@ rebuttals:
           health problem in the past year, and 89.7% had muscle or joint problems.
         citedBy: added
         result: confirmed
-        read: abstract
+        read: full-text
         note: The women were all over 45.
-        checkedOn: 2027-01-01
+        checkedOn: 2027-01-02
 related:
   - phone-hypocrite
   - quinoa-farmers

@@ -20,8 +20,8 @@ truePart:
         with no iron stores.
       citedBy: added
       result: confirmed
-      read: abstract
-      checkedOn: 2026-12-29
+      read: full-text
+      checkedOn: 2027-01-02
     - source: haider-2018
       for: Vegetarians have lower ferritin, the marker of iron stores, across 24 studies.
       citedBy: added
@@ -45,8 +45,8 @@ rebuttals:
           weeks of supplements.
         citedBy: video
         result: confirmed
-        read: abstract
-        checkedOn: 2026-12-29
+        read: full-text
+        checkedOn: 2027-01-02
       - source: lopez-moreno-2025
         for: Blood iron rose more in vegans than in meat eaters after the same meal.
         citedBy: video
@@ -73,8 +73,8 @@ rebuttals:
         for: The effect of vitamin C is far less pronounced over a complete diet than in single meals.
         citedBy: added
         result: confirmed
-        read: abstract
-        checkedOn: 2026-12-29
+        read: full-text
+        checkedOn: 2027-01-02
   - headline: Eating phytates regularly may weaken their effect
     body: Women with low iron stores ate a high-phytate diet for eight weeks. By the end, phytate held
       back their iron absorption less than it had at the start. An older study of strict vegetarians
@@ -88,8 +88,8 @@ rebuttals:
         for: Eight weeks on a high-phytate diet reduced the effect of phytate on iron absorption.
         citedBy: added
         result: confirmed
-        read: abstract
-        checkedOn: 2026-12-29
+        read: full-text
+        checkedOn: 2027-01-02
       - source: brune-1989
         for: Strict vegetarians used to phytates showed no adaptation.
         citedBy: added

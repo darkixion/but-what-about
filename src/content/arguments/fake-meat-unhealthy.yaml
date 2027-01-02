@@ -48,7 +48,7 @@ rebuttals:
   - headline: Quorn lowered cholesterol in a second trial
     body: Seventy-two overweight adults with high cholesterol were sent either meat and fish or Quorn
       products for four weeks. LDL cholesterol fell by 10% in the Quorn group and did not change in
-      the other.
+      the other. The company that makes Quorn paid for the trial.
     kind: evidence
     videos:
       - id: HJdqAL6JjDw
@@ -60,15 +60,17 @@ rebuttals:
         for: LDL cholesterol fell by 10% with mycoprotein foods and did not change in the control group.
         citedBy: video
         result: confirmed
-        read: abstract
-        checkedOn: 2026-12-29
-        note: Three of the authors work for Marlow Foods, which makes Quorn.
+        read: full-text
+        checkedOn: 2027-01-02
+        note: Three of the authors work for Marlow Foods, which makes Quorn. The company also paid for the
+          trial.
   - headline: It didn't raise blood sugar in trials
     kind: evidence
     body: Plant-based meat often contains some carbohydrate, so blood sugar can go up a little after you
       eat it. In people without diabetes, that's normal. A review of seven trials with 369 adults
       looked at what happened over weeks. Swapping meat for plant-based meat made no clear
-      difference to fasting blood sugar, and LDL cholesterol fell by about 12%.
+      difference to fasting blood sugar, and LDL cholesterol fell by about 12%. Companies that make
+      these foods paid for most of the trials.
     videos:
       - id: SW8mzLtqtPE
         start: 57
@@ -81,6 +83,7 @@ rebuttals:
         for: Fasting glucose did not change significantly. LDL cholesterol fell by 0.25 mmol/L, or 12%.
         citedBy: video
         result: confirmed
-        read: abstract
-        note: None of the trials lasted longer than eight weeks.
-        checkedOn: 2027-01-01
+        read: full-text
+        note: None of the trials lasted longer than eight weeks. Companies that make plant-based meat paid
+          for the research behind seven of the eight papers.
+        checkedOn: 2027-01-02

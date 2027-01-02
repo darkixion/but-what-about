@@ -21,8 +21,8 @@ truePart:
         private collections.
       citedBy: added
       result: confirmed
-      read: abstract
-      checkedOn: 2026-12-31
+      read: full-text
+      checkedOn: 2027-01-02
 rebuttals:
   - headline: Most zoo animals aren't endangered
     body: A study of an international network of zoos counted 3,955 species of land animals with
@@ -58,14 +58,15 @@ rebuttals:
           populations.
         citedBy: video
         result: confirmed
-        read: abstract
-        checkedOn: 2026-12-31
+        read: full-text
+        checkedOn: 2027-01-02
       - source: scherer-2023
         for: Zoo elephants now survive for longer than some other populations and not as long as others.
         citedBy: added
         result: confirmed
-        read: abstract
-        checkedOn: 2026-12-31
+        read: full-text
+        checkedOn: 2027-01-02
+        note: All the authors work for zoos or with them.
   - headline: There are other ways to help
     body: Money given straight to groups that protect wild animals and their habitats goes to that work,
       not to running an attraction. If saving a species does need captive breeding, that can be done

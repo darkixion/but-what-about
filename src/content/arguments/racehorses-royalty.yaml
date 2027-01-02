@@ -26,9 +26,9 @@ truePart:
       for: 737 racehorses in British training yards were generally in good physical health.
       citedBy: added
       result: confirmed
-      read: abstract
-      note: The checks were done by assessors from the racing industry.
-      checkedOn: 2027-01-01
+      read: full-text
+      note: The checks were done by assessors from the racing industry. The Racing Foundation paid for it.
+      checkedOn: 2027-01-02
 rebuttals:
   - headline: More than three horses die every week
     body: The sport's own report counts 191 deaths in Britain in 2025, which is about one for every 450
@@ -66,15 +66,16 @@ rebuttals:
           thickness, and the thicker layer below doesn't protect against pain.
         citedBy: added
         result: confirmed
-        read: abstract
-        checkedOn: 2027-01-01
+        read: full-text
+        checkedOn: 2027-01-02
+        note: RSPCA Australia paid for this study.
       - source: evans-mcgreevy-2011
         for: More whipping was not linked with changes in speed that predicted a better finish.
         citedBy: added
         result: confirmed
-        read: abstract
-        note: This covered five races in Australia.
-        checkedOn: 2027-01-01
+        read: full-text
+        note: This covered five races in Australia. RSPCA Australia paid for this study.
+        checkedOn: 2027-01-02
   - headline: Most racehorses don't get out every day
     body: The same check of British yards looked at 737 horses. Only 27% were let out in a field or
       paddock every day, and just over half were let out at least once a week. Fewer than half could
@@ -89,8 +90,8 @@ rebuttals:
           physical contact with others when stabled.
         citedBy: added
         result: confirmed
-        read: abstract
-        checkedOn: 2027-01-01
+        read: full-text
+        checkedOn: 2027-01-02
   - headline: Liking to run isn't the same as choosing to race
     body: Horses do like to run. In a field, they decide when to start, how fast to go and when to stop.
       In a race, someone else decides all of that, and money rides on the result. A horse can't

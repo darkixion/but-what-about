@@ -25,8 +25,8 @@ truePart:
       for: 73% of 60 horses were lame in at least one leg, with a grade of 2 out of 8 or less.
       citedBy: added
       result: confirmed
-      read: abstract
-      checkedOn: 2027-01-01
+      read: full-text
+      checkedOn: 2027-01-02
 rebuttals:
   - headline: Riders often miss the signs of pain
     body: The 60 horses were sports and riding school horses in regular work, each with its usual rider.
@@ -43,8 +43,8 @@ rebuttals:
         for: The horses were in regular work and their owners assumed that they were working comfortably.
         citedBy: added
         result: confirmed
-        read: abstract
-        checkedOn: 2027-01-01
+        read: full-text
+        checkedOn: 2027-01-02
       - source: greve-dyson-2014
         for: 45.7% of 506 sports horses in normal work were lame, had a shortened stride or had a stiff
           canter.
@@ -69,8 +69,8 @@ rebuttals:
           in 4%.
         citedBy: added
         result: confirmed
-        read: abstract
-        checkedOn: 2027-01-01
+        read: full-text
+        checkedOn: 2027-01-02
   - headline: Exercise doesn't need a rider
     body: Horses need exercise, company and something to do. So do dogs, and nobody climbs on them to
       provide it. If being ridden is the best part of a horse's day, that says more about the rest

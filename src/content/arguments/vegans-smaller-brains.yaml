@@ -24,9 +24,9 @@ truePart:
         brain volume loss.
       citedBy: video
       result: confirmed
-      read: abstract
+      read: full-text
       note: The estimate is very uncertain, with a range from 1.3 to 30.
-      checkedOn: 2026-12-31
+      checkedOn: 2027-01-02
     - source: pawlak-2013
       for: Low B12 was found across all ages of vegetarian, with higher rates in vegans.
       citedBy: added
@@ -55,8 +55,8 @@ rebuttals:
         for: The study compared people by markers of B12 in their blood, not by diet.
         citedBy: video
         result: confirmed
-        read: abstract
-        checkedOn: 2026-12-31
+        read: full-text
+        checkedOn: 2027-01-02
   - headline: Vegans can keep their B12 up
     body: In a German study, 36 vegans and 36 meat eaters had similar B12 levels, probably because
       nearly all the vegans took supplements. Anyone can run low, especially later in life, and a

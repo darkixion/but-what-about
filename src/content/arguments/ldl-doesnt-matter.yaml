@@ -20,8 +20,8 @@ truePart:
       for: Blood sugar was also associated with plaque in people with no major risk factors.
       citedBy: added
       result: confirmed
-      read: abstract
-      checkedOn: 2026-12-29
+      read: full-text
+      checkedOn: 2027-01-02
 rebuttals:
   - headline: Different kinds of evidence agree
     body: A European expert panel looked at more than 200 long-term studies, genetic studies and trials,
@@ -56,8 +56,8 @@ rebuttals:
           with it.
         citedBy: video
         result: confirmed
-        read: abstract
-        checkedOn: 2026-12-29
+        read: full-text
+        checkedOn: 2027-01-02
   - headline: Plant-based diets bring LDL down
     body: An analysis of 30 trials found that vegetarian and vegan diets lowered LDL cholesterol by
       about 0.3 mmol/L compared with diets that include meat. That is a modest drop, but it adds up

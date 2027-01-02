@@ -32,8 +32,9 @@ truePart:
         large flakes and 55 for steel-cut oats.
       citedBy: added
       result: confirmed
-      read: abstract
-      checkedOn: 2027-01-01
+      read: full-text
+      checkedOn: 2027-01-02
+      note: One author works for PepsiCo, which owns Quaker Oats, and the other has had money from it.
     - source: coeliac-uk-oats
       for: Most people with coeliac disease can eat gluten-free oats, but a very small number are
         sensitive to them.

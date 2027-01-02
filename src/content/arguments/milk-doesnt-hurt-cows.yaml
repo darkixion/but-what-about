@@ -19,9 +19,9 @@ truePart:
       for: Separating cows and calves within 24 hours reduced their distress at the time.
       citedBy: added
       result: confirmed
-      read: abstract
+      read: full-text
       note: The same review found that longer contact usually had good long-term effects on calves.
-      checkedOn: 2026-12-29
+      checkedOn: 2027-01-02
 rebuttals:
   - headline: Dairy cows live a fraction of their natural lives
     body: A review of dairy farming found that cows are milked for about three to four years on average,
@@ -57,8 +57,8 @@ rebuttals:
         for: Research on cow and calf health gives no consistent evidence in support of early separation.
         citedBy: added
         result: confirmed
-        read: abstract
-        checkedOn: 2026-12-29
+        read: full-text
+        checkedOn: 2027-01-02
 related:
   - goat-milk-kinder
   - vegetarian-is-enough

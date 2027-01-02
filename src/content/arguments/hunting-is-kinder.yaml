@@ -32,9 +32,9 @@ truePart:
       for: Of deer that were hit, 93% were killed outright, so about 7 in 100 were wounded first.
       citedBy: added
       result: confirmed
-      read: abstract
+      read: full-text
       note: The figures were reported by the stalkers themselves.
-      checkedOn: 2026-12-30
+      checkedOn: 2027-01-02
     - source: defra-deer-2026
       for: Deer have a negative impact on 33% of English woodlands, and a lack of natural predators is one
         cause.

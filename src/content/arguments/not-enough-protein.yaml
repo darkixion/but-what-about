@@ -75,8 +75,9 @@ rebuttals:
         for: Older adults built more muscle protein at 1.2 g than at 0.8 g per kilogram a day.
         citedBy: added
         result: confirmed
-        read: abstract
-        checkedOn: 2026-12-29
+        read: full-text
+        checkedOn: 2027-01-02
+        note: Dairy groups in the US and Canada paid for this trial.
 related:
   - plant-protein-incomplete
   - plant-protein-not-absorbed

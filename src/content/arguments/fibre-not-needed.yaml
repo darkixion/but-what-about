@@ -30,8 +30,8 @@ truePart:
         moderate.
       citedBy: added
       result: confirmed
-      read: abstract
-      checkedOn: 2027-01-01
+      read: full-text
+      checkedOn: 2027-01-02
 rebuttals:
   - headline: More fibre goes with a longer life
     body: The 64 studies covered 3.5 million people. Those who ate the most fibre were also 26% less
@@ -56,8 +56,8 @@ rebuttals:
         for: Trials showed lower body weight, blood pressure and cholesterol with higher fibre intakes.
         citedBy: added
         result: confirmed
-        read: abstract
-        checkedOn: 2027-01-01
+        read: full-text
+        checkedOn: 2027-01-02
   - headline: It comes from plants, and most people are short of it
     body: Dr Matthew Nagra points out that eating a lot of fibre mostly means eating a lot of whole
       plant foods. The NHS says to aim for 30 g a day, and most adults in the UK get about 20 g. In
