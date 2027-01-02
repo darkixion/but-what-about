@@ -7,6 +7,10 @@ aka:
   - animals don't understand death
   - animals don't know they're going to die
   - they've never known anything else
+  - animals don't know how long they should live
+  - animals have no concept of time
+  - animals don't know they died young
+  - animals live in the moment
 aspects:
   - animal-minds
   - farm-animal-lives
@@ -38,6 +42,21 @@ rebuttals:
     videos:
       - id: NQHbDsAbJuM
         start: 1202
+    citations: []
+  - headline: Not knowing how long they'd live doesn't help them
+    body: Some farmers say that an animal has no idea how long it should live, so all that matters is
+      how it's treated before then. Danny Ishay tries the same words on his dog. If he killed her
+      tomorrow for money, when she had ten years left, she wouldn't know what she had missed either.
+      Nobody would say that he'd given her a full life. The years are lost whether or not she can
+      count them.
+    kind: reasoning
+    videos:
+      - id: V-6mxBtfADY
+        start: 0
+      - id: V-6mxBtfADY
+        start: 33
+      - id: V-6mxBtfADY
+        start: 50
     citations: []
 related:
   - more-intelligent

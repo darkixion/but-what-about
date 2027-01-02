@@ -1,0 +1,86 @@
+claim: The official dietary guidelines made us ill
+aka:
+  - food pyramid
+  - the food pyramid made us fat
+  - government dietary advice
+  - dietary guidelines are wrong
+  - dietary guidelines are corrupt
+  - guidelines are paid for by the food industry
+  - Eatwell Guide
+  - MyPlate
+  - low-fat advice made us fat
+aspects:
+  - overall-health
+shortAnswer: Few people follow them. Americans score 58 out of 100 for how closely their diets match
+  the US guidelines. In long-term studies, the people who came closest were about 20% less likely to
+  die.
+truePart:
+  kind: evidence
+  text: Some experts who advise on the US guidelines have ties to food companies, and dairy is among
+    the most common. The 2026 edition also shows plenty of meat and full-fat dairy while telling
+    people to limit saturated fat. Harvard's nutrition experts called that a mixed message.
+  citations:
+    - source: harvard-us-guidelines-2026
+      for: The 2025 to 2030 guidelines keep the 10% limit on saturated fat but feature foods that are high
+        in it, which sends mixed signals.
+      citedBy: added
+      result: confirmed
+      read: page
+      note: The point about experts' ties to industry comes from Dr Nagra's video on a report into the advisers, not from this page.
+      checkedOn: 2027-01-02
+rebuttals:
+  - headline: Hardly anyone eats that way
+    body: A diet that most people don't eat can't be what made them ill. The US government scores how
+      closely people's diets match its advice. The average American gets 58 out of 100. 
+    kind: evidence
+    videos:
+      - id: a3rxMVV6mnQ
+        start: 0
+      - id: a3rxMVV6mnQ
+        start: 8
+    citations:
+      - source: usda-hei-2020
+        for: The average Healthy Eating Index score for Americans aged 2 and over is 58 out of 100.
+        citedBy: added
+        result: confirmed
+        read: page
+        checkedOn: 2027-01-02
+  - headline: People who do follow them live longer
+    body: Researchers combined 18 studies that scored people's diets against the US guidelines. Those
+      who came closest were 20% less likely to die during the studies than those who were furthest
+      away. They were also 19% less likely to die of cancer, and the same was true of heart disease.
+      This is a link, and people who follow food advice may look after themselves in other ways too.
+    kind: evidence
+    videos:
+      - id: a3rxMVV6mnQ
+        start: 16
+      - id: a3rxMVV6mnQ
+        start: 48
+    citations:
+      - source: hao-2024
+        for: The highest scores went with a 20% lower risk of death from any cause, and a 19% lower risk of
+          death from cancer and from cardiovascular disease.
+        citedBy: video
+        result: confirmed
+        read: full-text
+        note: These are observational studies.
+        checkedOn: 2027-01-02
+  - headline: They never told people to eat sugar
+    body: Critics say that the guidelines push sugar, because they allowed up to 10% of calories from
+      it. That was an upper limit, not a target. Dr Nagra points out that even the first edition, in
+      1980, didn't recommend it. The 2026 edition goes further and says that no amount of added
+      sugar counts as part of a healthy diet.
+    kind: evidence
+    videos:
+      - id: XqcHWPkq5m4
+        start: 9
+      - id: XqcHWPkq5m4
+        start: 32
+    citations:
+      - source: harvard-us-guidelines-2026
+        for: Earlier editions set a limit of 10% of calories from added sugar. The new one says that no
+          amount is recommended.
+        citedBy: added
+        result: confirmed
+        read: page
+        checkedOn: 2027-01-02

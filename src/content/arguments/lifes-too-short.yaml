@@ -1,0 +1,32 @@
+claim: Life's too short not to eat what I like
+aka:
+  - you only live once
+  - YOLO
+  - we're all going to die anyway
+  - life is too short
+  - live a little
+  - enjoy your life
+  - I want to enjoy my food
+  - something has to kill you
+aspects:
+  - choice-and-morality
+shortAnswer: It's short for the animals too, and we make it far shorter. They only get one life as
+  well. You can still eat food that you love without ending somebody else's early.
+truePart:
+  kind: reasoning
+  text: Food is one of the real pleasures in life. Nobody wants to spend the years they have on meals
+    that they don't like, and nobody should have to.
+  citations: []
+rebuttals:
+  - headline: They only live once as well
+    body: A basketball fan told Ed Winters that we're only here for a hundred years at most, so we
+      should eat all the good food we can. Ed answered that he has one life, and so do the animals.
+      If having only one makes it precious, that's a reason not to take it from someone who will
+      never get another.
+    kind: reasoning
+    videos:
+      - id: N51yFypvUyA
+        start: 261
+      - id: N51yFypvUyA
+        start: 280
+    citations: []

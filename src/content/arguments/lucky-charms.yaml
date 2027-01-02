@@ -1,0 +1,73 @@
+claim: Scientists say Lucky Charms are healthier than beef
+aka:
+  - Food Compass
+  - Tufts food compass
+  - Cheerios healthier than steak
+  - cereal healthier than beef
+  - food pyramid says Lucky Charms are healthy
+  - Lucky Charms
+  - sugary cereal healthier than meat
+aspects:
+  - red-meat
+  - overall-health
+shortAnswer: The scores are real, but critics made the chart to show the system's faults. Its designers never told anyone to swap beef for sugary cereal. On average, they gave beans, nuts and seeds the highest scores.
+truePart:
+  kind: evidence
+  text: The system, called the Food Compass, gave Lucky Charms 60 out of 100 and cooked minced beef
+    26. Other nutrition scientists said that it was too easy on ultra-processed food and too hard on
+    animal foods. Lucky Charms aren't a health food.
+  citations:
+    - source: snopes-food-compass
+      for: A chart by critics used the system's real scores for 24 foods, and put Lucky Charms above
+        ground beef.
+      citedBy: added
+      result: confirmed
+      read: page
+      checkedOn: 2027-01-02
+rebuttals:
+  - headline: The chart came from the critics
+    body: The designers scored more than 8,000 foods. Critics picked out 24 that looked odd and put them
+      in a chart, and a company that sells meat shared it. One of the designers had given a talk on
+      healthy eating with a chart of his own. It put unprocessed red meat above processed grains,
+      starches and sugars.
+    kind: evidence
+    videos:
+      - id: K_RbAsz2QLE
+        start: 0
+      - id: K_RbAsz2QLE
+        start: 41
+    citations:
+      - source: mozaffarian-2021
+        for: The designers scored 8,032 foods and drinks. Beans, nuts and seeds had the highest average, at
+          81.6.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        checkedOn: 2027-01-02
+      - source: snopes-food-compass
+        for: The chart was made by scientists who were challenging the Food Compass, and was published by a
+          meat company. A designer's own chart ranked unprocessed red meat above processed grains,
+          starches and sugars.
+        citedBy: added
+        result: confirmed
+        read: page
+        checkedOn: 2027-01-02
+  - headline: It does better on whole diets
+    body: Nobody lives on one food. The same researchers scored everything that 47,999 Americans said
+      they ate. Each step up in the score, of about 11 points, went with a 7% lower risk of dying.
+      That doesn't make every score right. It does suggest that the system can tell a good diet from
+      a poor one.
+    kind: evidence
+    videos:
+      - id: K_RbAsz2QLE
+        start: 72
+      - id: K_RbAsz2QLE
+        start: 79
+    citations:
+      - source: ohearn-2022
+        for: Each 10.9-point rise in a person's score went with a 7% lower risk of death from any cause.
+        citedBy: video
+        result: confirmed
+        read: full-text
+        note: The people who designed the system ran this study, and it shows a link, not a cause.
+        checkedOn: 2027-01-02

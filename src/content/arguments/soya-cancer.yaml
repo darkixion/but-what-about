@@ -3,6 +3,11 @@ aka:
   - soy cancer
   - tofu cancer
   - isoflavones cancer
+  - soya after breast cancer
+  - breast cancer survivors
+  - soy and breast cancer
+  - oestrogen in soya and breast cancer
+  - phytoestrogens
 aspects:
   - soya
 shortAnswer: The evidence points the other way. Across 52 studies, people who ate the most soya had
@@ -36,6 +41,29 @@ rebuttals:
         citedBy: video
         result: confirmed
         read: full-text
+        checkedOn: 2027-01-02
+  - headline: It went with less breast cancer coming back
+    body: Some women are told to avoid soya after breast cancer, because it contains compounds that look
+      a little like oestrogen. A 2024 review of 32 studies looked at what happened to women who ate
+      it. Those who had the most of these compounds were 26% less likely to have their cancer come
+      back. That included women whose cancer responds to oestrogen. The reviewers thought that soya
+      probably helps. Anyone having treatment should talk to their own team.
+    kind: evidence
+    videos:
+      - id: 8XfK2vM6BuU
+        start: 8
+      - id: 8XfK2vM6BuU
+        start: 31
+      - id: 8XfK2vM6BuU
+        start: 47
+    citations:
+      - source: van-die-2024
+        for: Soya isoflavones went with a 26% lower risk of recurrence, and the certainty was graded as
+          probable.
+        citedBy: video
+        result: confirmed
+        read: full-text
+        note: There was no clear difference in deaths. The studies were observational.
         checkedOn: 2027-01-02
 related:
   - soya-feminises-men

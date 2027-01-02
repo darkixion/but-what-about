@@ -1,0 +1,54 @@
+claim: Vegans only feel better because they cut out junk food
+aka:
+  - it's not the meat it's the junk food
+  - you just stopped eating processed food
+  - vegans feel better at first
+  - vegans feel better because they quit fast food
+  - healthy user bias
+  - I felt amazing when I went vegan
+aspects:
+  - overall-health
+  - ex-vegans
+shortAnswer: That's often part of it. But in a trial where both groups were given healthy food, the
+  vegan twins still ended up with lower LDL cholesterol than the twins who ate meat.
+truePart:
+  kind: reasoning
+  text: Cutting down on fast food and fizzy drinks does most people good, whatever else they eat.
+    Plenty of people do that when they go vegan, so they can't be sure which change made the
+    difference.
+  citations: []
+rebuttals:
+  - headline: The difference was still there when both diets were healthy
+    body: Twenty-two pairs of identical twins took part in a US trial. One twin ate vegan food and the
+      other ate meat as well. Both menus had plenty of vegetables, fruit and wholegrains, and little
+      sugar. After eight weeks, the vegan twins' LDL cholesterol had fallen by 13.9 mg/dL (0.36
+      mmol/L) more. They had also lost more weight, which may explain part of it, and they enjoyed
+      the food less.
+    kind: evidence
+    videos:
+      - id: 7Ue5uAScIbw
+        start: 36
+      - id: tCkC8HRk4Z0
+        start: 791
+      - id: tCkC8HRk4Z0
+        start: 915
+    citations:
+      - source: landry-2023
+        for: Compared with twins on a healthy diet with meat, twins on a healthy vegan diet had LDL 13.9
+          mg/dL lower and lost 1.9 kg more over eight weeks.
+        citedBy: video
+        result: confirmed
+        read: full-text
+        note: The trial was small, and it measured blood and weight more than how people felt.
+        checkedOn: 2027-01-02
+  - headline: The two stories don't fit together
+    body: Dr Nagra has noticed that the same critics often say that vegans live on ultra-processed food.
+      If so, vegans can't also feel better because they gave it up. There's no need to choose,
+      either. Eating less junk can help, and so can eating less meat.
+    kind: reasoning
+    videos:
+      - id: 7Ue5uAScIbw
+        start: 18
+      - id: 7Ue5uAScIbw
+        start: 26
+    citations: []

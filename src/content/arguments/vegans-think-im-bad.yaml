@@ -1,0 +1,44 @@
+claim: Vegans think I'm a bad person
+aka:
+  - vegans judge me
+  - vegans call me a murderer
+  - vegans look down on meat eaters
+  - do vegans hate meat eaters
+  - am I a bad person for eating meat
+  - vegans are judgemental
+  - vegans make me feel guilty
+aspects:
+  - vegan-stereotypes
+  - choice-and-morality
+shortAnswer: Most don't. Thinking that something does harm isn't the same as thinking that everyone
+  who does it is bad. Most vegans grew up eating meat themselves, and they know how normal it feels.
+truePart:
+  kind: reasoning
+  text: Some vegans do say harsh things about people who eat meat. And being told that your dinner
+    harmed an animal can feel like an attack, even when it's said kindly.
+  citations: []
+rebuttals:
+  - headline: It's about the action, not the person
+    body: Danny Ishay was asked this by someone who eats meat. He said that he doesn't see them as he
+      would see a person who kicks a dog. Someone who kicks a dog was brought up to know that it's
+      wrong. Someone who buys meat was brought up to think that it's fine. He thinks that the action
+      is bad, and he said so, but he didn't say that about them.
+    kind: reasoning
+    videos:
+      - id: CfA3KIDrx6Q
+        start: 34
+      - id: CfA3KIDrx6Q
+        start: 51
+    citations: []
+  - headline: Most people have never been asked to think about it
+    body: We grow up surrounded by people who eat animals, and hardly anyone explains what happens to
+      them first. Danny Ishay says that this is why he talks to people. He wants to tell them
+      something that they may not have heard, and ask them to consider the animals. You wouldn't
+      bother doing that with someone you'd written off.
+    kind: reasoning
+    videos:
+      - id: CfA3KIDrx6Q
+        start: 10
+      - id: CfA3KIDrx6Q
+        start: 17
+    citations: []

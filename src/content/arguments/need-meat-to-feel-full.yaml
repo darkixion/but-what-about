@@ -1,0 +1,65 @@
+claim: I need meat to feel full
+aka:
+  - vegan food doesn't fill me up
+  - vegan food isn't filling
+  - always hungry on a vegan diet
+  - meat is more filling
+  - vegans are always hungry
+  - protein keeps you full
+  - satiety
+  - satiating
+  - hungry an hour later
+aspects:
+  - protein
+shortAnswer: Beans can fill you up at least as well. In one trial, men who ate a meal of beans and
+  peas were less hungry than after a meat meal with the same protein. They also ate 12% less later
+  on.
+truePart:
+  kind: reasoning
+  text: Some vegan meals do leave you hungry. A plate of salad has few calories and not much protein.
+    People who have just gone vegan sometimes take the meat away and don't put anything in its
+    place.
+  citations: []
+rebuttals:
+  - headline: Beans beat veal and pork in a trial
+    body: In Denmark, 43 young men ate three test meals on different days. Two had the same calories and
+      protein, one from veal and pork and the other from beans and peas. After the beans they felt
+      fuller, and they ate 12% less at a meal three hours later. The bean meal had about four times
+      as much fibre, which was probably a big part of the reason.
+    kind: evidence
+    videos:
+      - id: NyujPeBX6iw
+        start: 66
+    citations:
+      - source: kristensen-2016
+        for: Energy intake was 12% lower after the high-protein bean and pea meal than after the veal and
+          pork meal.
+        citedBy: added
+        result: confirmed
+        read: full-text
+        note: A Danish farming trade body paid for part of the study. The men liked the taste of the
+          high-protein bean meal less, which may have affected the result.
+        checkedOn: 2027-01-02
+  - headline: More protein didn't help in this one
+    body: US researchers gave 18 women lunches and dinners that looked and tasted alike. The share of
+      calories from protein went from 10% up to 30%, using chicken and prawns. The women ate about
+      the same over the day, and felt just as full, whichever version they had. Dr Nagra says that
+      protein-rich foods tend to fill us up for other reasons, such as having fewer calories in each
+      mouthful.
+    kind: evidence
+    videos:
+      - id: NyujPeBX6iw
+        start: 23
+      - id: NyujPeBX6iw
+        start: 57
+      - id: NyujPeBX6iw
+        start: 66
+    citations:
+      - source: blatt-2011
+        for: Changing protein from 10% to 30% of calories made no significant difference to daily calories,
+          hunger or fullness.
+        citedBy: video
+        result: confirmed
+        read: full-text
+        note: The study was small and the women were all a healthy weight.
+        checkedOn: 2027-01-02

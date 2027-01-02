@@ -10,6 +10,8 @@ aka:
   - already dead
   - I just buy it at the supermarket
   - I couldn't kill an animal myself
+  - the animal is already dead so it would go to waste
+  - food waste
 aspects:
   - making-a-difference
   - choice-and-morality
@@ -49,3 +51,24 @@ rebuttals:
       - id: aGxcBy2twaY
         start: 1628
     citations: []
+  - headline: A lot of them die and are never eaten
+    body: If the animal is dead already, it can seem a waste not to eat it. But waste is built into the
+      meat industry. One study worked out that about 18 billion animals in 2019 were lost or thrown
+      away somewhere between the farm and the plate, and that didn't count fish. Buying meat so that
+      it isn't wasted keeps the same system going.
+    kind: evidence
+    videos:
+      - id: eFailmqtIMY
+        start: 0
+      - id: eFailmqtIMY
+        start: 7
+      - id: eFailmqtIMY
+        start: 39
+    citations:
+      - source: klaura-2023
+        for: About 18 billion animal lives were embodied in losses and waste of global meat production and
+          consumption in 2019.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        checkedOn: 2027-01-02

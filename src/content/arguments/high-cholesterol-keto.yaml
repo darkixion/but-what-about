@@ -1,0 +1,110 @@
+claim: High cholesterol is harmless if you're lean and low-carb
+aka:
+  - lean mass hyper-responder
+  - LMHR
+  - keto raises cholesterol
+  - high LDL on keto is fine
+  - carnivore cholesterol
+  - large fluffy LDL
+  - fluffy LDL
+  - LDL particle size
+  - keto study proves high LDL is safe
+  - high LDL is fine without inflammation
+  - triglyceride ratio
+aspects:
+  - cholesterol
+  - carnivore-diet
+shortAnswer: Nobody has shown that. The study people quote most was retracted in 2026, because its
+  errors were too serious to correct. There's no good evidence that being slim or eating few carbs
+  cancels out very high LDL cholesterol.
+truePart:
+  kind: evidence
+  text: A 2024 study looked at 80 lean people on a ketogenic diet who had very high LDL. They had no
+    more plaque in their arteries than 80 people whose LDL was much lower. They had been on the diet
+    for just under five years on average.
+  citations:
+    - source: budoff-2024
+      for: Plaque was no greater in 80 people with high LDL on a ketogenic diet, for a mean of 4.7 years,
+        than in a matched group with lower LDL.
+      citedBy: video
+      result: confirmed
+      read: full-text
+      note: A foundation run by a low-carb campaigner, who is part of the research team, paid for the
+        study.
+      checkedOn: 2027-01-02
+rebuttals:
+  - headline: The studies can't show that it's safe
+    body: In the 2024 study, the people on the keto diet were slimmer than those they were compared
+      with. Mic the Vegan adds that five years is a short time for a disease that takes decades. A
+      follow-up in 2025 scanned 100 people a year apart and said that their LDL made no difference.
+      The journal withdrew it in 2026. Some of its authors say that they spotted problems with the
+      scan data themselves, and they've since posted a new analysis.
+    kind: evidence
+    videos:
+      - id: rHSnKt5kG3I
+        start: 246
+      - id: rHSnKt5kG3I
+        start: 307
+      - id: rHSnKt5kG3I
+        start: 706
+    citations:
+      - source: soto-mota-2026-retraction
+        for: The article was retracted at the request of the authors and editors, who agreed that the errors
+          were too great to be corrected.
+        citedBy: added
+        result: confirmed
+        read: page
+        checkedOn: 2027-01-02
+      - source: retraction-watch-2026
+        for: Critics had raised selective reporting, the statistics and the short timescale. Some authors
+          reported problems with the data and have posted a reanalysis.
+        citedBy: added
+        result: confirmed
+        read: page
+        checkedOn: 2027-01-02
+      - source: budoff-2024
+        for: Mean BMI was 22.5 in the keto group and 25.8 in the comparison group.
+        citedBy: video
+        result: confirmed
+        read: full-text
+        note: Allowing for BMI did not change the result.
+        checkedOn: 2027-01-02
+  - headline: Large, fluffy LDL isn't safe either
+    body: Some people say that only small LDL particles do damage, and that low-carb diets make the
+      large kind. A US study measured both in 5,538 healthy people and scanned the arteries in their
+      necks. Large particles looked harmless at first. But people with a lot of one kind tend to
+      have less of the other, and once that was allowed for, both went with thicker artery walls.
+    kind: evidence
+    videos:
+      - id: CiG2c5Fj7rQ
+        start: 965
+      - id: oDMb-Rv-VkE
+        start: 335
+    citations:
+      - source: mora-2007
+        for: Both small and large LDL particles were significantly associated with thickening of the artery
+          walls.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        checkedOn: 2027-01-02
+  - headline: You don't need inflammation first
+    body: Another version is that high LDL is only a problem if you have inflammation. Mic the Vegan
+      points to children who inherit very high LDL. Their arteries start to clog early because of
+      the LDL, though they have no other obvious risk. A European panel reviewed the genetic
+      studies, the drug trials and the long-term research, and concluded that LDL itself causes the
+      disease.
+    kind: evidence
+    videos:
+      - id: CiG2c5Fj7rQ
+        start: 808
+      - id: CiG2c5Fj7rQ
+        start: 825
+    citations:
+      - source: ference-2017
+        for: Evidence from inherited high LDL, genetic studies, long-term studies and trials establishes
+          that LDL causes atherosclerotic heart disease.
+        citedBy: added
+        result: confirmed
+        read: full-text
+        checkedOn: 2027-01-02

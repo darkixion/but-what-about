@@ -4,11 +4,15 @@ aka:
   - meat improves mental health
   - anxiety
   - mood
+  - depression
+  - vegans are miserable
+  - vegans are unhappy
+  - vegans have worse mental health
 aspects:
   - mental-health
-shortAnswer: Some studies, including some of the better ones, do find more depression in people who
-  avoid meat. When a British study followed people for 16 years, vegetarians' mental health changed
-  no differently from anyone else's.
+shortAnswer: Long-term studies point the other way. In a 2025 review, people who ate no meat were
+  26% less likely to become depressed. Older surveys did find more depression, but they can't show
+  which came first.
 truePart:
   kind: evidence
   text: A review of 18 studies, part-funded by the US beef industry, found that 11 linked avoiding
@@ -25,6 +29,36 @@ truePart:
         this review.
       checkedOn: 2027-01-02
 rebuttals:
+  - headline: Long-term studies found less depression
+    body: Many older studies asked people about their diet and their mood at the same moment, so they
+      can't tell which came first. A 2025 review left those out and kept 20 that looked at people
+      over time. About half of them covered people who ate no meat at all, and they were 26% less
+      likely to become depressed. That's a link and not proof. What you eat still matters. In
+      another review, diets full of sugary and refined plant foods went with more depression, not
+      less.
+    kind: evidence
+    videos:
+      - id: 3v6o3njRhEI
+        start: 64
+      - id: 3v6o3njRhEI
+        start: 95
+    citations:
+      - source: luque-martinez-2025
+        for: In longitudinal studies, a meat-free diet went with a 26% lower risk of depression, and the
+          best studies agreed.
+        citedBy: video
+        result: confirmed
+        read: full-text
+        note: The review had no outside funding. The results of the studies varied a fair amount.
+        checkedOn: 2027-01-02
+      - source: bizzozero-peroni-2025
+        for: Healthy plant-based diets went with a 23% lower risk of depression in cohort studies. Unhealthy
+          plant-based diets went with more anxiety and depression.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        note: These diets were mostly plants, and not always vegetarian.
+        checkedOn: 2027-01-02
   - headline: Distress may lead to the diet
     body: A review of 18 studies found no evidence that giving up meat causes poor mental health. A
       British study has followed people born in 1970. Those who were more distressed at 26 were more

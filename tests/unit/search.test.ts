@@ -256,6 +256,21 @@ test.each([
   ['cycle of life', 'I just eat what feels right to me'],
   ['the animal is already dead', "I don't kill the animals myself"],
   ['hadza', 'Cavemen ate mostly meat'],
+  ['food pyramid', 'The official dietary guidelines made us ill'],
+  ['broccoli is man-made', "Vegetables are man-made, so we didn't evolve to eat them"],
+  ['lean mass hyper-responder', "High cholesterol is harmless if you're lean and low-carb"],
+  ['conflicting studies', 'Nutrition advice keeps changing'],
+  ['satiety', 'I need meat to feel full'],
+  ['food compass', 'Scientists say Lucky Charms are healthier than beef'],
+  ['do vegans judge me', "Vegans think I'm a bad person"],
+  ['ecofascism', 'Veganism is fascist'],
+  ['honour the animal', 'I respect the animals I eat'],
+  ['honor the animal', 'I respect the animals I eat'],
+  ['yolo', "Life's too short not to eat what I like"],
+  ['breast cancer survivors', 'Soya causes cancer'],
+  ['gestational diabetes', 'A vegan pregnancy harms the baby'],
+  ['twin study', 'Vegan studies are paid for by fake meat companies'],
+  ['depression', 'Giving up meat makes you depressed'],
 ])('on the full catalogue, "%s" puts the right answer first', (query, expected) => {
   const answers = searchAll(query).filter(({ kind }) => kind === 'argument');
   expect(answers[0]?.title).toBe(expected);

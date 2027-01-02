@@ -3,6 +3,10 @@ aka:
   - tofu destroys the Amazon
   - soy milk deforestation
   - vegans cause deforestation
+  - cow's milk uses less soya than soya milk
+  - soya milk versus dairy
+  - drop soya milk for dairy
+  - switch from soya milk to cow's milk
 aspects:
   - soya-and-deforestation
   - soya
@@ -48,6 +52,27 @@ rebuttals:
         read: page
         note: Our World in Data now marks this 2021 article as outdated.
         checkedOn: 2026-12-29
+  - headline: Cow's milk isn't the answer
+    body: A UK farming charity once told vegans to give up soya milk, because a litre of it takes more
+      soya than a litre of cow's milk. Of course it does. It's made of soya, and cows mostly eat
+      other things. That says nothing about the rest of the harm. Cow's milk causes about three
+      times the greenhouse gas emissions of plant milks, and uses about ten times as much land.
+    kind: evidence
+    videos:
+      - id: y0QzivgGzxg
+        start: 14
+      - id: y0QzivgGzxg
+        start: 344
+      - id: y0QzivgGzxg
+        start: 429
+    citations:
+      - source: owid-milks
+        for: Dairy milk causes around three times as much greenhouse gas emissions and uses around ten times
+          as much land as plant-based milks.
+        citedBy: added
+        result: confirmed
+        read: page
+        checkedOn: 2027-01-02
   - headline: Avoiding soya is no reason to eat animals
     body: Anyone worried about soya can eat other beans, lentils or nuts, or choose soya grown
       elsewhere. Even if vegan food did drive this deforestation, that would be a reason to change

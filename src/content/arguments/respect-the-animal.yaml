@@ -1,0 +1,50 @@
+claim: I respect the animals I eat
+aka:
+  - I eat meat with respect
+  - honour the animal
+  - thank the animal
+  - use every part of the animal
+  - nose to tail
+  - the animal gave its life
+  - the animal died for me
+  - gratitude for the animal
+  - giving thanks
+  - sacred hunt
+aspects:
+  - choice-and-morality
+  - humane-farming
+shortAnswer: The animal can't tell. It wanted to go on living, and it was killed by people who had
+  other things to eat. It's hard to call that respect when only one side gets anything from it.
+truePart:
+  kind: reasoning
+  text: Many people who say this mean it. Cultures around the world have ways of giving thanks for an
+    animal, and some of those people had no other food. Thinking about the animal at all is more
+    than most shoppers do.
+  citations: []
+rebuttals:
+  - headline: Respect has to go both ways
+    body: Ed Winters says that respect means paying attention to what someone else wants and needs, and
+      hoping that they'll do the same for you. If he shouted at a stranger, saying that he was fully
+      aware of it wouldn't make it respectful. An animal needs to be left alive. Whatever we feel as
+      we eat it, we've ignored the one thing that mattered most to it.
+    kind: reasoning
+    videos:
+      - id: et3ZYCuuS3M
+        start: 929
+      - id: et3ZYCuuS3M
+        start: 953
+      - id: et3ZYCuuS3M
+        start: 977
+    citations: []
+  - headline: Knowing what you're doing doesn't make it kinder
+    body: Some people say that they eat meat knowingly, so it's better than eating it without a thought.
+      Ed Winters thinks it could be worse. Someone who has never thought about it doesn't realise
+      that there's a choice. Someone who knows that an animal was killed, and that they didn't need
+      it, has made one.
+    kind: reasoning
+    videos:
+      - id: et3ZYCuuS3M
+        start: 869
+      - id: et3ZYCuuS3M
+        start: 985
+    citations: []

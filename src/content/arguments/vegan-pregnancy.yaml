@@ -4,6 +4,10 @@ aka:
   - vegan diet pregnancy risk
   - birth defects
   - low birthweight
+  - you need meat in pregnancy
+  - pregnant women need meat
+  - gestational diabetes
+  - craving meat while pregnant
 aspects:
   - children-and-pregnancy
 shortAnswer: A review of the research found that vegan and vegetarian diets may be considered safe
@@ -48,6 +52,29 @@ rebuttals:
         result: confirmed
         read: abstract
         checkedOn: 2026-12-29
+  - headline: Meat in pregnancy has risks of its own
+    body: A review of 17 studies followed 49,120 women. Those who ate the most animal protein were
+      nearly twice as likely to get gestational diabetes, which is diabetes that starts in
+      pregnancy. A doctor in one video says that going without meat puts a baby at a disadvantage.
+      Dr Nagra looked up the study behind that. It was done in Tanzania, where even the women who
+      ate the most meat didn't eat much.
+    kind: evidence
+    videos:
+      - id: KOsbodLuka8
+        start: 8
+      - id: KOsbodLuka8
+        start: 16
+      - id: KOsbodLuka8
+        start: 42
+    citations:
+      - source: talebi-2024
+        for: High intake of animal protein went with 1.94 times the risk of gestational diabetes.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        note: The figure comes from six of the studies. They show a link, and the authors ask for better
+          ones.
+        checkedOn: 2027-01-02
 related:
   - vegan-children
   - vegans-low-iodine

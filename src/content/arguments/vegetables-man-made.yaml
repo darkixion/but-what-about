@@ -1,0 +1,90 @@
+claim: Vegetables are man-made, so we didn't evolve to eat them
+aka:
+  - vegetables didn't exist in nature
+  - vegetables aren't natural
+  - broccoli is man-made
+  - kale is man-made
+  - modern fruit is too sweet
+  - selective breeding
+  - those plants never existed
+  - plants are not a human diet
+  - human-made vegetables
+aspects:
+  - nature-and-evolution
+  - overall-health
+shortAnswer: Farmers bred them from wild plants. But people were eating wild roots and seeds long
+  before there were farms. Today's farm animals have been bred just as heavily, so this is no reason
+  to choose meat.
+truePart:
+  kind: reasoning
+  text: Kale, cabbage, broccoli, cauliflower and Brussels sprouts were all bred from the same wild
+    plant. Nobody in the Stone Age ate broccoli. Breeding has also made many fruits bigger and
+    sweeter than their wild relatives.
+  citations: []
+rebuttals:
+  - headline: People ate plants long before farming
+    body: In a South African cave, researchers found the charred remains of starchy plants in fireplaces
+      from about 120,000 years ago. Neanderthals had traces of dates, beans and grass seeds stuck in
+      their teeth, and some had been cooked. In Europe, tartar on ancient teeth shows that people
+      ate seaweed and water plants before farming arrived and for thousands of years after. They
+      weren't today's vegetables, but they were vegetables.
+    kind: evidence
+    videos:
+      - id: OZQXZccpwhM
+        start: 681
+      - id: OZQXZccpwhM
+        start: 737
+      - id: OZQXZccpwhM
+        start: 778
+    citations:
+      - source: larbey-2019
+        for: Charred starchy plant tissue was found in hearths dated to about 120,000 and 65,000 years ago.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        checkedOn: 2027-01-02
+      - source: henry-2011
+        for: Starch grains in Neanderthal tooth tartar came from date palms, legumes and grass seeds, and
+          many of the grass seeds had been cooked.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        checkedOn: 2027-01-02
+      - source: buckley-2023
+        for: Tooth tartar from across Europe shows that people ate seaweed and freshwater plants from before
+          farming until the early Middle Ages.
+        citedBy: video
+        result: confirmed
+        read: full-text
+        note: Of samples from 74 people, 37 held chemical traces that could be identified.
+        checkedOn: 2027-01-02
+  - headline: Farm animals are man-made too
+    body: Researchers raised chickens of types sold in 1957 and 2005 in the same way, on the same feed.
+      Breeding had made the newer birds grow over 400% more. No Stone Age hunter ever met a bird
+      like that, or a modern dairy cow. If food has to be wild to be good for us, supermarket meat
+      fails the test as well.
+    kind: evidence
+    videos:
+      - id: OZQXZccpwhM
+        start: 248
+      - id: OZQXZccpwhM
+        start: 256
+    citations:
+      - source: zuidhof-2014
+        for: From 1957 to 2005, the growth of chickens bred for meat increased by over 400%.
+        citedBy: added
+        result: confirmed
+        read: full-text
+        checkedOn: 2027-01-02
+  - headline: Old doesn't mean healthy
+    body: Mic the Vegan points out that nobody had stainless steel in the Stone Age either, and we're
+      glad of it in an operating theatre. Whether a food is good for us depends on what it does when
+      people eat it today. We can test that directly, so we don't have to guess from what was around
+      thousands of years ago.
+    kind: reasoning
+    videos:
+      - id: OZQXZccpwhM
+        start: 215
+      - id: OZQXZccpwhM
+        start: 231
+    citations: []

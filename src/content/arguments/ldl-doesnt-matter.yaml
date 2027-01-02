@@ -6,6 +6,9 @@ aka:
   - the body needs cholesterol
   - meat and butter are healthy
   - heart disease
+  - older people with high cholesterol live longer
+  - high cholesterol in old age
+  - cholesterol protects older people
 aspects:
   - cholesterol
 shortAnswer: Genetic studies, drug trials and long-term research all point the same way. The more
@@ -93,3 +96,43 @@ rebuttals:
         note: Some people recorded their food for only one day, and "low-carb" allowed up to 100 g of
           carbohydrate a day. The study shows a link.
         checkedOn: 2026-12-31
+  - headline: It matters when you are older too
+    body: A 2016 review reported that most people over 60 with high LDL live as long as others, or
+      longer. Critics at Oxford and the British Heart Foundation said that it left out studies and
+      didn't allow for people already taking statins. A later Danish study followed 91,131 people
+      who weren't taking them. High LDL went with more heart attacks at every age, including from 70
+      to 100. In trials, lowering it with statins cut heart attacks and strokes in older people as
+      well.
+    kind: evidence
+    videos:
+      - id: tCkC8HRk4Z0
+        start: 1152
+      - id: tCkC8HRk4Z0
+        start: 1191
+      - id: tCkC8HRk4Z0
+        start: 1224
+    citations:
+      - source: ravnskov-2016
+        for: In 16 groups of people over 60, those with higher LDL were less likely to die. No link was
+          found in others.
+        citedBy: video
+        result: confirmed
+        read: full-text
+        note: Several of the authors have written books that argue against the link between cholesterol and
+          heart disease.
+        checkedOn: 2027-01-02
+      - source: mortensen-2020
+        for: Each 1 mmol/L of LDL went with a 34% higher risk of heart attack overall, and the risk was
+          raised in people aged 70 to 100.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        checkedOn: 2027-01-02
+      - source: ctt-2019
+        for: Statins reduced major vascular events irrespective of age.
+        citedBy: added
+        result: confirmed
+        read: full-text
+        note: There is less direct evidence for people over 75 who do not already have heart or artery
+          disease.
+        checkedOn: 2027-01-02

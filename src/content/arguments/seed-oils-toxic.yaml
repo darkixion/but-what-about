@@ -10,6 +10,10 @@ aka:
   - seed oils cause inflammation
   - butter is healthier
   - oil in oat milk
+  - Sydney Diet Heart Study
+  - Minnesota Coronary Experiment
+  - old trials on vegetable oil
+  - margarine
 aspects:
   - seed-oils
   - cholesterol
@@ -82,6 +86,31 @@ rebuttals:
       - source: zhang-2021
         for: Replacing butter with canola, corn or olive oil went with lower death rates.
         citedBy: video
+        result: confirmed
+        read: full-text
+        checkedOn: 2027-01-02
+  - headline: Two old trials didn't favour seed oils
+    body: In a trial in Sydney in the 1960s and 70s, men who swapped animal fats for safflower oil and
+      margarine were more likely to die, at 17.6% against 11.8%. Dr Nagra blames trans fats in the margarine, but the paper says that they were unlikely to explain it. That result shouldn't be brushed aside, though it came from 458 men who already had heart disease. In the other trial, in Minnesota, the oil didn't save lives, but about three quarters of the people had left within a year. Much larger studies have since linked plant oils with fewer deaths.
+    kind: evidence
+    videos:
+      - id: 10w5n2brEno
+        start: 16
+      - id: 10w5n2brEno
+        start: 31
+      - id: 10w5n2brEno
+        start: 48
+    citations:
+      - source: ramsden-2013
+        for: Deaths were 17.6% in the group given safflower oil and 11.8% in the control group.
+        citedBy: video
+        result: confirmed
+        read: full-text
+        note: The authors say that the margarine was probably low in trans fats, and that the comparison group may have eaten more of them.
+        checkedOn: 2027-01-02
+      - source: zhang-2025
+        for: The highest intake of plant oils went with a 16% lower risk of death.
+        citedBy: added
         result: confirmed
         read: full-text
         checkedOn: 2027-01-02

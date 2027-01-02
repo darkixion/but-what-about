@@ -1,0 +1,61 @@
+claim: A vegan diet is as extreme as the carnivore diet
+aka:
+  - vegan and carnivore are both extreme
+  - two extremes
+  - opposite extremes
+  - horseshoe
+  - balance is best
+  - somewhere in the middle
+  - both diets lack nutrients
+  - vegan versus carnivore
+aspects:
+  - carnivore-diet
+  - overall-health
+shortAnswer: One has been studied for decades, and the other hardly at all. The
+  largest dietitians' organisation in the US says that a well-planned vegan diet can be healthy for
+  adults. Nothing like that exists for eating only meat.
+truePart:
+  kind: reasoning
+  text: Both leave out foods that most people eat, and both take some planning. Being in the middle
+    doesn't make a diet wrong, either. As Danny Ishay says himself, you don't have to be vegan to be
+    healthy.
+  citations: []
+rebuttals:
+  - headline: The evidence isn't evenly split
+    body: A 2026 review could find only nine studies of people on a carnivore diet, and none had a
+      control group. Sample menus fell short on vitamin C, calcium and magnesium. The reviewers said
+      that they couldn't recommend it for the long term. Vegan diets have been tested in trials and
+      followed for years. Dietitians do say that vegans need a source of B12.
+    kind: evidence
+    videos:
+      - id: tTMzdOzejbY
+        start: 16
+      - id: tTMzdOzejbY
+        start: 24
+      - id: tTMzdOzejbY
+        start: 32
+    citations:
+      - source: lietz-2026
+        for: Nine studies were found, without control groups. Long-term carnivore diets cannot be
+          recommended.
+        citedBy: added
+        result: confirmed
+        read: full-text
+        checkedOn: 2027-01-02
+      - source: raj-2025
+        for: Appropriately planned vegetarian and vegan diets can be nutritionally adequate for adults.
+        citedBy: added
+        result: confirmed
+        read: abstract
+        checkedOn: 2027-01-02
+  - headline: It depends what you call extreme
+    body: Veganism is about more than food. Ed Winters was told that vegans go to an extreme by not
+      wanting to harm animals at all. He answered that leaving someone unharmed when you don't need
+      to hurt them isn't extreme. Killing them when you don't have to is closer to it.
+    kind: reasoning
+    videos:
+      - id: et3ZYCuuS3M
+        start: 885
+      - id: et3ZYCuuS3M
+        start: 906
+    citations: []

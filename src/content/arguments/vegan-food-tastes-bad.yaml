@@ -10,6 +10,9 @@ aka:
   - vegan cheese is horrible
   - blind taste test
   - taste test
+  - Impossible Burger
+  - Beyond Burger
+  - plant-based burgers taste bad
 aspects:
   - meat-alternatives
 shortAnswer: Some of it does, as with any food. But in blind tests, the best plant burgers come
@@ -33,13 +36,19 @@ rebuttals:
     body: The same test served food in restaurants to 2,684 people, none of them vegetarian or vegan.
       They weren't told which was which. With the best plant burger, 47% liked it as much as the
       beef one or more. With the best plant chicken fillet, it was 48%. About 100 people tried each
-      product.
+      product. In a smaller US test with 175 people, a plant burger made to taste like meat was
+      liked best of four, ahead of the beef one. That was true whether or not people knew what they
+      were eating.
     kind: evidence
     videos:
       - id: Muf9yiS0shI
         start: 147
       - id: Muf9yiS0shI
         start: 226
+      - id: 3CdlDk71Xvk
+        start: 7
+      - id: 3CdlDk71Xvk
+        start: 34
     citations:
       - source: van-den-bedem-2026
         for: 47% of people rated the leading plant-based burger the same as or better than the animal one,
@@ -50,6 +59,14 @@ rebuttals:
         note: Paid for partly by groups that promote alternatives to meat. All the tasters were in San
           Francisco or New York.
         checkedOn: 2027-01-01
+      - source: sogari-2023
+        for: The animal-like plant burger was the most preferred, followed by the 100% beef burger, in both
+          blind and informed tests.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        note: Most people could still tell which one was beef. The pea protein burger did less well.
+        checkedOn: 2027-01-02
   - headline: Knowing that it's vegan can spoil it
     body: On British television, a sausage fan called one sausage cardboard and praised another. Both
       were vegan. When he was told, he went off the one that he'd liked. One man doesn't prove much,

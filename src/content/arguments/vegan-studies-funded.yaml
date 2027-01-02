@@ -10,6 +10,10 @@ aka:
   - Stanford twin study
   - twin study
   - the scientists are vegan
+  - the twin study was rigged
+  - twin study debunked
+  - You Are What You Eat
+  - Netflix twin study
 aspects:
   - overall-health
   - meat-alternatives
@@ -54,6 +58,28 @@ rebuttals:
         result: confirmed
         read: full-text
         checkedOn: 2027-01-01
+  - headline: The meat eaters weren't set up to lose
+    body: Another complaint is that the twin study gave the meat eaters a bad diet. Both menus were
+      planned to have plenty of vegetables, fruit and wholegrains, and little sugar. Mic the Vegan
+      worked out that the twins who ate meat had half as many refined grains as before, and more
+      vegetables. They did eat more meat than they used to, and he agrees that nobody has explained
+      why. The vegan twins also lost more weight, which may have helped their results.
+    kind: evidence
+    videos:
+      - id: tCkC8HRk4Z0
+        start: 791
+      - id: tCkC8HRk4Z0
+        start: 800
+      - id: tCkC8HRk4Z0
+        start: 848
+    citations:
+      - source: landry-2023
+        for: Both diets emphasised vegetables, fruits and whole grains while limiting added sugars and
+          refined grains.
+        citedBy: video
+        result: confirmed
+        read: full-text
+        checkedOn: 2027-01-02
   - headline: The same test applies to meat
     body: Who paid is a good question to ask about every study, and meat is a far bigger business than
       plant-based meat. Money from a company is a reason to look harder at the methods. It doesn't

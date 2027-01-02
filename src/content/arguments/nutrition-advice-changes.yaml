@@ -1,0 +1,66 @@
+claim: Nutrition advice keeps changing
+aka:
+  - scientists keep changing their minds
+  - nutrition science is always wrong
+  - one day it's good for you the next it's bad
+  - conflicting studies
+  - conflicting findings
+  - experts can't agree
+  - contradictory studies
+  - eggs were bad now they're good
+aspects:
+  - overall-health
+shortAnswer: Some details change, but less than the headlines suggest. One surprising study rarely
+  overturns the rest. It's worth asking why two studies disagree, and looking for what holds up
+  across many of them.
+truePart:
+  kind: evidence
+  text: Official advice does move. The 2026 US guidelines are stricter on sugar than the last edition,
+    and they favour full-fat dairy, which earlier editions didn't. It's fair to find that confusing.
+  citations:
+    - source: harvard-us-guidelines-2026
+      for: The new guidelines reduce the limit on added sugar and favour full-fat dairy over low-fat
+        options.
+      citedBy: added
+      result: confirmed
+      read: page
+      checkedOn: 2027-01-02
+rebuttals:
+  - headline: There's usually a reason why studies disagree
+    body: A few studies even seem to show that smoking is harmless, and nobody takes that as a reason to
+      start. Dr Nagra suggests looking at the details. If a study compares ten cigarettes a day with
+      nine, it won't find much. Food is the same. What matters is how much people ate, what they ate
+      instead, and whether anyone else got the same result.
+    kind: reasoning
+    videos:
+      - id: Wls6CP9s-q8
+        start: 15
+      - id: Wls6CP9s-q8
+        start: 31
+      - id: Wls6CP9s-q8
+        start: 48
+    citations: []
+  - headline: The main points have held up
+    body: The 2026 US guidelines changed more than most, yet they kept the long-standing limit on
+      saturated fat, at 10% of calories. Vegetables and fruit still get one of the biggest sections.
+      The results behind this kind of advice are steady too. Across 18 studies, people whose diets
+      came closest to the US advice were 20% less likely to die.
+    kind: evidence
+    videos:
+      - id: a3rxMVV6mnQ
+        start: 55
+      - id: a3rxMVV6mnQ
+        start: 63
+    citations:
+      - source: harvard-us-guidelines-2026
+        for: The guidelines retain the long-standing upper limit of 10% of calories from saturated fat.
+        citedBy: added
+        result: confirmed
+        read: page
+        checkedOn: 2027-01-02
+      - source: hao-2024
+        for: The highest diet scores went with a 20% lower risk of death from any cause.
+        citedBy: video
+        result: confirmed
+        read: full-text
+        checkedOn: 2027-01-02

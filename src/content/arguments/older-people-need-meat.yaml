@@ -7,6 +7,8 @@ aka:
   - over 65
   - dairy for older people
   - ageing
+  - healthy ageing
+  - animal protein for ageing
 aspects:
   - protein
 shortAnswer: "They need enough protein, and plants can supply it. Trials that matched the amount are
@@ -93,6 +95,27 @@ rebuttals:
         citedBy: video
         result: confirmed
         read: full-text
+        checkedOn: 2027-01-02
+  - headline: Plant protein went with healthier ageing
+    body: Another study of US nurses followed 48,762 women from middle age. For every extra 3% of
+      calories from plant protein, they were 38% more likely to reach old age in good health. For
+      animal protein it was 7%. People who ate more protein also tended to eat more fruit and
+      vegetables. When that was allowed for, the link with plant protein was weaker but still clear.
+      Dr Nagra says that the one with animal protein had gone.
+    kind: evidence
+    videos:
+      - id: N7I-XReKwAE
+        start: 81
+      - id: N7I-XReKwAE
+        start: 170
+    citations:
+      - source: ardisson-korat-2024
+        for: Per 3% of energy, the odds of healthy ageing were 38% higher for plant protein and 7% higher
+          for animal protein.
+        citedBy: video
+        result: confirmed
+        read: full-text
+        note: Only 7.6% of the women met the definition of healthy ageing. This shows a link, not a cause.
         checkedOn: 2027-01-02
   - headline: What to do about it
     body: Aim for at least 1.2 g of protein per kilogram a day, which is about 84 g for someone who
