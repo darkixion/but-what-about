@@ -61,10 +61,10 @@ rebuttals:
           26.0% across all diets.
         citedBy: video
         result: confirmed
-        read: abstract
+        read: full-text
         note: There was no group without the oil to compare with, and everyone's diet was planned for them
           as well.
-        checkedOn: 2027-01-01
+        checkedOn: 2027-01-02
       - source: symington-2026
         for: How much ALA-rich food people said they ate was not linked with their DHA.
         citedBy: video
@@ -93,9 +93,10 @@ rebuttals:
         for: DHA did not slow decline or brain shrinkage in people with Alzheimer's disease.
         citedBy: video
         result: confirmed
-        read: abstract
-        note: 402 people entered the trial.
-        checkedOn: 2026-12-29
+        read: full-text
+        note: 402 people entered the trial. The company that makes the DHA supplied it, and two of the
+          authors worked there.
+        checkedOn: 2027-01-02
 related:
   - fish-eaters-healthier
   - fish-is-sustainable

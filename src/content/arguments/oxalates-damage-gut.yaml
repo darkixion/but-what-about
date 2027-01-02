@@ -46,8 +46,9 @@ rebuttals:
         for: Almonds lowered LDL cholesterol and apoB across 15 trials.
         citedBy: video
         result: confirmed
-        read: abstract
-        checkedOn: 2026-12-29
+        read: full-text
+        checkedOn: 2027-01-02
+        note: The Almond Board of California paid for this review.
       - source: dreher-2021
         for: Recent trials suggest almonds may improve the variety of gut bacteria.
         citedBy: video

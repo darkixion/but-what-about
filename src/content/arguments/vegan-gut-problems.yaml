@@ -106,9 +106,10 @@ rebuttals:
           typical of omnivores with less favourable ones.
         citedBy: video
         result: confirmed
-        read: abstract
-        note: This shows a link. It doesn't measure bloating or other symptoms.
-        checkedOn: 2026-12-31
+        read: full-text
+        note: This shows a link. It doesn't measure bloating or other symptoms. Several authors work for or
+          own shares in ZOE, which sells gut tests.
+        checkedOn: 2027-01-02
   - headline: See a doctor before you blame your diet
     body: Pain, bloating and urgent trips to the toilet have many possible causes, and some of them need
       treatment. Danny Ishay had severe symptoms while he was vegan. Tests showed that he had

@@ -20,9 +20,9 @@ truePart:
       for: People on vegetarian and vegan diets were about twice as likely to report orthorexia symptoms.
       citedBy: added
       result: confirmed
-      read: abstract
+      read: full-text
       note: The authors rate the quality of the studies as low.
-      checkedOn: 2026-12-29
+      checkedOn: 2027-01-02
     - source: zuromski-2015
       for: 34.8% of women with a diagnosed eating disorder had ever been vegetarian, against 6.8% of women
         without one.
@@ -54,8 +54,8 @@ rebuttals:
         for: Eating disorder symptoms did not differ between vegetarian or vegan and omnivorous diets.
         citedBy: added
         result: confirmed
-        read: abstract
-        checkedOn: 2026-12-29
+        read: full-text
+        checkedOn: 2027-01-02
   - headline: Leaving something out for a reason isn't a disorder
     body: Many people avoid certain foods because of their religion, an allergy or their values. An
       eating disorder is an illness marked by distress and loss of control around food. Veganism is

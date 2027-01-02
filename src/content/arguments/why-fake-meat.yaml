@@ -30,8 +30,8 @@ truePart:
       for: About 86% of households that bought plant-based meat also bought ground meat.
       citedBy: added
       result: confirmed
-      read: abstract
-      checkedOn: 2026-12-30
+      read: full-text
+      checkedOn: 2027-01-02
 rebuttals:
   - headline: The problem is the killing, not the flavour
     body: Someone can like the smell of leather and still not want an animal killed for a jacket.

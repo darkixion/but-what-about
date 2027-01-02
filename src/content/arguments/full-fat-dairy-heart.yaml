@@ -35,8 +35,8 @@ truePart:
         other than fruit and vegetables.
       citedBy: added
       result: confirmed
-      read: abstract
-      checkedOn: 2027-01-01
+      read: full-text
+      checkedOn: 2027-01-02
     - source: harvard-us-guidelines-2026
       for: US guidelines published in January 2026 promote full-fat dairy, and keep the limit on saturated
         fat at 10% of calories.
@@ -89,9 +89,9 @@ rebuttals:
           and with vegetable fat a 10% lower risk.
         citedBy: added
         result: confirmed
-        read: abstract
+        read: full-text
         note: A calculation from people's diets, not a trial.
-        checkedOn: 2027-01-01
+        checkedOn: 2027-01-02
   - headline: Cutting saturated fat has been tested
     body: Butter, cream and cheese are rich in saturated fat. A review of trials with about 54,000
       people found that eating less saturated fat for at least two years cut heart attacks, strokes

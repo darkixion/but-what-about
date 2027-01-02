@@ -48,9 +48,9 @@ rebuttals:
           people.
         citedBy: video
         result: confirmed
-        read: abstract
+        read: full-text
         note: Some of the authors have worked for, had grants from or own shares in drug and food companies.
-        checkedOn: 2027-01-01
+        checkedOn: 2027-01-02
   - headline: Carbs aren't the problem by themselves
     body: Vegans do tend to eat more carbohydrate. But beans, potatoes, fruit and wholegrains are full
       of water and fibre, so they fill you up on fewer calories. Sugary drinks and sweets don't.

@@ -89,9 +89,9 @@ rebuttals:
         for: Each step up a healthy plant-based diet score went with an 18% lower risk of type 2 diabetes.
         citedBy: video
         result: partly
-        read: abstract
+        read: full-text
         note: The result was borderline, so it could be chance.
-        checkedOn: 2027-01-01
+        checkedOn: 2027-01-02
 related:
   - carbs-cause-diabetes
   - vegans-overweight

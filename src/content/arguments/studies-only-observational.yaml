@@ -61,9 +61,9 @@ rebuttals:
           compatible.
         citedBy: added
         result: confirmed
-        read: abstract
+        read: full-text
         note: On a second measure, which looked at the whole range of each estimate, only 24% agreed.
-        checkedOn: 2026-12-30
+        checkedOn: 2027-01-02
   - headline: Vegan diets have been tested in trials too
     body: Researchers have pooled 30 trials that compared vegetarian or vegan diets with diets that
       included meat. The plant-based diets lowered LDL cholesterol by 0.30 mmol/L more. In a

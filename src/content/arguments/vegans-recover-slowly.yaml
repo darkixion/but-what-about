@@ -21,17 +21,17 @@ truePart:
       for: Vegans had more soreness at 24 and 72 hours, with similar functional recovery.
       citedBy: added
       result: confirmed
-      read: abstract
+      read: full-text
       note: Fourteen people. The vegans ate 0.98 g of protein per kilogram a day and the meat eaters 2.14
         g.
-      checkedOn: 2026-12-29
+      checkedOn: 2027-01-02
     - source: presti-2024
       for: Vegetarians took longer to regain strength and for soreness to clear.
       citedBy: added
       result: confirmed
-      read: abstract
+      read: full-text
       note: Vegetarians, not vegans. They also ate less of most essential amino acids.
-      checkedOn: 2026-12-29
+      checkedOn: 2027-01-02
 rebuttals:
   - headline: Less soreness two days later
     body: Women who didn't usually train, some vegan and some not, did a tough session of leg and arm

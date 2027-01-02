@@ -31,10 +31,10 @@ truePart:
         cardiovascular disease and death. Beta carotene was associated with more lung cancer.
       citedBy: added
       result: confirmed
-      read: abstract
+      read: full-text
       note: There was a small drop in cancer with multivitamins. The extra lung cancer was in people
         already at high risk of it.
-      checkedOn: 2027-01-01
+      checkedOn: 2027-01-02
 rebuttals:
   - headline: They do the job that vegans need them for
     body: In a trial, 40 vegans and vegetarians who were running low on B12 took it under the tongue for
@@ -58,8 +58,8 @@ rebuttals:
         for: B12 status was similarly good in vegans and non-vegans, probably because of supplements.
         citedBy: added
         result: confirmed
-        read: abstract
-        checkedOn: 2027-01-01
+        read: full-text
+        checkedOn: 2027-01-02
   - headline: People who eat meat are told to take them too
     body: The UK government says that everyone should think about taking vitamin D in autumn and winter.
       That advice has nothing to do with being vegan. There isn't enough sun then, and it's hard to

@@ -21,14 +21,14 @@ truePart:
       for: Vegans had the lowest iodine levels and did not reach the best range.
       citedBy: added
       result: confirmed
-      read: abstract
-      checkedOn: 2026-12-29
+      read: full-text
+      checkedOn: 2027-01-02
     - source: weikert-2020
       for: One third of the vegans were below the WHO threshold for severe iodine deficiency.
       citedBy: added
       result: confirmed
-      read: abstract
-      checkedOn: 2026-12-29
+      read: full-text
+      checkedOn: 2027-01-02
     - source: nicol-2024
       for: Enough iodine is especially important before and during pregnancy.
       citedBy: added

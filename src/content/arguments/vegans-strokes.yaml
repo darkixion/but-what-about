@@ -55,14 +55,16 @@ rebuttals:
         for: Vegetarian diets were not associated with stroke deaths (0.92, with a range from 0.77 to 1.10).
         citedBy: video
         result: confirmed
-        read: abstract
-        checkedOn: 2026-12-29
+        read: full-text
+        checkedOn: 2027-01-02
+        note: The authors rate the certainty of this evidence as very low.
       - source: chiu-2020
         for: Vegetarians in the larger Taiwanese group had a lower risk of stroke (0.52).
         citedBy: added
         result: confirmed
-        read: abstract
-        checkedOn: 2026-12-29
+        read: full-text
+        checkedOn: 2027-01-02
+        note: A Buddhist charity that encourages vegetarian eating helped to pay for it.
 related:
   - vegan-cholesterol-too-low
   - vegans-more-cancer

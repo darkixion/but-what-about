@@ -17,8 +17,8 @@ truePart:
       for: The evidence comparing tablets with injections was rated low quality.
       citedBy: video
       result: confirmed
-      read: abstract
-      checkedOn: 2026-12-29
+      read: full-text
+      checkedOn: 2027-01-02
 rebuttals:
   - headline: Fortified cereal beat meat
     body: A trial in poor rural areas of China gave young children pork, fortified cereal or ordinary
@@ -50,9 +50,9 @@ rebuttals:
         for: Oral and injected B12 had similar effects on blood levels.
         citedBy: video
         result: confirmed
-        read: abstract
+        read: full-text
         note: Three small trials, 153 people.
-        checkedOn: 2026-12-29
+        checkedOn: 2027-01-02
 related:
   - b12-unnatural
   - b12-cyanide

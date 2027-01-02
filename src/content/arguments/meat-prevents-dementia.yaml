@@ -54,34 +54,35 @@ rebuttals:
         checkedOn: 2027-01-02
   - headline: Studies elsewhere don't back it up
     body: A US study followed 133,771 people, some for more than 40 years. Processed red meat went with
-      13% more dementia, and people who ate the most unprocessed red meat were 16% more likely to
-      say that their thinking was getting worse. In Taiwan, vegetarians were 33% less likely to get
-      dementia. Older US vegetarians, though, were slightly more likely to die with it.
+      13% more dementia, but unprocessed red meat had no clear link with it. People who ate the most
+      of that were 16% more likely to say that their thinking was getting worse. In Taiwan,
+      vegetarians were 33% less likely to get dementia. Older US vegetarians, though, were slightly
+      more likely to die with it.
     kind: evidence
     videos:
       - id: wvCMA9FRSu4
         start: 245
     citations:
       - source: li-2025-dementia
-        for: Processed red meat went with 13% more dementia, and unprocessed red meat with 16% more
-          self-reported decline.
+        for: Processed red meat went with 13% more dementia. Unprocessed red meat was not significantly
+          linked with dementia, but went with 16% more self-reported decline.
         citedBy: added
         result: confirmed
-        read: abstract
-        checkedOn: 2027-01-01
+        read: full-text
+        checkedOn: 2027-01-02
       - source: tsai-2022
         for: Vegetarians had a 33% lower risk of dementia.
         citedBy: video
         result: confirmed
         read: full-text
-        note: The video says 40%.
+        note: The video says 40%. A Buddhist charity that encourages vegetarian eating helped to pay for it.
         checkedOn: 2027-01-02
       - source: abris-2024
         for: Vegetarians had 13% more deaths from dementia, estimated at age 85.
         citedBy: added
         result: confirmed
-        read: abstract
-        checkedOn: 2027-01-01
+        read: full-text
+        checkedOn: 2027-01-02
   - headline: Dementia can change what people eat
     body: Dementia comes on slowly, often over many years. Someone in the early stages may cook less and
       eat differently, long before anyone spots it. The UK researchers left out people who were

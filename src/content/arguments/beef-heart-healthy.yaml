@@ -52,8 +52,10 @@ rebuttals:
           whatever the saturated fat.
         citedBy: video
         result: confirmed
-        read: abstract
-        checkedOn: 2027-01-01
+        read: full-text
+        checkedOn: 2027-01-02
+        note: No processed meat was used. Two of the authors have a grant from the US dairy industry for
+          other work.
       - source: roussell-2012
         for: LDL fell by 0.37 mmol/L with 28 g of beef a day, and by 0.35 with 113 g or 153 g.
         citedBy: added

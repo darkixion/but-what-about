@@ -28,8 +28,8 @@ truePart:
       for: Higher added sugar intake went with more deaths from heart and circulatory disease.
       citedBy: added
       result: confirmed
-      read: abstract
-      checkedOn: 2026-12-31
+      read: full-text
+      checkedOn: 2027-01-02
 rebuttals:
   - headline: The case doesn't rest on that review
     body: A Cochrane review combined 15 trials with more than 56,000 people. Eating less saturated fat
@@ -44,8 +44,8 @@ rebuttals:
         for: Eating less saturated fat cut cardiovascular events by 17%, with little or no effect on deaths.
         citedBy: added
         result: confirmed
-        read: abstract
-        checkedOn: 2026-12-31
+        read: full-text
+        checkedOn: 2027-01-02
   - headline: Slanted isn't the same as made up
     body: The researchers who uncovered the payments don't say that anyone faked results. They describe
       an industry paying for a review that played down the evidence against sugar. That's a good

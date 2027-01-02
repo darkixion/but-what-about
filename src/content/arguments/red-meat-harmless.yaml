@@ -27,8 +27,8 @@ truePart:
         at zero intake.
       citedBy: video
       result: confirmed
-      read: abstract
-      checkedOn: 2026-12-29
+      read: full-text
+      checkedOn: 2027-01-02
     - source: johnston-2019
       for: The panel suggested that adults continue their current intake of red meat.
       citedBy: added
@@ -93,8 +93,8 @@ rebuttals:
         for: The risk per 100 g rose from 25% to 55% after correcting for measurement error.
         citedBy: video
         result: confirmed
-        read: abstract
+        read: full-text
         note: This is for red and processed meat together. For a 50-year-old, the chance of getting bowel
           cancer within 10 years was 1.71% in the group that ate the most and 1.28% in the group
           that ate the least.
-        checkedOn: 2027-01-01
+        checkedOn: 2027-01-02

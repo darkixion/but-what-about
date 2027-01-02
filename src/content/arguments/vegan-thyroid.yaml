@@ -25,8 +25,8 @@ truePart:
       for: One third of the vegans were below the WHO threshold for severe iodine deficiency.
       citedBy: added
       result: confirmed
-      read: abstract
-      checkedOn: 2027-01-01
+      read: full-text
+      checkedOn: 2027-01-02
     - source: wiesner-2021
       for: There is limited evidence that soya products reduce the absorption of levothyroxine.
       citedBy: added
@@ -48,17 +48,17 @@ rebuttals:
           statistically significant.
         citedBy: video
         result: confirmed
-        read: abstract
+        read: full-text
         note: People who ate eggs and dairy but no meat were slightly more likely to have it.
-        checkedOn: 2027-01-01
+        checkedOn: 2027-01-02
       - source: tonstad-2015
         for: A vegan diet was associated with half the prevalence of hyperthyroidism compared with an
           omnivorous diet.
         citedBy: added
         result: confirmed
-        read: abstract
+        read: full-text
         note: Based on what people reported at one point in time.
-        checkedOn: 2027-01-01
+        checkedOn: 2027-01-02
   - headline: Cabbage and kale are fine
     body: Cabbage, kale, broccoli and sprouts contain compounds that can affect the thyroid in
       laboratory tests. A review of 123 papers found that eating them does no harm to the thyroid,
@@ -75,5 +75,6 @@ rebuttals:
           with adequate iodine.
         citedBy: added
         result: confirmed
-        read: abstract
-        checkedOn: 2027-01-01
+        read: full-text
+        checkedOn: 2027-01-02
+        note: The studies in people were small.

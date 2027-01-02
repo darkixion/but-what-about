@@ -23,8 +23,8 @@ truePart:
         premenopausal women.
       citedBy: added
       result: confirmed
-      read: abstract
-      checkedOn: 2026-12-29
+      read: full-text
+      checkedOn: 2027-01-02
 rebuttals:
   - headline: Recent studies of vegans find similar iron levels
     body: A German study compared 36 vegans with 36 people on a mixed diet. Markers of iron status did
@@ -39,10 +39,10 @@ rebuttals:
         for: Iron status did not differ between vegans and people on a mixed diet.
         citedBy: video
         result: confirmed
-        read: abstract
+        read: full-text
         note: The video refers to a German study without naming it. This one fits. Most of the vegans took
           supplements. The same study found that a third of the vegans were very low in iodine.
-        checkedOn: 2026-12-29
+        checkedOn: 2027-01-02
       - source: schupbach-2017
         for: Iron deficiency was about as common in omnivores, vegetarians and vegans.
         citedBy: added

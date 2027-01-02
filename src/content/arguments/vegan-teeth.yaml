@@ -56,9 +56,9 @@ rebuttals:
           disease than the quarter who ate the most.
         citedBy: video
         result: confirmed
-        read: abstract
+        read: full-text
         note: The range runs from no difference to 69% higher.
-        checkedOn: 2027-01-01
+        checkedOn: 2027-01-02
   - headline: Acid does the damage, and you can limit it
     body: Erosion comes from things like fruit juice, smoothies, fizzy drinks and vinegar, whoever is
       having them. The Oral Health Foundation suggests keeping acidic food and drink to mealtimes,
@@ -89,9 +89,9 @@ rebuttals:
         for: Fluoride toothpaste prevents more tooth decay than toothpaste without fluoride.
         citedBy: added
         result: confirmed
-        read: abstract
+        read: full-text
         note: The strongest evidence is in children and teenagers.
-        checkedOn: 2027-01-01
+        checkedOn: 2027-01-02
 related:
   - vegans-weak-bones
   - vegans-look-ill

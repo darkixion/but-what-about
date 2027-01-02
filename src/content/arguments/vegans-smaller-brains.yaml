@@ -37,8 +37,8 @@ truePart:
       for: Vegetarians had 13% more deaths from dementia, estimated at age 85.
       citedBy: added
       result: confirmed
-      read: abstract
-      checkedOn: 2026-12-31
+      read: full-text
+      checkedOn: 2027-01-02
 rebuttals:
   - headline: Nobody in the study was grouped by diet
     body: Researchers followed 107 older people for five years, measuring their blood and scanning their
@@ -70,5 +70,5 @@ rebuttals:
         for: B12 levels were similarly good in vegans and meat eaters, probably because of supplements.
         citedBy: added
         result: confirmed
-        read: abstract
-        checkedOn: 2026-12-31
+        read: full-text
+        checkedOn: 2027-01-02

@@ -47,10 +47,10 @@ rebuttals:
         for: Vegans had a 23% lower risk of total cancer and no clear difference in colorectal cancer.
         citedBy: video
         result: confirmed
-        read: abstract
+        read: full-text
         note: The figures come from three studies. The range for bowel cancer, 0.71 to 1.48, is wide enough
-          to include the 40% increase.
-        checkedOn: 2026-12-29
+          to include the 40% increase. The authors rate the evidence for vegan diets as limited.
+        checkedOn: 2027-01-02
   - headline: Vegetarians had less of several cancers, and more of one
     body: The study behind the headline also found that vegetarians had less cancer of the pancreas,
       breast, prostate and kidney, and less multiple myeloma. They had nearly twice the risk of one

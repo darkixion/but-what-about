@@ -22,9 +22,9 @@ truePart:
         iron-deficiency anaemia.
       citedBy: added
       result: confirmed
-      read: abstract
+      read: full-text
       note: Supplements corrected low B12 and vitamin D.
-      checkedOn: 2026-12-29
+      checkedOn: 2027-01-02
 rebuttals:
   - headline: Every diet had gaps
     body: A review of 30 studies found that children on all diets risked too little vitamin D and
@@ -43,8 +43,8 @@ rebuttals:
         for: There were risks of inadequate nutrition in all diet groups, including children eating meat.
         citedBy: video
         result: confirmed
-        read: abstract
-        checkedOn: 2026-12-29
+        read: full-text
+        checkedOn: 2027-01-02
 related:
   - children-need-milk
   - vegan-pregnancy

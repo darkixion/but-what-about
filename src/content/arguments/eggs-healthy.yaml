@@ -97,10 +97,10 @@ rebuttals:
           higher risk of death.
         citedBy: video
         result: confirmed
-        read: abstract
+        read: full-text
         note: This is a link, and people reported their own diets. The links were no longer significant
           after adjusting for dietary cholesterol.
-        checkedOn: 2027-01-01
+        checkedOn: 2027-01-02
   - headline: Better than bacon isn't the same as good
     body: Eggs can look fine in studies because people often eat them instead of something worse. In the
       2020 analysis, swapping an egg for red meat went with more heart disease. Swapping it for
@@ -133,9 +133,9 @@ rebuttals:
           other trials.
         citedBy: added
         result: confirmed
-        read: abstract
+        read: full-text
         note: The authors include doctors from a group that promotes plant-based diets.
-        checkedOn: 2027-01-01
+        checkedOn: 2027-01-02
   - headline: Somebody pays for every egg
     body: Healthy or not, eggs come from hens that are killed at about 80 weeks old, when they lay less.
       About 6.5 billion male chicks are killed around the world each year because they can't lay at

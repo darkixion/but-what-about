@@ -67,10 +67,11 @@ rebuttals:
           level of saturated fat.
         citedBy: video
         result: confirmed
-        read: abstract
+        read: full-text
         note: Most of the difference was in large LDL particles. The number of small and medium ones didn't
-          change.
-        checkedOn: 2026-12-30
+          change. No processed meat was used. Two of the authors have a grant from the US dairy
+          industry for other work.
+        checkedOn: 2027-01-02
   - headline: Being healthy either way takes health out of it
     body: If you can be healthy with or without meat, health is no longer a reason to eat it. The choice
       then comes down to other things, such as what happens to the animals and how much land and

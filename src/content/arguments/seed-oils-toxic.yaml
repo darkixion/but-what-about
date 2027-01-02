@@ -26,15 +26,16 @@ truePart:
       for: Replacing saturated fat with corn oil lowered cholesterol but did not reduce deaths.
       citedBy: added
       result: confirmed
-      read: abstract
-      checkedOn: 2026-12-30
+      read: full-text
+      checkedOn: 2027-01-02
+      note: People whose cholesterol fell the most were more likely to die, mainly among the over-65s.
     - source: hooper-2018
       for: Eating more omega-6 fat may make little or no difference to deaths from any cause.
       citedBy: added
       result: confirmed
-      read: abstract
+      read: full-text
       note: The reviewers rated this evidence as low quality.
-      checkedOn: 2026-12-30
+      checkedOn: 2027-01-02
 rebuttals:
   - headline: Trials found no rise in inflammation
     body: Most worries about seed oils are about linoleic acid, an omega-6 fat. A review of 15
@@ -74,16 +75,16 @@ rebuttals:
           intakes with a 15% higher risk.
         citedBy: added
         result: confirmed
-        read: abstract
+        read: full-text
         note: Olive oil was counted as a plant oil. Rapeseed and soya oil were each linked with lower risk
           too.
-        checkedOn: 2026-12-30
+        checkedOn: 2027-01-02
       - source: zhang-2021
         for: Replacing butter with canola, corn or olive oil went with lower death rates.
         citedBy: video
         result: confirmed
-        read: abstract
-        checkedOn: 2026-12-30
+        read: full-text
+        checkedOn: 2027-01-02
   - headline: Rapeseed oil was easier on the liver than ghee
     body: Seed oils are sometimes blamed for fatty liver disease. In a 12-week trial, 110 people who had
       it were told either to carry on using ghee, which is a kind of butter, or to swap it for

@@ -31,8 +31,10 @@ truePart:
         unaffected by protein source.
       citedBy: added
       result: confirmed
-      read: abstract
-      checkedOn: 2027-01-01
+      read: full-text
+      checkedOn: 2027-01-02
+      note: No processed meat was used. Two of the authors have a grant from the US dairy industry for
+        other work.
 rebuttals:
   - headline: It raised LDL as much as red meat did
     body: In a US trial, 113 people spent four weeks each eating mostly red meat, mostly white meat and
@@ -51,9 +53,9 @@ rebuttals:
           saturated fat content, and did not differ between red and white meat.
         citedBy: video
         result: confirmed
-        read: abstract
+        read: full-text
         note: People in every group still ate eggs and dairy.
-        checkedOn: 2027-01-01
+        checkedOn: 2027-01-02
   - headline: It costs far more lives
     body: It takes about 200 chickens to give as much meat as one cow. Most of them live for a few weeks
       in crowded sheds. If you're giving up red meat for your health, lentils, beans and tofu do the

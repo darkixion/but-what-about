@@ -48,8 +48,9 @@ rebuttals:
           randomised trials.
         citedBy: video
         result: confirmed
-        read: abstract
-        checkedOn: 2027-01-01
+        read: full-text
+        checkedOn: 2027-01-02
+        note: Nine in ten of the people were women past the menopause.
   - headline: Following people over time shows no harm
     body: A 2025 review covered six studies in Japan and Singapore that followed 68,691 people for
       years. Tofu had no clear link with dementia in either direction. Soya foods taken together

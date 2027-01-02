@@ -159,7 +159,7 @@ test('the method page is open about its limits', async ({ page }) => {
   await page.goto(at('/how-this-works'));
   const main = page.getByRole('main');
   await expect(main).toContainText('Claude');
-  await expect(main).toContainText('mostly from abstracts');
+  await expect(main).toContainText('it worked from abstracts');
   await expect(main).toContainText('mainly from vegan creators');
   await expect(main).toContainText('This site makes the case for veganism');
   await expect(main.getByRole('heading', { name: 'What veganism means' })).toHaveAttribute('id', 'veganism');

@@ -25,8 +25,8 @@ truePart:
       for: Beyond Meat helped to fund the trial.
       citedBy: added
       result: confirmed
-      read: abstract
-      checkedOn: 2027-01-01
+      read: full-text
+      checkedOn: 2027-01-02
     - source: landry-2023
       for: Dr Gardner reported receiving funding from Beyond Meat outside the submitted work.
       citedBy: added
