@@ -7,6 +7,16 @@ aka:
   - muscle creatine
   - beta-alanine
   - supplements for athletes
+  - creatine hair loss
+  - creatine baldness
+  - does creatine cause hair loss
+  - creatine DHT
+  - DHT
+  - hair loss
+  - going bald
+  - balding
+  - baldness
+  - losing my hair
 aspects:
   - sport
   - creatine
@@ -85,3 +95,35 @@ rebuttals:
         note: The lead author has had industry grants for creatine research, and others have worked with
           companies that sell it.
         checkedOn: 2026-12-29
+  - headline: It hasn't been shown to cause hair loss
+    body: In one study, 20 rugby players took creatine for three weeks, and a hormone linked to male
+      pattern baldness went up. Nobody checked their hair. A later trial did. It gave 45 men who
+      lifted weights either 5 g of creatine a day or a placebo. After 12 weeks, among the 38 who
+      finished, there was no significant difference in the hormone or in how thick or dense their
+      hair was. It was small and short, so it can't rule out a slow effect.
+    kind: evidence
+    videos:
+      - id: p716mZEXAjw
+        start: 23
+      - id: p716mZEXAjw
+        start: 60
+      - id: p716mZEXAjw
+        start: 74
+      - id: p716mZEXAjw
+        start: 90
+    citations:
+      - source: van-der-merwe-2009
+        for: DHT rose by 56% after seven days of 25 g of creatine a day, and was 40% above baseline after
+          two more weeks at 5 g a day.
+        citedBy: video
+        result: confirmed
+        read: abstract
+        checkedOn: 2027-01-01
+      - source: lak-2025
+        for: There were no significant differences in DHT levels or hair growth between creatine and
+          placebo.
+        citedBy: video
+        result: confirmed
+        read: full-text
+        note: Two of the authors advise companies that sell creatine.
+        checkedOn: 2027-01-01
